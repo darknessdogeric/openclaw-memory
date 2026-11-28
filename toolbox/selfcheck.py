@@ -1470,12 +1470,41 @@ def c49():
     CLI = r"C:\Users\ericz\AppData\Roaming\npm\openclaw.cmd"
     if not os.path.exists(CLI):
         return False, "openclaw CLI 不存在，无法核验自动作业状态", []
+    # 关键：不要用管道（capture_output）读 CLI 输出。
+    # openclaw.cmd 是批处理壳，超时被杀后 node 孙进程仍持有管道句柄，
+    # communicate() 会一直阻塞，导致整个自检被拖到七八分钟。
+    # 改为重定向到文件 + 短超时 + 一次重试 + 缓存快照兜底。
+    cache_dir = os.path.join(ROOT, ".tmp")
     try:
-        r = _sp.run([CLI, "cron", "list", "--json"], capture_output=True, timeout=60)
-        raw = r.stdout.decode("utf-8", "replace")
-        jobs = _json.loads(raw).get("jobs", [])
-    except Exception as e:
-        return False, "读取 cron 列表失败，无法核验：%s" % str(e)[:80], []
+        os.makedirs(cache_dir, exist_ok=True)
+    except Exception:
+        pass
+    out_file = os.path.join(cache_dir, "cron_list.out.json")
+    cache = os.path.join(cache_dir, "cron_list_cache.json")
+    jobs, note = None, ""
+    for _attempt in (1, 2):
+        try:
+            with open(out_file, "wb") as fh:
+                _sp.run([CLI, "cron", "list", "--json"], stdout=fh, stderr=_sp.DEVNULL,
+                        timeout=20, creationflags=getattr(_sp, "CREATE_NO_WINDOW", 0))
+            raw = open(out_file, "rb").read().decode("utf-8", "replace")
+            jobs = _json.loads(raw).get("jobs", [])
+            try:
+                with open(cache, "w", encoding="utf-8") as cf:
+                    cf.write(raw)
+            except Exception:
+                pass
+            break
+        except Exception as e:
+            note = "%s: %s" % (type(e).__name__, str(e)[:60])
+    if jobs is None:
+        try:
+            raw = open(cache, encoding="utf-8").read()
+            jobs = _json.loads(raw).get("jobs", [])
+            note = "CLI 暂不可用（%s），改用 %s 的缓存快照核验" % (
+                note, datetime.datetime.fromtimestamp(os.path.getmtime(cache)).strftime("%m-%d %H:%M"))
+        except Exception:
+            return False, "读取 cron 列表失败且无可用缓存，无法核验：%s" % note, []
 
     def cron_daily(expr):
         """真正每日 = 分 时 * * *  （日与月均为通配，且星期亦为通配）。
