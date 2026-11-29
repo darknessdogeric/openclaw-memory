@@ -1674,6 +1674,47 @@ def c52():
         if k not in p:
             return False, "全景正文缺关键限定：" + k, [k]
     return True, "N 类在位（6 子域）＋ 解析器已接入 ＋ 全景正文含口径边界与「抗跌≠领先」限定", []
+
+
+# ---------------- C53 运营管理技能须在位且模型数值可复现（2026-11-29 新增） ----------------
+@check("C53", "运营管理技能须在位（SKILL.md 含触发词 + ops_kit.py 可跑），且 Little 定律/学习曲线/EOQ/瓶颈 数值可复现",
+       "内化的模型若只写在笔记里、不接成可跑工具，下次要用时等于没有；数值断言防止公式被改错而不自知")
+def c53():
+    d = os.path.join(ROOT, "skills", "operations-management")
+    sk = os.path.join(d, "SKILL.md")
+    kit = os.path.join(d, "scripts", "ops_kit.py")
+    note = os.path.join(ROOT, "anyi-ops-kb", "04_方法论", "方法论书籍内化",
+                        "《运营管理》雅各布斯版_核心内化笔记_v1.0_2026-11-29.md")
+    miss = []
+    for f, lab in ((sk, "SKILL.md"), (kit, "ops_kit.py"), (note, "内化笔记")):
+        if not os.path.exists(f):
+            miss.append(lab + " 缺失")
+    if miss:
+        return False, "；".join(miss), miss
+    s = open(sk, encoding="utf-8", errors="replace").read()
+    for k in ("运营管理", "瓶颈", "排队", "Little"):
+        if k not in s:
+            return False, "SKILL.md 缺触发词：" + k, [k]
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("ops_kit_c53", kit)
+    m = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(m)
+    except Exception as e:
+        return False, "ops_kit.py 导入失败：" + str(e)[:90], []
+    r1 = m.little(L=120, W=1.6)
+    if not r1.get("ok") or abs(r1["value"] - 75.0) > 1e-6:
+        return False, "Little 定律数值不符（L=120,W=1.6 应得 75）", [r1]
+    r2 = m.learning(100, 0.8, 8)
+    if not r2.get("ok") or abs(r2["第n件成本"] - 51.2) > 0.05:
+        return False, "学习曲线数值不符（首件100/80%/第8件应约51.2）", [r2]
+    r3 = m.eoq(12000, 800, 12)
+    if not r3.get("ok") or abs(r3["EOQ"] - 1264.911) > 0.05:
+        return False, "EOQ 数值不符（应约1264.91）", [r3]
+    r4 = m.bottleneck([("a", 1.5), ("b", 2.0)])
+    if r4.get("瓶颈工序") != "b":
+        return False, "瓶颈识别错误（应识别 b）", [r4]
+    return True, "运营管理技能在位；Little/学习曲线/EOQ/瓶颈 四项复现通过", []
 def run(as_json=False):
     res = []
     npass = 0

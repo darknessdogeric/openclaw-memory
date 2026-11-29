@@ -3440,6 +3440,26 @@
   "idle_verdict": ""
  },
  {
+  "name": "operations-management",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\operations-management\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "运营与供应链管理（内化自 F. Robert Jacobs & Richard B. Chase《Operations and Supply Chain Management》，《运营管理》原书第 15 版，苏强／霍佳震／邱灿华译，机械工业出版社 2020.04 ISBN 9787111630494）：把\"流\"的物理学落到可算的决策上——Little 定律（L=λW，库存/流率/停留时间）、节拍时间 takt 与所需资源、瓶颈与流程产能、排队论 M/M/1 与 M/M/s（含 Erlang-C 等待时间）、学习曲线（b=log(rate)/log(2)）、EOQ 经济订货批量、能力规划决策树与 NPV、单要素与多要素生产率、服务蓝图与故障预防、流程分析、价值流图、六西格玛与 SPC 控制图、S&OP、设施布置、选址。触发：运营管理、运营与供应链、雅各布斯、蔡斯、产能规划、能力规划、瓶颈、节拍时间、takt、流程分析、流程图、排队、排队论、等太久、要开几个窗口、Little定律、在制品、WIP、周转、学习曲线、爬坡、EOQ、经济订货批量、库存补货、安全库存、服务蓝图、接触点、故障预防、防错、poka-yoke、精益、价值流图、VSM、增值比、六西格玛、SPC、控制图、普通原因、特殊原因、过度调整、S&OP、销售与运营计划、设施布置、动线、选址、生产率、决策树、该加房还是加厅、翻台率、交不出房、清洁周转。",
+  "scripts": 1,
+  "refs": 0,
+  "bytes": 3185,
+  "files": 3,
+  "exec": [
+   "scripts/ops_kit.py"
+  ],
+  "docs": 0,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "paradigm-router",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\paradigm-router\\SKILL.md",
   "canonical_loc": "WS",
