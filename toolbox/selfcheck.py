@@ -1825,6 +1825,48 @@ def c56():
     if gap > 60:
         return False, "索引最新日期 %s 距今 %d 天，通道可能长期失效" % (newest, gap), []
     return True, "通道可用（JWT 载荷含 uid=%s）｜三脚本在位｜索引日期条目 %d，最新 %s" % (pl.get("uid"), len(ds), newest), []
+
+# ---------------- C57 哲思金句海报技能须在位、成品尺寸正确、人物在光柱正中 ----------------
+@check("C57", "poster-light 技能须在位；两版成品尺寸正确；命题三句与 B 标署名齐备；人物剪影必须落在光柱与地面光斑正中",
+       "海报的命题是「你要站在光里」—— 人不在光里，画面就在否定文案；硬质检查（重叠/越界/裁切）证明不了这一点，所以用构图探针把它变成可断言的量")
+def c57():
+    d = os.path.join(ROOT, "skills", "poster-light")
+    if not os.path.exists(os.path.join(d, "SKILL.md")):
+        return False, "SKILL.md 缺失", []
+    if not os.path.exists(os.path.join(d, "scripts", "make_light_poster.py")):
+        return False, "生成器缺失", []
+    out = os.path.join(ROOT, "output", "poster_light")
+    for fn, wh in (("light_3x4.png", (2160, 2880)), ("light_9x16.png", (2160, 3840))):
+        p = os.path.join(out, fn)
+        if not os.path.exists(p):
+            return False, "成品缺失: " + fn, [fn]
+        try:
+            from PIL import Image
+            with Image.open(p) as im:
+                if im.size != wh:
+                    return False, "%s 尺寸 %s != %s" % (fn, im.size, wh), [fn]
+        except ImportError:
+            pass
+    hp = os.path.join(out, "light_3x4.html")
+    if not os.path.exists(hp):
+        return False, "HTML 缺失，无法核验文案与构图", []
+    ht = open(hp, encoding="utf-8", errors="replace").read()
+    for k in ("你要站在光里", "而不是光站在那里", "更不能", "光着", "站在那里", "ERIC &amp; B166ER"):
+        if k not in ht:
+            return False, "文案或署名缺: " + k, [k]
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("poster_probe", os.path.join(d, "scripts", "probe_compose.py"))
+        pm = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pm)
+        r = pm.probe(hp, 1440)
+    except Exception as e:
+        return False, "构图探针失败: " + str(e)[:80], []
+    if abs(r["dxBeam"]) > 6 or abs(r["dxPool"]) > 6:
+        return False, "人物不在光柱正中 dxBeam=%s dxPool=%s" % (r["dxBeam"], r["dxPool"]), [r]
+    if not (55 <= r["pct"] <= 92):
+        return False, "人物占舞台高度比例异常 %d%%" % r["pct"], [r]
+    return True, "海报技能在位｜两版尺寸正确｜文案与署名齐备｜人物与光同心（占舞台 %d%%）" % r["pct"], []
 def run(as_json=False):
     res = []
     npass = 0
