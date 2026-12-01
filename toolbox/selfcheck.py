@@ -1715,6 +1715,73 @@ def c53():
     if r4.get("瓶颈工序") != "b":
         return False, "瓶颈识别错误（应识别 b）", [r4]
     return True, "运营管理技能在位；Little/学习曲线/EOQ/瓶颈 四项复现通过", []
+
+# ---------------- C54 视觉生成器必须做视口贴合断言（防裁切漏检） ----------------
+@check("C54", "新增视觉生成器必须做视口贴合断言（防裁切漏检）", "R70：几何探针若只比对画布自身、不比对视口，会漏掉「整体缩放后被页面裁切」——3:4 版曾被裁掉底部 144px 而 QA 全绿。存量豁免，新增必查")
+def c54():
+    import glob
+    bl = os.path.join(SI, "eval", "visual_generators_baseline_2026-11-29.json")
+    gens = []
+    for p in glob.glob(os.path.join(ROOT, "toolbox", "*.py")):
+        try:
+            c = open(p, encoding="utf-8", errors="replace").read()
+        except Exception:
+            continue
+        if "device_scale_factor" in c or "screenshot(" in c:
+            gens.append(os.path.relpath(p, ROOT).replace(os.sep, "/"))
+    if not os.path.exists(bl):
+        os.makedirs(os.path.dirname(bl), exist_ok=True)
+        json.dump({"files": sorted(gens)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return True, "已建立视觉生成器基线 %d 个（存量豁免，此后新增必查视口断言）" % len(gens), []
+    base = set(json.load(open(bl, encoding="utf-8")).get("files", []))
+    bad = []
+    for f2 in sorted(set(gens) - base):
+        p2 = os.path.join(ROOT, f2)
+        c = open(p2, encoding="utf-8", errors="replace").read()
+        has_fit = (("innerWidth" in c and "innerHeight" in c) or ("fitOK" in c)
+                   or ("fit_ok" in c) or ("vp[" in c))
+        if not has_fit:
+            bad.append(f2)
+    if bad:
+        return False, "新增视觉生成器缺视口贴合断言: " + ", ".join(bad[:4]), bad[:6]
+    return True, "存量 %d 个豁免；新增 %d 个均含视口贴合断言" % (len(base), len(set(gens) - base)), []
+
+
+
+# ---------------- C55 对外成品须归口 行业观点，研判层不得回流成品 ----------------
+@check("C55", "对外成品须归口 行业观点，且研判层不得回流成品",
+       "Eric 2026-11-29：产业发展部\行业观点 装对外可表达的行业判断成品；研判层只放结论与底表。成品散落 = 对外拿不到、版本追溯断")
+def c55():
+    import glob as _g
+    DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部")
+    VP = os.path.join(DESK, "行业观点")
+    if not os.path.isdir(VP):
+        return False, "缺 行业观点 目录（对外成品无归口）", []
+    subs = [d for d in sorted(os.listdir(VP)) if os.path.isdir(os.path.join(VP, d))]
+    # 索引按「一个项目一个文件夹」放在项目根（与 旗下酒店 分层范式一致）
+    idx = [f for f in os.listdir(VP) if f.startswith("00") and "索引" in f and f.endswith(".md")]
+    if not idx:
+        return False, "行业观点 根缺 00_*_文件索引.md", []
+    # 每个子目录至少要有可交付内容（不是空壳）
+    empty = []
+    for d in subs:
+        dd = os.path.join(VP, d)
+        fs = [f for f in os.listdir(dd) if not f.startswith("_") and f.lower().endswith((".png", ".html", ".md", ".docx", ".pdf"))]
+        if not fs:
+            empty.append(d)
+    if empty:
+        return False, "行业观点 空壳子目录 %d 个: %s" % (len(empty), ", ".join(empty[:4])), empty[:5]
+    JY = os.path.join(DESK, "酒店行业研判")
+    back = []
+    if os.path.isdir(JY):
+        for p in _g.glob(os.path.join(JY, "**", "*.png")):
+            n = os.path.basename(p)
+            if ("入境客源" in n) or ("数据卡" in n) or ("信源矩阵信息图" in n) or ("时间轴" in n):
+                back.append(os.path.relpath(p, JY).replace(os.sep, "/"))
+    if back:
+        return False, "成品回流研判层 %d 件: %s" % (len(back), "; ".join(back[:3])), back[:5]
+    return True, "行业观点 归口齐备（%d 子目录，根索引在位）｜研判层无成品回流" % len(subs), []
+
 def run(as_json=False):
     res = []
     npass = 0
