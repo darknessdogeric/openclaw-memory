@@ -157,8 +157,23 @@ def ledger_has(fname):
     return fname in open(LEDGER, encoding="utf-8").read()
 
 
+
+def clean_replacement_chars(text):
+    """删除解码失败产生的替换字符（U+FFFD）。
+    得到大脑的转写正文本身可能含非法字节（多字节被截断），直接保留会污染全库编码体检。
+    这些字节无法可靠还原，删除并在 frontmatter 留痕（cleanup_replaced），保证可追溯。
+    """
+    n = text.count(chr(0xFFFD))
+    if not n:
+        return text, 0
+    out = re.sub(chr(0xFFFD) + r"+", "", text)
+    return out, n
+
+
 def ingest(text, day, title, note_id="", dry=False):
-    y, m, d = [int(x) for x in day.split("-")]
+    text, _nclean = clean_replacement_chars(text)
+    if _nclean and not dry:
+        print("[清洗] 删除解码失败字符 %d 处" % _nclean)
     safe = re.sub(r"[\\/:*?<>|]", "_", title)
     fname = "%s-%d年%d月%d日-来自【得到大脑】.md" % (safe, y, m, d)
     dest_dir = os.path.join(KB, "02_项目", "安逸集团", "会议纪要_%d-%02d" % (y, m))

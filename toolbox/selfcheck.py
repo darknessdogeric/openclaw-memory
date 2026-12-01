@@ -1782,6 +1782,49 @@ def c55():
         return False, "成品回流研判层 %d 件: %s" % (len(back), "; ".join(back[:3])), back[:5]
     return True, "行业观点 归口齐备（%d 子目录，根索引在位）｜研判层无成品回流" % len(subs), []
 
+
+
+# ---------------- C56 得到大脑同步通道须可用且索引在位（2026-12-01 新增） ----------------
+@check("C56", "得到大脑同步通道须可用（客户端存储能取到 JWT 载荷含 uid）+ 三脚本在位 + 总索引含 note_id 与关键章节",
+       "同步通道是静默失效的：令牌过期或客户端退出时不报错，只是悄悄拉不到新纪要；这条断言就是那个传感器，通道断掉当天就能发现")
+def c56():
+    import re as _re
+    d = os.path.join(ROOT, "skills", "biji-sync", "scripts")
+    need = ["biji_sync.py", "biji_sync_range.py", "biji_index.py"]
+    miss = [n for n in need if not os.path.exists(os.path.join(d, n))]
+    if miss:
+        return False, "脚本缺失：" + "、".join(miss), miss
+    idx = os.path.join(ROOT, "anyi-ops-kb", "06_调研", "得到大脑纪要_总索引_v1.1_2026-12-01.md")
+    if not os.path.exists(idx):
+        return False, "总索引缺失：" + os.path.basename(idx), []
+    t = open(idx, encoding="utf-8", errors="replace").read()
+    for k in ("交叉引用", "诚实边界", "note_id", "唯一内容数"):
+        if k not in t:
+            return False, "总索引缺要素：" + k, [k]
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("biji_sync_c56", os.path.join(d, "biji_sync.py"))
+    m = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(m)
+    except Exception as e:
+        return False, "biji_sync.py 导入失败：" + str(e)[:90], []
+    nt = m.log_token()
+    if not nt:
+        return False, "同步通道不可用：客户端本地存储中未取到访问令牌", []
+    exp, pl, tok = nt
+    if "uid" not in pl:
+        return False, "取到的令牌载荷缺 uid 字段，形状异常", []
+    if not hasattr(m, "clean_replacement_chars"):
+        return False, "biji_sync.py 缺清洗函数（解码失败字节会污染全库编码体检）", []
+    ds = _re.findall(r"\| (20\d\d-\d\d-\d\d) \|", t)
+    if not ds:
+        return False, "索引中解析不到日期列", []
+    newest = max(ds)
+    import datetime as _dt
+    gap = (_dt.date.today() - _dt.date(*[int(x) for x in newest.split("-")])).days
+    if gap > 60:
+        return False, "索引最新日期 %s 距今 %d 天，通道可能长期失效" % (newest, gap), []
+    return True, "通道可用（JWT 载荷含 uid=%s）｜三脚本在位｜索引日期条目 %d，最新 %s" % (pl.get("uid"), len(ds), newest), []
 def run(as_json=False):
     res = []
     npass = 0
