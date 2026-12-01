@@ -686,12 +686,14 @@
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\biji-sync\\SKILL.md",
   "canonical_loc": "WS",
   "desc": "得到大脑（Get笔记）会议纪要同步入库工具：抓 share_note 分享链接正文，或读本地导出 md，落库 anyi-ops-kb/02_项目/安逸集团/会议纪要_YYYY-MM/ 并回写来源台账与桌面归档。触发：得到大脑、Get笔记、biji、纪要同步、会议纪要入库、share_note、记录同步、把纪要同步到知识库。",
-  "scripts": 1,
+  "scripts": 3,
   "refs": 0,
-  "bytes": 1656,
-  "files": 3,
+  "bytes": 2407,
+  "files": 5,
   "exec": [
-   "scripts/biji_sync.py"
+   "scripts/biji_index.py",
+   "scripts/biji_sync.py",
+   "scripts/biji_sync_range.py"
   ],
   "docs": 0,
   "all_locs": [
@@ -1489,12 +1491,13 @@
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\gongwen-docx-cn\\SKILL.md",
   "canonical_loc": "WS",
   "desc": "中文公文格式 Markdown 转 Word 文档（GB/T 9704-2012《党政机关公文格式》合规 + 纯文字无符号输出 + 表格 + 代码块支持 + Eric 个人排版习惯）。触发：需要生成中文官方公文/纪要/汇报/讲话稿 Word 文件，需要严格遵循党政机关公文格式，需要中英文字体绑定（eastAsia），需要表格带边框不喧宾夺主，需要去除任何 emoji 装饰，需要首行缩进 2 字符的纯文字排版。",
-  "scripts": 1,
+  "scripts": 2,
   "refs": 0,
   "bytes": 2755,
-  "files": 3,
+  "files": 4,
   "exec": [
-   "scripts/md2docx_gongwen.py"
+   "scripts/md2docx_gongwen.py",
+   "scripts/md2docx_gongwen_2026-12-01_bak.py"
   ],
   "docs": 0,
   "all_locs": [
@@ -3668,6 +3671,27 @@
   "idle_verdict": "同族活跃技能 ponytail 存在，不拆散"
  },
  {
+  "name": "poster-light",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\poster-light\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "哲思金句海报生成器（HTML+CSS+Playwright，复用 source-matrix-infographic 的 PROBE/FITJS/截图口径，不另造质检器）：把一句金句做成有光学隐喻的暗场海报 —— 垂直锥形光柱中的逆光人形剪影，命题三句用光学语义排版（核心句=亮色实体，次级句=半透明退后，否定句=空心描边）。输出 3:4 与 9:16 两版 2x 高清 PNG。触发：做一张海报、金句海报、哲思海报、认知笔记海报、朋友圈海报、小红书海报、竖版海报、站在光里、海报生成、视觉输出、把这句话做成图。",
+  "scripts": 2,
+  "refs": 0,
+  "bytes": 1283,
+  "files": 5,
+  "exec": [
+   "scripts/make_light_poster.py",
+   "scripts/probe_compose.py"
+  ],
+  "docs": 0,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "Powerpoint / PPTX",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\powerpoint-pptx\\SKILL.md",
   "canonical_loc": "WS",
@@ -4114,6 +4138,26 @@
   "docs": 2,
   "all_locs": [
    "HOME",
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
+  "name": "sub-company-report-standard",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\sub-company-report-standard\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "子公司经营情况报告统一口径与模板：集团各子公司月度/年度经营情况报告的编制、审阅与机器体检。触发：子公司经营情况报告、统一口径、子公司汇报材料、经营情况报告模板、报告格式统一、口径体检、评分不达标、子公司报告格式不一致、子公司报告报送、季度经营情况报告汇总。",
+  "scripts": 1,
+  "refs": 0,
+  "bytes": 1595,
+  "files": 2,
+  "exec": [
+   "scripts/check_report_standard.py"
+  ],
+  "docs": 0,
+  "all_locs": [
    "WS"
   ],
   "has_desc": true,
