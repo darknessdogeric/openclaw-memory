@@ -15,8 +15,8 @@ try:
 except Exception:
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.path.join(r"D:\产业发展部",  = os.path.expanduser("~")
-SI = os.path.join(os.path.join(r"D:\产业发展部", "self-improving")
+HOME = os.path.expanduser("~")
+SI = os.path.join(HOME, "self-improving")
 
 CHECKS = []
 def check(cid, title, rule):
@@ -145,7 +145,7 @@ def c06():
     # ★ 磁盘上实际存在几个 self-improving 目录
     found = []
     for d in [os.path.join(SI), os.path.join(ROOT, "self-improving"),
-              os.path.join(os.path.join(r"D:\产业发展部", ".self-improving"),
+              os.path.join(HOME, ".self-improving"),
               os.path.join(ROOT, "memory", "self-improving")]:
         if os.path.isdir(d):
             found.append(d)
@@ -281,7 +281,7 @@ def c14():
     reg = {r.get("name") for r in rows}
     disk = set()
     # ★ 与注册表生成同口径：祖先目录若含 SKILL.md 则视为技能内部副本，不算独立技能
-    for base in (os.path.join(ROOT,"skills"), os.path.join(os.path.join(r"D:\产业发展部","skills"), os.path.join(os.path.join(r"D:\产业发展部",".claude","skills")):
+    for base in (os.path.join(ROOT,"skills"), os.path.join(HOME,"skills"), os.path.join(HOME,".claude","skills")):
         if not os.path.isdir(base):
             continue
         for f in glob.glob(os.path.join(base,"**","SKILL.md"), recursive=True):
@@ -470,7 +470,7 @@ def c23():
 # ---------------- C24 建立交付分层的项目文件夹必须有文件索引 ----------------
 @check("C24", "建立交付分层的项目文件夹必须有文件索引", "AGENTS.md 硬规矩：交付后必须回写索引；无索引 = 交接不了、追溯不了")
 def c24():
-    base = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "旗下酒店")
+    base = os.path.join(r"D:\产业发展部", "旗下酒店")
     if not os.path.isdir(base):
         return True, "无 旗下酒店 目录（未触发）", []
     miss = []
@@ -985,7 +985,7 @@ def c38():
 @check("C39", "关键交付件必须真实存在且内容完整", "2026-11-19 写了 43KB 构建脚本却没跑 → 测算表根本没生成却已回复'已交付'；存在性检查必须会 FAIL")
 def c39():
     import os as _os
-    desk = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "旗下酒店", "国堰宾馆")
+    desk = os.path.join(r"D:\产业发展部", "旗下酒店", "国堰宾馆")
     if not _os.path.isdir(desk):
         return True, "桌面交付目录不存在（未触发）", []
     need = [
@@ -1026,7 +1026,7 @@ def _formal_files():
             except ValueError:
                 r = p.replace(os.sep, "/")
             out.append(r)
-    desk = os.path.join(os.path.join(r"D:\产业发展部", "Desktop", "产业发展部")
+    desk = os.path.join(r"D:\产业发展部")
     for p in _md_files(desk):
         n = os.path.basename(p)
         if "索引" in n or "README" in n:
@@ -1079,7 +1079,7 @@ def c40():
 def c41():
     import glob as _g
     KB = os.path.join(ROOT, "anyi-ops-kb", "02_项目", "总府皇冠假日")
-    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部",
                         "旗下酒店", "总府皇冠假日酒店", "招商推介")
     BLACK = ["逸柏"]          # 已知无出处：出现在酒店集团清单里，非本项目运营方
     NEED = ["六洲酒店管理（上海）有限公司", "洲际酒店集团", "四川总府实业有限公司"]
@@ -1182,7 +1182,7 @@ def c42():
        "全日餐厅 1,574 ㎡／490 餐位、厨房 1,975.4 ㎡、池内四根承重柱。")
 def c43():
     import glob as _g
-    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部",
                         "旗下酒店", "总府皇冠假日酒店")
     # 项目自用禁用；外部参照（北龙/中山/温江）按所在行放行，见下方 EXEMPT
     BAD = [r"(?<!北龙)(?<!中山)(?<!温江)汤泉", r"(?<!北龙)(?<!中山)(?<!温江)温泉",
@@ -1238,7 +1238,7 @@ def c43():
        "且必须载明 娱乐部/3,780/58,064.43/8,611.2/29 层/108 m/490 餐位/厨房 与三大主体名称。")
 def c44():
     import glob as _g
-    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部",
                         "旗下酒店", "总府皇冠假日酒店", "招商推介")
     tpl = [p for p in _g.glob(os.path.join(DESK, "*PPT模板*.md")) + _g.glob(os.path.join(DESK, "*PPT模板*.docx"))
            if os.path.isfile(p)]
@@ -1753,7 +1753,7 @@ def c54():
        "Eric 2026-11-29：产业发展部\行业观点 装对外可表达的行业判断成品；研判层只放结论与底表。成品散落 = 对外拿不到、版本追溯断")
 def c55():
     import glob as _g
-    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部")
+    DESK = os.path.join(r"D:\产业发展部")
     VP = os.path.join(DESK, "行业观点")
     if not os.path.isdir(VP):
         return False, "缺 行业观点 目录（对外成品无归口）", []
