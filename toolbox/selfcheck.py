@@ -2013,6 +2013,25 @@ def c61():
         return False, 'git 调用失败：%s' % str(e)[:60], []
     if ls.returncode != 0:
         return True, 'git 不可用（跳过对照）', []
+    try:
+        tr = _sp.run(['git', '-C', ROOT, 'ls-tree', '-r', '-l', 'HEAD', '--', 'memory'],
+                     capture_output=True, timeout=120)
+    except Exception:
+        tr = None
+    head_sizes = {}
+    if tr is not None and tr.returncode == 0:
+        for ln in tr.stdout.split(b'\n'):
+            if b'\t' not in ln:
+                continue
+            head, path = ln.split(b'\t', 1)
+            parts = head.split()
+            if len(parts) < 4:
+                continue
+            try:
+                sz = int(parts[3])
+            except ValueError:
+                continue
+            head_sizes[path.decode('utf-8', errors='replace')] = sz
     bad = []
     n = 0
     for rel in [x.strip() for x in ls.stdout.splitlines() if x.strip().endswith('.md')]:
@@ -2021,13 +2040,9 @@ def c61():
             continue
         try:
             csz = os.path.getsize(cur)
-            blob = _sp.run(['git', 'show', 'HEAD:' + rel.replace(os.sep, '/')],
-                           cwd=ROOT, capture_output=True, timeout=90)
-        except Exception:
+        except OSError:
             continue
-        if blob.returncode != 0:
-            continue
-        hsz = len(blob.stdout)
+        hsz = head_sizes.get(rel.replace(os.sep, '/'), 0)
         if hsz <= 0:
             continue
         n += 1
@@ -2037,6 +2052,47 @@ def c61():
     if bad:
         return False, '日志疑似被覆盖/截断 %d 件' % len(bad), bad
     return True, 'memory 日志 %d 件均无断崖式缩水（对照 git HEAD）' % n, []
+
+
+@check('C62', '新增提交信息须为合法 UTF-8 字节（不得经命令行参数降级）',
+       '2026-12-03：git commit -m "中文" 在 PowerShell 下按 ANSI/GBK 传参，库里会存成非 UTF-8 字节；'
+       '正解是 -F utf8file。基线：eval/commit_msg_baseline.json 的 marker 之后新增的提交逐条检查字节合法性')
+def c62():
+    import subprocess as _sp
+    bl = os.path.join(SI, 'eval', 'commit_msg_baseline.json')
+    marker = None
+    if os.path.exists(bl):
+        try:
+            marker = json.load(open(bl, encoding='utf-8')).get('marker')
+        except Exception:
+            marker = None
+    if not marker:
+        return True, '未设基线标记（跳过）', []
+    try:
+        r = _sp.run(['git', '-C', ROOT, 'rev-list', '--format=%H%x00%s', marker + '..HEAD'],
+                     capture_output=True, timeout=120)
+    except Exception as e:
+        return False, 'git 调用失败：%s' % str(e)[:60], []
+    if r.returncode != 0:
+        return True, '无 marker 之后的提交（跳过）', []
+    bad = []
+    n = 0
+    for line in r.stdout.split(b'\n'):
+        if b'\x00' not in line:
+            continue
+        sb, mb = line.split(b'\x00', 1)
+        sha = sb.decode('ascii', errors='replace').strip()
+        n += 1
+        try:
+            t = mb.decode('utf-8')
+        except UnicodeDecodeError:
+            bad.append('%s 提交信息非 UTF-8 字节（命令行传参降级）' % sha[:8])
+            continue
+        if '\ufffd' in t:
+            bad.append('%s 提交信息含替换字符 U+FFFD' % sha[:8])
+    if bad:
+        return False, '新增提交信息编码异常 %d 条' % len(bad), bad
+    return True, 'marker 之后 %d 条提交信息均为合法 UTF-8' % n, []
 
 
 def run(as_json=False):
