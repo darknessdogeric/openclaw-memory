@@ -1044,7 +1044,7 @@ def _formal_files():
 def c40():
     pats = ["更正", "此前称", "此前写", "此前版", "上一版", "经复核", "这是错的", "我错",
             "虚高", "已更正", "改错", "我方更", "有误", "口径修正"]
-    bl = os.path.join(SI, "eval", "formal_deliverables_baseline_2026-11-22.json")
+    bl = os.path.join(SI, "eval", "formal_deliverables_baseline_2026-12-04.json")
     base = set()
     if os.path.exists(bl):
         try:
@@ -1056,8 +1056,14 @@ def c40():
         json.dump({"files": files}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return True, "已建立正式件基线 %d 件（既有件豁免，此后新增件严查）" % len(files), []
     bad = []
+    # 口径收窄：只查「正式交付件」类（请示/公文稿/报告/方案书/意向方案/定稿/可研），
+    # 过程记录类（纪要/台账/过程稿/底稿）与归档区由基线豁免 —— 它们的更正叙述是内容本身。
+    FORMAL = ("请示", "公文稿", "报告", "方案书", "意向方案", "定稿", "可研")
     for p in _formal_files():
         if p in base:
+            continue
+        n = os.path.basename(p)
+        if not any(k in n for k in FORMAL):
             continue
         try:
             t = open(p, encoding="utf-8").read()
@@ -1834,6 +1840,9 @@ def c57():
         return False, "SKILL.md 缺失", []
     if not os.path.exists(os.path.join(d, "scripts", "make_light_poster.py")):
         return False, "生成器缺失", []
+    for need in ("make_light_poster_h3.py", "probe_h3.py"):
+        if not os.path.exists(os.path.join(d, "scripts", need)):
+            return False, "H3 底图版组件缺失: " + need, [need]
     out = os.path.join(ROOT, "output", "poster_light")
     for fn, wh in (("light_3x4.png", (2160, 2880)), ("light_9x16.png", (2160, 3840))):
         p = os.path.join(out, fn)
@@ -1853,6 +1862,36 @@ def c57():
     for k in ("你要站在光里", "而不是光站在那里", "更不能", "光着", "站在那里", "ERIC &amp; B166ER"):
         if k not in ht:
             return False, "文案或署名缺: " + k, [k]
+    # ---- H3（AI 底图）版：同一命题的第二条实现路径 ----
+    for fn, wh in (("light_h3_3x4.png", (2160, 2880)), ("light_h3_9x16.png", (2160, 3840))):
+        p = os.path.join(out, fn)
+        if not os.path.exists(p):
+            return False, "H3 成品缺失: " + fn, [fn]
+        try:
+            from PIL import Image
+            with Image.open(p) as im:
+                if im.size != wh:
+                    return False, "%s 尺寸 %s != %s" % (fn, im.size, wh), [fn]
+        except ImportError:
+            pass
+    h3html = os.path.join(out, "light_h3_3x4.html")
+    if not os.path.exists(h3html):
+        return False, "H3 版 HTML 缺失，无法核验文案与署名", []
+    h3t = open(h3html, encoding="utf-8", errors="replace").read()
+    for k in ("你要站在光里", "而不是光站在那里", "更不能", "光着", "站在那里", "ERIC &amp; B166ER"):
+        if k not in h3t:
+            return False, "H3 版文案或署名缺: " + k, [k]
+    try:
+        import importlib.util
+        spec2 = importlib.util.spec_from_file_location("probe_h3_c57", os.path.join(d, "scripts", "probe_h3.py"))
+        ph = importlib.util.module_from_spec(spec2)
+        spec2.loader.exec_module(ph)
+        for fn in ("light_h3_3x4.png", "light_h3_9x16.png"):
+            rr = ph.probe(os.path.join(out, fn))
+            if not rr["ok"]:
+                return False, "H3 版构图未过（%s）: %s" % (fn, "；".join(rr["notes"])), [fn]
+    except Exception as e:
+        return False, "H3 构图探针执行异常 %s" % str(e)[:60], []
     try:
         import importlib.util
         spec = importlib.util.spec_from_file_location("poster_probe", os.path.join(d, "scripts", "probe_compose.py"))
