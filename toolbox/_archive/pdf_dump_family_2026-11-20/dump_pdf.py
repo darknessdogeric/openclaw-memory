@@ -2,7 +2,7 @@
 import io, sys
 import pdfplumber
 
-SRC = r"C:\Users\ericz\Desktop\产业发展部\重要文件\安逸酒店集团2026年第44周工作例会会议纪要.pdf"
+SRC = r"D:\产业发展部\重要文件\安逸酒店集团2026年第44周工作例会会议纪要.pdf"
 out = []
 with pdfplumber.open(SRC) as pdf:
     out.append("PAGES: %d" % len(pdf.pages))

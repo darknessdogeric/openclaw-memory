@@ -1,5 +1,5 @@
 ﻿import io, pdfplumber
-SRC = r"C:\Users\ericz\Desktop\产业发展部\项目\智能弱电项目\LinkBroad报价—川旅投安逸酒店集团（岭博网关）.pdf"
+SRC = r"D:\产业发展部\项目\智能弱电项目\LinkBroad报价—川旅投安逸酒店集团（岭博网关）.pdf"
 out = []
 with pdfplumber.open(SRC) as pdf:
     out.append("PAGES: %d" % len(pdf.pages))

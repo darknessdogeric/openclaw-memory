@@ -12,8 +12,8 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 SRC = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\07_战略与改革\产业发展部_2026年集团考核指标_v1.0.md'
 
 # 输出目标（双备份）
-OUT_PRIMARY = r'C:\Users\ericz\Desktop\产业发展部_2026年集团考核指标_v1.0.docx'
-OUT_SECONDARY = r'C:\Users\ericz\Desktop\产业发展部\产业发展部_2026年集团考核指标_v1.0.docx'
+OUT_PRIMARY = r'D:\产业发展部_2026年集团考核指标_v1.0.docx'
+OUT_SECONDARY = r'D:\产业发展部\产业发展部_2026年集团考核指标_v1.0.docx'
 
 # Markdown 解析（轻量级手写解析，避免依赖）
 def parse_inline(text):

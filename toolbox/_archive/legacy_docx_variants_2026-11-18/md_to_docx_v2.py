@@ -17,7 +17,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 SRC = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\07_战略与改革\产业发展部_2026年集团考核指标_v1.0.md'
-OUT = r'C:\Users\ericz\Desktop\产业发展部_2026年集团考核指标_v1.0.docx'
+OUT = r'D:\产业发展部_2026年集团考核指标_v1.0.docx'
 
 def set_font(run, name_zh, name_en, size, bold=False, color=None, italic=False):
     """设置中文字体（需同时设置 eastAsia）"""
