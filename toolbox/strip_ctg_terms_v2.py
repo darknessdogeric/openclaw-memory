@@ -6,7 +6,7 @@ v2 - 修复 openpyxl bug: 空字符串 fallback 显示 'CTG!A1'
 import openpyxl
 from collections import defaultdict
 
-SRC = 'C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx'
+SRC = 'D:/产业发展部/外部相关资料/集团价格代码字典.xlsx'
 
 keywords = ['心享会', '中国旅游', 'CTG', '中旅']
 

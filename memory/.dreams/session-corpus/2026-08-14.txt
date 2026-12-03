@@ -39,7 +39,7 @@
 [main/sessions/main/c241e201-aab4-4aa5-8a15-42a1235bf918.jsonl#L14] Assistant: **关键发现：官方名单已公布，但是"22城"而非"20城"**（昆明市文旅局官网2026-07-17报道）。这是高价值情报，应按"已公布"处理，但需在报告中显式标注数字差异。让我确认目录后写入并推送。
 [main/sessions/main/c241e201-aab4-4aa5-8a15-42a1235bf918.jsonl#L21] Assistant: 发现文件已存在（2026-08-12 创建），让我先读现有内容再决定如何处理：
 [main/sessions/main/c241e201-aab4-4aa5-8a15-42a1235bf918.jsonl#L23] Assistant: **R66 自动纠错触发**：文件已存在但有事实错误（武汉/广州重复；郑州/长沙不在22城名单中，应只在32枢纽城）。让我修正并更新 cron 状态：
-[main/sessions/main/c2eb984a-550b-42ba-860f-8237c13e3bba.jsonl#L5] User: "C:\Users\ericz\Desktop\产业发展部\EHL 2026年中国酒店及泛服务业洞察：体验驱动型增长新策略.pdf"这是什么机构，这个东西是否有参考价值。是否应该纳入我们的信源体系中。
+[main/sessions/main/c2eb984a-550b-42ba-860f-8237c13e3bba.jsonl#L5] User: "D:\产业发展部\EHL 2026年中国酒店及泛服务业洞察：体验驱动型增长新策略.pdf"这是什么机构，这个东西是否有参考价值。是否应该纳入我们的信源体系中。
 [main/sessions/main/c2eb984a-550b-42ba-860f-8237c13e3bba.jsonl#L6] Assistant: 我先看一下这个文件本身，再给判断。
 [main/sessions/main/c2eb984a-550b-42ba-860f-8237c13e3bba.jsonl#L10] Assistant: 文件存在（5.37MB，今天 9:12 创建）。先提取内容判断质量。
 [main/sessions/main/c2eb984a-550b-42ba-860f-8237c13e3bba.jsonl#L22] Assistant: 文件读完了，结论先给： ## 🟢 机构定性：EHL = 洛桑酒店管理学院（1893，全球酒店教育 QS 常年第一） **EHL**（École hôtelière de Lausanne）1893 年创立，瑞士洛桑 + 新加坡 + Passugg 三大校区，4,000+ 学生，35,000+ 校友遍布 150+ 国。**是全球酒店管理教育标杆，不是咨询/投行**。这家报告是他们的 **EHL Insights 智库白皮书系列**（年刊），2026 年 7 月发版。 作者背景：Dr. Yong Chen（EHL 副教授，酒店

@@ -36,7 +36,7 @@
 [main/sessions/main/e6b79108-dbbb-4513-8faa-bda33e1d5c68#L34] Assistant: 国庆假期**：消费数据（餐饮、文旅）披露，西贝效应放大或收敛将给出 Q4 内需定调。 3. **10 月中下旬 Xi 访华府**：若达成框架协议，**港股、A50、人民币可能进入 6.55-6.65 新区间**。 4. **能源链**：胡塞袭击 + 沙特遇袭若持续，Brent 80-90 美元/桶成为新中枢；**国内"三桶油"+ 油运（VLCC）继续受益**。 5. **AI 算力链**：长鑫五代 + 海格芯机器人芯片 + OpenAI 融资落地 → **国产存储 + ASIC 板块 Q4 有超额收益**，但 OpenAI 估值已透
 [main/sessions/main/e6b79108-dbbb-4513-8faa-bda33e1d5c68#L34] Assistant: Asia、SCMP、NYT、FT、Guardian、Al Jazeera、Japan Times、Hacker News、The Verge 等)。Crawl time: 2026-09-21 10:31:52。*
 [main/sessions/main/e6b79108-dbbb-4513-8faa-bda33e1d5c68#L36] Assistant: The tool run finished, but no final summary was produced. I did not repeat any completed actions.
-[main/sessions/main/97c0e721-b23a-48b0-8093-2123a3c58420#L5133] User: "C:\Users\ericz\Desktop\产业发展部\酒店调研及会议纪要\安逸酒店集团十五规划酒店板块专业化整合讨论会议-2026年09月21日-来自【得到大脑】.md"吸收提炼归纳
+[main/sessions/main/97c0e721-b23a-48b0-8093-2123a3c58420#L5133] User: "D:\产业发展部\酒店调研及会议纪要\安逸酒店集团十五规划酒店板块专业化整合讨论会议-2026年09月21日-来自【得到大脑】.md"吸收提炼归纳
 [main/sessions/main/97c0e721-b23a-48b0-8093-2123a3c58420#L5140] Assistant: 文件较长，让我读完剩余内容再做整理：
 [main/sessions/main/97c0e721-b23a-48b0-8093-2123a3c58420#L5142] Assistant: 已完整读取。现在整理归档到 KB：
 [main/sessions/main/97c0e721-b23a-48b0-8093-2123a3c58420#L5144] Assistant: 现在更新 daily note：

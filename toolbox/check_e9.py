@@ -2,7 +2,7 @@
 import openpyxl
 
 # 修改后
-wb_new = openpyxl.load_workbook('C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx', data_only=False)
+wb_new = openpyxl.load_workbook('D:/产业发展部/外部相关资料/集团价格代码字典.xlsx', data_only=False)
 ws_new = wb_new['市场代码']
 cell_new = ws_new['E9']
 print('=== 修改后 E9 (data_only=False) ===')

@@ -101,7 +101,7 @@
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L607] User: 给我一个350字以内的抖音文字版
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L610] Assistant: 存好了：`D:\B166ER-OpenClaw\workspace\content\民政部85号令_抖音文字版.md` **抖音文案（220 字）**： ``` 你知道吗？一条民政部令，正在改变中国社会的底层结构。 表面上：4 类禁设 + 1 个命名禁令 + 12 个月整改。 实际上：50 万职业命运 + 2000 亿生态 + 学术与商业边界。 这不是协会改名。 这是中国公民社会的「窄门化」改革。 协会话语权清空，野鸡研究院出清，智库头部集中。 三个反直觉： 1. 这是亲市场改革，不是收紧 2. 内容平台才是最大受益方——
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L610] Assistant: |---|---| | 钩子在第 1 段 | **钩子在第 1 句（3 秒定生死）** | | 深度阅读 | **1.5 倍速朗读节奏** | | 600-700 字 | **220 字（≤350）** | | 15 个标签 | **8 个（最相关）** | | A-E 字母评论 | **同 A-E 字母**（降低回复成本） | ## 🎁 钩子变体（A/B 测试用） - "你被时代悄悄抛弃了——就因为这条令。" - "中国 50 万个'伪专家'，正在被集体清退。" - "你听过的'XX 研究院'，90% 都不合法了。" 
-[main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L611] User: "C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 实战案例：成功+失败.pptx" "C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx" "C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业专业培训手册.pptx" "C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 深度专题三：5 大国际酒店集团品牌矩阵.pp
+[main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L611] User: "D:\产业发展部人事\培训资料\【Edit】PPT_ 实战案例：成功+失败.pptx" "D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx" "D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业专业培训手册.pptx" "D:\产业发展部人事\培训资料\【Edit】PPT_ 深度专题三：5 大国际酒店集团品牌矩阵.pp
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L648] Assistant: 4 个 PPT 文件全部更新完毕。验证一下：
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L650] Assistant: 让我用一张图看看 B 标的位置和样式是否合适：
 [main/sessions/main/eb8d221d-7353-4b2e-9624-502af1b70433.jsonl#L656] Assistant: 让我渲染一张看一下视觉效果：

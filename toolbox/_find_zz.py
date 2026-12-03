@@ -15,9 +15,9 @@ for f in glob.glob(os.path.join(KB, '**', '*任职*.txt'), recursive=True):
 print('===== 2. 第44周工作例会会议纪要.pdf =====')
 try:
     import fitz
-    p = glob.glob(r'C:\Users\ericz\Desktop\产业发展部\重要文件\*44周*')
+    p = glob.glob(r'D:\产业发展部\重要文件\*44周*')
     if not p:
-        p = glob.glob(r'C:\Users\ericz\Desktop\产业发展部\重要文件\*.pdf')
+        p = glob.glob(r'D:\产业发展部\重要文件\*.pdf')
     doc = fitz.open(p[0])
     txt = chr(10).join(pg.get_text() for pg in doc)
     print('文件:', os.path.basename(p[0]), ' 页数', doc.page_count, ' 字数', len(txt))

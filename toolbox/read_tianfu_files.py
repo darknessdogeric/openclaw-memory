@@ -6,8 +6,8 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 import docx
 
 docx_files = [
-    r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\省人大下属天府山庄考察报告.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\关于成都东部新区天府山庄资产及拟处置情况的汇报(20250613).docx',
+    r'D:\产业发展部\旗下酒店\天府山庄\省人大下属天府山庄考察报告.docx',
+    r'D:\产业发展部\旗下酒店\天府山庄\关于成都东部新区天府山庄资产及拟处置情况的汇报(20250613).docx',
 ]
 
 for f in docx_files:

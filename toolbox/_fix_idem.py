@@ -56,7 +56,7 @@ print(r.stdout)
 if r.stderr:
     print('STDERR:', r.stderr[:300])
 
-DX = r'C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报\2026-11-21_发展赛道与存量改造路径_汇报要点.docx'
+DX = r'D:\产业发展部\给董事长的单独汇报\2026-11-21_发展赛道与存量改造路径_汇报要点.docx'
 d = Document(DX)
 c = Counter()
 for p in d.paragraphs:

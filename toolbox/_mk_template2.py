@@ -8,9 +8,9 @@ from docx.enum.text import WD_BREAK
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-SRC = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_20261106.docx'
-DESK_IND = r'C:\Users\ericz\Desktop\产业发展部'
-PROJ = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活'
+SRC = r'D:\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_20261106.docx'
+DESK_IND = r'D:\产业发展部'
+PROJ = r'D:\产业发展部\项目\美团本地生活'
 KB_LIB = r'D:\B166ER-openclaw\workspace\anyi\anyi-ops-kb\11_合作资源库'
 OUT_NAME = '战略合作框架协议_通用模板_v1.1_20261106.docx'
 

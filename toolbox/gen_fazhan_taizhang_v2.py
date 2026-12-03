@@ -5,7 +5,7 @@ from copy import copy
 import openpyxl
 
 SRC = r"C:\Users\ericz\Desktop\2026.10.25 近期重点工作任务台账（资管+投资+产发）(3)(2).xlsx"
-OUT = r"C:\Users\ericz\Desktop\产业发展部\2026.10.25 近期重点工作任务台账（产发部专版）.xlsx"
+OUT = r"D:\产业发展部\2026.10.25 近期重点工作任务台账（产发部专版）.xlsx"
 
 # 产发部相关行的"重点工作"原文（程序化筛选，不重打单元格内容）
 KEEP = [

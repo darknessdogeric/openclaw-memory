@@ -3,7 +3,7 @@ import subprocess
 from pathlib import Path
 import os
 
-src = r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
+src = r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
 out_dir = Path(r'D:\B166ER-OpenClaw\workspace\85review_v2')
 out_dir.mkdir(parents=True, exist_ok=True)
 

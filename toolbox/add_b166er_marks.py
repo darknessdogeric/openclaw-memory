@@ -9,7 +9,7 @@ from pathlib import Path
 import copy
 
 # ===== Configuration =====
-PPT_DIR = Path(r"C:\Users\ericz\Desktop\产业发展部人事\培训资料")
+PPT_DIR = Path(r"D:\产业发展部人事\培训资料")
 
 # All 4 PPT files
 PPT_FILES = [

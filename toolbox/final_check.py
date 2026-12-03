@@ -2,10 +2,10 @@ from pptx import Presentation
 import os
 
 files = [
-    ('实战案例·成功+失败', r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 实战案例：成功+失败.pptx'),
-    ('酒店行业速查表', r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'),
-    ('酒店行业专业培训手册', r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业专业培训手册.pptx'),
-    ('5大国际酒店集团品牌矩阵', r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 深度专题三：5 大国际酒店集团品牌矩阵.pptx'),
+    ('实战案例·成功+失败', r'D:\产业发展部人事\培训资料\【Edit】PPT_ 实战案例：成功+失败.pptx'),
+    ('酒店行业速查表', r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'),
+    ('酒店行业专业培训手册', r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业专业培训手册.pptx'),
+    ('5大国际酒店集团品牌矩阵', r'D:\产业发展部人事\培训资料\【Edit】PPT_ 深度专题三：5 大国际酒店集团品牌矩阵.pptx'),
 ]
 print('=' * 75)
 print(f'{"文件名":32s} | {"页数":>5s} | {"B标页":>6s} | {"大小":>12s}')

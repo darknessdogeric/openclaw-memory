@@ -7,7 +7,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-DOCX = r"C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报\关于安逸酒店集团发展赛道与存量改造路径的指导意见的报告_修订版_v2.0_2026-11-20.docx"
+DOCX = r"D:\产业发展部\给董事长的单独汇报\关于安逸酒店集团发展赛道与存量改造路径的指导意见的报告_修订版_v2.0_2026-11-20.docx"
 NAVY = RGBColor(0x1F, 0x38, 0x64); RED = RGBColor(0xC0, 0x00, 0x00)
 doc = Document(DOCX)
 

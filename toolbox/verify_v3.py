@@ -5,7 +5,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 import openpyxl
 
-SRC = 'C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx'
+SRC = 'D:/产业发展部/外部相关资料/集团价格代码字典.xlsx'
 wb = openpyxl.load_workbook(SRC, data_only=True)
 
 # === 1. 5 关键词清除验证 ===

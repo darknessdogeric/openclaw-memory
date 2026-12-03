@@ -6,9 +6,9 @@ from docx.shared import Pt, Emu
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-SRC = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活\安逸酒店集团与美团合作框架协议_起草稿_20261029.docx'
+SRC = r'D:\产业发展部\项目\美团本地生活\安逸酒店集团与美团合作框架协议_起草稿_20261029.docx'
 OUT = r'C:\Users\ericz\Desktop\安逸酒店集团与美团合作框架协议_双方合作内容补充稿_v2.1_20261031.docx'
-COPY_DIRS = [r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活',
+COPY_DIRS = [r'D:\产业发展部\项目\美团本地生活',
              r'D:\B166ER-openclaw\workspace\anyi\anyi-ops-kb\02_项目\安逸×美团本地生活合作']
 
 NEW_CLAUSE = ('7．双方平台资源与会员权益合作。除本协议前述约定外，乙方应以其充电宝业务平台资源支持甲方会员体系建设与会员增长，'

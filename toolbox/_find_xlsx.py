@@ -2,7 +2,7 @@
 import io, sys, os, re, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 KB = r'D:\B166ER-openclaw\workspace\anyi-ops-kb'
-DESK = r'C:\Users\ericz\Desktop\产业发展部'
+DESK = r'D:\产业发展部'
 
 print('=== 1. 找原始 xlsx 名录（最权威）===')
 pats = ['*在营酒店*', '*直营酒店*', '*轻资产在管*', '*酒店名录*']

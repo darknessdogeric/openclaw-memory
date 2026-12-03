@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import openpyxl
 
-D = r'C:\Users\ericz\Desktop\产业发展部\外部相关资料'
+D = r'D:\产业发展部\外部相关资料'
 SRC = [f for f in glob.glob(os.path.join(D, '*.xlsx')) if '预算模板' in os.path.basename(f)][0]
 wb = openpyxl.load_workbook(SRC, data_only=False)
 

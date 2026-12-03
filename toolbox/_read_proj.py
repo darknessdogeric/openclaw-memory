@@ -4,7 +4,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 from docx import Document
 from docx.oxml.ns import qn
 
-D = r'C:\Users\ericz\Desktop\产业发展部\重要文件\重要项目情况'
+D = r'D:\产业发展部\重要文件\重要项目情况'
 OUT = r'D:\B166ER-openclaw\workspace\tmp\_proj_txt'
 
 # ---------- 1. docx 全量抽取 ----------

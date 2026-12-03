@@ -2,11 +2,11 @@
 """v5.0 + 模块35修订 + 模块39/40 -> v5.1"""
 import io, os, re, sys
 
-V5 = r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\国堰宾馆\营销培训\2026-10-25_国堰宾馆营销培训手册_v5.0_市场分析专项版.md'
+V5 = r'D:\产业发展部\旗下酒店\国堰宾馆\营销培训\2026-10-25_国堰宾馆营销培训手册_v5.0_市场分析专项版.md'
 KB = r'D:\B166ER-openclaw\workspace\anyi-ops-kb\08_培训手册'
 F35 = os.path.join(KB, '_v5.1_模块35修订与渠道分析.md')
 F3940 = os.path.join(KB, '_v5.1_模块39行业基准与模块40可信度体系.md')
-OUT_DIR = r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\国堰宾馆\营销培训'
+OUT_DIR = r'D:\产业发展部\旗下酒店\国堰宾馆\营销培训'
 OUT = os.path.join(OUT_DIR, '2026-10-25_国堰宾馆营销培训手册_v5.1_R1锚点校准版.md')
 
 t = open(V5, encoding='utf-8').read()

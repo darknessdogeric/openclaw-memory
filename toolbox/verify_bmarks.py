@@ -1,7 +1,7 @@
 from pptx import Presentation
 from pptx.util import Emu
 
-prs = Presentation(r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx')
+prs = Presentation(r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx')
 
 # Check various slides
 for idx in [1, 2, 5, 12]:

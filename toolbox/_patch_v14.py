@@ -3,7 +3,7 @@
 import io, sys, os, re, subprocess, shutil
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
-IMP = r'C:\Users\ericz\Desktop\产业发展部\重要文件'
+IMP = r'D:\产业发展部\重要文件'
 KB7 = r'D:\B166ER-openclaw\workspace\anyi-ops-kb\07_战略与改革'
 SRC = os.path.join(IMP, '2026-10-27_近期重点工作量化清单_v1.3.md')
 if not os.path.exists(SRC):

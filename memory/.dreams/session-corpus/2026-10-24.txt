@@ -7,7 +7,7 @@
 [main/sessions/main/6b5d6853-d7e7-43b6-8e6a-3f85fd8403d2#L65] Assistant: Strong signal today. Let me pull the key stories with dates and details.
 [main/sessions/main/6b5d6853-d7e7-43b6-8e6a-3f85fd8403d2#L92] Assistant: **2026-10-24 数据采集完成 — 成功 3 源 / 失败 0 源，有重要发现需要提醒张实** ## 采集执行 `data_collector.py` → meadin(200) / hangyan(200) / traveldaily(200) 全通；STR 因缺 `STR_API_KEY`，occ/adr/revpar 仍为 null（配置缺口，非故障）。 快照已归档 `data\hotel_data_2026-10-24.json`。 **采集器盲区（今日发现，已记待修）**：collector 只抓列表页标题、不进详
 [main/sessions/main/6b5d6853-d7e7-43b6-8e6a-3f85fd8403d2#L92] Assistant: +5.3%，**大中华区 -3.3%** - 希尔顿：全球 +1%，**大中华区 -6.6%** > 万豪/希尔顿/洲际的增量全部回到美洲。中国已是"存量经营质量市场"而非"规模扩张市场"——反向验证 Eric 不做重资产新建、做存量翻新的战略基准正确。 **另需留意**：万达酒管最终作价 **26.3 亿**（同程收购，较初步价 +1.32 亿）= 酒管公司估值锚点 + 并购退出路径样本；凯宾斯基 CEO 携 CFO/CDO/CBO/CHRO 集体离任（全球仅剩 74 店）；嘉兴戴梦得雷迪森"国资出资产 + 本土品牌出管理" 23
-[main/sessions/main/7025670f-ab54-40e4-abab-3a3f7f5fa85d#L475] User: "C:\Users\ericz\Desktop\产业发展部\酒店调研及会议纪要\安逸集团与供销方关于多领域业务合作的讨论会-2026年10月22日-来自【得到大脑】.md"需要一个会议纪要放在桌面。WORD公文格式。
+[main/sessions/main/7025670f-ab54-40e4-abab-3a3f7f5fa85d#L475] User: "D:\产业发展部\酒店调研及会议纪要\安逸集团与供销方关于多领域业务合作的讨论会-2026年10月22日-来自【得到大脑】.md"需要一个会议纪要放在桌面。WORD公文格式。
 [main/sessions/main/7025670f-ab54-40e4-abab-3a3f7f5fa85d#L477] Assistant: 收到。我今天上午已通读该记录，现在按公文格式成文并生成 Word。
 [main/sessions/main/7025670f-ab54-40e4-abab-3a3f7f5fa85d#L488] Assistant: 已生成，并放在桌面。 ## 交付文件 `C:\Users\ericz\Desktop\安逸集团与供销方多领域业务合作讨论会会议纪要_2026-10-22.docx` 39 KB，58 段，使用公文格式，标题与正文没有 Markdown 残留，落款完整。 源文件已归档到 `anyi-ops-kb\02_项目\安逸臻选\2026-10-22_供销方多领域合作讨论会_会议纪要.md`，便于后续修改。 ## 纪要结构 标题和“会议纪要”；会议时间、地点、主持人、参会单位、记录、议题；正文共十节： 1. 会议背景 2. 选品与商品组织（300
 [main/sessions/main/7025670f-ab54-40e4-abab-3a3f7f5fa85d#L488] Assistant: **会议地点、主持人、参会名单**——原记录没有，纪要中写“待补”；签到表可以给我，我回填。 2. **分账比例**——纪要写的是“参照三七、二八，结合试点数据确定”，没有写死。 3. **外贸合作主体**（“医保罗通”）与中亚团队——纪要写“另行核实”，未写入具体名称。 4. 是否需要在纪要后附一页《议定事项责任清单》（含时限），便于督办。
@@ -23,7 +23,7 @@
 [main/sessions/main/94733b0e-d9c9-4197-8ab8-d0a7306ba5c1#L166] Assistant: Eric 说得对 —— 236 = 国堰楼（主楼）+ 求是楼（副楼）两栋。我之前把"三口径并存"当成待决问题，判断错了。先核实 OTA 数据。
 [main/sessions/main/94733b0e-d9c9-4197-8ab8-d0a7306ba5c1#L170] Assistant: Eric 说得对 —— 我之前把"三口径并存"当成待决问题，判断错了：**236/235 = 国堰楼 + 求是楼两栋**，而 176 只可能是**国堰楼改造后**（求是楼刚装修完不动）。反推：167 + 9 = 176，求是楼 68/69。用 OTA 核。
 [main/sessions/main/94733b0e-d9c9-4197-8ab8-d0a7306ba5c1#L174] Assistant: Jina needs a key now. Let me switch to local extraction — and I found something important: **the design proposals (华可/梵尺) and 测算 v9–v12 are on the desktop but NOT in the KB**. Doing the 全案搜集 now.
-[main/sessions/main/9c6803ff-3bbd-4be2-8343-2eca8c987115#L985] User: "C:\Users\ericz\Desktop\产业发展部\项目\大景AI电视交互\DGAI兴大境宣传画册2026.pdf" "C:\Users\ericz\Desktop\产业发展部\项目\大景AI电视交互\3_AI电视数字化酒店方案.pdf"这个项目准备和安逸合作。我看中了它们已经拥有的30000间客房电视的资源。可以上安逸茶业的产品在交互上。那么这种东西在全网还有其他公司在做么？
+[main/sessions/main/9c6803ff-3bbd-4be2-8343-2eca8c987115#L985] User: "D:\产业发展部\项目\大景AI电视交互\DGAI兴大境宣传画册2026.pdf" "D:\产业发展部\项目\大景AI电视交互\3_AI电视数字化酒店方案.pdf"这个项目准备和安逸合作。我看中了它们已经拥有的30000间客房电视的资源。可以上安逸茶业的产品在交互上。那么这种东西在全网还有其他公司在做么？
 [main/sessions/main/9c6803ff-3bbd-4be2-8343-2eca8c987115#L1001] Assistant: 两份材料已读完。核心信息已掌握：大景智能科技（成都），DGAI/兴大境，2004年成立，AI数字化客房运营平台+观程订房平台，已落地30000+间客房，案例含皇冠假日、洲际、亚朵、锦江宾馆等，商业模式是**设备免费投、按入住率每间房分润5年**。 现在查全网同类玩家。
 [main/sessions/main/9c6803ff-3bbd-4be2-8343-2eca8c987115#L1016] Assistant: 关键发现已出现——直接竞品找到了。再补三组搜索确认竞争格局。
 [main/sessions/main/9c6803ff-3bbd-4be2-8343-2eca8c987115#L1020] Assistant: 直接竞品已经浮出水面。再补两组搜索，确认国内格局和国产品牌厂商动向。

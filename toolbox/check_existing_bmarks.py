@@ -2,7 +2,7 @@
 from pptx import Presentation
 import sys
 
-path = r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
+path = r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
 
 prs = Presentation(path)
 print(f'Total slides: {len(prs.slides)}')

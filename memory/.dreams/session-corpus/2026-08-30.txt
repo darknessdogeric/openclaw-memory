@@ -53,7 +53,7 @@
 [main/sessions/main/cbcb5e59-c2c1-4ea7-bd04-ca5be7e46839.jsonl#L83] Assistant: Dashboard 无需更新（4 项目无变化）。创建 eval 文件：
 [main/sessions/main/cbcb5e59-c2c1-4ea7-bd04-ca5be7e46839.jsonl#L85] Assistant: 最后推送至 Obsidian：
 [main/sessions/main/cbcb5e59-c2c1-4ea7-bd04-ca5be7e46839.jsonl#L91] Assistant: ✅ **2026-08-30 全球情报简报完成**，所有10个步骤完成。 --- ## 本日五大核心发现 **1. 🌍 美伊战争6个月·经济战全面开打** - Bessant宣布"经济D-Day"（史上最强制裁），海军封锁霍尔木兹已定向67艘商船 - 伊朗政权仍未崩溃，美军困境曝光（基地受损/导弹耗尽/舰员精神问题） - 沙特拒绝美国使用基地，《麦加共同防务协议》签署——地区安全格局重构 **2. 🏛️ 中国房地产金融大革命**（8月28日） - 首付降至15%、贷款最长40年、"先拿房再还贷" - 主办银行制+资金封闭
-[main/sessions/main/cec8c253-febc-4dc4-b07d-df52119e8e2a.jsonl#L5] User: "C:\Users\ericz\Desktop\产业发展部\古尔沟华美达\20260831古尔沟公司2026年1-7月经营工作汇报.pdf"这是明天上午要开的"C:\Users\ericz\Desktop\产业发展部\古尔沟华美达\安逸酒店集团就古尔沟公司1-7月经营调度会议程.pdf"这个会，古尔沟方面给出的经营工作汇报。针对会议议程，你给我梳理一下，分析一下这个经营工作汇报。
+[main/sessions/main/cec8c253-febc-4dc4-b07d-df52119e8e2a.jsonl#L5] User: "D:\产业发展部\古尔沟华美达\20260831古尔沟公司2026年1-7月经营工作汇报.pdf"这是明天上午要开的"D:\产业发展部\古尔沟华美达\安逸酒店集团就古尔沟公司1-7月经营调度会议程.pdf"这个会，古尔沟方面给出的经营工作汇报。针对会议议程，你给我梳理一下，分析一下这个经营工作汇报。
 [main/sessions/main/cec8c253-febc-4dc4-b07d-df52119e8e2a.jsonl#L6] Assistant: 我先把两份PDF读一下，同时查一下古尔沟在集团内的背景。
 [main/sessions/main/cec8c253-febc-4dc4-b07d-df52119e8e2a.jsonl#L37] Assistant: PDF文本提取有问题，中文和表格错位。我用pdfplumber更精确地提取。
 [main/sessions/main/cec8c253-febc-4dc4-b07d-df52119e8e2a.jsonl#L48] Assistant: 内容齐全了。先把这两份PDF归档到anyi-ops-kb，然后给出深度分析。

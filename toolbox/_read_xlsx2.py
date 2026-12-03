@@ -2,7 +2,7 @@
 import io, sys, os, re
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import openpyxl
-DESK = r'C:\Users\ericz\Desktop\产业发展部'
+DESK = r'D:\产业发展部'
 
 f = os.path.join(DESK, '重要文件', '202609在营酒店（自有资产+轻资产委托管理项目）-(地址+负责人+电话)(1).xlsx')
 wb = openpyxl.load_workbook(f, data_only=True, read_only=True)

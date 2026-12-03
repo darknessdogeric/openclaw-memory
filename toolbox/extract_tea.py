@@ -6,7 +6,7 @@ import sys
 import os
 
 OUT = r"D:\B166ER-OpenClaw\workspace\toolbox\tea_extract.txt"
-BASE = r"C:\Users\ericz\Desktop\产业发展部\安逸茶山"
+BASE = r"D:\产业发展部\安逸茶山"
 
 # 三个核心文件
 PDF_FANSHU = os.path.join(BASE, '"书山茶海"——安逸茶山×帆书李蕾讲经典文化品牌发布会.pdf')

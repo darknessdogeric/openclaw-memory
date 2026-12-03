@@ -3,7 +3,7 @@
 [main/sessions/main/04c46a07-b2ae-49d2-bd48-97b0b5f70366.jsonl#L34] Assistant: Now I'll append the evening self-iteration section and execute all R60-11 requirements. Let me write all files:
 [main/sessions/main/04c46a07-b2ae-49d2-bd48-97b0b5f70366.jsonl#L64] Assistant: Now let me prepare and execute the Obsidian push:
 [main/sessions/main/04c46a07-b2ae-49d2-bd48-97b0b5f70366.jsonl#L68] Assistant: R60-11 沉淀动作已全部完成: ✅ **已完成项目**: | # | 任务 | 状态 | 文件 | |---|------|------|------| | 1 | Cron沉淀汇总 | ✅ | `memory/daily-iterations.md` | | 2 | 明日预判 | ✅ | `memory/predictions/tomorrow.jsonl` | | 3 | 自检eval | ✅ | `eval/2026-08-18.json` | | 4 | 行业大事记 | ✅ | `memory/industry-
-[main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L5] User: "C:\Users\ericz\Desktop\产业发展部\外部相关资料\集团价格代码字典.xlsx"把这个文件中的中旅，中国旅游，CTG，心享会这些字样都删掉。
+[main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L5] User: "D:\产业发展部\外部相关资料\集团价格代码字典.xlsx"把这个文件中的中旅，中国旅游，CTG，心享会这些字样都删掉。
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L16] Assistant: 180 处匹配。先备份原文件,看完整分布,再确认处理方式:
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L20] Assistant: 让我先看下"集团"sheet的具体内容,因为 H1 是"中旅集团":
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L22] Assistant: 备份已就绪。现在开始执行替换 —— 严格按 Eric 列出的 4 个字串(中旅/中国旅游/CTG/心享会): **替换策略**: - `CTG` → 空(整字符串)或去掉(行内) - `中国旅游集团员工预订` → `集团员工预订` - `中旅集团` → 空(单元格里就这一行) - `心享会*` → 去掉前缀(无早/含单早/银星会员限定 等保留语义)
@@ -65,7 +65,7 @@
 [main/sessions/main/7a928c0b-a16f-4376-8d60-a39053129181.jsonl#L327] Assistant: /银行已建强大数字化能力**（"AI in ALL"），差旅这种中后台大概率**自研+外包混合** 3. **平安2025年报披露"科技投入重点在AI赋能主业"**，差旅这种"非核心运营"流程，**自建 ROI 不高**，外包给头部 TMC 更经济 --- ## 三、最可能的合作对象（按概率排序） | 排序 | TMC | 判断依据 | 拿下平安的概率 | |---|---|---|---| | **1** | **携程商旅**（Trip.Biz）| 携程-平安已有15年合作历史（2009 商旅信用卡至今）+ 携程是国内 
 [main/sessions/main/7a928c0b-a16f-4376-8d60-a39053129181.jsonl#L327] Assistant: TMC"，而是**"差旅能不能成为酒店增量客源"**（这个角度对你价值最大） ### 动机 B：AHL 平台开发差旅 SaaS /切平安客户 - **平安不是 AHL 的合理初始客户**（量级不匹配，平安会自建或选头部 TMC） - AHL 更合理的目标客户：**中型连锁酒店集团的差旅集采需求**（200-1000 人差旅规模） - 但**平安的差旅采购模式可以做成行业研究样本**：沉淀为《大型集团差旅集采最佳实践》白皮书- 行动建议：研究"人保集团 2023 差旅管理服务招标"（公开），看他们的标书规格，就能反推平安的画
 [main/sessions/main/7a928c0b-a16f-4376-8d60-a39053129181.jsonl#L327] Assistant: + 多家头部 TMC 并行 + 子公司分采"，具体配比无法从公开渠道确认；但这不是你真正要关注的事——你真正应该问的是"平安23 万员工的差旅流，能不能反向成为安逸集团酒店的渠道客源"**。 要不要我换个角度，直接做一份 **《安逸集团 +平安生态协同：员工差旅+会议会展+康养旅居的潜在切入口》**？这个才对你的实际工作有价值。 --- 要不要我再挖： 1. 平安年报里"业务及管理费"明细（中国会计准则下不单独披露差旅，但可推算区间） 2. 国内大型金融保险集团差旅集采的公开样本（人保、太保、太平、泰康的招标范本） 3. 
-[main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L5] User: "C:\Users\ericz\Desktop\产业发展部\外部相关资料\集团价格代码字典.xlsx"把这个文件中的中旅，中国旅游，CTG，心享会这些字样都删掉。
+[main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L5] User: "D:\产业发展部\外部相关资料\集团价格代码字典.xlsx"把这个文件中的中旅，中国旅游，CTG，心享会这些字样都删掉。
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L16] Assistant: 180 处匹配。先备份原文件,看完整分布,再确认处理方式:
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L20] Assistant: 让我先看下"集团"sheet的具体内容,因为 H1 是"中旅集团":
 [main/sessions/main/34839829-1ab2-4786-9257-6ec8d0ed130b.jsonl#L22] Assistant: 备份已就绪。现在开始执行替换 —— 严格按 Eric 列出的 4 个字串(中旅/中国旅游/CTG/心享会): **替换策略**: - `CTG` → 空(整字符串)或去掉(行内) - `中国旅游集团员工预订` → `集团员工预订` - `中旅集团` → 空(单元格里就这一行) - `心享会*` → 去掉前缀(无早/含单早/银星会员限定 等保留语义)

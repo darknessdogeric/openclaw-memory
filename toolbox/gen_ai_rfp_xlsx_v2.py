@@ -7,7 +7,7 @@ from openpyxl.utils import get_column_letter
 
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\07_战略与改革"
 MD = os.path.join(KB, "2026-11-21_安逸集团AI智能化体系技术服务需求说明书_致合作方_v2.0.md")
-DST = r"C:\Users\ericz\Desktop\产业发展部\项目\集团企业级AI平台"
+DST = r"D:\产业发展部\项目\集团企业级AI平台"
 OUT = os.path.join(DST, "安逸集团AI智能化体系_需求条目_应答表_报价表_致合作方_v2.0_2026-11-21.xlsx")
 
 md = io.open(MD, encoding="utf-8").read().split("\n")

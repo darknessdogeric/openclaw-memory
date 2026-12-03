@@ -3,7 +3,7 @@
 import re
 from docx import Document
 
-WEEKLY_DIR = r"C:\Users\ericz\Desktop\产业发展部\周例会内容"
+WEEKLY_DIR = r"D:\产业发展部\周例会内容"
 
 hotels = [
     ("四川花园宾馆", "2026.8.7 四川花园宾馆 周工作汇报（2026年8月7日-8月13日）.docx"),

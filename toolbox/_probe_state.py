@@ -4,7 +4,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 from docx import Document
 
 W = r'D:\B166ER-openclaw\workspace'
-PROJ = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活'
+PROJ = r'D:\产业发展部\项目\美团本地生活'
 KB = r'D:\B166ER-openclaw\workspace\anyi\anyi-ops-kb\02_项目\安逸×美团本地生活合作'
 DESK = r'C:\Users\ericz\Desktop'
 

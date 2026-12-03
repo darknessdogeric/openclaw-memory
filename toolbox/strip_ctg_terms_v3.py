@@ -8,7 +8,7 @@ import openpyxl
 import re
 from collections import defaultdict
 
-SRC = 'C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx'
+SRC = 'D:/产业发展部/外部相关资料/集团价格代码字典.xlsx'
 
 # 第一步:字串替换
 keywords = ['心享会', '中国旅游', 'CTG', '中旅', 'CTS']

@@ -2,7 +2,7 @@
 import zipfile
 import re
 
-SRC = 'C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx'
+SRC = 'D:/产业发展部/外部相关资料/集团价格代码字典.xlsx'
 
 with zipfile.ZipFile(SRC, 'r') as z:
     sheet_xml = z.read('xl/worksheets/sheet1.xml').decode('utf-8')

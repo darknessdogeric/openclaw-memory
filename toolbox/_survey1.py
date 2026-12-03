@@ -3,7 +3,7 @@ import io, sys, os, re, glob, subprocess
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 WS = r'D:\B166ER-openclaw\workspace'
 KB = os.path.join(WS, 'anyi-ops-kb')
-DESK = r'C:\Users\ericz\Desktop\产业发展部'
+DESK = r'D:\产业发展部'
 
 print('=== A. 桌面产业发展部 目录树（2层）===')
 for root, dirs, files in os.walk(DESK):

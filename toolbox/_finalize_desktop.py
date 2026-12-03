@@ -4,7 +4,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 from docx import Document
 
 DESK = r'C:\Users\ericz\Desktop'
-PROJ = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活'
+PROJ = r'D:\产业发展部\项目\美团本地生活'
 KB = r'D:\B166ER-openclaw\workspace\anyi\anyi-ops-kb\02_项目\安逸×美团本地生活合作'
 
 primary = os.path.join(DESK, '安逸集团&美团充电宝战略合作框架协议_合并稿_20261106.docx')

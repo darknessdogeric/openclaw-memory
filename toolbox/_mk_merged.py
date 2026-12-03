@@ -8,7 +8,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 OUT = r'C:\Users\ericz\Desktop\安逸集团&美团充电宝战略合作框架协议_合并稿_20261106.docx'
-COPY_DIRS = [r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活',
+COPY_DIRS = [r'D:\产业发展部\项目\美团本地生活',
              r'D:\B166ER-openclaw\workspace\anyi\anyi-ops-kb\02_项目\安逸×美团本地生活合作']
 
 TEXT = r'''

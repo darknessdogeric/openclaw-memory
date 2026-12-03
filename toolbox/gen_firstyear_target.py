@@ -4,7 +4,7 @@ import io, sys, os
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
 WS = r'D:\B166ER-openclaw\workspace'
-DESK = r'C:\Users\ericz\Desktop\产业发展部\安逸臻选'
+DESK = r'D:\产业发展部\安逸臻选'
 KB = os.path.join(WS, 'anyi-ops-kb', '02_项目', '安逸臻选')
 
 # ---------- 参数（来源标注见正文） ----------

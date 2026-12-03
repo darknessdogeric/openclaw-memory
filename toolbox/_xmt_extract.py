@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import io, sys, os
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
-D = r'C:\Users\ericz\Desktop\产业发展部\新媒体业务\下属酒店新媒体现状采集'
+D = r'D:\产业发展部\新媒体业务\下属酒店新媒体现状采集'
 OUT = r'D:\B166ER-openclaw\workspace\tmp\_xmt_collect.md'
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 

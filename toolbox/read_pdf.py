@@ -3,7 +3,7 @@
 from pypdf import PdfReader
 import os
 
-pdf_dir = r"C:\Users\ericz\Desktop\产业发展部\酒店调研"
+pdf_dir = r"D:\产业发展部\酒店调研"
 pdfs = [
     "都江堰国堰宾馆考察调研会议纪要0810.pdf",
     "安逸花园宾馆考察调研会议纪要0813.pdf",

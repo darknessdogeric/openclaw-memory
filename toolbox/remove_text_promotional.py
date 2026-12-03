@@ -9,7 +9,7 @@ import numpy as np
 from pathlib import Path
 from rapidocr_onnxruntime import RapidOCR
 
-INPUT_DIR = Path(r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\宣传片')
+INPUT_DIR = Path(r'D:\产业发展部\旗下酒店\天府山庄\宣传片')
 OUTPUT_DIR = INPUT_DIR / 'cleaned'
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

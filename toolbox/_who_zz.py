@@ -5,7 +5,7 @@ import openpyxl
 from docx import Document
 from docx.oxml.ns import qn
 
-XLSX = r'C:\Users\ericz\Desktop\产业发展部\人事组织职能绩效\安逸酒店集团&省旅投集团组织构架及通讯表.xlsx'
+XLSX = r'D:\产业发展部\人事组织职能绩效\安逸酒店集团&省旅投集团组织构架及通讯表.xlsx'
 print('===== 1. 组织构架通讯表：含 产业发展部 / 三人姓名的行 =====')
 wb = openpyxl.load_workbook(XLSX, data_only=True)
 print('工作表: ' + ', '.join(wb.sheetnames))
@@ -19,7 +19,7 @@ for ws in wb.worksheets:
 
 print()
 print('===== 2. 产业发展部2027年预算及架构方案 v5.0 =====')
-d = Document(r'C:\Users\ericz\Desktop\产业发展部\人事组织职能绩效\产业发展部2027年预算及架构方案_v5.0修订稿_2026-10-23.docx')
+d = Document(r'D:\产业发展部\人事组织职能绩效\产业发展部2027年预算及架构方案_v5.0修订稿_2026-10-23.docx')
 allt = []
 body = d.element.body
 pm = {p._p: p for p in d.paragraphs}

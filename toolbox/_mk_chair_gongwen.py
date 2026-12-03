@@ -9,7 +9,7 @@ from docx.oxml.ns import qn
 from collections import Counter
 
 WS = r'D:\B166ER-openclaw\workspace'
-DIR = r'C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报'
+DIR = r'D:\产业发展部\给董事长的单独汇报'
 NAME = '2026-11-21_发展赛道与存量改造路径_汇报要点'
 SRC = os.path.join(WS, 'tmp', '_chair_gongwen.md')
 DX = os.path.join(DIR, NAME + '.docx')

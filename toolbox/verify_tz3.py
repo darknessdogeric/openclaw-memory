@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import openpyxl, io
-p = r"C:\Users\ericz\Desktop\产业发展部\2026.10.25 近期重点工作任务台账（产发部专版）.xlsx"
+p = r"D:\产业发展部\2026.10.25 近期重点工作任务台账（产发部专版）.xlsx"
 wb = openpyxl.load_workbook(p)
 ws = wb.active
 out = ["dims=%s max_row=%s freeze=%s" % (ws.dimensions, ws.max_row, ws.freeze_panes)]

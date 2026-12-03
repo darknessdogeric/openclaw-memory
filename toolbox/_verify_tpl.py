@@ -3,7 +3,7 @@ import io, sys, os
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 from docx import Document
 
-T = r'C:\Users\ericz\Desktop\产业发展部\战略合作框架协议_通用模板_20261106.docx'
+T = r'D:\产业发展部\战略合作框架协议_通用模板_20261106.docx'
 d = Document(T)
 print('段落 %d  表格 %d' % (len(d.paragraphs), len(d.tables)))
 print()

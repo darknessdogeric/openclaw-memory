@@ -3,8 +3,8 @@ import io, sys, os, difflib
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 from docx import Document
 
-MINE = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_合并稿_20261106.docx'
-ERIC = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_20261106.docx'
+MINE = r'D:\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_合并稿_20261106.docx'
+ERIC = r'D:\产业发展部\项目\美团本地生活\安逸集团&美团充电宝战略合作框架协议_20261106.docx'
 
 
 def paras(fp):

@@ -6,7 +6,7 @@ import os
 import sys
 import time
 
-PDF = r'C:\Users\ericz\Desktop\产业发展部\重要文件\《国资要闻》2026年-第8期.pdf'
+PDF = r'D:\产业发展部\重要文件\《国资要闻》2026年-第8期.pdf'
 OUT_DIR = r'D:\B166ER-OpenClaw\workspace\toolbox\.tmp\guozi_ynews_8'
 TESSERACT = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 TESSDATA = os.path.expanduser(r'~\.tessdata')

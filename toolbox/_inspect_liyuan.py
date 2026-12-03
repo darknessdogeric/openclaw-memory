@@ -3,7 +3,7 @@ import io, sys, os, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import openpyxl
 
-SRC = r'C:\Users\ericz\Desktop\产业发展部\外部相关资料\附件5. 重庆丽苑酒店2023年酒店经营预算模板-汇总版V4-0306（总收入5114万，利润总额和净利润-640万）(1).xlsx'
+SRC = r'D:\产业发展部\外部相关资料\附件5. 重庆丽苑酒店2023年酒店经营预算模板-汇总版V4-0306（总收入5114万，利润总额和净利润-640万）(1).xlsx'
 c = glob.glob(os.path.join(os.path.dirname(SRC), '*丽苑*'))
 if c:
     SRC = c[0]

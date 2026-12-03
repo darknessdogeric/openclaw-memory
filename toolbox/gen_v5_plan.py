@@ -8,7 +8,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-OUT = r"C:\Users\ericz\Desktop\产业发展部\人事组织职能绩效\预算和编制\产业发展部2027年预算及架构方案_v5.0修订稿_2026-10-23.docx"
+OUT = r"D:\产业发展部\人事组织职能绩效\预算和编制\产业发展部2027年预算及架构方案_v5.0修订稿_2026-10-23.docx"
 
 doc = Document()
 

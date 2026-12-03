@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 import os
 
 # 输出
-OUT_DIR = r"C:\Users\ericz\Desktop\产业发展部\AHL项目\AHL_小红书12图"
+OUT_DIR = r"D:\产业发展部\AHL项目\AHL_小红书12图"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 W, H = 1080, 1440

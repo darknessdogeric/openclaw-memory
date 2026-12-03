@@ -3,7 +3,7 @@ import io, sys, os, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import openpyxl
 
-D = r'C:\Users\ericz\Desktop\产业发展部\外部相关资料'
+D = r'D:\产业发展部\外部相关资料'
 print('=== 目录内 xlsx ===')
 for f in sorted(glob.glob(os.path.join(D, '*.xlsx'))):
     print('  %s  %.1f KB' % (os.path.basename(f), os.path.getsize(f) / 1024))

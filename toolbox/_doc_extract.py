@@ -4,7 +4,7 @@ import io, sys, os, re, struct, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import olefile
 
-SRC = glob.glob(r'C:\Users\ericz\Desktop\产业发展部\重要文件\重要项目情况\*.doc')[0]
+SRC = glob.glob(r'D:\产业发展部\重要文件\重要项目情况\*.doc')[0]
 OUT = r'D:\B166ER-openclaw\workspace\tmp\_proj_txt\gulu.txt'
 print('源文件: %s  %.1f MB' % (os.path.basename(SRC), os.path.getsize(SRC) / 1024 / 1024))
 

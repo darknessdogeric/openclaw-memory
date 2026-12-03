@@ -9,7 +9,7 @@ os.makedirs(OUT_DIR, exist_ok=True)
 print("=" * 60)
 print("=== 1. 书山茶海 PDF ===")
 print("=" * 60)
-d = fitz.open(r"C:\Users\ericz\Desktop\产业发展部\安逸茶山\“书山茶海”——安逸茶山×帆书李蕾讲经典文化品牌发布会.pdf")
+d = fitz.open(r"D:\产业发展部\安逸茶山\“书山茶海”——安逸茶山×帆书李蕾讲经典文化品牌发布会.pdf")
 pdf_text = ""
 for i, page in enumerate(d):
     pdf_text += f"\n=== Page {i+1} ===\n"
@@ -22,7 +22,7 @@ with open(f"{OUT_DIR}/01_pdf_书山茶海_活动策划.txt", "w", encoding="utf-
 print("\n\n" + "=" * 60)
 print("=== 2. 安逸茶山&安逸美舍产品列表 docx ===")
 print("=" * 60)
-d2 = docx.Document(r"C:\Users\ericz\Desktop\产业发展部\安逸茶山\安逸茶山&安逸美舍产品列表2026.8.26.docx")
+d2 = docx.Document(r"D:\产业发展部\安逸茶山\安逸茶山&安逸美舍产品列表2026.8.26.docx")
 docx_text = ""
 for i, t in enumerate(d2.tables):
     docx_text += f"\n--- Table {i} ({len(t.rows)}x{len(t.columns)}) ---\n"
@@ -39,7 +39,7 @@ with open(f"{OUT_DIR}/02_docx_产品列表.txt", "w", encoding="utf-8") as f:
 print("\n\n" + "=" * 60)
 print("=== 3. 四川蒙顶山茶业产品报价表 xlsx ===")
 print("=" * 60)
-wb = openpyxl.load_workbook(r"C:\Users\ericz\Desktop\产业发展部\安逸茶山\四川蒙顶山茶业有限公司产品报价表-20260828.xlsx")
+wb = openpyxl.load_workbook(r"D:\产业发展部\安逸茶山\四川蒙顶山茶业有限公司产品报价表-20260828.xlsx")
 xlsx_text = ""
 for sheet_name in wb.sheetnames:
     ws = wb[sheet_name]

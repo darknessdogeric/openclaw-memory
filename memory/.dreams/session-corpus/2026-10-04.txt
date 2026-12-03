@@ -16,7 +16,7 @@
 [main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L116] User: 记得以后出文文字间不要带任何*号。
 [main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L117] Assistant: 收到，记到 USER.md 里。
 [main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L129] Assistant: ✅ 已写入 `USER.md`，标注 `observed: 2026-10-04 | status: active`。 刚才那两条「**没有**」「**刚放上去了**」就是违规典型——以后叙述性文字一律走 emoji + 「」/【】 + 纯文字，不再用 `**` `*`。文件名/路径/代码示例里的星号原样保留。
-[main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L130] User: "C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报\邹士勇董事长_10月培训班发言稿_v3.0_深化版_2026-09-10.docx"这是之前根据这个央求拟写的相关内容。看看还需要深化么？
+[main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L130] User: "D:\产业发展部\给董事长的单独汇报\邹士勇董事长_10月培训班发言稿_v3.0_深化版_2026-09-10.docx"这是之前根据这个央求拟写的相关内容。看看还需要深化么？
 [main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L132] Assistant: 收到，我来读这份发言稿 + 看图片。
 [main/sessions/main/e6c756d9-bce8-41d3-a552-f889bf18303d#L135] Assistant: 图片太大（4344x6585），先缩图再看；同时抽发言稿正文。
 [main/sessions/main/ee129265-f24a-4fa8-901d-49953d3d64a1#L12] Assistant: # ⚠️ 部分功能失败说明 `exec` 工具在当前会话中不可用，无法执行 `python fetch_foreign_rss.py`、写文件到 `reports/daily-briefing/2026-10-04.md`、更新 `INDEX.md`、追加 `memory/glossary.md` / `memory/predictions/macro.jsonl`、调用 `toolbox/cron_to_obsidian.py` 等落地步骤。 已尝试： 1. `cd D:/B166ER-OpenClaw/workspace/tre

@@ -10,9 +10,9 @@ except ImportError:
     sys.exit(1)
 
 pdf_files = [
-    r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\天府山庄房产证1.pdf',
-    r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\天府山庄房产证2.pdf',
-    r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\天府山庄\天府山庄土地证.pdf',
+    r'D:\产业发展部\旗下酒店\天府山庄\天府山庄房产证1.pdf',
+    r'D:\产业发展部\旗下酒店\天府山庄\天府山庄房产证2.pdf',
+    r'D:\产业发展部\旗下酒店\天府山庄\天府山庄土地证.pdf',
 ]
 
 for f in pdf_files:

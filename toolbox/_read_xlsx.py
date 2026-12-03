@@ -5,7 +5,7 @@ try:
     import openpyxl
 except Exception:
     print('NO_OPENPYXL'); sys.exit(0)
-DESK = r'C:\Users\ericz\Desktop\产业发展部'
+DESK = r'D:\产业发展部'
 
 FILES = [
  ('直营17及32', os.path.join(DESK, '旗下酒店', '安逸直营酒店名录（17及32名录）_脱敏版_2026-11-04.xlsx')),

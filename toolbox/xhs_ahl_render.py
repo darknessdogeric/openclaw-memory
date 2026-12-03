@@ -2,7 +2,7 @@
 import subprocess
 from pathlib import Path
 
-OUT_DIR = Path(r"C:\Users\ericz\Desktop\产业发展部\AHL项目\AHL_小红书12图_v2_mckinsey")
+OUT_DIR = Path(r"D:\产业发展部\AHL项目\AHL_小红书12图_v2_mckinsey")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"

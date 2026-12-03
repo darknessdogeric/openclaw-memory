@@ -72,7 +72,7 @@ if r.stderr:
 # ---------- 4. 验证字体与分隔符 ----------
 from docx import Document
 from docx.oxml.ns import qn
-DX = r'C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报\2026-11-21_发展赛道与存量改造路径_汇报要点.docx'
+DX = r'D:\产业发展部\给董事长的单独汇报\2026-11-21_发展赛道与存量改造路径_汇报要点.docx'
 d = Document(DX)
 from collections import Counter
 c = Counter()

@@ -1,7 +1,7 @@
 """读取花园宾馆改造 PPT 所有文本"""
 from pptx import Presentation
 
-p = Presentation(r'C:\Users\ericz\Desktop\产业发展部\花园宾馆改造\安逸·花园宾馆改造项目立项汇报（产业发展部）.pptx')
+p = Presentation(r'D:\产业发展部\花园宾馆改造\安逸·花园宾馆改造项目立项汇报（产业发展部）.pptx')
 all_text = []
 for i, slide in enumerate(p.slides, 1):
     slide_text = [f'\n=== Slide {i} ===']

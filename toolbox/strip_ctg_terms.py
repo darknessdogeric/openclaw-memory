@@ -4,7 +4,7 @@
 import openpyxl
 from collections import defaultdict
 
-SRC = 'C:/Users/ericz/Desktop/产业发展部/外部相关资料/集团价格代码字典.xlsx'
+SRC = 'D:/产业发展部/外部相关资料/集团价格代码字典.xlsx'
 
 # 替换顺序:先替换长的避免误伤(中旅、中国旅游会包含"旅"字,但不会包含"心享会")
 # 但要注意:"心享会"包含"享","中旅集团"包含"中"和"旅"

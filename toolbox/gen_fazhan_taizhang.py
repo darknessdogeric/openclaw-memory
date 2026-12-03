@@ -6,7 +6,7 @@ import openpyxl
 from openpyxl.styles import Alignment
 
 SRC = r"C:\Users\ericz\Desktop\2026.10.25 近期重点工作任务台账（资管+投资+产发）.xlsx"
-OUT = r"C:\Users\ericz\Desktop\产业发展部\2026.10.31 产业发展部重点工作台账（产发部）.xlsx"
+OUT = r"D:\产业发展部\2026.10.31 产业发展部重点工作台账（产发部）.xlsx"
 
 # ============ 产发部台账数据 ============
 # (重点工作, 进展情况, 下步考虑, 备注)

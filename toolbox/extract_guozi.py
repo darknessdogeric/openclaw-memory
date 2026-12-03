@@ -3,7 +3,7 @@
 import fitz
 import sys
 
-fp = r'C:\Users\ericz\Desktop\产业发展部\重要文件\《国资要闻》2026年-第8期.pdf'
+fp = r'D:\产业发展部\重要文件\《国资要闻》2026年-第8期.pdf'
 
 doc = fitz.open(fp)
 print(f'Pages: {len(doc)}', file=sys.stderr)

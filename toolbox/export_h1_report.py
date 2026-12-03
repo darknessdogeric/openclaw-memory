@@ -11,8 +11,8 @@ SRC = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\07_战略与改革\半年报告
 # 输出三份（Eric 工作流：桌面 + 产业发展部/项目）
 OUTS = [
     r'C:\Users\ericz\Desktop\酒店行业H1半年报_v4.0_完整版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\项目\酒店行业H1半年报_v4.0_完整版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\酒店行业H1半年报_v4.0_完整版_2026-09-07.docx',
+    r'D:\产业发展部\项目\酒店行业H1半年报_v4.0_完整版_2026-09-07.docx',
+    r'D:\产业发展部\酒店行业H1半年报_v4.0_完整版_2026-09-07.docx',
 ]
 
 for out in OUTS:

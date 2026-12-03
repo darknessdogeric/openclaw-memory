@@ -219,7 +219,7 @@ TextEntity.text(msp, "总府街 31 号 · 87×54m L 形 · 176 间客房 · Eric
                 (TOTAL_W/2, TOTAL_H+8500), height=1500, layer='text', halign='CENTER')
 
 # === 保存 + 渲染 ===
-out_dir = r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\川宾改造\CAD图纸_v4.0'
+out_dir = r'D:\产业发展部\旗下酒店\川宾改造\CAD图纸_v4.0'
 os.makedirs(out_dir, exist_ok=True)
 out_dxf = os.path.join(out_dir, '总府四川宾馆_方案四v4.0_1F_全非房.dxf')
 CADDocument.save(doc, out_dxf)

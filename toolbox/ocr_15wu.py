@@ -6,7 +6,7 @@ import os
 import sys
 import time
 
-PDF = r'C:\Users\ericz\Desktop\产业发展部\重要文件\安逸酒店集团十五五规划修订稿.pdf'
+PDF = r'D:\产业发展部\重要文件\安逸酒店集团十五五规划修订稿.pdf'
 PAGES_DIR = r'D:\B166ER-OpenClaw\workspace\toolbox\.tmp\15wu_pdf\pages'
 OUT_DIR = r'D:\B166ER-OpenClaw\workspace\toolbox\.tmp\15wu_pdf'
 TESSERACT = r'C:\Program Files\Tesseract-OCR\tesseract.exe'

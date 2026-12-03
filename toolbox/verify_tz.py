@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import openpyxl, io
-p = r"C:\Users\ericz\Desktop\产业发展部\2026.10.31 产业发展部重点工作台账（产发部）.xlsx"
+p = r"D:\产业发展部\2026.10.31 产业发展部重点工作台账（产发部）.xlsx"
 wb = openpyxl.load_workbook(p)
 ws = wb.active
 out = ["SHEETS: " + " | ".join(wb.sheetnames),

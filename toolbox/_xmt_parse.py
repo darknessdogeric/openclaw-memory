@@ -3,7 +3,7 @@ import io, sys, os, json, re
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 from docx import Document
 from docx.oxml.ns import qn
-D = r'C:\Users\ericz\Desktop\产业发展部\新媒体业务\下属酒店新媒体现状采集'
+D = r'D:\产业发展部\新媒体业务\下属酒店新媒体现状采集'
 OUTJ = r'D:\B166ER-openclaw\workspace\tmp\_xmt_data.json'
 
 def rows(p):

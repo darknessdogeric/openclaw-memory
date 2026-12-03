@@ -4,7 +4,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 from docx import Document
 from docx.oxml.ns import qn
 
-D = r'C:\Users\ericz\Desktop\产业发展部\给董事长的单独汇报'
+D = r'D:\产业发展部\给董事长的单独汇报'
 print('=== 目录 ===')
 for f in sorted(os.listdir(D)):
     p = os.path.join(D, f)

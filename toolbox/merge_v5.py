@@ -2,11 +2,11 @@
 """合并 v4.0 + 第五篇市场分析专项 -> v5.0"""
 import io, os, re, sys
 
-V4 = r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\国堰宾馆\营销培训\2026-10-17_国堰宾馆营销培训手册_v4.0_完整合并版.md'
+V4 = r'D:\产业发展部\旗下酒店\国堰宾馆\营销培训\2026-10-17_国堰宾馆营销培训手册_v4.0_完整合并版.md'
 KB = r'D:\B166ER-openclaw\workspace\anyi-ops-kb\08_培训手册'
 A = os.path.join(KB, '_v5.0_第五篇_市场分析专项_片段A.md')
 B = os.path.join(KB, '_v5.0_第五篇_市场分析专项_片段B.md')
-OUT_DIR = r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\国堰宾馆\营销培训'
+OUT_DIR = r'D:\产业发展部\旗下酒店\国堰宾馆\营销培训'
 OUT = os.path.join(OUT_DIR, '2026-10-25_国堰宾馆营销培训手册_v5.0_市场分析专项版.md')
 
 t = open(V4, encoding='utf-8').read()

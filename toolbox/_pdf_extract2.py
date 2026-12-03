@@ -1,7 +1,7 @@
 """PDF 全文提取（所有页）"""
 import pdfplumber
 
-pdf_path = r"C:\Users\ericz\Desktop\产业发展部\培训资料\酒店品牌市场指数综合排名_2026H2_v3.0_2026-08-20.pdf"
+pdf_path = r"D:\产业发展部\培训资料\酒店品牌市场指数综合排名_2026H2_v3.0_2026-08-20.pdf"
 out_path = r"D:\B166ER-OpenClaw\workspace\toolbox\pdf_full.txt"
 
 with pdfplumber.open(pdf_path) as pdf:

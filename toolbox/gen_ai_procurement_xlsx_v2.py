@@ -5,7 +5,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-OUT = r"C:\Users\ericz\Desktop\产业发展部\项目\集团企业级AI平台\安逸集团企业级AI平台_采购包划分_评标与合同条款_询价记录_v2.0_2026-11-20.xlsx"
+OUT = r"D:\产业发展部\项目\集团企业级AI平台\安逸集团企业级AI平台_采购包划分_评标与合同条款_询价记录_v2.0_2026-11-20.xlsx"
 NAVY, ORANGE, LBLUE, GREY, RED = "1B2A41", "E8792B", "EAF0F6", "F5F7F9", "B4232B"
 thin = Side(style="thin", color="C9D2DD")
 BORD = Border(left=thin, right=thin, top=thin, bottom=thin)

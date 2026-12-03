@@ -4,7 +4,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 from docx import Document
 
 DESK = r'C:\Users\ericz\Desktop'
-PROJ = r'C:\Users\ericz\Desktop\产业发展部\项目\美团本地生活'
+PROJ = r'D:\产业发展部\项目\美团本地生活'
 
 cand_a = glob.glob(os.path.join(DESK, '*美团充电宝战略合作框架协议*.docx'))
 cand_b = glob.glob(os.path.join(PROJ, '*起草稿_20261029.docx'))

@@ -12,8 +12,8 @@ SRC = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\07_战略与改革\半年报告
 
 OUTS = [
     r'C:\Users\ericz\Desktop\酒店行业H1半年报_v5.0_规范完整版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\项目\酒店行业H1半年报_v5.0_规范完整版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\酒店行业H1半年报_v5.0_规范完整版_2026-09-07.docx',
+    r'D:\产业发展部\项目\酒店行业H1半年报_v5.0_规范完整版_2026-09-07.docx',
+    r'D:\产业发展部\酒店行业H1半年报_v5.0_规范完整版_2026-09-07.docx',
 ]
 
 # 引入 v3 模块的核心函数

@@ -17,8 +17,8 @@ SRC = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\07_战略与改革\半年报告
 
 OUTS = [
     r'C:\Users\ericz\Desktop\酒店行业H1半年报_v5.1_完整数据版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\项目\酒店行业H1半年报_v5.1_完整数据版_2026-09-07.docx',
-    r'C:\Users\ericz\Desktop\产业发展部\酒店行业H1半年报_v5.1_完整数据版_2026-09-07.docx',
+    r'D:\产业发展部\项目\酒店行业H1半年报_v5.1_完整数据版_2026-09-07.docx',
+    r'D:\产业发展部\酒店行业H1半年报_v5.1_完整数据版_2026-09-07.docx',
 ]
 
 def md_to_docx_v51(md_path, docx_path):

@@ -2,7 +2,7 @@
 from pptx import Presentation
 from pptx.util import Emu
 
-path = r'C:\Users\ericz\Desktop\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
+path = r'D:\产业发展部人事\培训资料\【Edit】PPT_ 酒店行业速查表 · 核心概念.pptx'
 prs = Presentation(path)
 
 print(f'Slide size: {prs.slide_width} x {prs.slide_height} EMU')
