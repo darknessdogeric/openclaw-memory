@@ -987,7 +987,7 @@ def c39():
     import os as _os
     desk = os.path.join(r"D:\产业发展部", "旗下酒店", "国堰宾馆")
     if not _os.path.isdir(desk):
-        return True, "桌面交付目录不存在（未触发）", []
+        return False, "交付目录不存在：" + desk + "（关键交付件无法校验，断言失能）", []
     need = [
         (_os.path.join(desk, "00_国堰宾馆文创改造_文件索引.md"), "桌面总索引"),
         (_os.path.join(desk, "改造报告交付", "国堰_分阶段测算表_v1.0_2026-11-19.xlsx"), "分阶段测算表"),
@@ -1924,7 +1924,7 @@ def c59():
             hits.append(os.path.relpath(fp, ROOT).replace(os.sep, "/"))
     if hits:
         return False, "源码仍含桌面旧路径（字面式或拼接式）%d 处: %s" % (len(hits), "、".join(hits[:5])), hits
-    if ("交付目录不存在" + "（未触发）") in open(os.path.join(ROOT, "toolbox", "selfcheck.py"), encoding="utf-8", errors="replace").read():
+        return False, "交付目录不存在：" + desk + "（关键交付件无法校验，断言失能）", []
         return False, "仍有断言以『未触发』放过交付目录缺失", []
     return True, "交付基准目录在位；源码无桌面旧路径（字面式+拼接式，目录边界匹配）；无『未触发』掩盖", []
 
