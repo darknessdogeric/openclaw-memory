@@ -21,11 +21,11 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="repla
 
 WS = r"D:\B166ER-openclaw\workspace"
 KB = os.path.join(WS, "anyi-ops-kb")
-DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部", "酒店调研及会议纪要")
+DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "酒店调研及会议纪要")
 LEDGER = os.path.join(KB, "00_来源台账.md")
 APIBASE = "https://notes-api.biji.com"
 LISTPATH = "/voicenotes/web/notes/list"
-CLIENTDIR = os.path.join(os.path.expanduser("~"), "AppData", "Roaming", "iget-biji-desktop")
+CLIENTDIR = os.path.join(r"D:\产业发展部", "AppData", "Roaming", "iget-biji-desktop")
 TZ = datetime.timezone(datetime.timedelta(hours=8))
 
 

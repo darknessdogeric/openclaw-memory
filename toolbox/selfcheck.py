@@ -15,8 +15,8 @@ try:
 except Exception:
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HOME = os.path.expanduser("~")
-SI = os.path.join(HOME, "self-improving")
+os.path.join(r"D:\产业发展部",  = os.path.expanduser("~")
+SI = os.path.join(os.path.join(r"D:\产业发展部", "self-improving")
 
 CHECKS = []
 def check(cid, title, rule):
@@ -145,7 +145,7 @@ def c06():
     # ★ 磁盘上实际存在几个 self-improving 目录
     found = []
     for d in [os.path.join(SI), os.path.join(ROOT, "self-improving"),
-              os.path.join(HOME, ".self-improving"),
+              os.path.join(os.path.join(r"D:\产业发展部", ".self-improving"),
               os.path.join(ROOT, "memory", "self-improving")]:
         if os.path.isdir(d):
             found.append(d)
@@ -281,7 +281,7 @@ def c14():
     reg = {r.get("name") for r in rows}
     disk = set()
     # ★ 与注册表生成同口径：祖先目录若含 SKILL.md 则视为技能内部副本，不算独立技能
-    for base in (os.path.join(ROOT,"skills"), os.path.join(HOME,"skills"), os.path.join(HOME,".claude","skills")):
+    for base in (os.path.join(ROOT,"skills"), os.path.join(os.path.join(r"D:\产业发展部","skills"), os.path.join(os.path.join(r"D:\产业发展部",".claude","skills")):
         if not os.path.isdir(base):
             continue
         for f in glob.glob(os.path.join(base,"**","SKILL.md"), recursive=True):
@@ -470,7 +470,7 @@ def c23():
 # ---------------- C24 建立交付分层的项目文件夹必须有文件索引 ----------------
 @check("C24", "建立交付分层的项目文件夹必须有文件索引", "AGENTS.md 硬规矩：交付后必须回写索引；无索引 = 交接不了、追溯不了")
 def c24():
-    base = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部", "旗下酒店")
+    base = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "旗下酒店")
     if not os.path.isdir(base):
         return True, "无 旗下酒店 目录（未触发）", []
     miss = []
@@ -836,7 +836,7 @@ def c33():
 @check("C34", "交付件须过结构校验：条款在位、编号连续、无残留", 
 "2026-11-20 教训：脚本锚点形态不匹配时静默跳过，条款丢失而断言不报；校验须含结构断言而非只查关键词")
 def c34():
-    desk = os.path.join("C:/Users/ericz/Desktop", "产业发展部", "新媒体业务")
+    desk = os.path.join(r"D:\产业发展部", "新媒体业务")
     docs = {
         "安逸集团小红书矩阵建设需求标准_V1.1修订对照表_v1.2_2026-11-20.docx": ["C7", "C8", "C9", "C10", "C11", "审读", "3.0%"],
         "安逸集团小红书矩阵_服务商方案重新征集函_草稿_v1.2_2026-11-20.docx": ["C7", "C8", "C9", "C10", "C11", "审读", "3.0%"],
@@ -901,7 +901,7 @@ def c35():
         spec = importlib.util.spec_from_file_location("_c35_impl", os.path.join(ROOT, "toolbox", "_c35_impl.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        desk = os.path.join("C:/Users/ericz/Desktop", "产业发展部", "新媒体业务")
+        desk = os.path.join(r"D:\产业发展部", "新媒体业务")
         return mod.check(ROOT, desk)
     except Exception as e:
         return False, "C35 执行异常 %s" % str(e)[:60], []
@@ -985,7 +985,7 @@ def c38():
 @check("C39", "关键交付件必须真实存在且内容完整", "2026-11-19 写了 43KB 构建脚本却没跑 → 测算表根本没生成却已回复'已交付'；存在性检查必须会 FAIL")
 def c39():
     import os as _os
-    desk = _os.path.join(_os.path.expanduser("~"), "Desktop", "产业发展部", "旗下酒店", "国堰宾馆")
+    desk = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "旗下酒店", "国堰宾馆")
     if not _os.path.isdir(desk):
         return True, "桌面交付目录不存在（未触发）", []
     need = [
@@ -1026,7 +1026,7 @@ def _formal_files():
             except ValueError:
                 r = p.replace(os.sep, "/")
             out.append(r)
-    desk = os.path.join(HOME, "Desktop", "产业发展部")
+    desk = os.path.join(os.path.join(r"D:\产业发展部", "Desktop", "产业发展部")
     for p in _md_files(desk):
         n = os.path.basename(p)
         if "索引" in n or "README" in n:
@@ -1079,7 +1079,7 @@ def c40():
 def c41():
     import glob as _g
     KB = os.path.join(ROOT, "anyi-ops-kb", "02_项目", "总府皇冠假日")
-    DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
                         "旗下酒店", "总府皇冠假日酒店", "招商推介")
     BLACK = ["逸柏"]          # 已知无出处：出现在酒店集团清单里，非本项目运营方
     NEED = ["六洲酒店管理（上海）有限公司", "洲际酒店集团", "四川总府实业有限公司"]
@@ -1182,7 +1182,7 @@ def c42():
        "全日餐厅 1,574 ㎡／490 餐位、厨房 1,975.4 ㎡、池内四根承重柱。")
 def c43():
     import glob as _g
-    DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
                         "旗下酒店", "总府皇冠假日酒店")
     # 项目自用禁用；外部参照（北龙/中山/温江）按所在行放行，见下方 EXEMPT
     BAD = [r"(?<!北龙)(?<!中山)(?<!温江)汤泉", r"(?<!北龙)(?<!中山)(?<!温江)温泉",
@@ -1238,7 +1238,7 @@ def c43():
        "且必须载明 娱乐部/3,780/58,064.43/8,611.2/29 层/108 m/490 餐位/厨房 与三大主体名称。")
 def c44():
     import glob as _g
-    DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部",
+    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部",
                         "旗下酒店", "总府皇冠假日酒店", "招商推介")
     tpl = [p for p in _g.glob(os.path.join(DESK, "*PPT模板*.md")) + _g.glob(os.path.join(DESK, "*PPT模板*.docx"))
            if os.path.isfile(p)]
@@ -1753,7 +1753,7 @@ def c54():
        "Eric 2026-11-29：产业发展部\行业观点 装对外可表达的行业判断成品；研判层只放结论与底表。成品散落 = 对外拿不到、版本追溯断")
 def c55():
     import glob as _g
-    DESK = os.path.join(os.path.expanduser("~"), "Desktop", "产业发展部")
+    DESK = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部")
     VP = os.path.join(DESK, "行业观点")
     if not os.path.isdir(VP):
         return False, "缺 行业观点 目录（对外成品无归口）", []
@@ -1867,6 +1867,30 @@ def c57():
     if not (55 <= r["pct"] <= 92):
         return False, "人物占舞台高度比例异常 %d%%" % r["pct"], [r]
     return True, "海报技能在位｜两版尺寸正确｜文案与署名齐备｜人物与光同心（占舞台 %d%%）" % r["pct"], []
+# ---------------- C58 三项制度改革分析资产（2026-12-02 新增） ----------------
+@check("C58", "三项制度改革分析须有正本、可复用框架与必备结构",
+       "三项制度改革若不先校准口径、不检验改革载体覆盖的真实盘子，方案会建在错误盘子上；框架不沉淀则每次重来")
+def c58():
+    kb = os.path.join(ROOT, 'anyi-ops-kb', '07_战略与改革', '2026-12-02_安逸酒店集团三项制度改革深度分析_v1.0.md')
+    sk = os.path.join(ROOT, 'skills', 'three-institution-reform-analysis', 'SKILL.md')
+    miss = [p for p in (kb, sk) if not os.path.exists(p)]
+    if miss:
+        return False, '缺: ' + ', '.join(os.path.basename(p) for p in miss), []
+    t = open(kb, encoding='utf-8', errors='replace').read()
+    need = ['结论先行', '结构性事实', '逐项对照', '顺序', '前置', '成效', '决策']
+    lack = [k for k in need if k not in t]
+    if lack:
+        return False, '正本缺必备节: ' + '、'.join(lack), lack
+    s = open(sk, encoding='utf-8', errors='replace').read()
+    cneed = ['校准', '盘子', '亏损性质', '逐项对照', '顺序', '前置', '成效']
+    lackc = [k for k in cneed if k not in s]
+    if lackc:
+        return False, '框架缺步骤: ' + '、'.join(lackc), lackc
+    head = open(sk, encoding='utf-8', errors='replace').read(2000)
+    if 'description:' not in head:
+        return False, 'SKILL.md 缺 description（路由不到）', []
+    return True, '正本＋框架齐备（口径校准／盘子检验／性质区分／逐项对照／顺序／前置／成效）', []
+
 def run(as_json=False):
     res = []
     npass = 0
