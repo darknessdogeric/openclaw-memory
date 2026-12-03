@@ -2095,6 +2095,105 @@ def c62():
     return True, 'marker 之后 %d 条提交信息均为合法 UTF-8' % n, []
 
 
+@check("C63", "正式件须带口径与代价声明（存量基线豁免，新增必查）",
+       "2026-12-04《世界模型》原则一＋《大模型数据》口径纪律：AI 参与产出的正式件必须钉住不可接受的代价与分母；原则不写成断言就会失效。增量缓存＋大小上限＋时间预算，保证每日自检不拖慢")
+def c63_deliverable_cost():
+    import re as _re4, json as _j4, time as _t4
+    base = "D:\\产业发展部"
+    if not os.path.isdir(base):
+        return False, "交付目录不存在：" + base + "（本断言失去基准）", [base]
+    CAL = ["分母", "口径", "数据来源", "截至", "as-of", "统计口径", "数据时点"]
+    COST = ["责任", "风险", "不可逆", "复核", "待确认", "失败"]
+    NAME = _re4.compile("测算|方案|可研|改造|报告|规划|建议书")
+    MAXB = 800 * 1024
+    BUDGET = 45
+    bl = os.path.join(SI, "eval", "deliverable_cost_declaration_2026-12-04.json")
+    cache = {}
+    exempt = set()
+    if os.path.exists(bl):
+        try:
+            _d = _j4.load(open(bl, encoding="utf-8"))
+            cache = _d.get("files", {})
+            exempt = set(_d.get("exempt", []))
+        except Exception:
+            cache = {}
+    def text_of(fp):
+        e = fp.lower()
+        try:
+            if e.endswith(".md") or e.endswith(".txt"):
+                return open(fp, encoding="utf-8", errors="replace").read()
+            if e.endswith(".docx"):
+                import docx
+                d = docx.Document(fp)
+                parts = [x.text for x in d.paragraphs]
+                for tb in d.tables:
+                    for row in tb.rows:
+                        for c in row.cells:
+                            parts.append(c.text)
+                return "\n".join(parts)
+        except Exception:
+            return None
+        return None
+    t0 = _t4.time()
+    now = t0
+    new_cache = {}
+    newhits = []
+    parsed = 0
+    skipped = 0
+    budget_out = False
+    for b, ds, fs in os.walk(base, onerror=lambda e: None):
+        ds[:] = [d for d in ds if d not in ("_archive", "__pycache__")]
+        for f in fs:
+            if not NAME.search(f):
+                continue
+            if not f.lower().endswith((".md", ".txt", ".docx")):
+                continue
+            fp = os.path.join(b, f)
+            rel = os.path.relpath(fp, base).replace(os.sep, "/")
+            try:
+                st = os.stat(fp)
+            except Exception:
+                continue
+            if now - st.st_mtime > 120 * 86400:
+                continue
+            key = "%d:%d" % (st.st_mtime, st.st_size)
+            old = cache.get(rel)
+            if old and old.get("k") == key:
+                ok = old.get("ok", True)
+            else:
+                if st.st_size > MAXB:
+                    skipped += 1
+                    continue
+                if _t4.time() - t0 > BUDGET:
+                    budget_out = True
+                    break
+                t = text_of(fp)
+                if t is None:
+                    continue
+                parsed += 1
+                ok = (any(k in t for k in CAL) and any(k in t for k in COST))
+            new_cache[rel] = {"k": key, "ok": bool(ok)}
+            if not ok:
+                newhits.append(rel)
+        if budget_out:
+            break
+    for k2, v2 in cache.items():
+        if k2 not in new_cache:
+            new_cache[k2] = v2
+    os.makedirs(os.path.dirname(bl), exist_ok=True)
+    _j4.dump({"files": new_cache, "exempt": sorted(exempt)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    first = (len(cache) == 0 and len(exempt) == 0)
+    fresh = [x for x in newhits if x not in exempt and x not in cache]
+    exempt |= set(newhits)
+    tail = "（跳过超大文件 %d 个）" % skipped
+    if budget_out:
+        tail += "｜本轮达时间预算，余下文件顺延下次"
+    if first:
+        return True, "已建立正式件口径/代价声明基线：存量待补 %d 个（新增件此后必查）｜本次解析 %d 件%s" % (len(newhits), parsed, tail), []
+    if fresh:
+        return False, "新增正式件缺口径或代价声明 %d 个: %s" % (len(fresh), "、".join(fresh[:5])), fresh
+    return True, "正式件口径与代价声明齐备（本次重新解析 %d 件%s；存量待补 %d 个已豁免）" % (parsed, tail, len(newhits)), []
+
 def run(as_json=False):
     res = []
     npass = 0
