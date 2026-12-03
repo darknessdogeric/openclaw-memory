@@ -1788,6 +1788,7 @@ def c55():
 @check("C56", "得到大脑同步通道须可用（客户端存储能取到 JWT 载荷含 uid）+ 三脚本在位 + 总索引含 note_id 与关键章节",
        "同步通道是静默失效的：令牌过期或客户端退出时不报错，只是悄悄拉不到新纪要；这条断言就是那个传感器，通道断掉当天就能发现")
 def c56():
+    import re as _re
     d = os.path.join(ROOT, "skills", "biji-sync", "scripts")
     need = ["biji_sync.py", "biji_sync_range.py", "biji_index.py"]
     miss = [n for n in need if not os.path.exists(os.path.join(d, n))]
