@@ -1928,6 +1928,117 @@ def c59():
         return False, "仍有断言以『未触发』放过交付目录缺失", []
     return True, "交付基准目录在位；源码无桌面旧路径（字面式+拼接式，目录边界匹配）；无『未触发』掩盖", []
 
+@check('C60', '长线项目须有会话无关的接手指引，且文件索引版本不得落后于交付件',
+       '2026-12-03：Eric 报「总府皇冠改造工作没了、会话又不见了」——核盘后成果全在（620 件 / 5.91 GB），丢的是会话线程。'
+       '根因：项目状态只活在聊天里，且文件索引停在 v26.0 十一天，而磁盘上已有 v32.2。'
+       '断言：①每个长线酒店项目（交付件 >= 10 件）根目录须有接手指引（续接说明 / 接手说明 / 工作源清单，且非空壳）；'
+       '②索引正文出现的最大版本号须 >= 交付目录文件名中出现的最大版本号')
+def c60():
+    import re as _re4
+    base = os.path.join('D:\\产业发展部', '旗下酒店')
+    if not os.path.isdir(base):
+        return False, "交付基准目录不存在：" + base, []
+    V = _re4.compile(r'v(\d+)\.(\d+)')
+    SKIP = ('历史版本', '归档', '已废止', '过程稿', '_calc')
+    HAND = ('续接说明', '接手说明', '工作源清单')
+    DELIV = ('改造报告交付', '测算与中间产物', '招商推介', '文创改造',
+             '市场调研与测算', '会议纪要与调研纪要')
+    bad = []
+    nproj = 0
+    for proj in sorted(os.listdir(base)):
+        p = os.path.join(base, proj)
+        if not os.path.isdir(p):
+            continue
+        try:
+            root_files = os.listdir(p)
+        except Exception:
+            continue
+        idx = [f for f in root_files
+               if f.startswith('00_') and '文件索引' in f and f.endswith('.md')]
+        if not idx:
+            continue
+        ndel = 0
+        fv = []
+        for sub in DELIV:
+            sp = os.path.join(p, sub)
+            if not os.path.isdir(sp):
+                continue
+            for r, ds, fs in os.walk(sp):
+                ds[:] = [d for d in ds if not any(k in d for k in SKIP)]
+                for f in fs:
+                    ndel += 1
+                    for a, b in V.findall(f):
+                        fv.append((int(a), int(b)))
+        if ndel < 10:
+            continue
+        nproj += 1
+        hand = []
+        for f in root_files:
+            if not f.endswith('.md') or not any(h in f for h in HAND):
+                continue
+            try:
+                if os.path.getsize(os.path.join(p, f)) >= 2048:
+                    hand.append(f)
+            except OSError:
+                pass
+        if not hand:
+            bad.append("%s 缺会话无关的接手指引（续接说明 / 接手说明 / 工作源清单，且须非空壳）" % proj)
+            continue
+        try:
+            itext = open(os.path.join(p, idx[0]), encoding='utf-8', errors='replace').read()
+        except Exception:
+            continue
+        iv = [(int(a), int(b)) for a, b in V.findall(itext)]
+        imax = max(iv) if iv else None
+        fmax = max(fv) if fv else None
+        if fmax and (imax is None or imax < fmax):
+            bad.append("%s 文件索引版本落后：索引 v%s < 交付件 v%s" % (proj, imax, fmax))
+    if bad:
+        return False, "长线项目接手指引/索引同步问题 %d 项" % len(bad), bad
+    return True, "长线项目 %d 个：均有接手指引且索引版本不落后于交付件" % nproj, []
+
+
+@check('C61', '当日日志不得相对 git HEAD 出现断崖式缩水（识别被覆盖或截断）',
+       '2026-12-03：write 工具只有覆盖语义，传了不存在的 mode:"append" 被静默忽略 → 59 KB 当日日志被 4 KB 覆盖，'
+       '靠 git checkout 救回。断言：memory/ 下每个已跟踪 .md 的当前字节数不得低于该文件在 git HEAD 中字节数的 50%')
+def c61():
+    import subprocess as _sp
+    mem = os.path.join(ROOT, 'memory')
+    if not os.path.isdir(mem):
+        return False, 'memory 目录不存在', []
+    try:
+        ls = _sp.run(['git', 'ls-files', 'memory'], cwd=ROOT,
+                     capture_output=True, text=True, timeout=90)
+    except Exception as e:
+        return False, 'git 调用失败：%s' % str(e)[:60], []
+    if ls.returncode != 0:
+        return True, 'git 不可用（跳过对照）', []
+    bad = []
+    n = 0
+    for rel in [x.strip() for x in ls.stdout.splitlines() if x.strip().endswith('.md')]:
+        cur = os.path.join(ROOT, rel.replace('/', os.sep))
+        if not os.path.isfile(cur):
+            continue
+        try:
+            csz = os.path.getsize(cur)
+            blob = _sp.run(['git', 'show', 'HEAD:' + rel.replace(os.sep, '/')],
+                           cwd=ROOT, capture_output=True, timeout=90)
+        except Exception:
+            continue
+        if blob.returncode != 0:
+            continue
+        hsz = len(blob.stdout)
+        if hsz <= 0:
+            continue
+        n += 1
+        if csz < hsz * 0.5:
+            bad.append('%s 现 %d bytes / HEAD %d bytes（疑似被覆盖或截断）'
+                       % (rel, csz, hsz))
+    if bad:
+        return False, '日志疑似被覆盖/截断 %d 件' % len(bad), bad
+    return True, 'memory 日志 %d 件均无断崖式缩水（对照 git HEAD）' % n, []
+
+
 def run(as_json=False):
     res = []
     npass = 0
