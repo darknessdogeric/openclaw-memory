@@ -1,5 +1,5 @@
 import os, shutil
-src = r'D:\Users\ericz\Desktop\产业发展部\AHL项目\AHL_小红书12图'
+src = r'D:\产业发展部\项目\AHL项目\AHL_小红书12图'
 print('exists:', os.path.exists(src))
 if not os.path.exists(src):
     raise SystemExit(1)

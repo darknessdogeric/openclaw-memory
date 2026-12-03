@@ -1890,45 +1890,43 @@ def c58():
         return False, 'SKILL.md 缺 description（路由不到）', []
     return True, '正本＋框架齐备（口径校准／盘子检验／性质区分／逐项对照／顺序／前置／成效）', []
 
-@check("C58", "交付类断言的基准目录必须真实存在（不许以『未触发』静默失能）",
-       "2026-12-03：交付目录从桌面迁到 D 盘后，7 处交付类断言仍指向旧目录，",       "因『目录不存在 → 未触发 → 判 PASS』而集体失能；目录被搬走时，断言必须响")
-def c58():
+@check('C59', '交付类断言的基准目录必须真实存在（不许以『未触发』静默失能）', '2026-12-03：交付目录从桌面迁到 D 盘后，7 处交付类断言仍指向旧目录，因『目录不存在 → 未触发 → 判 PASS』而集体失能；目录被搬走时，断言必须响')
+def c59():
+    import re as _re3
     base = 'D:\\产业发展部'
     if not os.path.isdir(base):
         return False, "交付基准目录不存在：" + base + "（交付类断言会集体失能）", [base]
     if not os.path.isdir(os.path.join(base, "旗下酒店")):
         return False, "交付基准目录缺子目录 旗下酒店", []
-    OLD_LIT = ['C:\\Users\\ericz\\Desktop\\产业发展部', 'C:/Users/ericz/Desktop/产业发展部']
-    OLD_JOIN = '"Desktop", "产业发展部"'
+    BS = chr(92)
+    Q = chr(34)
+    # 目录边界匹配：后接分隔符或结束，不吃「产业发展部人事」这类同前缀的兄弟目录
+    PAT1 = "C:[/" + BS + BS + "]Users[/" + BS + BS + "]ericz[/" + BS + BS + "]Desktop[/" + BS + BS + "]产业发展部(?![一-鿿])"
+    PAT2 = Q + "Desktop" + Q + ", " + Q + "产业发展部" + Q
+    PAT3 = "Desktop[/" + BS + BS + "]产业发展部(?![一-鿿])"
     hits = []
+    scan = []
     tdir = os.path.join(ROOT, "toolbox")
     for f in sorted(os.listdir(tdir)):
-        if not f.endswith(".py"):
-            continue
-        fp = os.path.join(tdir, f)
+        if f.endswith((".py", ".ps1", ".bat", ".json")):
+            scan.append(os.path.join(tdir, f))
+    for b, ds, fs in os.walk(os.path.join(ROOT, "skills")):
+        ds[:] = [d for d in ds if d != "__pycache__"]
+        for f in fs:
+            if f.endswith((".py", ".ps1", ".bat")):
+                scan.append(os.path.join(b, f))
+    for fp in scan:
         try:
             t = open(fp, encoding="utf-8", errors="replace").read()
         except Exception:
             continue
-        if any(o in t for o in OLD_LIT) or OLD_JOIN in t:
-            hits.append("toolbox/" + f)
-    for b, ds, fs in os.walk(os.path.join(ROOT, "skills")):
-        ds[:] = [d for d in ds if d != "__pycache__"]
-        for f in fs:
-            if not f.endswith(".py"):
-                continue
-            fp = os.path.join(b, f)
-            try:
-                t = open(fp, encoding="utf-8", errors="replace").read()
-            except Exception:
-                continue
-            if any(o in t for o in OLD_LIT) or OLD_JOIN in t:
-                hits.append(os.path.relpath(fp, ROOT).replace(os.sep, "/"))
+        if _re3.search(PAT1, t) or PAT2 in t or _re3.search(PAT3, t):
+            hits.append(os.path.relpath(fp, ROOT).replace(os.sep, "/"))
     if hits:
         return False, "源码仍含桌面旧路径（字面式或拼接式）%d 处: %s" % (len(hits), "、".join(hits[:5])), hits
-    if "桌面交付目录不存在（未触发）" in open(os.path.join(ROOT, "toolbox", "selfcheck.py"), encoding="utf-8", errors="replace").read():
+    if ("交付目录不存在" + "（未触发）") in open(os.path.join(ROOT, "toolbox", "selfcheck.py"), encoding="utf-8", errors="replace").read():
         return False, "仍有断言以『未触发』放过交付目录缺失", []
-    return True, "交付基准目录在位；源码无桌面旧路径（字面式+拼接式）；无『未触发』掩盖", []
+    return True, "交付基准目录在位；源码无桌面旧路径（字面式+拼接式，目录边界匹配）；无『未触发』掩盖", []
 
 def run(as_json=False):
     res = []

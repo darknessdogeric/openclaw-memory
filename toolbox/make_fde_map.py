@@ -11,7 +11,7 @@ try:
 except Exception:
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(r"D:\产业发展部", "Desktop", "产业发展部", "行业观点", "FDE物种归属")
+OUT = os.path.join(r"D:\产业发展部", "行业观点", "FDE物种归属")
 os.makedirs(OUT, exist_ok=True)
 
 CW, CH = 1080, 1980
