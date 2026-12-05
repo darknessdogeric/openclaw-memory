@@ -294,7 +294,7 @@
 | 方式 | 状态 | 说明 |
 |------|------|------|
 | Git自动备份 | 🟢 每6小时 | `~/.openclaw/workspace/.git` |
-| 本地压缩备份 | 🟢 开机触发 | `C:\B166ER-Backup\` |
+| 本地压缩备份 | 🟡 脚本在，无定时 | 目标已迁 `D:\B166ER-Backup\weekly\`（weekly_backup.py / cron_local_backup.py）｜C 盘旧库 39.61 GB 已于 2026-12-05 迁至 `D:\_备份归档\B166ER-Backup_2026-09-08\` |
 | GitHub远程备份 | 🟢 运行中 | `github.com/darknessdogeric/openclaw-memory` |
 
 ---
