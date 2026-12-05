@@ -17,6 +17,9 @@ CHECK = """() => {
   });
   const b = document.body;
   if (b.scrollHeight > b.clientHeight + 2) issues.push('BODY OVERFLOW ' + b.scrollHeight + ' > ' + b.clientHeight);
+  const vw = window.innerWidth, vh = window.innerHeight;
+  if (b.scrollWidth > vw + 2) issues.push('CLIPPED-X ' + b.scrollWidth + ' > vw ' + vw);
+  if (b.scrollHeight > vh + 2) issues.push('CLIPPED-Y ' + b.scrollHeight + ' > vh ' + vh);
   return issues;
 }"""
 with sync_playwright() as p:
@@ -26,6 +29,9 @@ with sync_playwright() as p:
     pg.wait_for_timeout(700)
     issues = pg.evaluate(CHECK)
     print("OVERFLOW:", ("; ".join(issues) if issues else "none"))
+    vw, vh = pg.evaluate("() => [window.innerWidth, window.innerHeight]")
+    clipped = [x for x in issues if x.startswith("CLIPPED") or x.startswith("BODY OVERFLOW")]
+    print("FIT:", ("OK vp=%dx%d" % (vw, vh)) if not clipped else ("BAD vp=%dx%d" % (vw, vh)))
     print("BODY SIZE:", pg.evaluate("() => [document.body.scrollWidth, document.body.scrollHeight]"))
     pg.screenshot(path=str(png), full_page=False)
     br.close()
@@ -38,3 +44,7 @@ im.thumbnail((800, 800), Image.LANCZOS)
 tp = png.with_name(png.stem + "_thumb.png")
 im.save(tp, "PNG")
 print("THUMB", tp, im.size)
+
+if clipped:
+    print("FIT-FAIL: 内容超出视口，full_page=False 会裁切；请修正版式后重出")
+    sys.exit(2)
