@@ -116,7 +116,7 @@
 ## 八、视觉化呈现
 
 ### v4 TOKEN 经济循环图
-- 文件：`C:\Users\ericz\Desktop\产业发展部\AHL项目\AHL信息图_v4_TOKEN经济循环.png`
+- 文件：`D:\产业发展部\AHL项目\AHL信息图_v4_TOKEN经济循环.png`
 - 4 步循环可视化 + 工业时代电费 vs AI 时代 TOKEN 对照表
 
 ### v3 双矩阵 + TOKEN 流

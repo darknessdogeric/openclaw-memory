@@ -586,7 +586,8 @@
 ## Cron Outputs Today
 
 ### 1. 08:30 B166ER-每日全球情报简报-08:30 (cron)
-- **输出**: eports/daily-briefing/2026-10-05.md (21,683 B / 16 段)
+- **输出**: 
+eports/daily-briefing/2026-10-05.md (21,683 B / 16 段)
 - **RSS**: 30/31 源成功 / 806 条
 - **归档**: memory/world-intelligence/2026-10-05.md / INDEX 更新
 - **Glossary**: +4 (Gig Economy Warfare / AI Identity Gap / Financial-Regulator AI Czar / Dual-Track Diesel Crisis)
@@ -695,7 +696,7 @@
 - 备注: 升级后恢复阶段, 通知通道未配置
 
 ### 3. 14:37-14:42 拓扑图 v1 to v8 完整迭代 + 桌面清理 (Eric 启动)
-- 输出: C:\Users\ericz\Desktop\产业发展部\安逸集团集团组织架构\安逸集团业务条线拓扑图_v8.0_2026-10-04.pptx
+- 输出: D:\产业发展部\安逸集团集团组织架构\安逸集团业务条线拓扑图_v8.0_2026-10-04.pptx
 - 状态: v8.0 定稿, v1-v7 共 14 个文件归档到 toolbox\.tmp\_archive_topology_v1_v7\
 
 ### 4. 14:48-14:50 酒店投资测算自动化脚本 v1 (Eric 触发)

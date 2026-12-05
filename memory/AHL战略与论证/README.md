@@ -48,7 +48,7 @@
 ### 信息图系列（6 版 · 终版 v6）
 
 ```
-C:\Users\ericz\Desktop\产业发展部\AHL项目\
+D:\产业发展部\AHL项目\
 ├── AHL信息图.jpg                       (v1 原版 · 4 KPI)
 ├── AHL信息图_v2.png                    (v2 · 范式 + 架构 + 泛用)
 ├── AHL信息图_v3_双矩阵.png             (v3 · 双矩阵 + P2P)
@@ -60,7 +60,7 @@ C:\Users\ericz\Desktop\产业发展部\AHL项目\
 ### 小红书 12 图（v1 · 传播版）
 
 ```
-C:\Users\ericz\Desktop\产业发展部\AHL项目\AHL_小红书12图\
+D:\产业发展部\AHL项目\AHL_小红书12图\
 ├── ahl_xhs_01.png (封面钩子)
 ├── ahl_xhs_02.png (痛点反差)
 ├── ...
