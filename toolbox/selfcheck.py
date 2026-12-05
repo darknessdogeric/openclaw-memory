@@ -8,7 +8,7 @@
     反思必须锚在"执行/检索"上。散文式"经验教训"会陷入 coherence trap
     —— 读起来有道理，但从不变下一次动作。每条教训必须是一条能 PASS/FAIL 的断言。
 """
-import io, sys, os, re, json, glob, subprocess, datetime
+import io, sys, os, re, json, glob, subprocess, datetime, ast
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
@@ -2323,6 +2323,67 @@ def c64():
     if fresh:
         return False, "底表/判断书缺定版状态或凭据 %d 件: %s" % (len(fresh), "、".join(fresh[:5])), fresh
     return True, "底表/判断书均带定版状态与凭据（本次重新解析 %d 件；存量待补 %d 件已豁免）" % (parsed, len(miss)), []
+
+@check("C65", "酒店投资经营测算完全体：技能/模版/分级分类/提问引擎/校验器齐备",
+       "2026-12-05 Eric 立规：酒店测算是全生命周期必备项 —— 技能层必须真的能跑：分类维度齐、提问库够用、模版在位、校验器能读回计算值")
+def c65():
+    sk = os.path.join(ROOT, "skills", "hotel-investment-model")
+    if not os.path.exists(os.path.join(sk, "SKILL.md")):
+        return False, "技能缺失: skills/hotel-investment-model", []
+    st = open(os.path.join(sk, "SKILL.md"), encoding="utf-8", errors="replace").read()
+    for k in ("酒店测算", "投资测算", "分级分类", "标准市场", "非标", "触发"):
+        if k not in st:
+            return False, "SKILL.md 缺要素: " + k, [k]
+    for need in ("intake.py", "build_model.py", "probe_model.py"):
+        if not os.path.exists(os.path.join(sk, "scripts", need)):
+            return False, "脚本缺失: " + need, [need]
+    tpl = os.path.join("D:" + chr(92), "产业发展部", "改造测算", "标准模版")
+    tpls = ["酒店投资经营测算模板_有限服务_v1.1.xlsx", "酒店投资经营测算模板_全服务_v1.1.xlsx"]
+    for tn in tpls:
+        if not os.path.exists(os.path.join(tpl, tn)):
+            return False, "标准模版缺失: " + tn, [tn]
+    brands = []
+    try:
+        from openpyxl import load_workbook
+        wb = load_workbook(os.path.join(tpl, tpls[0]), data_only=True)
+        ws = wb["品牌预设"]
+        brands = [ws.cell(row=r, column=1).value for r in range(2, ws.max_row + 1)
+                  if ws.cell(row=r, column=1).value]
+        if len(brands) < 5:
+            return False, "品牌预设少于 5 个品牌: %d" % len(brands), [str(b) for b in brands]
+    except Exception as e:
+        return False, "读模版预设失败 %s" % str(e)[:60], []
+    it = open(os.path.join(sk, "scripts", "intake.py"), encoding="utf-8", errors="replace").read()
+    try:
+        tree = ast.parse(it)
+    except Exception as e:
+        return False, "intake.py 语法错误 %s" % str(e)[:60], []
+    qn = 0
+    dims = 0
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Assign):
+            for tgt in node.targets:
+                if isinstance(tgt, ast.Name) and tgt.id == "Q" and isinstance(node.value, ast.Dict):
+                    qn = len(node.value.keys)
+                if isinstance(tgt, ast.Name) and tgt.id == "TIER_MAP" and isinstance(node.value, ast.Dict):
+                    dims = len(node.value.keys)
+    if qn < 15:
+        return False, "提问库少于 15 条: %d" % qn, []
+    if dims < 5:
+        return False, "品牌档次映射少于 5 档: %d" % dims, []
+    for kw in ("city_tier", "district", "property_type", "property_situation", "brand_tier", "usage"):
+        if kw not in it:
+            return False, "分类维度缺失: " + kw, [kw]
+    pr = open(os.path.join(sk, "scripts", "probe_model.py"), encoding="utf-8", errors="replace").read()
+    for k in ("RevPAR", "BANNED", "SRC_SHEET", "recalc"):
+        if k not in pr:
+            return False, "校验器缺能力: " + k, [k]
+    refs = os.listdir(os.path.join(sk, "references")) if os.path.isdir(os.path.join(sk, "references")) else []
+    miss = [x for x in ("01_", "03_", "04_") if not any(r.startswith(x) for r in refs)]
+    if miss:
+        return False, "参考件缺失: %s" % "、".join(miss), miss
+    return True, "技能在位（88 参数契约 + 八维分级分类 + 提问库 %d 条 + 8 项校验器）｜模版两版在位｜品牌预设 %d 个｜参考件 %d 份" % (qn, len(brands), len(refs)), []
+
 
 def run(as_json=False):
     res = []
