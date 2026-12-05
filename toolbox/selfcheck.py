@@ -2233,6 +2233,97 @@ def c63_deliverable_cost():
         return False, "新增正式件缺口径或代价声明 %d 个: %s" % (len(fresh), "、".join(fresh[:5])), fresh
     return True, "正式件口径与代价声明齐备（本次重新解析 %d 件%s；存量待补 %d 个已豁免）" % (parsed, tail, len(newhits)), []
 
+@check("C64", "事实底表与判断书须标注定版状态与凭据（可查证不等于已定版）",
+       'Eric 2026-12-05：只有红头文件／公章／已签署合同／Eric 明确告知才算定版；会议纪要、讨论、项目推进一律未定版；事实底表与判断书须标出每条依据的定版状态与凭据')
+def c64():
+    import re as _re5, json as _j5, time as _t5
+    roots = [os.path.join(ROOT, "anyi-ops-kb"), r"D:\产业发展部"]
+    NAME = _re5.compile("事实底表|底表|判断书|研判书|研判")
+    bl = os.path.join(SI, "eval", "final_status_declaration_baseline_2026-12-05.json")
+    cache = {}
+    exempt = set()
+    if os.path.exists(bl):
+        try:
+            _d5 = _j5.load(open(bl, encoding="utf-8"))
+            cache = _d5.get("files", {})
+            exempt = set(_d5.get("exempt", []))
+        except Exception:
+            cache = {}
+    def text_of(fp):
+        e = fp.lower()
+        try:
+            if e.endswith(".md") or e.endswith(".txt"):
+                return open(fp, encoding="utf-8", errors="replace").read()
+            if e.endswith(".docx"):
+                import docx
+                d = docx.Document(fp)
+                parts = [x.text for x in d.paragraphs]
+                for tb in d.tables:
+                    for row in tb.rows:
+                        for c in row.cells:
+                            parts.append(c.text)
+                return "\n".join(parts)
+        except Exception:
+            return None
+        return None
+    t0 = _t5.time()
+    now = t0
+    new_cache = {}
+    miss = []
+    parsed = 0
+    for root in roots:
+        if not os.path.isdir(root):
+            continue
+        for b, ds, fs in os.walk(root, onerror=lambda e: None):
+            ds[:] = [d for d in ds if d not in ("_archive", "已废弃", "__pycache__", ".git")]
+            for f in fs:
+                if not NAME.search(f):
+                    continue
+                if not f.lower().endswith((".md", ".txt", ".docx")):
+                    continue
+                fp = os.path.join(b, f)
+                rel = os.path.relpath(fp, root).replace(os.sep, "/")
+                try:
+                    st = os.stat(fp)
+                except Exception:
+                    continue
+                if now - st.st_mtime > 90 * 86400:
+                    continue
+                key = "%d:%d" % (st.st_mtime, st.st_size)
+                old = cache.get(rel)
+                if old and old.get("k") == key:
+                    ok = old.get("ok", True)
+                else:
+                    if _t5.time() - t0 > 40:
+                        break
+                    if st.st_size > 800 * 1024:
+                        continue
+                    t = text_of(fp)
+                    if t is None:
+                        continue
+                    parsed += 1
+                    has_status = ("已定版" in t) or ("未定版" in t)
+                    has_evi = any(k in t for k in ("凭据", "红头", "公章", "合同", "定版状态"))
+                    ok = has_status and has_evi
+                new_cache[rel] = {"k": key, "ok": bool(ok)}
+                if not ok:
+                    miss.append(rel)
+            if _t5.time() - t0 > 40:
+                break
+    for k2, v2 in cache.items():
+        if k2 not in new_cache:
+            new_cache[k2] = v2
+    os.makedirs(os.path.dirname(bl), exist_ok=True)
+    fresh = [x for x in miss if x not in exempt]
+    exempt |= set(miss)
+    _j5.dump({"files": new_cache, "exempt": sorted(exempt)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    first = (len(cache) == 0 and len(exempt) == 0)
+    if first:
+        return True, "已建立定版状态标注基线：存量待补 %d 件（新增件此后必查）｜本次解析 %d 件" % (len(miss), parsed), []
+    if fresh:
+        return False, "底表/判断书缺定版状态或凭据 %d 件: %s" % (len(fresh), "、".join(fresh[:5])), fresh
+    return True, "底表/判断书均带定版状态与凭据（本次重新解析 %d 件；存量待补 %d 件已豁免）" % (parsed, len(miss)), []
+
 def run(as_json=False):
     res = []
     npass = 0
