@@ -992,3 +992,12 @@ python skills/docx-page-count/scripts/docx_pages.py --pages-only <docx>
 - 未定版信息**不得**出现在「已定版信息」清单里，**不得**进入对外承诺性表述。
 - 会议纪要、讨论、推进材料**一律不得**作为「已确定」来引用，**哪怕同一议题后来被讨论过很多次**。
 - 违反此条按 C40 同级处理：正式件出现「已定版」表述但无凭据 → 自检报错。
+
+## 安逸事务线聊天常驻（硬规矩 · 2026-12-06）
+
+> ⭐ 会话维护默认会在闲置 7 天后自动归档 dashboard 聊天 —— 表现为「聊天模块用着用着就没了」。
+
+- session.maintenance.archiveDashboardAfter 必须为 false（或 ≥90d）；preserveRecent ≥30d；pruneAfter ≥180d。
+- 安逸事务线内的聊天默认不自动归档、不静默清理；确需归档须 Eric 明示。
+- 安逸集团相关聊天（花园/国堰宾馆存量改造、AHL AI 项目推进立项等）必须挂在「安逸事务线」组内。
+- 校验：toolbox/selfcheck.py C72。

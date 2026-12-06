@@ -2385,6 +2385,249 @@ def c65():
     return True, "技能在位（88 参数契约 + 八维分级分类 + 提问库 %d 条 + 8 项校验器）｜模版两版在位｜品牌预设 %d 个｜参考件 %d 份" % (qn, len(brands), len(refs)), []
 
 
+# ---------------- C66 工作源不得含控制字符（2026-12-05 新增） ----------------
+@check("C66", "工作源 md/txt 不得含控制字符（跨语言拼源码的转义事故）",
+       "2026-12-05 实测：用 JS 字符串拼 Python 源码写 memory 日记时，路径里的反斜杠被 Python 当转义，"
+       "写进 NUL(0x00)/STX(0x02) 控制字符并吃掉路径分隔符（变成 华龙宾馆00_…）；靠写后回读才发现。"
+       "控制字符在任何文本里都不合法，但存量日志里有历史 BEL(0x07) 噪声，故采用基线：存量豁免，新增必查。")
+def c66_no_control_chars():
+    import time as _t66
+    exts = (".md", ".txt")
+    skip = {"node_modules", ".git", "__pycache__", "_archive", "site-packages", ".venv", "venv", ".chroma_db"}
+    roots = [os.path.join(ROOT, x) for x in ("memory", "anyi-ops-kb")]
+    desk = r"D:\产业发展部"
+    if os.path.isdir(desk):
+        roots.append(desk)
+    bl = os.path.join(SI, "eval", "control_char_baseline_2026-12-05.json")
+    base = set()
+    if os.path.exists(bl):
+        try:
+            base = set(json.load(open(bl, encoding="utf-8")).get("files", []))
+        except Exception:
+            base = set()
+    t0 = _t66.time()
+    bad = []
+    keys = []
+    scanned = 0
+    for rt in roots:
+        if not os.path.isdir(rt):
+            continue
+        for b, ds, fs in os.walk(rt):
+            ds[:] = [d for d in ds if d not in skip and not d.startswith(".")]
+            for f in fs:
+                if os.path.splitext(f)[1].lower() not in exts:
+                    continue
+                p = os.path.join(b, f)
+                try:
+                    if os.path.getsize(p) > 6000000:
+                        continue
+                    tx = open(p, encoding="utf-8", errors="replace").read()
+                except Exception:
+                    continue
+                scanned += 1
+                hit = sorted({hex(ord(c)) for c in tx if ord(c) < 32 and c not in "\n\r\t"})
+                if not hit:
+                    continue
+                try:
+                    key = os.path.relpath(p, ROOT).replace(os.sep, "/")
+                except Exception:
+                    key = p
+                keys.append(key)
+                if key not in base:
+                    bad.append(key + " ← " + ",".join(hit[:4]))
+    if not os.path.exists(bl):
+        os.makedirs(os.path.dirname(bl), exist_ok=True)
+        json.dump({"files": sorted(set(keys))}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return True, "已建立控制字符基线 %d 件（既有件豁免，此后新增件严查）" % len(set(keys)), []
+    if bad:
+        return False, "新增/改动件含控制字符 %d 件" % len(bad), bad[:5]
+    return True, "工作源无新增控制字符（扫描 %d 件，存量豁免 %d 件，%.1fs）" % (scanned, len(base), _t66.time() - t0), []
+
+
+
+# ---------------- C67 行业观点每个成品目录须在索引中登记 ----------------
+@check("C67", "行业观点每个成品目录须在索引中登记",
+       "新成品目录若不登记进 00_行业观点_文件索引.md，交接时没人知道它是什么、谁维护、多久更新 —— 归口就失去意义")
+def c67():
+    import io as _io
+    # 交付基准目录：D 盘正式位（桌面旧位已迁移，勿再字面引用）
+    VP = os.path.join(r"D:\产业发展部", "行业观点")
+    if not os.path.isdir(VP):
+        return True, "无 行业观点 目录（未触发）", []
+    idxf = [f for f in os.listdir(VP) if f.startswith("00") and "索引" in f and f.endswith(".md")]
+    if not idxf:
+        return False, "行业观点 缺 00_*_文件索引.md", []
+    txt = _io.open(os.path.join(VP, idxf[0]), encoding="utf-8", errors="replace").read()
+    subs = [d for d in sorted(os.listdir(VP)) if os.path.isdir(os.path.join(VP, d))]
+    miss = [d for d in subs if d not in txt]
+    if miss:
+        return False, "未登记进索引的成品目录 %d 个: %s" % (len(miss), ", ".join(miss[:4])), miss[:5]
+    return True, "行业观点 %d 个成品目录全部在索引中登记" % len(subs), []
+
+
+
+# ---------------- C68 .tmp 一次性脚本删除须登记（2026-12-06 教训） ----------------
+@check("C68", ".tmp 脚本被引用即须在位，删除须登记",
+       "2026-12-06：清理 .tmp 时整批删除顶层 *.py，1112 个一次性脚本消失，其中 23 个被 KB/记忆正文引用；.tmp 被 .gitignore 排除、备份快照不含 .tmp，无法回滚。规则：清理只移动到 .tmp/_archive；删除被引用脚本必须先登记到 .tmp/_archive_脚本删除登记.md")
+def c68():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_c68_impl", os.path.join(ROOT, "toolbox", "_c68_impl.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.check(ROOT)
+
+
+# ---------------- C69 对外成品文本件须带 B 标署名，且不得出现旧形态 ----------------
+@check("C69", "对外成品文本件须带 B166ER 署名，且旧 B 标形态须归零",
+       "成品层（行业观点）是可直接对外发布的东西，没有署名等于匿名件；旧形态（× / x / · / *）一旦回流，外部看到的就是作废品牌 —— C37/C38 只扫工作区四根，D 盘交付层长期漏网")
+def c69():
+    import io as _io
+    import re as _re
+    VP = os.path.join(r"D:\产业发展部", "行业观点")
+    if not os.path.isdir(VP):
+        return True, "无 行业观点 目录（未触发）", []
+    nosig, oldf = [], []
+    _sep = "\\s*[\\u00d7\\u2715Xx\\uff38*\\u00b7]\\s*"
+    _o1 = _re.compile("ERIC" + _sep + "B166ER", _re.I)
+    _o2 = _re.compile("B166ER" + _sep + "ERIC", _re.I)
+    n = 0
+    for _b, _ds, _fs in os.walk(VP):
+        for _f in _fs:
+            if os.path.splitext(_f)[1].lower() not in (".html", ".htm", ".md", ".txt"):
+                continue
+            _p = os.path.join(_b, _f)
+            try:
+                _t = _io.open(_p, encoding="utf-8", errors="replace").read()
+            except Exception:
+                continue
+            n += 1
+            _rel = os.path.relpath(_p, VP).replace(os.sep, "/")
+            if "B166ER" not in _t:
+                nosig.append(_rel)
+            if _o1.search(_t) or _o2.search(_t):
+                oldf.append(_rel)
+    if nosig or oldf:
+        _d = ("无署名" if nosig else "") + ("｜旧形态" if oldf else "")
+        return False, "行业观点 %d 个文本件存在问题（%s）：%s" % (n, _d, ", ".join((nosig + oldf)[:4])), (nosig + oldf)[:5]
+    return True, "行业观点 %d 个文本件全部带 B166ER 署名，旧形态 0 残留" % n, []
+
+# ---------------- C70 收益管理标准化资产（2026-12-06 新增） ----------------
+@check("C70", "集团收益管理标准化须有正本、可复用框架与必备结构",
+       "集团若不先统一客源标准码与指标口径，各店业绩不可比，收益管理只能靠个案推动；框架不沉淀则每次重来")
+def c70():
+    kb = os.path.join(ROOT, 'anyi-ops-kb', '07_战略与改革', '2026-12-06_安逸酒店集团收益管理标准化诊断_v1.0.md')
+    sk = os.path.join(ROOT, 'skills', 'hotel-revenue-management-standardization', 'SKILL.md')
+    miss = [p for p in (kb, sk) if not os.path.exists(p)]
+    if miss:
+        return False, '缺: ' + ', '.join(os.path.basename(p) for p in miss), []
+    t = open(kb, encoding='utf-8', errors='replace').read()
+    need = ['六大体系', '客源', '价格体系', '指标体系', '颗粒度', '渠道体系', '预订管理', '统一', '差异', '落地']
+    lack = [k for k in need if k not in t]
+    if lack:
+        return False, '正本缺必备节: ' + '、'.join(lack), lack
+    s = open(sk, encoding='utf-8', errors='replace').read()
+    cneed = ['客源', '价格体系', '指标体系', '颗粒度', '渠道体系', '预订管理', '统一', '自主']
+    lackc = [k for k in cneed if k not in s]
+    if lackc:
+        return False, '框架缺要素: ' + '、'.join(lackc), lackc
+    head = open(sk, encoding='utf-8', errors='replace').read(2000)
+    if 'description:' not in head:
+        return False, 'SKILL.md 缺 description（路由不到）', []
+    return True, '正本＋框架齐备（六体系／统一与自主／顺序不可逆）', []
+
+# ---------------- C71 年化系数与单间收入口径须可复现（2026-12-06 新增） ----------------
+@check("C71", "年化系数须由天数推导，单间收入须给分子分母算式",
+       "2026-12-06：国堰现行对外件把 331 天实际数折年时误用 1.0928（该系数对应 334 天）"
+       "得 861.07 万，与文中 868.9 万对不上；差额百分比亦未标分母。"
+       "规则：凡写年化系数，同一文件必须给出 365÷N 的推导且可复现；"
+       "凡写单间收入类指标，必须给出分子分母算式")
+def c71():
+    roots = [r"D:\产业发展部\旗下酒店\国堰宾馆",
+             os.path.join(ROOT, "anyi-ops-kb", "02_项目", "国堰宾馆文创改造")]
+    coef = re.compile(r"(?<!\d)(1\.\d{4,5})(?!\d)")
+    der = re.compile(r"365\s*[÷/]\s*(\d{2,3})|(\d{2,3})\s*天")
+    bad = []
+    nfile = 0
+    for root in roots:
+        if not os.path.isdir(root):
+            continue
+        for dp, ds, fs in os.walk(root):
+            ds[:] = [d for d in ds if d not in (".git", "__pycache__")]
+            for f in fs:
+                if not f.lower().endswith((".md", ".txt")):
+                    continue
+                fp = os.path.join(dp, f)
+                try:
+                    t = io.open(fp, encoding="utf-8", errors="replace").read()
+                except Exception:
+                    continue
+                nfile += 1
+                days = [int(a or b) for a, b in der.findall(t)]
+                for line in t.splitlines():
+                    if ("年化" not in line) and ("折年" not in line):
+                        continue
+                    for m in coef.finditer(line):
+                        c = float(m.group(1))
+                        if not any(abs(365.0 / d - c) <= 0.002 for d in days if d > 0):
+                            bad.append("%s :: 年化系数不可复现 :: %s" % (os.path.basename(fp), line.strip()[:60]))
+                for line in t.splitlines():
+                    if "万元/间/年" in line and "÷" not in line and "／" not in line:
+                        bad.append("%s :: 单间收入缺分子分母算式" % os.path.basename(fp))
+    if bad:
+        return False, "年化/单间收入口径不可复现 %d 处" % len(bad), bad[:6]
+    return True, "国堰口径可复现（年化系数均由天数推导；单间收入均给算式；扫描 %d 个文本件）" % nfile, []
+
+
+@check("C72", "安逸事务线聊天不得被自动归档或静默清理", "会话维护默认 7 天归档会让聊天'用着用着就消失'；须关闭自动归档、保护近期会话、延长条目保留")
+def c72():
+    home = os.environ.get("OPENCLAW_HOME", r"D:\B166ER-openclaw")
+    cfg_path = os.path.join(home, "openclaw.json")
+    try:
+        cfg = json.load(io.open(cfg_path, encoding="utf-8"))
+    except Exception as e:
+        return False, "读不到 openclaw.json：%s" % str(e)[:60], []
+    m = ((cfg.get("session") or {}).get("maintenance") or {})
+
+    def days(v):
+        if v is False or v is None or v == 0:
+            return 0
+        if isinstance(v, (int, float)):
+            return float(v)
+        s = str(v).strip().lower()
+        if s in ("false", "off", "no"):
+            return 0
+        mm = re.match(r"^(\d+)\s*([dhmy]?)$", s)
+        if not mm:
+            return -1
+        return float(mm.group(1)) * {"": 1, "d": 1, "h": 24, "m": 1440, "y": 365}[mm.group(2)]
+
+    bad = []
+    ada = days(m.get("archiveDashboardAfter", "7d"))
+    if not (ada == 0 or ada >= 90):
+        bad.append("archiveDashboardAfter=%s：闲置后会自动归档，聊天即'消失'（须 false 或 ≥90d）" % m.get("archiveDashboardAfter"))
+    pr = days(m.get("preserveRecent", 0))
+    if pr < 30:
+        bad.append("preserveRecent=%s：未保护近期交互会话（须 ≥30d）" % m.get("preserveRecent"))
+    pa = days(m.get("pruneAfter", "30d"))
+    if pa < 180:
+        bad.append("pruneAfter=%s：会话条目可能被清理（须 ≥180d）" % m.get("pruneAfter"))
+    ngroup = 0
+    try:
+        import sqlite3
+        dbp = os.path.join(home, "agents", "main", "agent", "openclaw-agent.sqlite")
+        con = sqlite3.connect("file:" + dbp.replace("\\", "/") + "?mode=ro", uri=True)
+        ngroup = con.execute("select count(*) from session_nodes where category='安逸事务线'").fetchone()[0]
+        con.close()
+        if ngroup < 20:
+            bad.append("安逸事务线组成员仅 %d 个（应 ≥20）" % ngroup)
+    except Exception as e:
+        bad.append("读会话库失败：%s" % str(e)[:60])
+    if bad:
+        return False, "安逸事务线聊天可被自动归档/清理（%d 项）" % len(bad), bad[:6]
+    return True, "自动归档已关闭（archiveDashboardAfter=%s, preserveRecent=%s, pruneAfter=%s）｜组 %d 个成员" % (
+        m.get("archiveDashboardAfter"), m.get("preserveRecent"), m.get("pruneAfter"), ngroup), []
+
+
 def run(as_json=False):
     res = []
     npass = 0
