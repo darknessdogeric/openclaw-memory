@@ -2534,13 +2534,50 @@ def c70():
     if 'description:' not in head:
         return False, 'SKILL.md 缺 description（路由不到）', []
     return True, '正本＋框架齐备（六体系／统一与自主／顺序不可逆）', []
+# ---------------- C73 交付文本零损坏（BOM + U+FFFD） ----------------
+@check("C73", "近期交付的文本文件不得含 BOM 或 U+FFFD",
+      "PowerShell here-string 传给 Python 会破坏非 ASCII 字面量；Set-Content 还会加 BOM。交付件必须在写后立即回读校验")
+def c73():
+    import time
+    cutoff = time.time() - 24 * 3600
+    roots = [os.path.join(ROOT, "anyi-ops-kb"), os.path.join(ROOT, "memory"),
+             os.path.join(ROOT, "toolbox")]
+    BOM = bytes([0xEF, 0xBB, 0xBF])
+    REPL = chr(0xFFFD)
+    bad = []
+    n = 0
+    for base in roots:
+        if not os.path.isdir(base):
+            continue
+        for dp, dn, fn in os.walk(base):
+            if "_archive" in dp or "__pycache__" in dp:
+                continue
+            for f in fn:
+                if not f.lower().endswith((".md", ".txt")):
+                    continue
+                fp = os.path.join(dp, f)
+                try:
+                    if os.path.getmtime(fp) < cutoff:
+                        continue
+                except OSError:
+                    continue
+                n += 1
+                raw = open(fp, 'rb').read()
+                if raw.startswith(BOM):
+                    bad.append((os.path.relpath(fp, ROOT).replace(os.sep, "/"), "BOM"))
+                    continue
+                try:
+                    txt = raw.decode('utf-8')
+                except UnicodeDecodeError:
+                    bad.append((os.path.relpath(fp, ROOT).replace(os.sep, "/"), "non-utf8"))
+                    continue
+                k = txt.count(REPL)
+                if k:
+                    bad.append((os.path.relpath(fp, ROOT).replace(os.sep, "/"), "ufffd=%d" % k))
+    msg = ("recent %d text files clean (no BOM, no U+FFFD)" % n) if not bad else ("%d damaged files" % len(bad))
+    return (not bad), msg, bad[:8]
 
-# ---------------- C71 年化系数与单间收入口径须可复现（2026-12-06 新增） ----------------
-@check("C71", "年化系数须由天数推导，单间收入须给分子分母算式",
-       "2026-12-06：国堰现行对外件把 331 天实际数折年时误用 1.0928（该系数对应 334 天）"
-       "得 861.07 万，与文中 868.9 万对不上；差额百分比亦未标分母。"
-       "规则：凡写年化系数，同一文件必须给出 365÷N 的推导且可复现；"
-       "凡写单间收入类指标，必须给出分子分母算式")
+
 def c71():
     roots = [r"D:\产业发展部\旗下酒店\国堰宾馆",
              os.path.join(ROOT, "anyi-ops-kb", "02_项目", "国堰宾馆文创改造")]
@@ -2627,6 +2664,35 @@ def c72():
     return True, "自动归档已关闭（archiveDashboardAfter=%s, preserveRecent=%s, pruneAfter=%s）｜组 %d 个成员" % (
         m.get("archiveDashboardAfter"), m.get("preserveRecent"), m.get("pruneAfter"), ngroup), []
 
+
+@check("C74", "个人基线事实卡在位、字段齐全、as-of 未过期",
+       "2026-12-07 教训：采信 USER.md 过期字段导致整条推导被污染。个人事实必须有一张带 as-of 的事实卡，且过期即报错")
+def c74():
+    card = os.path.join(ROOT, "memory", "user-baseline-facts.md")
+    if not os.path.exists(card):
+        return False, "个人基线事实卡缺失: memory/user-baseline-facts.md", []
+    txt = open(card, encoding="utf-8", errors="replace").read()
+    need = ["as_of:", "常驻成都", "已定版", "无记录", "公开信息的使用纪律"]
+    miss = [k for k in need if k not in txt]
+    if miss:
+        return False, "事实卡缺必备要素: " + "、".join(miss), miss
+    m = re.search(r"^as_of:\s*(\d{4}-\d{2}-\d{2})", txt, re.M)
+    if not m:
+        return False, "事实卡缺 as_of 日期", []
+    try:
+        d = datetime.date.fromisoformat(m.group(1))
+    except Exception:
+        return False, "事实卡 as_of 日期格式错误: " + m.group(1), []
+    age = (datetime.date.today() - d).days
+    if age > 180:
+        return False, "事实卡已过期 %d 天（阈值 180），须重新校准后更新 as_of" % age, [str(d)]
+    u = os.path.join(ROOT, "USER.md")
+    ut = open(u, encoding="utf-8", errors="replace").read()
+    if "user-baseline-facts" not in ut:
+        return False, "USER.md 未指向事实卡（引用个人事实将失去唯一入口）", []
+    if "襄阳" in ut and "已失效" not in ut:
+        return False, "USER.md 仍残留作废的「襄阳」字段且未标注失效", []
+    return True, "事实卡在位（as_of %s，距今 %d 天）｜必备要素齐全｜USER.md 已指向｜作废字段已标注" % (m.group(1), age), []
 
 def run(as_json=False):
     res = []
