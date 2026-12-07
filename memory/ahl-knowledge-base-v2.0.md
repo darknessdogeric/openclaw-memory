@@ -321,7 +321,7 @@ Layer 1: 数据协议层
 ### 8.4 源文件位置
 
 ```
-C:\Users\ericz\Desktop\张实项目总控\
+D:\B166ER-openclaw\workspace\AHL项目\raw\sources\张实项目总控\
 ├── 05-AHL-去中心化旅行平台\
 │   ├── AHL核心团队成员介绍.md
 │   ├── AHL团队认知手册.md

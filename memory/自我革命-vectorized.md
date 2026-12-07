@@ -1,7 +1,7 @@
 # 自我革命 - 文档向量知识库
 
 > 生成时间: 2026-03-25  
-> 源文件夹: `C:\Users\ericz\Desktop\自我革命`  
+> 源文件夹: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命`  
 > 处理文件: 10个核心PDF文档（BATCH 1）  
 > 处理方法: pdfplumber文本提取 + OpenClaw Vision AI 图像分析（扫描件）
 
@@ -39,7 +39,7 @@
 
 ## 1. AI生态下的文旅范式转移.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\下一代AI+去中心化旅行服务平台\AI生态下的文旅范式转移.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\下一代AI+去中心化旅行服务平台\AI生态下的文旅范式转移.pdf`
 - **大小**: 15.6MB（12页，扫描件）
 - **类型**: PDF
 - **项目标签**: AHL
@@ -62,7 +62,7 @@
 
 ## 2. HAL AI Agent商业计划.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\下一代AI+去中心化旅行服务平台\HAL AI Agent商业计划.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\下一代AI+去中心化旅行服务平台\HAL AI Agent商业计划.pdf`
 - **大小**: 16.8MB（15页，扫描件）
 - **类型**: PDF
 - **项目标签**: AHL
@@ -84,7 +84,7 @@
 
 ## 3. AHL通用产品方案_V3_专业版.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\下一代AI+去中心化旅行服务平台\基本成品\AHL通用产品方案_V3_专业版.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\下一代AI+去中心化旅行服务平台\基本成品\AHL通用产品方案_V3_专业版.pdf`
 - **大小**: 389KB（13页）
 - **类型**: PDF
 - **项目标签**: AHL
@@ -104,7 +104,7 @@
 
 ## 4. AI驱动的酒店周边客户挖掘解决方案.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\单体酒店专题\AI 驱动的酒店周边客户挖掘解决方案.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\单体酒店专题\AI 驱动的酒店周边客户挖掘解决方案.pdf`
 - **大小**: 109KB（2页）
 - **类型**: PDF
 - **项目标签**: 酒店AI
@@ -124,7 +124,7 @@
 
 ## 5. AI赋能酒店营销全景整合方案商业计划书.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\商业计划书\AI赋能酒店营销全景整合方案商业计划书.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\商业计划书\AI赋能酒店营销全景整合方案商业计划书.pdf`
 - **大小**: 222KB（4页）
 - **类型**: PDF
 - **项目标签**: 酒店AI
@@ -144,7 +144,7 @@
 
 ## 6. 单体酒店数智化商业计划书.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\商业计划书\单体酒店数智化商业计划书.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\商业计划书\单体酒店数智化商业计划书.pdf`
 - **大小**: 641KB（25页）
 - **类型**: PDF
 - **项目标签**: 酒店AI
@@ -167,7 +167,7 @@
 
 ## 7. 星旗AI合伙人运营及公域转化完整商业闭环.pdf
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\AI单体酒店获客\酒店数智化获客定位与逻辑蓝图.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\AI单体酒店获客\酒店数智化获客定位与逻辑蓝图.pdf`
 - **大小**: 171KB（1页）
 - **类型**: PDF
 - **项目标签**: 酒店AI
@@ -187,7 +187,7 @@
 
 ## 8. AI赋能单体酒店销售.pdf（⚠️ 映射文件，非亚朵营收详解）
 
-- **路径**: `C:\Users\ericz\Desktop\自我革命\单体酒店专题\AI赋能单体酒店销售.pdf`
+- **路径**: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\自我革命\单体酒店专题\AI赋能单体酒店销售.pdf`
 - **大小**: 1.5MB（20页，扫描件）
 - **类型**: PDF
 - **项目标签**: 酒店AI

@@ -324,6 +324,20 @@
 **规则**: R26-R33
 # MEMORY.md - 长期记忆
 
+## ★ 当前状态指针（as-of 2026-12-07）
+
+> 下方历史段落里的**数字是当时的快照，不代表现在**。本指针是现状唯一入口，超过 30 天未更新则断言 C75 报错。
+
+| 项 | 现状 |
+|---|---|
+| 自检断言 | **77** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 技能 | **120** 个含 SKILL.md（技能目录共 126 个） |
+| 规则 | 标题级 **85** 条（self-improving/rules.md） |
+| KB 文件 | **2406** 件（anyi-ops-kb） |
+| 个人事实 | memory/user-baseline-facts.md（as-of 2026-12-07） |
+
+---
+
 ## 核心工作原则 ⭐（第一优先级）
 
 ### 知其然而知其所以然
@@ -444,7 +458,7 @@
 | 融资估值/股权 | `memory/startup-fundraising-knowledge-base-v2.md` |
 | Eric音乐审美 | `memory/张实全方位人格侧写报告.md` |
 | 酒店市场报告体系 | `reports/REPORTING-SYSTEM.md` |
-| 具体项目文件 | `C:\Users\ericz\Desktop\张实项目总控\` |
+| 具体项目文件 | `D:\B166ER-openclaw\workspace\AHL项目\raw\sources\张实项目总控\` |
 
 ### 知识库清理记录（2026-04-08）
 - ✅ 归档38个旧版本文件至 `memory/archive_versions/`

@@ -38,7 +38,7 @@
 - AHL是最核心的项目，有多个版本的商业计划书
 
 ### 1.3 Desktop项目总控
-**路径**: `C:\Users\ericz\Desktop\张实项目总控\`
+**路径**: `D:\B166ER-openclaw\workspace\AHL项目\raw\sources\张实项目总控\`
 
 **发现结构**:
 ```

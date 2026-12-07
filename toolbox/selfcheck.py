@@ -2694,6 +2694,127 @@ def c74():
         return False, "USER.md 仍残留作废的「襄阳」字段且未标注失效", []
     return True, "事实卡在位（as_of %s，距今 %d 天）｜必备要素齐全｜USER.md 已指向｜作废字段已标注" % (m.group(1), age), []
 
+@check("C75", "MEMORY.md 顶部现状指针存在、数字与实际一致、未过期",
+       "历史段落里的旧数字会误导后来者（含我自己）；HOT 层必须有一块『现状指针』，数字由断言当场核对")
+def c75():
+    mp = os.path.join(ROOT, "MEMORY.md")
+    if not os.path.exists(mp):
+        return False, "MEMORY.md 缺失", []
+    txt = open(mp, encoding="utf-8", errors="replace").read()
+    m = re.search(r"## ★ 当前状态指针（as-of (\d{4}-\d{2}-\d{2})）", txt)
+    if not m:
+        return False, "MEMORY.md 顶部缺「当前状态指针」区块", []
+    try:
+        d = datetime.date.fromisoformat(m.group(1))
+    except Exception:
+        return False, "现状指针 as_of 日期格式错误: " + m.group(1), []
+    age = (datetime.date.today() - d).days
+    if age > 30:
+        return False, "现状指针已过期 %d 天（阈值 30），须重新校准并更新 as_of" % age, [m.group(1)]
+    block = txt[m.start(): m.start() + 2000]
+    def num(label):
+        mm = re.search(label + r"[^0-9]{0,12}(\d+)", block)
+        return int(mm.group(1)) if mm else None
+    a = num(r"自检断言")
+    s = num(r"技能")
+    real_a = len(re.findall(r"@check\(", open(os.path.join(ROOT, "toolbox", "selfcheck.py"), encoding="utf-8").read()))
+    real_s = len([1 for _ in glob.glob(os.path.join(ROOT, "skills", "*", "SKILL.md"))])
+    if a is None or s is None:
+        return False, "现状指针缺断言数或技能数", []
+    if a != real_a:
+        return False, "现状指针写 %d 条断言，实际 %d 条" % (a, real_a), []
+    if s != real_s:
+        return False, "现状指针写 %d 个技能，实际 %d 个" % (s, real_s), []
+    return True, "现状指针一致（断言 %d、技能 %d，as_of %s，距今 %d 天）" % (a, s, m.group(1), age), []
+
+
+@check("C76", "受管资产路径引用必须真实存在（桌面与产业发展部）",
+       "2026-12-07 审计：1,131 处绝对路径引用中 527 处失效（46.6%），最大两类是桌面旧路径与 D 盘目录重组 —— 指针指错地方等于没有指针；确已删除者走豁免清单")
+def c76():
+    root = ROOT
+    ex_path = os.path.join(HOME, "self-improving", "eval", "path_reference_exemptions.json")
+    if not os.path.exists(ex_path):
+        return False, "豁免清单缺失: %s（无法区分『指错』与『已删除』）" % ex_path, []
+    try:
+        ex = json.load(open(ex_path, encoding="utf-8"))
+    except Exception as e:
+        return False, "豁免清单解析失败 %s" % str(e)[:60], []
+    pat = re.compile(r"(?<![A-Za-z0-9_])([A-Za-z]):[\\/][^\s'" + chr(96) + r"<>|、，。）)\]]{4,140}")
+    def clean(p):
+        for sep in ("（", "(", "，", "、", "。", "；", ";", "：", "」", "【"):
+            p = p.split(sep)[0]
+        return p.strip().rstrip("\\").strip()
+    srcs = []
+    for gp in ("MEMORY.md", "AGENTS.md", "anyi-ops-kb/**/*.md", "personal/**/*.md",
+               "skills/*/SKILL.md", "toolbox/*.md", "memory/user-baseline-facts.md"):
+        srcs += glob.glob(os.path.join(root, gp), recursive=True)
+    srcs = [x for x in srcs if ".bak" not in os.path.basename(x) and "_归档" not in x]
+    checked = 0
+    exempt_hits = 0
+    bad = []
+    for f in srcs:
+        try:
+            t = open(f, encoding="utf-8", errors="replace").read()
+        except Exception:
+            continue
+        for m in pat.finditer(t):
+            raw = m.group(0)
+            if raw.count("\\") < 2:
+                continue
+            p = clean(raw)
+            if not (p.startswith("D:\\产业发展部") or p.startswith("C:\\Users\\ericz\\Desktop")):
+                continue
+            checked += 1
+            if os.path.exists(p):
+                continue
+            if p in ex:
+                exempt_hits += 1
+                continue
+            bad.append("%s → %s" % (os.path.basename(f)[:36], p[:88]))
+    if checked == 0:
+        return True, "未抽样到受管资产路径引用（跳过）", []
+    if len(bad) > 3:
+        return False, "受管资产路径引用失效 %d 处（未豁免，阈值 3）: %s" % (len(bad), "；".join(bad[:4])), bad
+    return True, "受管资产路径引用有效 %d 处｜豁免 %d 处（对象确已删除）｜未豁免失效 %d 处" % (checked - exempt_hits - len(bad), exempt_hits, len(bad)), bad
+
+
+@check("C77", "正本脚本在工作区根与 toolbox 根不得有同名副本",
+       "2026-12-07 审计发现根目录躺着两份「正本」副本（scripts/md_to_docx.py、根 md2docx.py）—— 规则说正本唯一，磁盘上却有两份；同名副本归属必须单一，否则下次又会「命中即用」用错那一份")
+def c77():
+    canon = ["md_to_docx.py", "md2docx.py", "md2docx_gongwen.py", "selfcheck.py", "skill_router.py"]
+    roots = [os.path.join(ROOT, "scripts"), ROOT, os.path.join(ROOT, "toolbox")]
+    bad = []
+    for r in roots:
+        if not os.path.isdir(r):
+            continue
+        for fn in os.listdir(r):
+            p = os.path.join(r, fn)
+            if not os.path.isfile(p):
+                continue
+            if fn in canon and os.path.abspath(p) != os.path.abspath(os.path.join(ROOT, "toolbox", fn)):
+                bad.append(os.path.relpath(p, ROOT))
+    if bad:
+        return False, "根目录/工具层出现正本同名副本 %d 份: %s" % (len(bad), "、".join(bad[:4])), bad
+    return True, "正本唯一性成立（工作区根与 toolbox 根无同名副本）", []
+
+
+@check("C78", "toolbox 根目录不得残留一次性脚本",
+       "一次性脚本留在根目录＝下次误用与误路由；规则要求归档是移动不是删除，且需受保护集合与同族不拆散")
+def c78():
+    tb = os.path.join(ROOT, "toolbox")
+    bad = []
+    for fn in os.listdir(tb):
+        p = os.path.join(tb, fn)
+        if not os.path.isfile(p):
+            continue
+        if not fn.endswith((".py", ".ps1", ".bat", ".cmd")):
+            continue
+        if re.search(r"(20\d{2}[-_]\d{2}[-_]\d{2})", fn) or re.match(r"^(debug_|tmp_|temp_|test_|one_|once_)", fn, re.I):
+            bad.append(fn)
+    if bad:
+        return False, "toolbox 根目录残留一次性脚本 %d 个: %s（应归档到 toolbox/_archive/）" % (len(bad), "、".join(bad[:5])), bad
+    return True, "toolbox 根目录无一次性脚本残留", []
+
 def run(as_json=False):
     res = []
     npass = 0

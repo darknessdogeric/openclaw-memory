@@ -19,7 +19,7 @@ status: 满血恢复完成
 ### 1.1 来自 C 盘快捷方式资产（P01-P14）
 
 ```
-C:\Users\ericz\Desktop\留存海报及优秀PPT\B166ER-info-graphics\
+D:\产业发展部\品牌战略\留存海报及优秀PPT\B166ER-info-graphics\
 ├── 14 张知识卡片（P01-P14.jpeg）— 已复制到 workspace\.tmp\restore-scan\
 ├── 4 个 B166ER 知识卡片 V2.5 ZIP — 已解压（49 个文件）到 anyi-ops-kb\00_安逸集团知识库总览\B166ER知识卡片V2.5\
 └── 父目录 2 张 PNG — 已识别但未复制

@@ -1,0 +1,114 @@
+{
+ "RAC": [
+  "前台散客",
+  "Walk-in (Front Desk)"
+ ],
+ "RES": [
+  "预订部",
+  "Reservation Department"
+ ],
+ "CTI": [
+  "集团服务中心",
+  "Central Call Center"
+ ],
+ "TPA": [
+  "微信",
+  "WeChat"
+ ],
+ "WEB": [
+  "官网",
+  "Official Website"
+ ],
+ "COO": [
+  "异业合作",
+  "Cross-industry Cooperation"
+ ],
+ "CTG": [
+  "集团会员及员工",
+  "Group Member & Employee"
+ ],
+ "PRO": [
+  "季节定向促销",
+  "Targeted Seasonal Promotion"
+ ],
+ "SEL": [
+  "自营社群推广",
+  "Self-operated Community Promotion"
+ ],
+ "SOC": [
+  "新媒体推广",
+  "Social Media Promotion"
+ ],
+ "OTA": [
+  "在线旅行社",
+  "Online Travel Agency"
+ ],
+ "OTP": [
+  "在线旅游平台",
+  "Online Travel Platform"
+ ],
+ "WEM": [
+  "自媒体平台",
+  "We Media Platform"
+ ],
+ "LRA": [
+  "最后保留房协议价",
+  "Last Room Available Corporate"
+ ],
+ "NLA": [
+  "无保留房公司协议",
+  "Non-Last Room Available Corporate"
+ ],
+ "GOV": [
+  "政府",
+  "Government"
+ ],
+ "LSR": [
+  "长住市场",
+  "Long Stay"
+ ],
+ "WSR": [
+  "批发商",
+  "Wholesale"
+ ],
+ "MTC": [
+  "公司会议",
+  "Meeting Corporate"
+ ],
+ "MET": [
+  "交易会及展览会会议",
+  "Exhibition & Trade Fair"
+ ],
+ "MGM": [
+  "政府会议",
+  "Government Meeting"
+ ],
+ "TSR": [
+  "系列团",
+  "Tour Series"
+ ],
+ "ADH": [
+  "一次性团队",
+  "Ad Hoc Group"
+ ],
+ "ALO": [
+  "误机团",
+  "Airline Layover"
+ ],
+ "ACW": [
+  "机组",
+  "Airline Crew"
+ ],
+ "HSE": [
+  "内用房",
+  "House Use"
+ ],
+ "COM": [
+  "免费房",
+  "Complimentary"
+ ],
+ "BAR": [
+  "门市基准价",
+  "Rack Rate (Best Available Rate)"
+ ]
+}

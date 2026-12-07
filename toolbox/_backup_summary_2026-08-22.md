@@ -2,7 +2,7 @@
 
 ## 基本信息
 - **日期**: 2026-08-22（周六）
-- **目标**: `C:\B166ER-Backup\2026-08-22\`
+- **目标**: `D:\B166ER-openclaw\workspace\trendradar\output\html\2026-08-22\`
 - **源**: `D:\B166ER-OpenClaw\workspace`
 - **总大小**: 1462.01 MB
 - **文件数**: 22,782

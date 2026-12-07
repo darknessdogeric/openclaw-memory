@@ -1,0 +1,5270 @@
+{
+"BAR": [
+"门市基准价（不含早）",
+"Rack Rate (Best Available Rate) (Room Only)"
+],
+"BAR1B": [
+"门市基准价（含单早）",
+"Rack Rate (Best Available Rate) (Single Breakfast)"
+],
+"BAR2B": [
+"门市基准价（含双早）",
+"Rack Rate (Best Available Rate) (Double Breakfast)"
+],
+"BARNB": [
+"门市基准价（含单或双或多人早餐）",
+"Rack Rate (Best Available Rate) (Multiple Breakfasts)"
+],
+"HPRV": [
+"银星前台散客会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRG": [
+"金星前台散客会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRP": [
+"铂星前台散客会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRS": [
+"五星前台散客会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRV1B": [
+"银星前台散客会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRG1B": [
+"金星前台散客会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRP1B": [
+"铂星前台散客会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRS1B": [
+"五星前台散客会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRV2B": [
+"银星前台散客会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRG2B": [
+"金星前台散客会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRP2B": [
+"铂星前台散客会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRS2B": [
+"五星前台散客会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRVNB": [
+"银星前台散客会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRGNB": [
+"金星前台散客会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRPNB": [
+"铂星前台散客会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRSNB": [
+"五星前台散客会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"BARD1": [
+"门市基准价提前预订促销产品1",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 1"
+],
+"BARD2": [
+"门市基准价提前预订促销产品2",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 2"
+],
+"BARD3": [
+"门市基准价提前预订促销产品3",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 3"
+],
+"BARD4": [
+"门市基准价提前预订促销产品4",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 4"
+],
+"BARD5": [
+"门市基准价提前预订促销产品5",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 5"
+],
+"BARD6": [
+"门市基准价提前预订促销产品6",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 6"
+],
+"BARD7": [
+"门市基准价提前预订促销产品7",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 7"
+],
+"BARD8": [
+"门市基准价提前预订促销产品8",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 8"
+],
+"BARD9": [
+"门市基准价提前预订促销产品9",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 9"
+],
+"BARD10": [
+"门市基准价提前预订促销产品10",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 10"
+],
+"BARD11": [
+"门市基准价提前预订促销产品11",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 11"
+],
+"BARD12": [
+"门市基准价提前预订促销产品12",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 12"
+],
+"BARD13": [
+"门市基准价提前预订促销产品13",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 13"
+],
+"BARD14": [
+"门市基准价提前预订促销产品14",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 14"
+],
+"BARD15": [
+"门市基准价提前预订促销产品15",
+"Rack Rate (Best Available Rate) Advance Purchase Promotion Product 15"
+],
+"BARL1": [
+"门市基准价连住促销产品1",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 1"
+],
+"BARL2": [
+"门市基准价连住促销产品2",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 2"
+],
+"BARL3": [
+"门市基准价连住促销产品3",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 3"
+],
+"BARL4": [
+"门市基准价连住促销产品4",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 4"
+],
+"BARL5": [
+"门市基准价连住促销产品5",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 5"
+],
+"BARL6": [
+"门市基准价连住促销产品6",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 6"
+],
+"BARL7": [
+"门市基准价连住促销产品7",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 7"
+],
+"BARL8": [
+"门市基准价连住促销产品8",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 8"
+],
+"BARL9": [
+"门市基准价连住促销产品9",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 9"
+],
+"BARL10": [
+"门市基准价连住促销产品10",
+"Rack Rate (Best Available Rate) Length-of-Stay Promotion Product 10"
+],
+"BARA1": [
+"门市基准价预付促销产品1",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 1"
+],
+"BARA2": [
+"门市基准价预付促销产品2",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 2"
+],
+"BARA3": [
+"门市基准价预付促销产品3",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 3"
+],
+"BARA4": [
+"门市基准价预付促销产品4",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 4"
+],
+"BARA5": [
+"门市基准价预付促销产品5",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 5"
+],
+"BARA6": [
+"门市基准价预付促销产品6",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 6"
+],
+"BARA7": [
+"门市基准价预付促销产品7",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 7"
+],
+"BARA8": [
+"门市基准价预付促销产品8",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 8"
+],
+"BARA9": [
+"门市基准价预付促销产品9",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 9"
+],
+"BARA10": [
+"门市基准价预付促销产品10",
+"Rack Rate (Best Available Rate) Advance Payment Promotion Product 10"
+],
+"BARP1": [
+"门市基准价打包产品1",
+"Rack Rate (Best Available Rate) Package Product 1"
+],
+"BARP2": [
+"门市基准价打包产品2",
+"Rack Rate (Best Available Rate) Package Product 2"
+],
+"BARP3": [
+"门市基准价打包产品3",
+"Rack Rate (Best Available Rate) Package Product 3"
+],
+"BARP4": [
+"门市基准价打包产品4",
+"Rack Rate (Best Available Rate) Package Product 4"
+],
+"BARP5": [
+"门市基准价打包产品5",
+"Rack Rate (Best Available Rate) Package Product 5"
+],
+"BARP6": [
+"门市基准价打包产品6",
+"Rack Rate (Best Available Rate) Package Product 6"
+],
+"BARP7": [
+"门市基准价打包产品7",
+"Rack Rate (Best Available Rate) Package Product 7"
+],
+"BARP8": [
+"门市基准价打包产品8",
+"Rack Rate (Best Available Rate) Package Product 8"
+],
+"BARP9": [
+"门市基准价打包产品9",
+"Rack Rate (Best Available Rate) Package Product 9"
+],
+"BARP10": [
+"门市基准价打包产品10",
+"Rack Rate (Best Available Rate) Package Product 10"
+],
+"BARP11": [
+"门市基准价打包产品11",
+"Rack Rate (Best Available Rate) Package Product 11"
+],
+"BARP12": [
+"门市基准价打包产品12",
+"Rack Rate (Best Available Rate) Package Product 12"
+],
+"BARP13": [
+"门市基准价打包产品13",
+"Rack Rate (Best Available Rate) Package Product 13"
+],
+"BARP14": [
+"门市基准价打包产品14",
+"Rack Rate (Best Available Rate) Package Product 14"
+],
+"BARP15": [
+"门市基准价打包产品15",
+"Rack Rate (Best Available Rate) Package Product 15"
+],
+"RES": [
+"预订部最优卖价（不含早）",
+"Reservation Department Best Rate (Room Only)"
+],
+"RES1B": [
+"预订部最优卖价（含单早）",
+"Reservation Department Best Rate (Single Breakfast)"
+],
+"RES2B": [
+"预订部最优卖价（含双早）",
+"Reservation Department Best Rate (Double Breakfast)"
+],
+"RESNB": [
+"预订部最优卖价（含单或双或多人早餐）",
+"Reservation Department Best Rate (Multiple Breakfasts)"
+],
+"HPRSV": [
+"银星预订部会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRSG": [
+"金星预订部会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRSP": [
+"铂星预订部会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRSS": [
+"五星预订部会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRSV1B": [
+"银星预订部会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRSG1B": [
+"金星预订部会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRSP1B": [
+"铂星预订部会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRSS1B": [
+"五星预订部会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRSV2B": [
+"银星预订部会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRSG2B": [
+"金星预订部会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRSP2B": [
+"铂星预订部会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRSS2B": [
+"五星预订部会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRSVNB": [
+"银星预订部会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRSGNB": [
+"金星预订部会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRSPNB": [
+"铂星预订部会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRSSNB": [
+"五星预订部会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"RESD1": [
+"预订部提前预订促销产品1",
+"Reservation Department Advance Purchase Promotion Product 1"
+],
+"RESD2": [
+"预订部提前预订促销产品2",
+"Reservation Department Advance Purchase Promotion Product 2"
+],
+"RESD3": [
+"预订部提前预订促销产品3",
+"Reservation Department Advance Purchase Promotion Product 3"
+],
+"RESD4": [
+"预订部提前预订促销产品4",
+"Reservation Department Advance Purchase Promotion Product 4"
+],
+"RESD5": [
+"预订部提前预订促销产品5",
+"Reservation Department Advance Purchase Promotion Product 5"
+],
+"RESD6": [
+"预订部提前预订促销产品6",
+"Reservation Department Advance Purchase Promotion Product 6"
+],
+"RESD7": [
+"预订部提前预订促销产品7",
+"Reservation Department Advance Purchase Promotion Product 7"
+],
+"RESD8": [
+"预订部提前预订促销产品8",
+"Reservation Department Advance Purchase Promotion Product 8"
+],
+"RESD9": [
+"预订部提前预订促销产品9",
+"Reservation Department Advance Purchase Promotion Product 9"
+],
+"RESD10": [
+"预订部提前预订促销产品10",
+"Reservation Department Advance Purchase Promotion Product 10"
+],
+"RESD11": [
+"预订部提前预订促销产品11",
+"Reservation Department Advance Purchase Promotion Product 11"
+],
+"RESD12": [
+"预订部提前预订促销产品12",
+"Reservation Department Advance Purchase Promotion Product 12"
+],
+"RESD13": [
+"预订部提前预订促销产品13",
+"Reservation Department Advance Purchase Promotion Product 13"
+],
+"RESD14": [
+"预订部提前预订促销产品14",
+"Reservation Department Advance Purchase Promotion Product 14"
+],
+"RESD15": [
+"预订部提前预订促销产品15",
+"Reservation Department Advance Purchase Promotion Product 15"
+],
+"RESL1": [
+"预订部连住促销产品1",
+"Reservation Department Length-of-Stay Promotion Product 1"
+],
+"RESL2": [
+"预订部连住促销产品2",
+"Reservation Department Length-of-Stay Promotion Product 2"
+],
+"RESL3": [
+"预订部连住促销产品3",
+"Reservation Department Length-of-Stay Promotion Product 3"
+],
+"RESL4": [
+"预订部连住促销产品4",
+"Reservation Department Length-of-Stay Promotion Product 4"
+],
+"RESL5": [
+"预订部连住促销产品5",
+"Reservation Department Length-of-Stay Promotion Product 5"
+],
+"RESL6": [
+"预订部连住促销产品6",
+"Reservation Department Length-of-Stay Promotion Product 6"
+],
+"RESL7": [
+"预订部连住促销产品7",
+"Reservation Department Length-of-Stay Promotion Product 7"
+],
+"RESL8": [
+"预订部连住促销产品8",
+"Reservation Department Length-of-Stay Promotion Product 8"
+],
+"RESL9": [
+"预订部连住促销产品9",
+"Reservation Department Length-of-Stay Promotion Product 9"
+],
+"RESL10": [
+"预订部连住促销产品10",
+"Reservation Department Length-of-Stay Promotion Product 10"
+],
+"RESA1": [
+"预订部预付促销产品1",
+"Reservation Department Advance Payment Promotion Product 1"
+],
+"RESA2": [
+"预订部预付促销产品2",
+"Reservation Department Advance Payment Promotion Product 2"
+],
+"RESA3": [
+"预订部预付促销产品3",
+"Reservation Department Advance Payment Promotion Product 3"
+],
+"RESA4": [
+"预订部预付促销产品4",
+"Reservation Department Advance Payment Promotion Product 4"
+],
+"RESA5": [
+"预订部预付促销产品5",
+"Reservation Department Advance Payment Promotion Product 5"
+],
+"RESA6": [
+"预订部预付促销产品6",
+"Reservation Department Advance Payment Promotion Product 6"
+],
+"RESA7": [
+"预订部预付促销产品7",
+"Reservation Department Advance Payment Promotion Product 7"
+],
+"RESA8": [
+"预订部预付促销产品8",
+"Reservation Department Advance Payment Promotion Product 8"
+],
+"RESA9": [
+"预订部预付促销产品9",
+"Reservation Department Advance Payment Promotion Product 9"
+],
+"RESA10": [
+"预订部预付促销产品10",
+"Reservation Department Advance Payment Promotion Product 10"
+],
+"RESP1": [
+"预订部打包产品1",
+"Reservation Department Package Product 1"
+],
+"RESP2": [
+"预订部打包产品2",
+"Reservation Department Package Product 2"
+],
+"RESP3": [
+"预订部打包产品3",
+"Reservation Department Package Product 3"
+],
+"RESP4": [
+"预订部打包产品4",
+"Reservation Department Package Product 4"
+],
+"RESP5": [
+"预订部打包产品5",
+"Reservation Department Package Product 5"
+],
+"RESP6": [
+"预订部打包产品6",
+"Reservation Department Package Product 6"
+],
+"RESP7": [
+"预订部打包产品7",
+"Reservation Department Package Product 7"
+],
+"RESP8": [
+"预订部打包产品8",
+"Reservation Department Package Product 8"
+],
+"RESP9": [
+"预订部打包产品9",
+"Reservation Department Package Product 9"
+],
+"RESP10": [
+"预订部打包产品10",
+"Reservation Department Package Product 10"
+],
+"RESP11": [
+"预订部打包产品11",
+"Reservation Department Package Product 11"
+],
+"RESP12": [
+"预订部打包产品12",
+"Reservation Department Package Product 12"
+],
+"RESP13": [
+"预订部打包产品13",
+"Reservation Department Package Product 13"
+],
+"RESP14": [
+"预订部打包产品14",
+"Reservation Department Package Product 14"
+],
+"RESP15": [
+"预订部打包产品15",
+"Reservation Department Package Product 15"
+],
+"CTI": [
+"集团服务中心最优卖价（不含早）",
+"Central Call Center Best Rate (Room Only)"
+],
+"CTI1B": [
+"集团服务中心最优卖价（含单早）",
+"Central Call Center Best Rate (Single Breakfast)"
+],
+"CTI2B": [
+"集团服务中心最优卖价（含双早）",
+"Central Call Center Best Rate (Double Breakfast)"
+],
+"CTINB": [
+"集团服务中心最优卖价（含单或双或多人早餐）",
+"Central Call Center Best Rate (Multiple Breakfasts)"
+],
+"HPRIV": [
+"银星集团服务中心会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRIG": [
+"金星集团服务中心会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRIP": [
+"铂星集团服务中心会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRIS": [
+"五星集团服务中心会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRIV1B": [
+"银星集团服务中心会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRIG1B": [
+"金星集团服务中心会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRIP1B": [
+"铂星集团服务中心会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRIS1B": [
+"五星集团服务中心会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRIV2B": [
+"银星集团服务中心会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRIG2B": [
+"金星集团服务中心会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRIP2B": [
+"铂星集团服务中心会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRIS2B": [
+"五星集团服务中心会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRIVNB": [
+"银星集团服务中心会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRIGNB": [
+"金星集团服务中心会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRIPNB": [
+"铂星集团服务中心会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRISNB": [
+"五星集团服务中心会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"CTID1": [
+"集团服务中心提前预订促销产品1",
+"Central Call Center Advance Purchase Promotion Product 1"
+],
+"CTID2": [
+"集团服务中心提前预订促销产品2",
+"Central Call Center Advance Purchase Promotion Product 2"
+],
+"CTID3": [
+"集团服务中心提前预订促销产品3",
+"Central Call Center Advance Purchase Promotion Product 3"
+],
+"CTID4": [
+"集团服务中心提前预订促销产品4",
+"Central Call Center Advance Purchase Promotion Product 4"
+],
+"CTID5": [
+"集团服务中心提前预订促销产品5",
+"Central Call Center Advance Purchase Promotion Product 5"
+],
+"CTID6": [
+"集团服务中心提前预订促销产品6",
+"Central Call Center Advance Purchase Promotion Product 6"
+],
+"CTID7": [
+"集团服务中心提前预订促销产品7",
+"Central Call Center Advance Purchase Promotion Product 7"
+],
+"CTID8": [
+"集团服务中心提前预订促销产品8",
+"Central Call Center Advance Purchase Promotion Product 8"
+],
+"CTID9": [
+"集团服务中心提前预订促销产品9",
+"Central Call Center Advance Purchase Promotion Product 9"
+],
+"CTID10": [
+"集团服务中心提前预订促销产品10",
+"Central Call Center Advance Purchase Promotion Product 10"
+],
+"CTID11": [
+"集团服务中心提前预订促销产品11",
+"Central Call Center Advance Purchase Promotion Product 11"
+],
+"CTID12": [
+"集团服务中心提前预订促销产品12",
+"Central Call Center Advance Purchase Promotion Product 12"
+],
+"CTID13": [
+"集团服务中心提前预订促销产品13",
+"Central Call Center Advance Purchase Promotion Product 13"
+],
+"CTID14": [
+"集团服务中心提前预订促销产品14",
+"Central Call Center Advance Purchase Promotion Product 14"
+],
+"CTID15": [
+"集团服务中心提前预订促销产品15",
+"Central Call Center Advance Purchase Promotion Product 15"
+],
+"CTIL1": [
+"集团服务中心连住促销产品1",
+"Central Call Center Length-of-Stay Promotion Product 1"
+],
+"CTIL2": [
+"集团服务中心连住促销产品2",
+"Central Call Center Length-of-Stay Promotion Product 2"
+],
+"CTIL3": [
+"集团服务中心连住促销产品3",
+"Central Call Center Length-of-Stay Promotion Product 3"
+],
+"CTIL4": [
+"集团服务中心连住促销产品4",
+"Central Call Center Length-of-Stay Promotion Product 4"
+],
+"CTIL5": [
+"集团服务中心连住促销产品5",
+"Central Call Center Length-of-Stay Promotion Product 5"
+],
+"CTIL6": [
+"集团服务中心连住促销产品6",
+"Central Call Center Length-of-Stay Promotion Product 6"
+],
+"CTIL7": [
+"集团服务中心连住促销产品7",
+"Central Call Center Length-of-Stay Promotion Product 7"
+],
+"CTIL8": [
+"集团服务中心连住促销产品8",
+"Central Call Center Length-of-Stay Promotion Product 8"
+],
+"CTIL9": [
+"集团服务中心连住促销产品9",
+"Central Call Center Length-of-Stay Promotion Product 9"
+],
+"CTIL10": [
+"集团服务中心连住促销产品10",
+"Central Call Center Length-of-Stay Promotion Product 10"
+],
+"CTIA1": [
+"集团服务中心预付促销产品1",
+"Central Call Center Advance Payment Promotion Product 1"
+],
+"CTIA2": [
+"集团服务中心预付促销产品2",
+"Central Call Center Advance Payment Promotion Product 2"
+],
+"CTIA3": [
+"集团服务中心预付促销产品3",
+"Central Call Center Advance Payment Promotion Product 3"
+],
+"CTIA4": [
+"集团服务中心预付促销产品4",
+"Central Call Center Advance Payment Promotion Product 4"
+],
+"CTIA5": [
+"集团服务中心预付促销产品5",
+"Central Call Center Advance Payment Promotion Product 5"
+],
+"CTIA6": [
+"集团服务中心预付促销产品6",
+"Central Call Center Advance Payment Promotion Product 6"
+],
+"CTIA7": [
+"集团服务中心预付促销产品7",
+"Central Call Center Advance Payment Promotion Product 7"
+],
+"CTIA8": [
+"集团服务中心预付促销产品8",
+"Central Call Center Advance Payment Promotion Product 8"
+],
+"CTIA9": [
+"集团服务中心预付促销产品9",
+"Central Call Center Advance Payment Promotion Product 9"
+],
+"CTIA10": [
+"集团服务中心预付促销产品10",
+"Central Call Center Advance Payment Promotion Product 10"
+],
+"CTIP1": [
+"集团服务中心打包产品1",
+"Central Call Center Package Product 1"
+],
+"CTIP2": [
+"集团服务中心打包产品2",
+"Central Call Center Package Product 2"
+],
+"CTIP3": [
+"集团服务中心打包产品3",
+"Central Call Center Package Product 3"
+],
+"CTIP4": [
+"集团服务中心打包产品4",
+"Central Call Center Package Product 4"
+],
+"CTIP5": [
+"集团服务中心打包产品5",
+"Central Call Center Package Product 5"
+],
+"CTIP6": [
+"集团服务中心打包产品6",
+"Central Call Center Package Product 6"
+],
+"CTIP7": [
+"集团服务中心打包产品7",
+"Central Call Center Package Product 7"
+],
+"CTIP8": [
+"集团服务中心打包产品8",
+"Central Call Center Package Product 8"
+],
+"CTIP9": [
+"集团服务中心打包产品9",
+"Central Call Center Package Product 9"
+],
+"CTIP10": [
+"集团服务中心打包产品10",
+"Central Call Center Package Product 10"
+],
+"CTIP11": [
+"集团服务中心打包产品11",
+"Central Call Center Package Product 11"
+],
+"CTIP12": [
+"集团服务中心打包产品12",
+"Central Call Center Package Product 12"
+],
+"CTIP13": [
+"集团服务中心打包产品13",
+"Central Call Center Package Product 13"
+],
+"CTIP14": [
+"集团服务中心打包产品14",
+"Central Call Center Package Product 14"
+],
+"CTIP15": [
+"集团服务中心打包产品15",
+"Central Call Center Package Product 15"
+],
+"TPA": [
+"微信最优卖价（不含早）",
+"WeChat Best Rate (Room Only)"
+],
+"TPA1B": [
+"微信最优卖价（含单早）",
+"WeChat Best Rate (Single Breakfast)"
+],
+"TPA2B": [
+"微信最优卖价（含双早）",
+"WeChat Best Rate (Double Breakfast)"
+],
+"TPANB": [
+"微信最优卖价（含单或双或多人早餐）",
+"WeChat Best Rate (Multiple Breakfasts)"
+],
+"HPRAV": [
+"银星微信会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRAG": [
+"金星微信会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRAP": [
+"铂星微信会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRAS": [
+"五星微信会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRAV1B": [
+"银星微信会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRAG1B": [
+"金星微信会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRAP1B": [
+"铂星微信会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRAS1B": [
+"五星微信会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRAV2B": [
+"银星微信会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRAG2B": [
+"金星微信会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRAP2B": [
+"铂星微信会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRAS2B": [
+"五星微信会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRAVNB": [
+"银星微信会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRAGNB": [
+"金星微信会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRAPNB": [
+"铂星微信会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRASNB": [
+"五星微信会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"TPAD1": [
+"微信提前预订促销产品1",
+"WeChat Advance Purchase Promotion Product 1"
+],
+"TPAD2": [
+"微信提前预订促销产品2",
+"WeChat Advance Purchase Promotion Product 2"
+],
+"TPAD3": [
+"微信提前预订促销产品3",
+"WeChat Advance Purchase Promotion Product 3"
+],
+"TPAD4": [
+"微信提前预订促销产品4",
+"WeChat Advance Purchase Promotion Product 4"
+],
+"TPAD5": [
+"微信提前预订促销产品5",
+"WeChat Advance Purchase Promotion Product 5"
+],
+"TPAD6": [
+"微信提前预订促销产品6",
+"WeChat Advance Purchase Promotion Product 6"
+],
+"TPAD7": [
+"微信提前预订促销产品7",
+"WeChat Advance Purchase Promotion Product 7"
+],
+"TPAD8": [
+"微信提前预订促销产品8",
+"WeChat Advance Purchase Promotion Product 8"
+],
+"TPAD9": [
+"微信提前预订促销产品9",
+"WeChat Advance Purchase Promotion Product 9"
+],
+"TPAD10": [
+"微信提前预订促销产品10",
+"WeChat Advance Purchase Promotion Product 10"
+],
+"TPAD11": [
+"微信提前预订促销产品11",
+"WeChat Advance Purchase Promotion Product 11"
+],
+"TPAD12": [
+"微信提前预订促销产品12",
+"WeChat Advance Purchase Promotion Product 12"
+],
+"TPAD13": [
+"微信提前预订促销产品13",
+"WeChat Advance Purchase Promotion Product 13"
+],
+"TPAD14": [
+"微信提前预订促销产品14",
+"WeChat Advance Purchase Promotion Product 14"
+],
+"TPAD15": [
+"微信提前预订促销产品15",
+"WeChat Advance Purchase Promotion Product 15"
+],
+"TPAL1": [
+"微信连住促销产品1",
+"WeChat Length-of-Stay Promotion Product 1"
+],
+"TPAL2": [
+"微信连住促销产品2",
+"WeChat Length-of-Stay Promotion Product 2"
+],
+"TPAL3": [
+"微信连住促销产品3",
+"WeChat Length-of-Stay Promotion Product 3"
+],
+"TPAL4": [
+"微信连住促销产品4",
+"WeChat Length-of-Stay Promotion Product 4"
+],
+"TPAL5": [
+"微信连住促销产品5",
+"WeChat Length-of-Stay Promotion Product 5"
+],
+"TPAL6": [
+"微信连住促销产品6",
+"WeChat Length-of-Stay Promotion Product 6"
+],
+"TPAL7": [
+"微信连住促销产品7",
+"WeChat Length-of-Stay Promotion Product 7"
+],
+"TPAL8": [
+"微信连住促销产品8",
+"WeChat Length-of-Stay Promotion Product 8"
+],
+"TPAL9": [
+"微信连住促销产品9",
+"WeChat Length-of-Stay Promotion Product 9"
+],
+"TPAL10": [
+"微信连住促销产品10",
+"WeChat Length-of-Stay Promotion Product 10"
+],
+"TPAA1": [
+"微信预付促销产品1",
+"WeChat Advance Payment Promotion Product 1"
+],
+"TPAA2": [
+"微信预付促销产品2",
+"WeChat Advance Payment Promotion Product 2"
+],
+"TPAA3": [
+"微信预付促销产品3",
+"WeChat Advance Payment Promotion Product 3"
+],
+"TPAA4": [
+"微信预付促销产品4",
+"WeChat Advance Payment Promotion Product 4"
+],
+"TPAA5": [
+"微信预付促销产品5",
+"WeChat Advance Payment Promotion Product 5"
+],
+"TPAA6": [
+"微信预付促销产品6",
+"WeChat Advance Payment Promotion Product 6"
+],
+"TPAA7": [
+"微信预付促销产品7",
+"WeChat Advance Payment Promotion Product 7"
+],
+"TPAA8": [
+"微信预付促销产品8",
+"WeChat Advance Payment Promotion Product 8"
+],
+"TPAA9": [
+"微信预付促销产品9",
+"WeChat Advance Payment Promotion Product 9"
+],
+"TPAA10": [
+"微信预付促销产品10",
+"WeChat Advance Payment Promotion Product 10"
+],
+"TPAP1": [
+"微信打包产品1",
+"WeChat Package Product 1"
+],
+"TPAP2": [
+"微信打包产品2",
+"WeChat Package Product 2"
+],
+"TPAP3": [
+"微信打包产品3",
+"WeChat Package Product 3"
+],
+"TPAP4": [
+"微信打包产品4",
+"WeChat Package Product 4"
+],
+"TPAP5": [
+"微信打包产品5",
+"WeChat Package Product 5"
+],
+"TPAP6": [
+"微信打包产品6",
+"WeChat Package Product 6"
+],
+"TPAP7": [
+"微信打包产品7",
+"WeChat Package Product 7"
+],
+"TPAP8": [
+"微信打包产品8",
+"WeChat Package Product 8"
+],
+"TPAP9": [
+"微信打包产品9",
+"WeChat Package Product 9"
+],
+"TPAP10": [
+"微信打包产品10",
+"WeChat Package Product 10"
+],
+"TPAP11": [
+"微信打包产品11",
+"WeChat Package Product 11"
+],
+"TPAP12": [
+"微信打包产品12",
+"WeChat Package Product 12"
+],
+"TPAP13": [
+"微信打包产品13",
+"WeChat Package Product 13"
+],
+"TPAP14": [
+"微信打包产品14",
+"WeChat Package Product 14"
+],
+"TPAP15": [
+"微信打包产品15",
+"WeChat Package Product 15"
+],
+"VCHR": [
+"公司使用兑换的免费房券",
+"Company Redeemable Voucher"
+],
+"WEB": [
+"官网最优卖价（不含早）",
+"Official Website Best Rate (Room Only)"
+],
+"WEB1B": [
+"官网最优卖价（含单早）",
+"Official Website Best Rate (Single Breakfast)"
+],
+"WEB2B": [
+"官网最优卖价（含双早）",
+"Official Website Best Rate (Double Breakfast)"
+],
+"WEBNB": [
+"官网最优卖价（含单或双或多人早餐）",
+"Official Website Best Rate (Multiple Breakfasts)"
+],
+"HPRBV": [
+"银星官网会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRBG": [
+"金星官网会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRBP": [
+"铂星官网会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRBS": [
+"五星官网会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRBV1B": [
+"银星官网会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRBG1B": [
+"金星官网会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRBP1B": [
+"铂星官网会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRBS1B": [
+"五星官网会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HRPBV2B": [
+"银星官网会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRBG2B": [
+"金星官网会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRBP2B": [
+"铂星官网会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRBS2B": [
+"五星官网会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HRPBVNB": [
+"银星官网会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRBGNB": [
+"金星官网会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRBPNB": [
+"铂星官网会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRBSNB": [
+"五星官网会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"WEBD1": [
+"官网提前预订促销产品1",
+"Official Website Advance Purchase Promotion Product 1"
+],
+"WEBD2": [
+"官网提前预订促销产品2",
+"Official Website Advance Purchase Promotion Product 2"
+],
+"WEBD3": [
+"官网提前预订促销产品3",
+"Official Website Advance Purchase Promotion Product 3"
+],
+"WEBD4": [
+"官网提前预订促销产品4",
+"Official Website Advance Purchase Promotion Product 4"
+],
+"WEBD5": [
+"官网提前预订促销产品5",
+"Official Website Advance Purchase Promotion Product 5"
+],
+"WEBD6": [
+"官网提前预订促销产品6",
+"Official Website Advance Purchase Promotion Product 6"
+],
+"WEBD7": [
+"官网提前预订促销产品7",
+"Official Website Advance Purchase Promotion Product 7"
+],
+"WEBD8": [
+"官网提前预订促销产品8",
+"Official Website Advance Purchase Promotion Product 8"
+],
+"WEBD9": [
+"官网提前预订促销产品9",
+"Official Website Advance Purchase Promotion Product 9"
+],
+"WEBD10": [
+"官网提前预订促销产品10",
+"Official Website Advance Purchase Promotion Product 10"
+],
+"WEBD11": [
+"官网提前预订促销产品11",
+"Official Website Advance Purchase Promotion Product 11"
+],
+"WEBD12": [
+"官网提前预订促销产品12",
+"Official Website Advance Purchase Promotion Product 12"
+],
+"WEBD13": [
+"官网提前预订促销产品13",
+"Official Website Advance Purchase Promotion Product 13"
+],
+"WEBD14": [
+"官网提前预订促销产品14",
+"Official Website Advance Purchase Promotion Product 14"
+],
+"WEBD15": [
+"官网提前预订促销产品15",
+"Official Website Advance Purchase Promotion Product 15"
+],
+"WEBL1": [
+"官网连住促销产品1",
+"Official Website Length-of-Stay Promotion Product 1"
+],
+"WEBL2": [
+"官网连住促销产品2",
+"Official Website Length-of-Stay Promotion Product 2"
+],
+"WEBL3": [
+"官网连住促销产品3",
+"Official Website Length-of-Stay Promotion Product 3"
+],
+"WEBL4": [
+"官网连住促销产品4",
+"Official Website Length-of-Stay Promotion Product 4"
+],
+"WEBL5": [
+"官网连住促销产品5",
+"Official Website Length-of-Stay Promotion Product 5"
+],
+"WEBL6": [
+"官网连住促销产品6",
+"Official Website Length-of-Stay Promotion Product 6"
+],
+"WEBL7": [
+"官网连住促销产品7",
+"Official Website Length-of-Stay Promotion Product 7"
+],
+"WEBL8": [
+"官网连住促销产品8",
+"Official Website Length-of-Stay Promotion Product 8"
+],
+"WEBL9": [
+"官网连住促销产品9",
+"Official Website Length-of-Stay Promotion Product 9"
+],
+"WEBL10": [
+"官网连住促销产品10",
+"Official Website Length-of-Stay Promotion Product 10"
+],
+"WEBA1": [
+"官网预付促销产品1",
+"Official Website Advance Payment Promotion Product 1"
+],
+"WEBA2": [
+"官网预付促销产品2",
+"Official Website Advance Payment Promotion Product 2"
+],
+"WEBA3": [
+"官网预付促销产品3",
+"Official Website Advance Payment Promotion Product 3"
+],
+"WEBA4": [
+"官网预付促销产品4",
+"Official Website Advance Payment Promotion Product 4"
+],
+"WEBA5": [
+"官网预付促销产品5",
+"Official Website Advance Payment Promotion Product 5"
+],
+"WEBA6": [
+"官网预付促销产品6",
+"Official Website Advance Payment Promotion Product 6"
+],
+"WEBA7": [
+"官网预付促销产品7",
+"Official Website Advance Payment Promotion Product 7"
+],
+"WEBA8": [
+"官网预付促销产品8",
+"Official Website Advance Payment Promotion Product 8"
+],
+"WEBA9": [
+"官网预付促销产品9",
+"Official Website Advance Payment Promotion Product 9"
+],
+"WEBA10": [
+"官网预付促销产品10",
+"Official Website Advance Payment Promotion Product 10"
+],
+"WEBP1": [
+"官网打包产品1",
+"Official Website Package Product 1"
+],
+"WEBP2": [
+"官网打包产品2",
+"Official Website Package Product 2"
+],
+"WEBP3": [
+"官网打包产品3",
+"Official Website Package Product 3"
+],
+"WEBP4": [
+"官网打包产品4",
+"Official Website Package Product 4"
+],
+"WEBP5": [
+"官网打包产品5",
+"Official Website Package Product 5"
+],
+"WEBP6": [
+"官网打包产品6",
+"Official Website Package Product 6"
+],
+"WEBP7": [
+"官网打包产品7",
+"Official Website Package Product 7"
+],
+"WEBP8": [
+"官网打包产品8",
+"Official Website Package Product 8"
+],
+"WEBP9": [
+"官网打包产品9",
+"Official Website Package Product 9"
+],
+"WEBP10": [
+"官网打包产品10",
+"Official Website Package Product 10"
+],
+"WEBP11": [
+"官网打包产品11",
+"Official Website Package Product 11"
+],
+"WEBP12": [
+"官网打包产品12",
+"Official Website Package Product 12"
+],
+"WEBP13": [
+"官网打包产品13",
+"Official Website Package Product 13"
+],
+"WEBP14": [
+"官网打包产品14",
+"Official Website Package Product 14"
+],
+"WEBP15": [
+"官网打包产品15",
+"Official Website Package Product 15"
+],
+"COO": [
+"异业合作最优卖价（不含早）",
+"Cross-industry Cooperation Best Rate (Room Only)"
+],
+"COO1B": [
+"异业合作最优卖价（含单早）",
+"Cross-industry Cooperation Best Rate (Single Breakfast)"
+],
+"COO2B": [
+"异业合作最优卖价（含双早）",
+"Cross-industry Cooperation Best Rate (Double Breakfast)"
+],
+"COONB": [
+"异业合作最优卖价（含单或双或多人早餐）",
+"Cross-industry Cooperation Best Rate (Multiple Breakfasts)"
+],
+"HPROV": [
+"银星异业合作会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPROG": [
+"金星异业合作会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPROP": [
+"铂星异业合作会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPROS": [
+"五星异业合作会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPROV1B": [
+"银星异业合作会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPROG1B": [
+"金星异业合作会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPROP1B": [
+"铂星异业合作会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPROS1B": [
+"五星异业合作会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPROV2B": [
+"银星异业合作会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPROG2B": [
+"金星异业合作会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPROP2B": [
+"铂星异业合作会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPROS2B": [
+"五星异业合作会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPROVNB": [
+"银星异业合作会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPROGNB": [
+"金星异业合作会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPROPNB": [
+"铂星异业合作会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPROSNB": [
+"五星异业合作会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"COOD1": [
+"异业合作提前预订促销产品1",
+"Cross-industry Cooperation Advance Purchase Promotion Product 1"
+],
+"COOD2": [
+"异业合作提前预订促销产品2",
+"Cross-industry Cooperation Advance Purchase Promotion Product 2"
+],
+"COOD3": [
+"异业合作提前预订促销产品3",
+"Cross-industry Cooperation Advance Purchase Promotion Product 3"
+],
+"COOD4": [
+"异业合作提前预订促销产品4",
+"Cross-industry Cooperation Advance Purchase Promotion Product 4"
+],
+"COOD5": [
+"异业合作提前预订促销产品5",
+"Cross-industry Cooperation Advance Purchase Promotion Product 5"
+],
+"COOD6": [
+"异业合作提前预订促销产品6",
+"Cross-industry Cooperation Advance Purchase Promotion Product 6"
+],
+"COOD7": [
+"异业合作提前预订促销产品7",
+"Cross-industry Cooperation Advance Purchase Promotion Product 7"
+],
+"COOD8": [
+"异业合作提前预订促销产品8",
+"Cross-industry Cooperation Advance Purchase Promotion Product 8"
+],
+"COOD9": [
+"异业合作提前预订促销产品9",
+"Cross-industry Cooperation Advance Purchase Promotion Product 9"
+],
+"COOD10": [
+"异业合作提前预订促销产品10",
+"Cross-industry Cooperation Advance Purchase Promotion Product 10"
+],
+"COOD11": [
+"异业合作提前预订促销产品11",
+"Cross-industry Cooperation Advance Purchase Promotion Product 11"
+],
+"COOD12": [
+"异业合作提前预订促销产品12",
+"Cross-industry Cooperation Advance Purchase Promotion Product 12"
+],
+"COOD13": [
+"异业合作提前预订促销产品13",
+"Cross-industry Cooperation Advance Purchase Promotion Product 13"
+],
+"COOD14": [
+"异业合作提前预订促销产品14",
+"Cross-industry Cooperation Advance Purchase Promotion Product 14"
+],
+"COOD15": [
+"异业合作提前预订促销产品15",
+"Cross-industry Cooperation Advance Purchase Promotion Product 15"
+],
+"COOL1": [
+"异业合作连住促销产品1",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 1"
+],
+"COOL2": [
+"异业合作连住促销产品2",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 2"
+],
+"COOL3": [
+"异业合作连住促销产品3",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 3"
+],
+"COOL4": [
+"异业合作连住促销产品4",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 4"
+],
+"COOL5": [
+"异业合作连住促销产品5",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 5"
+],
+"COOL6": [
+"异业合作连住促销产品6",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 6"
+],
+"COOL7": [
+"异业合作连住促销产品7",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 7"
+],
+"COOL8": [
+"异业合作连住促销产品8",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 8"
+],
+"COOL9": [
+"异业合作连住促销产品9",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 9"
+],
+"COOL10": [
+"异业合作连住促销产品10",
+"Cross-industry Cooperation Length-of-Stay Promotion Product 10"
+],
+"COOA1": [
+"异业合作预付促销产品1",
+"Cross-industry Cooperation Advance Payment Promotion Product 1"
+],
+"COOA2": [
+"异业合作预付促销产品2",
+"Cross-industry Cooperation Advance Payment Promotion Product 2"
+],
+"COOA3": [
+"异业合作预付促销产品3",
+"Cross-industry Cooperation Advance Payment Promotion Product 3"
+],
+"COOA4": [
+"异业合作预付促销产品4",
+"Cross-industry Cooperation Advance Payment Promotion Product 4"
+],
+"COOA5": [
+"异业合作预付促销产品5",
+"Cross-industry Cooperation Advance Payment Promotion Product 5"
+],
+"COOA6": [
+"异业合作预付促销产品6",
+"Cross-industry Cooperation Advance Payment Promotion Product 6"
+],
+"COOA7": [
+"异业合作预付促销产品7",
+"Cross-industry Cooperation Advance Payment Promotion Product 7"
+],
+"COOA8": [
+"异业合作预付促销产品8",
+"Cross-industry Cooperation Advance Payment Promotion Product 8"
+],
+"COOA9": [
+"异业合作预付促销产品9",
+"Cross-industry Cooperation Advance Payment Promotion Product 9"
+],
+"COOA10": [
+"异业合作预付促销产品10",
+"Cross-industry Cooperation Advance Payment Promotion Product 10"
+],
+"COOP1": [
+"异业合作打包产品1",
+"Cross-industry Cooperation Package Product 1"
+],
+"COOP2": [
+"异业合作打包产品2",
+"Cross-industry Cooperation Package Product 2"
+],
+"COOP3": [
+"异业合作打包产品3",
+"Cross-industry Cooperation Package Product 3"
+],
+"COOP4": [
+"异业合作打包产品4",
+"Cross-industry Cooperation Package Product 4"
+],
+"COOP5": [
+"异业合作打包产品5",
+"Cross-industry Cooperation Package Product 5"
+],
+"COOP6": [
+"异业合作打包产品6",
+"Cross-industry Cooperation Package Product 6"
+],
+"COOP7": [
+"异业合作打包产品7",
+"Cross-industry Cooperation Package Product 7"
+],
+"COOP8": [
+"异业合作打包产品8",
+"Cross-industry Cooperation Package Product 8"
+],
+"COOP9": [
+"异业合作打包产品9",
+"Cross-industry Cooperation Package Product 9"
+],
+"COOP10": [
+"异业合作打包产品10",
+"Cross-industry Cooperation Package Product 10"
+],
+"COOP11": [
+"异业合作打包产品11",
+"Cross-industry Cooperation Package Product 11"
+],
+"COOP12": [
+"异业合作打包产品12",
+"Cross-industry Cooperation Package Product 12"
+],
+"COOP13": [
+"异业合作打包产品13",
+"Cross-industry Cooperation Package Product 13"
+],
+"COOP14": [
+"异业合作打包产品14",
+"Cross-industry Cooperation Package Product 14"
+],
+"COOP15": [
+"异业合作打包产品15",
+"Cross-industry Cooperation Package Product 15"
+],
+"HPRGV": [
+"银星集团会员及员工最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRGG": [
+"金星集团会员及员工最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRGP": [
+"铂星集团会员及员工最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRGS": [
+"五星集团会员及员工最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRGV1B": [
+"银星集团会员及员工最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRGG1B": [
+"金星集团会员及员工最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRGP1B": [
+"铂星集团会员及员工最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRGS1B": [
+"五星集团会员及员工最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRGV2B": [
+"银星集团会员及员工最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRGG2B": [
+"金星集团会员及员工最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRGP2B": [
+"铂星集团会员及员工最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRGS2B": [
+"五星集团会员及员工最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRGVNB": [
+"银星集团会员及员工最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRGGNB": [
+"金星集团会员及员工最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRGPNB": [
+"铂星集团会员及员工最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRGSNB": [
+"五星集团会员及员工最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"CPRO1": [
+"季节性定向大促产品（集团统一大促产品专用code）1",
+"Targeted Seasonal Promotion Product (Group Code) 1"
+],
+"CPRO2": [
+"季节性定向大促产品（集团统一大促产品专用code）2",
+"Targeted Seasonal Promotion Product (Group Code) 2"
+],
+"CPRO3": [
+"季节性定向大促产品（集团统一大促产品专用code）3",
+"Targeted Seasonal Promotion Product (Group Code) 3"
+],
+"CPRO4": [
+"季节性定向大促产品（集团统一大促产品专用code）4",
+"Targeted Seasonal Promotion Product (Group Code) 4"
+],
+"CPRO5": [
+"季节性定向大促产品（集团统一大促产品专用code）5",
+"Targeted Seasonal Promotion Product (Group Code) 5"
+],
+"CPRO6": [
+"季节性定向大促产品（集团统一大促产品专用code）6",
+"Targeted Seasonal Promotion Product (Group Code) 6"
+],
+"CPRO7": [
+"季节性定向大促产品（集团统一大促产品专用code）7",
+"Targeted Seasonal Promotion Product (Group Code) 7"
+],
+"CPRO8": [
+"季节性定向大促产品（集团统一大促产品专用code）8",
+"Targeted Seasonal Promotion Product (Group Code) 8"
+],
+"CPRO9": [
+"季节性定向大促产品（集团统一大促产品专用code）9",
+"Targeted Seasonal Promotion Product (Group Code) 9"
+],
+"CPRO10": [
+"季节性定向大促产品（集团统一大促产品专用code）10",
+"Targeted Seasonal Promotion Product (Group Code) 10"
+],
+"CPRO11": [
+"季节性定向大促产品（集团统一大促产品专用code）11",
+"Targeted Seasonal Promotion Product (Group Code) 11"
+],
+"CPRO12": [
+"季节性定向大促产品（集团统一大促产品专用code）12",
+"Targeted Seasonal Promotion Product (Group Code) 12"
+],
+"CPRO13": [
+"季节性定向大促产品（集团统一大促产品专用code）13",
+"Targeted Seasonal Promotion Product (Group Code) 13"
+],
+"CPRO14": [
+"季节性定向大促产品（集团统一大促产品专用code）14",
+"Targeted Seasonal Promotion Product (Group Code) 14"
+],
+"CPRO15": [
+"季节性定向大促产品（集团统一大促产品专用code）15",
+"Targeted Seasonal Promotion Product (Group Code) 15"
+],
+"CPRO16": [
+"季节性定向大促产品（集团统一大促产品专用code）16",
+"Targeted Seasonal Promotion Product (Group Code) 16"
+],
+"CPRO17": [
+"季节性定向大促产品（集团统一大促产品专用code）17",
+"Targeted Seasonal Promotion Product (Group Code) 17"
+],
+"CPRO18": [
+"季节性定向大促产品（集团统一大促产品专用code）18",
+"Targeted Seasonal Promotion Product (Group Code) 18"
+],
+"CPRO19": [
+"季节性定向大促产品（集团统一大促产品专用code）19",
+"Targeted Seasonal Promotion Product (Group Code) 19"
+],
+"CPRO20": [
+"季节性定向大促产品（集团统一大促产品专用code）20",
+"Targeted Seasonal Promotion Product (Group Code) 20"
+],
+"CPRO21": [
+"季节性定向大促产品（集团统一大促产品专用code）21",
+"Targeted Seasonal Promotion Product (Group Code) 21"
+],
+"CPRO22": [
+"季节性定向大促产品（集团统一大促产品专用code）22",
+"Targeted Seasonal Promotion Product (Group Code) 22"
+],
+"CPRO23": [
+"季节性定向大促产品（集团统一大促产品专用code）23",
+"Targeted Seasonal Promotion Product (Group Code) 23"
+],
+"CPRO24": [
+"季节性定向大促产品（集团统一大促产品专用code）24",
+"Targeted Seasonal Promotion Product (Group Code) 24"
+],
+"CPRO25": [
+"季节性定向大促产品（集团统一大促产品专用code）25",
+"Targeted Seasonal Promotion Product (Group Code) 25"
+],
+"PRO1": [
+"季节定向大促产品（酒店统一大促产品专用code）1",
+"Targeted Seasonal Promotion Product (Hotel Code) 1"
+],
+"PRO2": [
+"季节定向大促产品（酒店统一大促产品专用code）2",
+"Targeted Seasonal Promotion Product (Hotel Code) 2"
+],
+"PRO3": [
+"季节定向大促产品（酒店统一大促产品专用code）3",
+"Targeted Seasonal Promotion Product (Hotel Code) 3"
+],
+"PRO4": [
+"季节定向大促产品（酒店统一大促产品专用code）4",
+"Targeted Seasonal Promotion Product (Hotel Code) 4"
+],
+"PRO5": [
+"季节定向大促产品（酒店统一大促产品专用code）5",
+"Targeted Seasonal Promotion Product (Hotel Code) 5"
+],
+"PRO6": [
+"季节定向大促产品（酒店统一大促产品专用code）6",
+"Targeted Seasonal Promotion Product (Hotel Code) 6"
+],
+"PRO7": [
+"季节定向大促产品（酒店统一大促产品专用code）7",
+"Targeted Seasonal Promotion Product (Hotel Code) 7"
+],
+"PRO8": [
+"季节定向大促产品（酒店统一大促产品专用code）8",
+"Targeted Seasonal Promotion Product (Hotel Code) 8"
+],
+"PRO9": [
+"季节定向大促产品（酒店统一大促产品专用code）9",
+"Targeted Seasonal Promotion Product (Hotel Code) 9"
+],
+"PRO10": [
+"季节定向大促产品（酒店统一大促产品专用code）10",
+"Targeted Seasonal Promotion Product (Hotel Code) 10"
+],
+"PRO11": [
+"季节定向大促产品（酒店统一大促产品专用code）11",
+"Targeted Seasonal Promotion Product (Hotel Code) 11"
+],
+"PRO12": [
+"季节定向大促产品（酒店统一大促产品专用code）12",
+"Targeted Seasonal Promotion Product (Hotel Code) 12"
+],
+"PRO13": [
+"季节定向大促产品（酒店统一大促产品专用code）13",
+"Targeted Seasonal Promotion Product (Hotel Code) 13"
+],
+"PRO14": [
+"季节定向大促产品（酒店统一大促产品专用code）14",
+"Targeted Seasonal Promotion Product (Hotel Code) 14"
+],
+"PRO15": [
+"季节定向大促产品（酒店统一大促产品专用code）15",
+"Targeted Seasonal Promotion Product (Hotel Code) 15"
+],
+"PRO16": [
+"季节定向大促产品（酒店统一大促产品专用code）16",
+"Targeted Seasonal Promotion Product (Hotel Code) 16"
+],
+"PRO17": [
+"季节定向大促产品（酒店统一大促产品专用code）17",
+"Targeted Seasonal Promotion Product (Hotel Code) 17"
+],
+"PRO18": [
+"季节定向大促产品（酒店统一大促产品专用code）18",
+"Targeted Seasonal Promotion Product (Hotel Code) 18"
+],
+"PRO19": [
+"季节定向大促产品（酒店统一大促产品专用code）19",
+"Targeted Seasonal Promotion Product (Hotel Code) 19"
+],
+"PRO20": [
+"季节定向大促产品（酒店统一大促产品专用code）20",
+"Targeted Seasonal Promotion Product (Hotel Code) 20"
+],
+"PRO21": [
+"季节定向大促产品（酒店统一大促产品专用code）21",
+"Targeted Seasonal Promotion Product (Hotel Code) 21"
+],
+"PRO22": [
+"季节定向大促产品（酒店统一大促产品专用code）22",
+"Targeted Seasonal Promotion Product (Hotel Code) 22"
+],
+"PRO23": [
+"季节定向大促产品（酒店统一大促产品专用code）23",
+"Targeted Seasonal Promotion Product (Hotel Code) 23"
+],
+"PRO24": [
+"季节定向大促产品（酒店统一大促产品专用code）24",
+"Targeted Seasonal Promotion Product (Hotel Code) 24"
+],
+"PRO25": [
+"季节定向大促产品（酒店统一大促产品专用code）25",
+"Targeted Seasonal Promotion Product (Hotel Code) 25"
+],
+"SEL": [
+"自营社群推广最优卖价（不含早）",
+"Self-operated Community Promotion Best Rate (Room Only)"
+],
+"SEL1B": [
+"自营社群推广最优卖价（含单早）",
+"Self-operated Community Promotion Best Rate (Single Breakfast)"
+],
+"SEL2B": [
+"自营社群推广最优卖价（含双早）",
+"Self-operated Community Promotion Best Rate (Double Breakfast)"
+],
+"SELNB": [
+"自营社群推广最优卖价（含单或双或多人早餐）",
+"Self-operated Community Promotion Best Rate (Multiple Breakfasts)"
+],
+"HPRLV": [
+"银星自营社群推广会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRLG": [
+"金星自营社群推广会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRLP": [
+"铂星自营社群推广会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRLS": [
+"五星自营社群推广会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRLV1B": [
+"银星自营社群推广会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRLG1B": [
+"金星自营社群推广会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRLP1B": [
+"铂星自营社群推广会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRLS1B": [
+"五星自营社群推广会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRLV2B": [
+"银星自营社群推广会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRLG2B": [
+"金星自营社群推广会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRLP2B": [
+"铂星自营社群推广会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRLS2B": [
+"五星自营社群推广会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRLVNB": [
+"银星自营社群推广会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRLGNB": [
+"金星自营社群推广会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRLPNB": [
+"铂星自营社群推广会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRLSNB": [
+"五星自营社群推广会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"SELD1": [
+"自营社群推广提前预订促销产品1",
+"Self-operated Community Promotion Advance Purchase Promotion Product 1"
+],
+"SELD2": [
+"自营社群推广提前预订促销产品2",
+"Self-operated Community Promotion Advance Purchase Promotion Product 2"
+],
+"SELD3": [
+"自营社群推广提前预订促销产品3",
+"Self-operated Community Promotion Advance Purchase Promotion Product 3"
+],
+"SELD4": [
+"自营社群推广提前预订促销产品4",
+"Self-operated Community Promotion Advance Purchase Promotion Product 4"
+],
+"SELD5": [
+"自营社群推广提前预订促销产品5",
+"Self-operated Community Promotion Advance Purchase Promotion Product 5"
+],
+"SELD6": [
+"自营社群推广提前预订促销产品6",
+"Self-operated Community Promotion Advance Purchase Promotion Product 6"
+],
+"SELD7": [
+"自营社群推广提前预订促销产品7",
+"Self-operated Community Promotion Advance Purchase Promotion Product 7"
+],
+"SELD8": [
+"自营社群推广提前预订促销产品8",
+"Self-operated Community Promotion Advance Purchase Promotion Product 8"
+],
+"SELD9": [
+"自营社群推广提前预订促销产品9",
+"Self-operated Community Promotion Advance Purchase Promotion Product 9"
+],
+"SELD10": [
+"自营社群推广提前预订促销产品10",
+"Self-operated Community Promotion Advance Purchase Promotion Product 10"
+],
+"SELD11": [
+"自营社群推广提前预订促销产品11",
+"Self-operated Community Promotion Advance Purchase Promotion Product 11"
+],
+"SELD12": [
+"自营社群推广提前预订促销产品12",
+"Self-operated Community Promotion Advance Purchase Promotion Product 12"
+],
+"SELD13": [
+"自营社群推广提前预订促销产品13",
+"Self-operated Community Promotion Advance Purchase Promotion Product 13"
+],
+"SELD14": [
+"自营社群推广提前预订促销产品14",
+"Self-operated Community Promotion Advance Purchase Promotion Product 14"
+],
+"SELD15": [
+"自营社群推广提前预订促销产品15",
+"Self-operated Community Promotion Advance Purchase Promotion Product 15"
+],
+"SELL1": [
+"自营社群推广连住促销产品1",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 1"
+],
+"SELL2": [
+"自营社群推广连住促销产品2",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 2"
+],
+"SELL3": [
+"自营社群推广连住促销产品3",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 3"
+],
+"SELL4": [
+"自营社群推广连住促销产品4",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 4"
+],
+"SELL5": [
+"自营社群推广连住促销产品5",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 5"
+],
+"SELL6": [
+"自营社群推广连住促销产品6",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 6"
+],
+"SELL7": [
+"自营社群推广连住促销产品7",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 7"
+],
+"SELL8": [
+"自营社群推广连住促销产品8",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 8"
+],
+"SELL9": [
+"自营社群推广连住促销产品9",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 9"
+],
+"SELL10": [
+"自营社群推广连住促销产品10",
+"Self-operated Community Promotion Length-of-Stay Promotion Product 10"
+],
+"SELA1": [
+"自营社群推广预付促销产品1",
+"Self-operated Community Promotion Advance Payment Promotion Product 1"
+],
+"SELA2": [
+"自营社群推广预付促销产品2",
+"Self-operated Community Promotion Advance Payment Promotion Product 2"
+],
+"SELA3": [
+"自营社群推广预付促销产品3",
+"Self-operated Community Promotion Advance Payment Promotion Product 3"
+],
+"SELA4": [
+"自营社群推广预付促销产品4",
+"Self-operated Community Promotion Advance Payment Promotion Product 4"
+],
+"SELA5": [
+"自营社群推广预付促销产品5",
+"Self-operated Community Promotion Advance Payment Promotion Product 5"
+],
+"SELA6": [
+"自营社群推广预付促销产品6",
+"Self-operated Community Promotion Advance Payment Promotion Product 6"
+],
+"SELA7": [
+"自营社群推广预付促销产品7",
+"Self-operated Community Promotion Advance Payment Promotion Product 7"
+],
+"SELA8": [
+"自营社群推广预付促销产品8",
+"Self-operated Community Promotion Advance Payment Promotion Product 8"
+],
+"SELA9": [
+"自营社群推广预付促销产品9",
+"Self-operated Community Promotion Advance Payment Promotion Product 9"
+],
+"SELA10": [
+"自营社群推广预付促销产品10",
+"Self-operated Community Promotion Advance Payment Promotion Product 10"
+],
+"SELP1": [
+"自营社群推广打包产品1",
+"Self-operated Community Promotion Package Product 1"
+],
+"SELP2": [
+"自营社群推广打包产品2",
+"Self-operated Community Promotion Package Product 2"
+],
+"SELP3": [
+"自营社群推广打包产品3",
+"Self-operated Community Promotion Package Product 3"
+],
+"SELP4": [
+"自营社群推广打包产品4",
+"Self-operated Community Promotion Package Product 4"
+],
+"SELP5": [
+"自营社群推广打包产品5",
+"Self-operated Community Promotion Package Product 5"
+],
+"SELP6": [
+"自营社群推广打包产品6",
+"Self-operated Community Promotion Package Product 6"
+],
+"SELP7": [
+"自营社群推广打包产品7",
+"Self-operated Community Promotion Package Product 7"
+],
+"SELP8": [
+"自营社群推广打包产品8",
+"Self-operated Community Promotion Package Product 8"
+],
+"SELP9": [
+"自营社群推广打包产品9",
+"Self-operated Community Promotion Package Product 9"
+],
+"SELP10": [
+"自营社群推广打包产品10",
+"Self-operated Community Promotion Package Product 10"
+],
+"SELP11": [
+"自营社群推广打包产品11",
+"Self-operated Community Promotion Package Product 11"
+],
+"SELP12": [
+"自营社群推广打包产品12",
+"Self-operated Community Promotion Package Product 12"
+],
+"SELP13": [
+"自营社群推广打包产品13",
+"Self-operated Community Promotion Package Product 13"
+],
+"SELP14": [
+"自营社群推广打包产品14",
+"Self-operated Community Promotion Package Product 14"
+],
+"SELP15": [
+"自营社群推广打包产品15",
+"Self-operated Community Promotion Package Product 15"
+],
+"SOC": [
+"新媒体推广最优卖价（不含早）",
+"Social Media Promotion Best Rate (Room Only)"
+],
+"SOC1B": [
+"新媒体推广最优卖价（含单早）",
+"Social Media Promotion Best Rate (Single Breakfast)"
+],
+"SOC2B": [
+"新媒体推广最优卖价（含双早）",
+"Social Media Promotion Best Rate (Double Breakfast)"
+],
+"SOCNB": [
+"新媒体推广最优卖价（含单或双或多人早餐）",
+"Social Media Promotion Best Rate (Multiple Breakfasts)"
+],
+"HPRCV": [
+"银星新媒体推广会员最优公众价",
+"Silver Member Best Public Rate"
+],
+"HPRCG": [
+"金星新媒体推广会员最优公众价",
+"Gold Member Best Public Rate"
+],
+"HPRCP": [
+"铂星新媒体推广会员最优公众价",
+"Platinum Member Best Public Rate"
+],
+"HPRCS": [
+"五星新媒体推广会员最优公众价",
+"Five-star Member Best Public Rate"
+],
+"HPRCV1B": [
+"银星新媒体推广会员最优公众价（含单早）",
+"Silver Member Best Public Rate (Single Breakfast)"
+],
+"HPRCG1B": [
+"金星新媒体推广会员最优公众价（含单早）",
+"Gold Member Best Public Rate (Single Breakfast)"
+],
+"HPRCP1B": [
+"铂星新媒体推广会员最优公众价（含单早）",
+"Platinum Member Best Public Rate (Single Breakfast)"
+],
+"HPRCS1B": [
+"五星新媒体推广会员最优公众价（含单早）",
+"Five-star Member Best Public Rate (Single Breakfast)"
+],
+"HPRCV2B": [
+"银星新媒体推广会员最优公众价（含双早）",
+"Silver Member Best Public Rate (Double Breakfast)"
+],
+"HPRCG2B": [
+"金星新媒体推广会员最优公众价（含双早）",
+"Gold Member Best Public Rate (Double Breakfast)"
+],
+"HPRCP2B": [
+"铂星新媒体推广会员最优公众价（含双早）",
+"Platinum Member Best Public Rate (Double Breakfast)"
+],
+"HPRCS2B": [
+"五星新媒体推广会员最优公众价（含双早）",
+"Five-star Member Best Public Rate (Double Breakfast)"
+],
+"HPRCVNB": [
+"银星新媒体推广会员最优公众价（含单或双或多人早餐）",
+"Silver Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRCGNB": [
+"金星新媒体推广会员最优公众价（含单或双或多人早餐）",
+"Gold Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRCPNB": [
+"铂星新媒体推广会员最优公众价（含单或双或多人早餐）",
+"Platinum Member Best Public Rate (Multiple Breakfasts)"
+],
+"HPRCSNB": [
+"五星新媒体推广会员最优公众价（含单或双或多人早餐）",
+"Five-star Member Best Public Rate (Multiple Breakfasts)"
+],
+"SOCD1": [
+"新媒体推广提前预订促销产品1",
+"Social Media Promotion Advance Purchase Promotion Product 1"
+],
+"SOCD2": [
+"新媒体推广提前预订促销产品2",
+"Social Media Promotion Advance Purchase Promotion Product 2"
+],
+"SOCD3": [
+"新媒体推广提前预订促销产品3",
+"Social Media Promotion Advance Purchase Promotion Product 3"
+],
+"SOCD4": [
+"新媒体推广提前预订促销产品4",
+"Social Media Promotion Advance Purchase Promotion Product 4"
+],
+"SOCD5": [
+"新媒体推广提前预订促销产品5",
+"Social Media Promotion Advance Purchase Promotion Product 5"
+],
+"SOCD6": [
+"新媒体推广提前预订促销产品6",
+"Social Media Promotion Advance Purchase Promotion Product 6"
+],
+"SOCD7": [
+"新媒体推广提前预订促销产品7",
+"Social Media Promotion Advance Purchase Promotion Product 7"
+],
+"SOCD8": [
+"新媒体推广提前预订促销产品8",
+"Social Media Promotion Advance Purchase Promotion Product 8"
+],
+"SOCD9": [
+"新媒体推广提前预订促销产品9",
+"Social Media Promotion Advance Purchase Promotion Product 9"
+],
+"SOCD10": [
+"新媒体推广提前预订促销产品10",
+"Social Media Promotion Advance Purchase Promotion Product 10"
+],
+"SOCD11": [
+"新媒体推广提前预订促销产品11",
+"Social Media Promotion Advance Purchase Promotion Product 11"
+],
+"SOCD12": [
+"新媒体推广提前预订促销产品12",
+"Social Media Promotion Advance Purchase Promotion Product 12"
+],
+"SOCD13": [
+"新媒体推广提前预订促销产品13",
+"Social Media Promotion Advance Purchase Promotion Product 13"
+],
+"SOCD14": [
+"新媒体推广提前预订促销产品14",
+"Social Media Promotion Advance Purchase Promotion Product 14"
+],
+"SOCD15": [
+"新媒体推广提前预订促销产品15",
+"Social Media Promotion Advance Purchase Promotion Product 15"
+],
+"SOCL1": [
+"新媒体推广连住促销产品1",
+"Social Media Promotion Length-of-Stay Promotion Product 1"
+],
+"SOCL2": [
+"新媒体推广连住促销产品2",
+"Social Media Promotion Length-of-Stay Promotion Product 2"
+],
+"SOCL3": [
+"新媒体推广连住促销产品3",
+"Social Media Promotion Length-of-Stay Promotion Product 3"
+],
+"SOCL4": [
+"新媒体推广连住促销产品4",
+"Social Media Promotion Length-of-Stay Promotion Product 4"
+],
+"SOCL5": [
+"新媒体推广连住促销产品5",
+"Social Media Promotion Length-of-Stay Promotion Product 5"
+],
+"SOCL6": [
+"新媒体推广连住促销产品6",
+"Social Media Promotion Length-of-Stay Promotion Product 6"
+],
+"SOCL7": [
+"新媒体推广连住促销产品7",
+"Social Media Promotion Length-of-Stay Promotion Product 7"
+],
+"SOCL8": [
+"新媒体推广连住促销产品8",
+"Social Media Promotion Length-of-Stay Promotion Product 8"
+],
+"SOCL9": [
+"新媒体推广连住促销产品9",
+"Social Media Promotion Length-of-Stay Promotion Product 9"
+],
+"SOCL10": [
+"新媒体推广连住促销产品10",
+"Social Media Promotion Length-of-Stay Promotion Product 10"
+],
+"SOCA1": [
+"新媒体推广预付促销产品1",
+"Social Media Promotion Advance Payment Promotion Product 1"
+],
+"SOCA2": [
+"新媒体推广预付促销产品2",
+"Social Media Promotion Advance Payment Promotion Product 2"
+],
+"SOCA3": [
+"新媒体推广预付促销产品3",
+"Social Media Promotion Advance Payment Promotion Product 3"
+],
+"SOCA4": [
+"新媒体推广预付促销产品4",
+"Social Media Promotion Advance Payment Promotion Product 4"
+],
+"SOCA5": [
+"新媒体推广预付促销产品5",
+"Social Media Promotion Advance Payment Promotion Product 5"
+],
+"SOCA6": [
+"新媒体推广预付促销产品6",
+"Social Media Promotion Advance Payment Promotion Product 6"
+],
+"SOCA7": [
+"新媒体推广预付促销产品7",
+"Social Media Promotion Advance Payment Promotion Product 7"
+],
+"SOCA8": [
+"新媒体推广预付促销产品8",
+"Social Media Promotion Advance Payment Promotion Product 8"
+],
+"SOCA9": [
+"新媒体推广预付促销产品9",
+"Social Media Promotion Advance Payment Promotion Product 9"
+],
+"SOCA10": [
+"新媒体推广预付促销产品10",
+"Social Media Promotion Advance Payment Promotion Product 10"
+],
+"SOCP1": [
+"新媒体推广打包产品1",
+"Social Media Promotion Package Product 1"
+],
+"SOCP2": [
+"新媒体推广打包产品2",
+"Social Media Promotion Package Product 2"
+],
+"SOCP3": [
+"新媒体推广打包产品3",
+"Social Media Promotion Package Product 3"
+],
+"SOCP4": [
+"新媒体推广打包产品4",
+"Social Media Promotion Package Product 4"
+],
+"SOCP5": [
+"新媒体推广打包产品5",
+"Social Media Promotion Package Product 5"
+],
+"SOCP6": [
+"新媒体推广打包产品6",
+"Social Media Promotion Package Product 6"
+],
+"SOCP7": [
+"新媒体推广打包产品7",
+"Social Media Promotion Package Product 7"
+],
+"SOCP8": [
+"新媒体推广打包产品8",
+"Social Media Promotion Package Product 8"
+],
+"SOCP9": [
+"新媒体推广打包产品9",
+"Social Media Promotion Package Product 9"
+],
+"SOCP10": [
+"新媒体推广打包产品10",
+"Social Media Promotion Package Product 10"
+],
+"SOCP11": [
+"新媒体推广打包产品11",
+"Social Media Promotion Package Product 11"
+],
+"SOCP12": [
+"新媒体推广打包产品12",
+"Social Media Promotion Package Product 12"
+],
+"SOCP13": [
+"新媒体推广打包产品13",
+"Social Media Promotion Package Product 13"
+],
+"SOCP14": [
+"新媒体推广打包产品14",
+"Social Media Promotion Package Product 14"
+],
+"SOCP15": [
+"新媒体推广打包产品15",
+"Social Media Promotion Package Product 15"
+],
+"OTA": [
+"在线旅行社最优卖价（不含早）",
+"Online Travel Agency Best Rate (Room Only)"
+],
+"OTA1B": [
+"在线旅行社最优卖价（含单早）",
+"Online Travel Agency Best Rate (Single Breakfast)"
+],
+"OTA2B": [
+"在线旅行社最优卖价（含双早）",
+"Online Travel Agency Best Rate (Double Breakfast)"
+],
+"OTANB": [
+"在线旅行社最优卖价（含单或双或多人早餐）",
+"Online Travel Agency Best Rate (Multiple Breakfasts)"
+],
+"OTAD1": [
+"在线旅行社提前预订促销产品1",
+"Online Travel Agency Advance Purchase Promotion Product 1"
+],
+"OTAD2": [
+"在线旅行社提前预订促销产品2",
+"Online Travel Agency Advance Purchase Promotion Product 2"
+],
+"OTAD3": [
+"在线旅行社提前预订促销产品3",
+"Online Travel Agency Advance Purchase Promotion Product 3"
+],
+"OTAD4": [
+"在线旅行社提前预订促销产品4",
+"Online Travel Agency Advance Purchase Promotion Product 4"
+],
+"OTAD5": [
+"在线旅行社提前预订促销产品5",
+"Online Travel Agency Advance Purchase Promotion Product 5"
+],
+"OTAD6": [
+"在线旅行社提前预订促销产品6",
+"Online Travel Agency Advance Purchase Promotion Product 6"
+],
+"OTAD7": [
+"在线旅行社提前预订促销产品7",
+"Online Travel Agency Advance Purchase Promotion Product 7"
+],
+"OTAD8": [
+"在线旅行社提前预订促销产品8",
+"Online Travel Agency Advance Purchase Promotion Product 8"
+],
+"OTAD9": [
+"在线旅行社提前预订促销产品9",
+"Online Travel Agency Advance Purchase Promotion Product 9"
+],
+"OTAD10": [
+"在线旅行社提前预订促销产品10",
+"Online Travel Agency Advance Purchase Promotion Product 10"
+],
+"OTAD11": [
+"在线旅行社提前预订促销产品11",
+"Online Travel Agency Advance Purchase Promotion Product 11"
+],
+"OTAD12": [
+"在线旅行社提前预订促销产品12",
+"Online Travel Agency Advance Purchase Promotion Product 12"
+],
+"OTAD13": [
+"在线旅行社提前预订促销产品13",
+"Online Travel Agency Advance Purchase Promotion Product 13"
+],
+"OTAD14": [
+"在线旅行社提前预订促销产品14",
+"Online Travel Agency Advance Purchase Promotion Product 14"
+],
+"OTAD15": [
+"在线旅行社提前预订促销产品15",
+"Online Travel Agency Advance Purchase Promotion Product 15"
+],
+"COTAD1": [
+"在线旅行社提前预订促销（集团专用）产品1",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 1"
+],
+"COTAD2": [
+"在线旅行社提前预订促销（集团专用）产品2",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 2"
+],
+"COTAD3": [
+"在线旅行社提前预订促销（集团专用）产品3",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 3"
+],
+"COTAD4": [
+"在线旅行社提前预订促销（集团专用）产品4",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 4"
+],
+"COTAD5": [
+"在线旅行社提前预订促销（集团专用）产品5",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 5"
+],
+"COTAD6": [
+"在线旅行社提前预订促销（集团专用）产品6",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 6"
+],
+"COTAD7": [
+"在线旅行社提前预订促销（集团专用）产品7",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 7"
+],
+"COTAD8": [
+"在线旅行社提前预订促销（集团专用）产品8",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 8"
+],
+"COTAD9": [
+"在线旅行社提前预订促销（集团专用）产品9",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 9"
+],
+"COTAD10": [
+"在线旅行社提前预订促销（集团专用）产品10",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 10"
+],
+"COTAD11": [
+"在线旅行社提前预订促销（集团专用）产品11",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 11"
+],
+"COTAD12": [
+"在线旅行社提前预订促销（集团专用）产品12",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 12"
+],
+"COTAD13": [
+"在线旅行社提前预订促销（集团专用）产品13",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 13"
+],
+"COTAD14": [
+"在线旅行社提前预订促销（集团专用）产品14",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 14"
+],
+"COTAD15": [
+"在线旅行社提前预订促销（集团专用）产品15",
+"Online Travel Agency Advance Purchase Promotion (Group Code) Product 15"
+],
+"OTAL1": [
+"在线旅行社连住促销产品1",
+"Online Travel Agency Length-of-Stay Promotion Product 1"
+],
+"OTAL2": [
+"在线旅行社连住促销产品2",
+"Online Travel Agency Length-of-Stay Promotion Product 2"
+],
+"OTAL3": [
+"在线旅行社连住促销产品3",
+"Online Travel Agency Length-of-Stay Promotion Product 3"
+],
+"OTAL4": [
+"在线旅行社连住促销产品4",
+"Online Travel Agency Length-of-Stay Promotion Product 4"
+],
+"OTAL5": [
+"在线旅行社连住促销产品5",
+"Online Travel Agency Length-of-Stay Promotion Product 5"
+],
+"OTAL6": [
+"在线旅行社连住促销产品6",
+"Online Travel Agency Length-of-Stay Promotion Product 6"
+],
+"OTAL7": [
+"在线旅行社连住促销产品7",
+"Online Travel Agency Length-of-Stay Promotion Product 7"
+],
+"OTAL8": [
+"在线旅行社连住促销产品8",
+"Online Travel Agency Length-of-Stay Promotion Product 8"
+],
+"OTAL9": [
+"在线旅行社连住促销产品9",
+"Online Travel Agency Length-of-Stay Promotion Product 9"
+],
+"OTAL10": [
+"在线旅行社连住促销产品10",
+"Online Travel Agency Length-of-Stay Promotion Product 10"
+],
+"COTAL1": [
+"在线旅行社连住促销（集团专用）产品1",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 1"
+],
+"COTAL2": [
+"在线旅行社连住促销（集团专用）产品2",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 2"
+],
+"COTAL3": [
+"在线旅行社连住促销（集团专用）产品3",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 3"
+],
+"COTAL4": [
+"在线旅行社连住促销（集团专用）产品4",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 4"
+],
+"COTAL5": [
+"在线旅行社连住促销（集团专用）产品5",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 5"
+],
+"COTAL6": [
+"在线旅行社连住促销（集团专用）产品6",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 6"
+],
+"COTAL7": [
+"在线旅行社连住促销（集团专用）产品7",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 7"
+],
+"COTAL8": [
+"在线旅行社连住促销（集团专用）产品8",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 8"
+],
+"COTAL9": [
+"在线旅行社连住促销（集团专用）产品9",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 9"
+],
+"COTAL10": [
+"在线旅行社连住促销（集团专用）产品10",
+"Online Travel Agency Length-of-Stay Promotion (Group Code) Product 10"
+],
+"OTAA1": [
+"在线旅行社预付促销产品1",
+"Online Travel Agency Advance Payment Promotion Product 1"
+],
+"OTAA2": [
+"在线旅行社预付促销产品2",
+"Online Travel Agency Advance Payment Promotion Product 2"
+],
+"OTAA3": [
+"在线旅行社预付促销产品3",
+"Online Travel Agency Advance Payment Promotion Product 3"
+],
+"OTAA4": [
+"在线旅行社预付促销产品4",
+"Online Travel Agency Advance Payment Promotion Product 4"
+],
+"OTAA5": [
+"在线旅行社预付促销产品5",
+"Online Travel Agency Advance Payment Promotion Product 5"
+],
+"OTAA6": [
+"在线旅行社预付促销产品6",
+"Online Travel Agency Advance Payment Promotion Product 6"
+],
+"OTAA7": [
+"在线旅行社预付促销产品7",
+"Online Travel Agency Advance Payment Promotion Product 7"
+],
+"OTAA8": [
+"在线旅行社预付促销产品8",
+"Online Travel Agency Advance Payment Promotion Product 8"
+],
+"OTAA9": [
+"在线旅行社预付促销产品9",
+"Online Travel Agency Advance Payment Promotion Product 9"
+],
+"OTAA10": [
+"在线旅行社预付促销产品10",
+"Online Travel Agency Advance Payment Promotion Product 10"
+],
+"COTAA1": [
+"在线旅行社预付促销（集团专用）产品1",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 1"
+],
+"COTAA2": [
+"在线旅行社预付促销（集团专用）产品2",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 2"
+],
+"COTAA3": [
+"在线旅行社预付促销（集团专用）产品3",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 3"
+],
+"COTAA4": [
+"在线旅行社预付促销（集团专用）产品4",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 4"
+],
+"COTAA5": [
+"在线旅行社预付促销（集团专用）产品5",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 5"
+],
+"COTAA6": [
+"在线旅行社预付促销（集团专用）产品6",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 6"
+],
+"COTAA7": [
+"在线旅行社预付促销（集团专用）产品7",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 7"
+],
+"COTAA8": [
+"在线旅行社预付促销（集团专用）产品8",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 8"
+],
+"COTAA9": [
+"在线旅行社预付促销（集团专用）产品9",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 9"
+],
+"COTAA10": [
+"在线旅行社预付促销（集团专用）产品10",
+"Online Travel Agency Advance Payment Promotion (Group Code) Product 10"
+],
+"OTAP1": [
+"在线旅行社打包产品1",
+"Online Travel Agency Package Product 1"
+],
+"OTAP2": [
+"在线旅行社打包产品2",
+"Online Travel Agency Package Product 2"
+],
+"OTAP3": [
+"在线旅行社打包产品3",
+"Online Travel Agency Package Product 3"
+],
+"OTAP4": [
+"在线旅行社打包产品4",
+"Online Travel Agency Package Product 4"
+],
+"OTAP5": [
+"在线旅行社打包产品5",
+"Online Travel Agency Package Product 5"
+],
+"OTAP6": [
+"在线旅行社打包产品6",
+"Online Travel Agency Package Product 6"
+],
+"OTAP7": [
+"在线旅行社打包产品7",
+"Online Travel Agency Package Product 7"
+],
+"OTAP8": [
+"在线旅行社打包产品8",
+"Online Travel Agency Package Product 8"
+],
+"OTAP9": [
+"在线旅行社打包产品9",
+"Online Travel Agency Package Product 9"
+],
+"OTAP10": [
+"在线旅行社打包产品10",
+"Online Travel Agency Package Product 10"
+],
+"OTAP11": [
+"在线旅行社打包产品11",
+"Online Travel Agency Package Product 11"
+],
+"OTAP12": [
+"在线旅行社打包产品12",
+"Online Travel Agency Package Product 12"
+],
+"OTAP13": [
+"在线旅行社打包产品13",
+"Online Travel Agency Package Product 13"
+],
+"OTAP14": [
+"在线旅行社打包产品14",
+"Online Travel Agency Package Product 14"
+],
+"OTAP15": [
+"在线旅行社打包产品15",
+"Online Travel Agency Package Product 15"
+],
+"COTAP1": [
+"在线旅行社打包（集团专用）产品1",
+"Online Travel Agency Package (Group Code) Product 1"
+],
+"COTAP2": [
+"在线旅行社打包（集团专用）产品2",
+"Online Travel Agency Package (Group Code) Product 2"
+],
+"COTAP3": [
+"在线旅行社打包（集团专用）产品3",
+"Online Travel Agency Package (Group Code) Product 3"
+],
+"COTAP4": [
+"在线旅行社打包（集团专用）产品4",
+"Online Travel Agency Package (Group Code) Product 4"
+],
+"COTAP5": [
+"在线旅行社打包（集团专用）产品5",
+"Online Travel Agency Package (Group Code) Product 5"
+],
+"COTAP6": [
+"在线旅行社打包（集团专用）产品6",
+"Online Travel Agency Package (Group Code) Product 6"
+],
+"COTAP7": [
+"在线旅行社打包（集团专用）产品7",
+"Online Travel Agency Package (Group Code) Product 7"
+],
+"COTAP8": [
+"在线旅行社打包（集团专用）产品8",
+"Online Travel Agency Package (Group Code) Product 8"
+],
+"COTAP9": [
+"在线旅行社打包（集团专用）产品9",
+"Online Travel Agency Package (Group Code) Product 9"
+],
+"COTAP10": [
+"在线旅行社打包（集团专用）产品10",
+"Online Travel Agency Package (Group Code) Product 10"
+],
+"COTAP11": [
+"在线旅行社打包（集团专用）产品11",
+"Online Travel Agency Package (Group Code) Product 11"
+],
+"COTAP12": [
+"在线旅行社打包（集团专用）产品12",
+"Online Travel Agency Package (Group Code) Product 12"
+],
+"COTAP13": [
+"在线旅行社打包（集团专用）产品13",
+"Online Travel Agency Package (Group Code) Product 13"
+],
+"COTAP14": [
+"在线旅行社打包（集团专用）产品14",
+"Online Travel Agency Package (Group Code) Product 14"
+],
+"COTAP15": [
+"在线旅行社打包（集团专用）产品15",
+"Online Travel Agency Package (Group Code) Product 15"
+],
+"OTP": [
+"在线旅游平台最优卖价（不含早）",
+"Online Travel Platform Best Rate (Room Only)"
+],
+"OTP1B": [
+"在线旅游平台最优卖价（含单早）",
+"Online Travel Platform Best Rate (Single Breakfast)"
+],
+"OTP2B": [
+"在线旅游平台最优卖价（含双早）",
+"Online Travel Platform Best Rate (Double Breakfast)"
+],
+"OTPNB": [
+"在线旅游平台最优卖价（含单或双或多人早餐）",
+"Online Travel Platform Best Rate (Multiple Breakfasts)"
+],
+"OTPD1": [
+"在线旅游平台提前预订促销产品1",
+"Online Travel Platform Advance Purchase Promotion Product 1"
+],
+"OTPD2": [
+"在线旅游平台提前预订促销产品2",
+"Online Travel Platform Advance Purchase Promotion Product 2"
+],
+"OTPD3": [
+"在线旅游平台提前预订促销产品3",
+"Online Travel Platform Advance Purchase Promotion Product 3"
+],
+"OTPD4": [
+"在线旅游平台提前预订促销产品4",
+"Online Travel Platform Advance Purchase Promotion Product 4"
+],
+"OTPD5": [
+"在线旅游平台提前预订促销产品5",
+"Online Travel Platform Advance Purchase Promotion Product 5"
+],
+"OTPD6": [
+"在线旅游平台提前预订促销产品6",
+"Online Travel Platform Advance Purchase Promotion Product 6"
+],
+"OTPD7": [
+"在线旅游平台提前预订促销产品7",
+"Online Travel Platform Advance Purchase Promotion Product 7"
+],
+"OTPD8": [
+"在线旅游平台提前预订促销产品8",
+"Online Travel Platform Advance Purchase Promotion Product 8"
+],
+"OTPD9": [
+"在线旅游平台提前预订促销产品9",
+"Online Travel Platform Advance Purchase Promotion Product 9"
+],
+"OTPD10": [
+"在线旅游平台提前预订促销产品10",
+"Online Travel Platform Advance Purchase Promotion Product 10"
+],
+"OTPD11": [
+"在线旅游平台提前预订促销产品11",
+"Online Travel Platform Advance Purchase Promotion Product 11"
+],
+"OTPD12": [
+"在线旅游平台提前预订促销产品12",
+"Online Travel Platform Advance Purchase Promotion Product 12"
+],
+"OTPD13": [
+"在线旅游平台提前预订促销产品13",
+"Online Travel Platform Advance Purchase Promotion Product 13"
+],
+"OTPD14": [
+"在线旅游平台提前预订促销产品14",
+"Online Travel Platform Advance Purchase Promotion Product 14"
+],
+"OTPD15": [
+"在线旅游平台提前预订促销产品15",
+"Online Travel Platform Advance Purchase Promotion Product 15"
+],
+"COTPD1": [
+"在线旅游平台提前预订促销（集团专用）产品1",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 1"
+],
+"COTPD2": [
+"在线旅游平台提前预订促销（集团专用）产品2",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 2"
+],
+"COTPD3": [
+"在线旅游平台提前预订促销（集团专用）产品3",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 3"
+],
+"COTPD4": [
+"在线旅游平台提前预订促销（集团专用）产品4",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 4"
+],
+"COTPD5": [
+"在线旅游平台提前预订促销（集团专用）产品5",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 5"
+],
+"COTPD6": [
+"在线旅游平台提前预订促销（集团专用）产品6",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 6"
+],
+"COTPD7": [
+"在线旅游平台提前预订促销（集团专用）产品7",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 7"
+],
+"COTPD8": [
+"在线旅游平台提前预订促销（集团专用）产品8",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 8"
+],
+"COTPD9": [
+"在线旅游平台提前预订促销（集团专用）产品9",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 9"
+],
+"COTPD10": [
+"在线旅游平台提前预订促销（集团专用）产品10",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 10"
+],
+"COTPD11": [
+"在线旅游平台提前预订促销（集团专用）产品11",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 11"
+],
+"COTPD12": [
+"在线旅游平台提前预订促销（集团专用）产品12",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 12"
+],
+"COTPD13": [
+"在线旅游平台提前预订促销（集团专用）产品13",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 13"
+],
+"COTPD14": [
+"在线旅游平台提前预订促销（集团专用）产品14",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 14"
+],
+"COTPD15": [
+"在线旅游平台提前预订促销（集团专用）产品15",
+"Online Travel Platform Advance Purchase Promotion (Group Code) Product 15"
+],
+"OTPL1": [
+"在线旅游平台连住促销产品1",
+"Online Travel Platform Length-of-Stay Promotion Product 1"
+],
+"OTPL2": [
+"在线旅游平台连住促销产品2",
+"Online Travel Platform Length-of-Stay Promotion Product 2"
+],
+"OTPL3": [
+"在线旅游平台连住促销产品3",
+"Online Travel Platform Length-of-Stay Promotion Product 3"
+],
+"OTPL4": [
+"在线旅游平台连住促销产品4",
+"Online Travel Platform Length-of-Stay Promotion Product 4"
+],
+"OTPL5": [
+"在线旅游平台连住促销产品5",
+"Online Travel Platform Length-of-Stay Promotion Product 5"
+],
+"OTPL6": [
+"在线旅游平台连住促销产品6",
+"Online Travel Platform Length-of-Stay Promotion Product 6"
+],
+"OTPL7": [
+"在线旅游平台连住促销产品7",
+"Online Travel Platform Length-of-Stay Promotion Product 7"
+],
+"OTPL8": [
+"在线旅游平台连住促销产品8",
+"Online Travel Platform Length-of-Stay Promotion Product 8"
+],
+"OTPL9": [
+"在线旅游平台连住促销产品9",
+"Online Travel Platform Length-of-Stay Promotion Product 9"
+],
+"OTPL10": [
+"在线旅游平台连住促销产品10",
+"Online Travel Platform Length-of-Stay Promotion Product 10"
+],
+"COTPL1": [
+"在线旅游平台连住促销（集团专用）产品1",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 1"
+],
+"COTPL2": [
+"在线旅游平台连住促销（集团专用）产品2",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 2"
+],
+"COTPL3": [
+"在线旅游平台连住促销（集团专用）产品3",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 3"
+],
+"COTPL4": [
+"在线旅游平台连住促销（集团专用）产品4",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 4"
+],
+"COTPL5": [
+"在线旅游平台连住促销（集团专用）产品5",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 5"
+],
+"COTPL6": [
+"在线旅游平台连住促销（集团专用）产品6",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 6"
+],
+"COTPL7": [
+"在线旅游平台连住促销（集团专用）产品7",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 7"
+],
+"COTPL8": [
+"在线旅游平台连住促销（集团专用）产品8",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 8"
+],
+"COTPL9": [
+"在线旅游平台连住促销（集团专用）产品9",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 9"
+],
+"COTPL10": [
+"在线旅游平台连住促销（集团专用）产品10",
+"Online Travel Platform Length-of-Stay Promotion (Group Code) Product 10"
+],
+"OTPA1": [
+"在线旅游平台预付促销产品1",
+"Online Travel Platform Advance Payment Promotion Product 1"
+],
+"OTPA2": [
+"在线旅游平台预付促销产品2",
+"Online Travel Platform Advance Payment Promotion Product 2"
+],
+"OTPA3": [
+"在线旅游平台预付促销产品3",
+"Online Travel Platform Advance Payment Promotion Product 3"
+],
+"OTPA4": [
+"在线旅游平台预付促销产品4",
+"Online Travel Platform Advance Payment Promotion Product 4"
+],
+"OTPA5": [
+"在线旅游平台预付促销产品5",
+"Online Travel Platform Advance Payment Promotion Product 5"
+],
+"OTPA6": [
+"在线旅游平台预付促销产品6",
+"Online Travel Platform Advance Payment Promotion Product 6"
+],
+"OTPA7": [
+"在线旅游平台预付促销产品7",
+"Online Travel Platform Advance Payment Promotion Product 7"
+],
+"OTPA8": [
+"在线旅游平台预付促销产品8",
+"Online Travel Platform Advance Payment Promotion Product 8"
+],
+"OTPA9": [
+"在线旅游平台预付促销产品9",
+"Online Travel Platform Advance Payment Promotion Product 9"
+],
+"OTPA10": [
+"在线旅游平台预付促销产品10",
+"Online Travel Platform Advance Payment Promotion Product 10"
+],
+"COTPA1": [
+"在线旅游平台预付促销（集团专用）产品1",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 1"
+],
+"COTPA2": [
+"在线旅游平台预付促销（集团专用）产品2",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 2"
+],
+"COTPA3": [
+"在线旅游平台预付促销（集团专用）产品3",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 3"
+],
+"COTPA4": [
+"在线旅游平台预付促销（集团专用）产品4",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 4"
+],
+"COTPA5": [
+"在线旅游平台预付促销（集团专用）产品5",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 5"
+],
+"COTPA6": [
+"在线旅游平台预付促销（集团专用）产品6",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 6"
+],
+"COTPA7": [
+"在线旅游平台预付促销（集团专用）产品7",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 7"
+],
+"COTPA8": [
+"在线旅游平台预付促销（集团专用）产品8",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 8"
+],
+"COTPA9": [
+"在线旅游平台预付促销（集团专用）产品9",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 9"
+],
+"COTPA10": [
+"在线旅游平台预付促销（集团专用）产品10",
+"Online Travel Platform Advance Payment Promotion (Group Code) Product 10"
+],
+"OTPP1": [
+"在线旅游平台打包产品1",
+"Online Travel Platform Package Product 1"
+],
+"OTPP2": [
+"在线旅游平台打包产品2",
+"Online Travel Platform Package Product 2"
+],
+"OTPP3": [
+"在线旅游平台打包产品3",
+"Online Travel Platform Package Product 3"
+],
+"OTPP4": [
+"在线旅游平台打包产品4",
+"Online Travel Platform Package Product 4"
+],
+"OTPP5": [
+"在线旅游平台打包产品5",
+"Online Travel Platform Package Product 5"
+],
+"OTPP6": [
+"在线旅游平台打包产品6",
+"Online Travel Platform Package Product 6"
+],
+"OTPP7": [
+"在线旅游平台打包产品7",
+"Online Travel Platform Package Product 7"
+],
+"OTPP8": [
+"在线旅游平台打包产品8",
+"Online Travel Platform Package Product 8"
+],
+"OTPP9": [
+"在线旅游平台打包产品9",
+"Online Travel Platform Package Product 9"
+],
+"OTPP10": [
+"在线旅游平台打包产品10",
+"Online Travel Platform Package Product 10"
+],
+"OTPP11": [
+"在线旅游平台打包产品11",
+"Online Travel Platform Package Product 11"
+],
+"OTPP12": [
+"在线旅游平台打包产品12",
+"Online Travel Platform Package Product 12"
+],
+"OTPP13": [
+"在线旅游平台打包产品13",
+"Online Travel Platform Package Product 13"
+],
+"OTPP14": [
+"在线旅游平台打包产品14",
+"Online Travel Platform Package Product 14"
+],
+"OTPP15": [
+"在线旅游平台打包产品15",
+"Online Travel Platform Package Product 15"
+],
+"COTPP1": [
+"在线旅游平台打包（集团专用）产品1",
+"Online Travel Platform Package (Group Code) Product 1"
+],
+"COTPP2": [
+"在线旅游平台打包（集团专用）产品2",
+"Online Travel Platform Package (Group Code) Product 2"
+],
+"COTPP3": [
+"在线旅游平台打包（集团专用）产品3",
+"Online Travel Platform Package (Group Code) Product 3"
+],
+"COTPP4": [
+"在线旅游平台打包（集团专用）产品4",
+"Online Travel Platform Package (Group Code) Product 4"
+],
+"COTPP5": [
+"在线旅游平台打包（集团专用）产品5",
+"Online Travel Platform Package (Group Code) Product 5"
+],
+"COTPP6": [
+"在线旅游平台打包（集团专用）产品6",
+"Online Travel Platform Package (Group Code) Product 6"
+],
+"COTPP7": [
+"在线旅游平台打包（集团专用）产品7",
+"Online Travel Platform Package (Group Code) Product 7"
+],
+"COTPP8": [
+"在线旅游平台打包（集团专用）产品8",
+"Online Travel Platform Package (Group Code) Product 8"
+],
+"COTPP9": [
+"在线旅游平台打包（集团专用）产品9",
+"Online Travel Platform Package (Group Code) Product 9"
+],
+"COTPP10": [
+"在线旅游平台打包（集团专用）产品10",
+"Online Travel Platform Package (Group Code) Product 10"
+],
+"COTPP11": [
+"在线旅游平台打包（集团专用）产品11",
+"Online Travel Platform Package (Group Code) Product 11"
+],
+"COTPP12": [
+"在线旅游平台打包（集团专用）产品12",
+"Online Travel Platform Package (Group Code) Product 12"
+],
+"COTPP13": [
+"在线旅游平台打包（集团专用）产品13",
+"Online Travel Platform Package (Group Code) Product 13"
+],
+"COTPP14": [
+"在线旅游平台打包（集团专用）产品14",
+"Online Travel Platform Package (Group Code) Product 14"
+],
+"COTPP15": [
+"在线旅游平台打包（集团专用）产品15",
+"Online Travel Platform Package (Group Code) Product 15"
+],
+"WEM": [
+"自媒体平台最优卖价（不含早）",
+"We Media Platform Best Rate (Room Only)"
+],
+"WEM1B": [
+"最优卖价（含单早）",
+"WEM  (Single Breakfast)"
+],
+"WEMP2B": [
+"最优卖价（含双早）",
+"WEM P (Double Breakfast)"
+],
+"WEMNB": [
+"最优卖价（含单或双或多人早餐）",
+"WEM  (Multiple Breakfasts)"
+],
+"WEMD1": [
+"自媒体平台提前预订促销产品1",
+"We Media Platform Advance Purchase Promotion Product 1"
+],
+"WEMD2": [
+"自媒体平台提前预订促销产品2",
+"We Media Platform Advance Purchase Promotion Product 2"
+],
+"WEMD3": [
+"自媒体平台提前预订促销产品3",
+"We Media Platform Advance Purchase Promotion Product 3"
+],
+"WEMD4": [
+"自媒体平台提前预订促销产品4",
+"We Media Platform Advance Purchase Promotion Product 4"
+],
+"WEMD5": [
+"自媒体平台提前预订促销产品5",
+"We Media Platform Advance Purchase Promotion Product 5"
+],
+"WEMD6": [
+"自媒体平台提前预订促销产品6",
+"We Media Platform Advance Purchase Promotion Product 6"
+],
+"WEMD7": [
+"自媒体平台提前预订促销产品7",
+"We Media Platform Advance Purchase Promotion Product 7"
+],
+"WEMD8": [
+"自媒体平台提前预订促销产品8",
+"We Media Platform Advance Purchase Promotion Product 8"
+],
+"WEMD9": [
+"自媒体平台提前预订促销产品9",
+"We Media Platform Advance Purchase Promotion Product 9"
+],
+"WEMD10": [
+"自媒体平台提前预订促销产品10",
+"We Media Platform Advance Purchase Promotion Product 10"
+],
+"WEMD11": [
+"自媒体平台提前预订促销产品11",
+"We Media Platform Advance Purchase Promotion Product 11"
+],
+"WEMD12": [
+"自媒体平台提前预订促销产品12",
+"We Media Platform Advance Purchase Promotion Product 12"
+],
+"WEMD13": [
+"自媒体平台提前预订促销产品13",
+"We Media Platform Advance Purchase Promotion Product 13"
+],
+"WEMD14": [
+"自媒体平台提前预订促销产品14",
+"We Media Platform Advance Purchase Promotion Product 14"
+],
+"WEMD15": [
+"自媒体平台提前预订促销产品15",
+"We Media Platform Advance Purchase Promotion Product 15"
+],
+"CWEMD1": [
+"自媒体平台提前预订促销（集团专用）产品1",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 1"
+],
+"CWEMD2": [
+"自媒体平台提前预订促销（集团专用）产品2",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 2"
+],
+"CWEMD3": [
+"自媒体平台提前预订促销（集团专用）产品3",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 3"
+],
+"CWEMD4": [
+"自媒体平台提前预订促销（集团专用）产品4",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 4"
+],
+"CWEMD5": [
+"自媒体平台提前预订促销（集团专用）产品5",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 5"
+],
+"CWEMD6": [
+"自媒体平台提前预订促销（集团专用）产品6",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 6"
+],
+"CWEMD7": [
+"自媒体平台提前预订促销（集团专用）产品7",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 7"
+],
+"CWEMD8": [
+"自媒体平台提前预订促销（集团专用）产品8",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 8"
+],
+"CWEMD9": [
+"自媒体平台提前预订促销（集团专用）产品9",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 9"
+],
+"CWEMD10": [
+"自媒体平台提前预订促销（集团专用）产品10",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 10"
+],
+"CWEMD11": [
+"自媒体平台提前预订促销（集团专用）产品11",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 11"
+],
+"CWEMD12": [
+"自媒体平台提前预订促销（集团专用）产品12",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 12"
+],
+"CWEMD13": [
+"自媒体平台提前预订促销（集团专用）产品13",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 13"
+],
+"CWEMD14": [
+"自媒体平台提前预订促销（集团专用）产品14",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 14"
+],
+"CWEMD15": [
+"自媒体平台提前预订促销（集团专用）产品15",
+"We Media Platform Advance Purchase Promotion (Group Code) Product 15"
+],
+"WEML1": [
+"自媒体平台连住促销产品1",
+"We Media Platform Length-of-Stay Promotion Product 1"
+],
+"WEML2": [
+"自媒体平台连住促销产品2",
+"We Media Platform Length-of-Stay Promotion Product 2"
+],
+"WEML3": [
+"自媒体平台连住促销产品3",
+"We Media Platform Length-of-Stay Promotion Product 3"
+],
+"WEML4": [
+"自媒体平台连住促销产品4",
+"We Media Platform Length-of-Stay Promotion Product 4"
+],
+"WEML5": [
+"自媒体平台连住促销产品5",
+"We Media Platform Length-of-Stay Promotion Product 5"
+],
+"WEML6": [
+"自媒体平台连住促销产品6",
+"We Media Platform Length-of-Stay Promotion Product 6"
+],
+"WEML7": [
+"自媒体平台连住促销产品7",
+"We Media Platform Length-of-Stay Promotion Product 7"
+],
+"WEML8": [
+"自媒体平台连住促销产品8",
+"We Media Platform Length-of-Stay Promotion Product 8"
+],
+"WEML9": [
+"自媒体平台连住促销产品9",
+"We Media Platform Length-of-Stay Promotion Product 9"
+],
+"WEML10": [
+"自媒体平台连住促销产品10",
+"We Media Platform Length-of-Stay Promotion Product 10"
+],
+"CWEML1": [
+"自媒体平台连住促销（集团专用）产品1",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 1"
+],
+"CWEML2": [
+"自媒体平台连住促销（集团专用）产品2",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 2"
+],
+"CWEML3": [
+"自媒体平台连住促销（集团专用）产品3",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 3"
+],
+"CWEML4": [
+"自媒体平台连住促销（集团专用）产品4",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 4"
+],
+"CWEML5": [
+"自媒体平台连住促销（集团专用）产品5",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 5"
+],
+"CWEML6": [
+"自媒体平台连住促销（集团专用）产品6",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 6"
+],
+"CWEML7": [
+"自媒体平台连住促销（集团专用）产品7",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 7"
+],
+"CWEML8": [
+"自媒体平台连住促销（集团专用）产品8",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 8"
+],
+"CWEML9": [
+"自媒体平台连住促销（集团专用）产品9",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 9"
+],
+"CWEML10": [
+"自媒体平台连住促销（集团专用）产品10",
+"We Media Platform Length-of-Stay Promotion (Group Code) Product 10"
+],
+"WEMA1": [
+"自媒体平台预付促销产品1",
+"We Media Platform Advance Payment Promotion Product 1"
+],
+"WEMA2": [
+"自媒体平台预付促销产品2",
+"We Media Platform Advance Payment Promotion Product 2"
+],
+"WEMA3": [
+"自媒体平台预付促销产品3",
+"We Media Platform Advance Payment Promotion Product 3"
+],
+"WEMA4": [
+"自媒体平台预付促销产品4",
+"We Media Platform Advance Payment Promotion Product 4"
+],
+"WEMA5": [
+"自媒体平台预付促销产品5",
+"We Media Platform Advance Payment Promotion Product 5"
+],
+"WEMA6": [
+"自媒体平台预付促销产品6",
+"We Media Platform Advance Payment Promotion Product 6"
+],
+"WEMA7": [
+"自媒体平台预付促销产品7",
+"We Media Platform Advance Payment Promotion Product 7"
+],
+"WEMA8": [
+"自媒体平台预付促销产品8",
+"We Media Platform Advance Payment Promotion Product 8"
+],
+"WEMA9": [
+"自媒体平台预付促销产品9",
+"We Media Platform Advance Payment Promotion Product 9"
+],
+"WEMA10": [
+"自媒体平台预付促销产品10",
+"We Media Platform Advance Payment Promotion Product 10"
+],
+"CWEMA1": [
+"自媒体平台预付促销（集团专用）产品1",
+"We Media Platform Advance Payment Promotion (Group Code) Product 1"
+],
+"CWEMA2": [
+"自媒体平台预付促销（集团专用）产品2",
+"We Media Platform Advance Payment Promotion (Group Code) Product 2"
+],
+"CWEMA3": [
+"自媒体平台预付促销（集团专用）产品3",
+"We Media Platform Advance Payment Promotion (Group Code) Product 3"
+],
+"CWEMA4": [
+"自媒体平台预付促销（集团专用）产品4",
+"We Media Platform Advance Payment Promotion (Group Code) Product 4"
+],
+"CWEMA5": [
+"自媒体平台预付促销（集团专用）产品5",
+"We Media Platform Advance Payment Promotion (Group Code) Product 5"
+],
+"CWEMA6": [
+"自媒体平台预付促销（集团专用）产品6",
+"We Media Platform Advance Payment Promotion (Group Code) Product 6"
+],
+"CWEMA7": [
+"自媒体平台预付促销（集团专用）产品7",
+"We Media Platform Advance Payment Promotion (Group Code) Product 7"
+],
+"CWEMA8": [
+"自媒体平台预付促销（集团专用）产品8",
+"We Media Platform Advance Payment Promotion (Group Code) Product 8"
+],
+"CWEMA9": [
+"自媒体平台预付促销（集团专用）产品9",
+"We Media Platform Advance Payment Promotion (Group Code) Product 9"
+],
+"CWEMA10": [
+"自媒体平台预付促销（集团专用）产品10",
+"We Media Platform Advance Payment Promotion (Group Code) Product 10"
+],
+"WEMP1": [
+"自媒体平台打包产品1",
+"We Media Platform Package Product 1"
+],
+"WEMP2": [
+"自媒体平台打包产品2",
+"We Media Platform Package Product 2"
+],
+"WEMP3": [
+"自媒体平台打包产品3",
+"We Media Platform Package Product 3"
+],
+"WEMP4": [
+"自媒体平台打包产品4",
+"We Media Platform Package Product 4"
+],
+"WEMP5": [
+"自媒体平台打包产品5",
+"We Media Platform Package Product 5"
+],
+"WEMP6": [
+"自媒体平台打包产品6",
+"We Media Platform Package Product 6"
+],
+"WEMP7": [
+"自媒体平台打包产品7",
+"We Media Platform Package Product 7"
+],
+"WEMP8": [
+"自媒体平台打包产品8",
+"We Media Platform Package Product 8"
+],
+"WEMP9": [
+"自媒体平台打包产品9",
+"We Media Platform Package Product 9"
+],
+"WEMP10": [
+"自媒体平台打包产品10",
+"We Media Platform Package Product 10"
+],
+"WEMP11": [
+"自媒体平台打包产品11",
+"We Media Platform Package Product 11"
+],
+"WEMP12": [
+"自媒体平台打包产品12",
+"We Media Platform Package Product 12"
+],
+"WEMP13": [
+"自媒体平台打包产品13",
+"We Media Platform Package Product 13"
+],
+"WEMP14": [
+"自媒体平台打包产品14",
+"We Media Platform Package Product 14"
+],
+"WEMP15": [
+"自媒体平台打包产品15",
+"We Media Platform Package Product 15"
+],
+"CWEMP1": [
+"自媒体平台打包（集团专用）产品1",
+"We Media Platform Package (Group Code) Product 1"
+],
+"CWEMP2": [
+"自媒体平台打包（集团专用）产品2",
+"We Media Platform Package (Group Code) Product 2"
+],
+"CWEMP3": [
+"自媒体平台打包（集团专用）产品3",
+"We Media Platform Package (Group Code) Product 3"
+],
+"CWEMP4": [
+"自媒体平台打包（集团专用）产品4",
+"We Media Platform Package (Group Code) Product 4"
+],
+"CWEMP5": [
+"自媒体平台打包（集团专用）产品5",
+"We Media Platform Package (Group Code) Product 5"
+],
+"CWEMP6": [
+"自媒体平台打包（集团专用）产品6",
+"We Media Platform Package (Group Code) Product 6"
+],
+"CWEMP7": [
+"自媒体平台打包（集团专用）产品7",
+"We Media Platform Package (Group Code) Product 7"
+],
+"CWEMP8": [
+"自媒体平台打包（集团专用）产品8",
+"We Media Platform Package (Group Code) Product 8"
+],
+"CWEMP9": [
+"自媒体平台打包（集团专用）产品9",
+"We Media Platform Package (Group Code) Product 9"
+],
+"CWEMP10": [
+"自媒体平台打包（集团专用）产品10",
+"We Media Platform Package (Group Code) Product 10"
+],
+"CWEMP11": [
+"自媒体平台打包（集团专用）产品11",
+"We Media Platform Package (Group Code) Product 11"
+],
+"CWEMP12": [
+"自媒体平台打包（集团专用）产品12",
+"We Media Platform Package (Group Code) Product 12"
+],
+"CWEMP13": [
+"自媒体平台打包（集团专用）产品13",
+"We Media Platform Package (Group Code) Product 13"
+],
+"CWEMP14": [
+"自媒体平台打包（集团专用）产品14",
+"We Media Platform Package (Group Code) Product 14"
+],
+"CWEMP15": [
+"自媒体平台打包（集团专用）产品15",
+"We Media Platform Package (Group Code) Product 15"
+],
+"CORL1": [
+"集团用A类协议价单早",
+"Group Corporate Rate (LRA) 1"
+],
+"CORL2": [
+"集团用A类协议价双早",
+"Group Corporate Rate (LRA) 2"
+],
+"CORL3": [
+"集团用B类协议价单早",
+"Group Corporate Rate (LRA) 3"
+],
+"CORL4": [
+"集团用B类协议价双早",
+"Group Corporate Rate (LRA) 4"
+],
+"CORL5": [
+"集团用LRA公司协议价 5",
+"Group Corporate Rate (LRA) 5"
+],
+"CORL6": [
+"集团用LRA公司协议价 6",
+"Group Corporate Rate (LRA) 6"
+],
+"CORL7": [
+"集团用LRA公司协议价 7",
+"Group Corporate Rate (LRA) 7"
+],
+"CORL8": [
+"集团用LRA公司协议价 8",
+"Group Corporate Rate (LRA) 8"
+],
+"CORL9": [
+"集团用LRA公司协议价 9",
+"Group Corporate Rate (LRA) 9"
+],
+"CORL10": [
+"集团用LRA公司协议价 10",
+"Group Corporate Rate (LRA) 10"
+],
+"CORL11": [
+"集团用LRA公司协议价 11",
+"Group Corporate Rate (LRA) 11"
+],
+"CORL12": [
+"集团用LRA公司协议价 12",
+"Group Corporate Rate (LRA) 12"
+],
+"CORL13": [
+"集团用LRA公司协议价 13",
+"Group Corporate Rate (LRA) 13"
+],
+"CORL14": [
+"集团用LRA公司协议价 14",
+"Group Corporate Rate (LRA) 14"
+],
+"CORL15": [
+"集团用LRA公司协议价 15",
+"Group Corporate Rate (LRA) 15"
+],
+"CORL16": [
+"集团用LRA公司协议价 16",
+"Group Corporate Rate (LRA) 16"
+],
+"CORL17": [
+"集团用LRA公司协议价 17",
+"Group Corporate Rate (LRA) 17"
+],
+"CORL18": [
+"集团用LRA公司协议价 18",
+"Group Corporate Rate (LRA) 18"
+],
+"CORL19": [
+"集团用LRA公司协议价 19",
+"Group Corporate Rate (LRA) 19"
+],
+"CORL20": [
+"集团用LRA公司协议价 20",
+"Group Corporate Rate (LRA) 20"
+],
+"CORL21": [
+"集团用LRA公司协议价 21",
+"Group Corporate Rate (LRA) 21"
+],
+"CORL22": [
+"集团用LRA公司协议价 22",
+"Group Corporate Rate (LRA) 22"
+],
+"CORL23": [
+"集团用LRA公司协议价 23",
+"Group Corporate Rate (LRA) 23"
+],
+"CORL24": [
+"集团用LRA公司协议价 24",
+"Group Corporate Rate (LRA) 24"
+],
+"CORL25": [
+"集团用LRA公司协议价 25",
+"Group Corporate Rate (LRA) 25"
+],
+"CORL26": [
+"集团用LRA公司协议价 26",
+"Group Corporate Rate (LRA) 26"
+],
+"CORL27": [
+"集团用LRA公司协议价 27",
+"Group Corporate Rate (LRA) 27"
+],
+"CORL28": [
+"集团用LRA公司协议价 28",
+"Group Corporate Rate (LRA) 28"
+],
+"CORL29": [
+"集团用LRA公司协议价 29",
+"Group Corporate Rate (LRA) 29"
+],
+"CORL30": [
+"集团用LRA公司协议价 30",
+"Group Corporate Rate (LRA) 30"
+],
+"CORL31": [
+"集团用LRA公司协议价 31",
+"Group Corporate Rate (LRA) 31"
+],
+"CORL32": [
+"集团用LRA公司协议价 32",
+"Group Corporate Rate (LRA) 32"
+],
+"CORL33": [
+"集团用LRA公司协议价 33",
+"Group Corporate Rate (LRA) 33"
+],
+"CORL34": [
+"集团用LRA公司协议价 34",
+"Group Corporate Rate (LRA) 34"
+],
+"CORL35": [
+"集团用LRA公司协议价 35",
+"Group Corporate Rate (LRA) 35"
+],
+"CORL36": [
+"集团用LRA公司协议价 36",
+"Group Corporate Rate (LRA) 36"
+],
+"CORL37": [
+"集团用LRA公司协议价 37",
+"Group Corporate Rate (LRA) 37"
+],
+"CORL38": [
+"集团用LRA公司协议价 38",
+"Group Corporate Rate (LRA) 38"
+],
+"CORL39": [
+"集团用LRA公司协议价 39",
+"Group Corporate Rate (LRA) 39"
+],
+"CORL40": [
+"集团用LRA公司协议价 40",
+"Group Corporate Rate (LRA) 40"
+],
+"CORL41": [
+"集团用LRA公司协议价 41",
+"Group Corporate Rate (LRA) 41"
+],
+"CORL42": [
+"集团用LRA公司协议价 42",
+"Group Corporate Rate (LRA) 42"
+],
+"CORL43": [
+"集团用LRA公司协议价 43",
+"Group Corporate Rate (LRA) 43"
+],
+"CORL44": [
+"集团用LRA公司协议价 44",
+"Group Corporate Rate (LRA) 44"
+],
+"CORL45": [
+"集团用LRA公司协议价 45",
+"Group Corporate Rate (LRA) 45"
+],
+"CORL46": [
+"集团用LRA公司协议价 46",
+"Group Corporate Rate (LRA) 46"
+],
+"CORL47": [
+"集团用LRA公司协议价 47",
+"Group Corporate Rate (LRA) 47"
+],
+"CORL48": [
+"集团用LRA公司协议价 48",
+"Group Corporate Rate (LRA) 48"
+],
+"CORL49": [
+"集团用LRA公司协议价 49",
+"Group Corporate Rate (LRA) 49"
+],
+"CORL50": [
+"集团用LRA公司协议价 50",
+"Group Corporate Rate (LRA) 50"
+],
+"CLRA1": [
+"集团用A类协议价单早",
+"Group Corporate Rate (LRA) 1"
+],
+"CLRA2": [
+"集团用A类协议价双早",
+"Group Corporate Rate (LRA) 2"
+],
+"CLRA3": [
+"集团用B类协议价单早",
+"Group Corporate Rate (LRA) 3"
+],
+"CLRA4": [
+"集团用B类协议价双早",
+"Group Corporate Rate (LRA) 4"
+],
+"CLRA5": [
+"集团用LRA公司协议价 5",
+"Group Corporate Rate (LRA) 5"
+],
+"CLRA6": [
+"集团用LRA公司协议价 6",
+"Group Corporate Rate (LRA) 6"
+],
+"CLRA7": [
+"集团用LRA公司协议价 7",
+"Group Corporate Rate (LRA) 7"
+],
+"CLRA8": [
+"集团用LRA公司协议价 8",
+"Group Corporate Rate (LRA) 8"
+],
+"CLRA9": [
+"集团用LRA公司协议价 9",
+"Group Corporate Rate (LRA) 9"
+],
+"CLRA10": [
+"集团用LRA公司协议价 10",
+"Group Corporate Rate (LRA) 10"
+],
+"CLRA11": [
+"集团用LRA公司协议价 11",
+"Group Corporate Rate (LRA) 11"
+],
+"CLRA12": [
+"集团用LRA公司协议价 12",
+"Group Corporate Rate (LRA) 12"
+],
+"CLRA13": [
+"集团用LRA公司协议价 13",
+"Group Corporate Rate (LRA) 13"
+],
+"CLRA14": [
+"集团用LRA公司协议价 14",
+"Group Corporate Rate (LRA) 14"
+],
+"CLRA15": [
+"集团用LRA公司协议价 15",
+"Group Corporate Rate (LRA) 15"
+],
+"CLRA16": [
+"集团用LRA公司协议价 16",
+"Group Corporate Rate (LRA) 16"
+],
+"CLRA17": [
+"集团用LRA公司协议价 17",
+"Group Corporate Rate (LRA) 17"
+],
+"CLRA18": [
+"集团用LRA公司协议价 18",
+"Group Corporate Rate (LRA) 18"
+],
+"CLRA19": [
+"集团用LRA公司协议价 19",
+"Group Corporate Rate (LRA) 19"
+],
+"CLRA20": [
+"集团用LRA公司协议价 20",
+"Group Corporate Rate (LRA) 20"
+],
+"CLRA21": [
+"集团用LRA公司协议价 21",
+"Group Corporate Rate (LRA) 21"
+],
+"CLRA22": [
+"集团用LRA公司协议价 22",
+"Group Corporate Rate (LRA) 22"
+],
+"CLRA23": [
+"集团用LRA公司协议价 23",
+"Group Corporate Rate (LRA) 23"
+],
+"CLRA24": [
+"集团用LRA公司协议价 24",
+"Group Corporate Rate (LRA) 24"
+],
+"CLRA25": [
+"集团用LRA公司协议价 25",
+"Group Corporate Rate (LRA) 25"
+],
+"CLRA26": [
+"集团用LRA公司协议价 26",
+"Group Corporate Rate (LRA) 26"
+],
+"CLRA27": [
+"集团用LRA公司协议价 27",
+"Group Corporate Rate (LRA) 27"
+],
+"CLRA28": [
+"集团用LRA公司协议价 28",
+"Group Corporate Rate (LRA) 28"
+],
+"CLRA29": [
+"集团用LRA公司协议价 29",
+"Group Corporate Rate (LRA) 29"
+],
+"CLRA30": [
+"集团用LRA公司协议价 30",
+"Group Corporate Rate (LRA) 30"
+],
+"CLRA31": [
+"集团用LRA公司协议价 31",
+"Group Corporate Rate (LRA) 31"
+],
+"CLRA32": [
+"集团用LRA公司协议价 32",
+"Group Corporate Rate (LRA) 32"
+],
+"CLRA33": [
+"集团用LRA公司协议价 33",
+"Group Corporate Rate (LRA) 33"
+],
+"CLRA34": [
+"集团用LRA公司协议价 34",
+"Group Corporate Rate (LRA) 34"
+],
+"CLRA35": [
+"集团用LRA公司协议价 35",
+"Group Corporate Rate (LRA) 35"
+],
+"CLRA36": [
+"集团用LRA公司协议价 36",
+"Group Corporate Rate (LRA) 36"
+],
+"CLRA37": [
+"集团用LRA公司协议价 37",
+"Group Corporate Rate (LRA) 37"
+],
+"CLRA38": [
+"集团用LRA公司协议价 38",
+"Group Corporate Rate (LRA) 38"
+],
+"CLRA39": [
+"集团用LRA公司协议价 39",
+"Group Corporate Rate (LRA) 39"
+],
+"CLRA40": [
+"集团用LRA公司协议价 40",
+"Group Corporate Rate (LRA) 40"
+],
+"CLRA41": [
+"集团用LRA公司协议价 41",
+"Group Corporate Rate (LRA) 41"
+],
+"CLRA42": [
+"集团用LRA公司协议价 42",
+"Group Corporate Rate (LRA) 42"
+],
+"CLRA43": [
+"集团用LRA公司协议价 43",
+"Group Corporate Rate (LRA) 43"
+],
+"CLRA44": [
+"集团用LRA公司协议价 44",
+"Group Corporate Rate (LRA) 44"
+],
+"CLRA45": [
+"集团用LRA公司协议价 45",
+"Group Corporate Rate (LRA) 45"
+],
+"CLRA46": [
+"集团用LRA公司协议价 46",
+"Group Corporate Rate (LRA) 46"
+],
+"CLRA47": [
+"集团用LRA公司协议价 47",
+"Group Corporate Rate (LRA) 47"
+],
+"CLRA48": [
+"集团用LRA公司协议价 48",
+"Group Corporate Rate (LRA) 48"
+],
+"CLRA49": [
+"集团用LRA公司协议价 49",
+"Group Corporate Rate (LRA) 49"
+],
+"CLRA50": [
+"集团用LRA公司协议价 50",
+"Group Corporate Rate (LRA) 50"
+],
+"NLA1": [
+"A类协议价单早",
+"Corporate Rate (NLA) 1"
+],
+"NLA2": [
+"A类协议价双早",
+"Corporate Rate (NLA) 2"
+],
+"NLA3": [
+"B类协议价单早",
+"Corporate Rate (NLA) 3"
+],
+"NLA4": [
+"B类协议价双早",
+"Corporate Rate (NLA) 4"
+],
+"NLA5": [
+"NLA公司协议价 5",
+"Corporate Rate (NLA) 5"
+],
+"NLA6": [
+"NLA公司协议价 6",
+"Corporate Rate (NLA) 6"
+],
+"NLA7": [
+"NLA公司协议价 7",
+"Corporate Rate (NLA) 7"
+],
+"NLA8": [
+"NLA公司协议价 8",
+"Corporate Rate (NLA) 8"
+],
+"NLA9": [
+"NLA公司协议价 9",
+"Corporate Rate (NLA) 9"
+],
+"NLA10": [
+"NLA公司协议价 10",
+"Corporate Rate (NLA) 10"
+],
+"NLA11": [
+"NLA公司协议价 11",
+"Corporate Rate (NLA) 11"
+],
+"NLA12": [
+"NLA公司协议价 12",
+"Corporate Rate (NLA) 12"
+],
+"NLA13": [
+"NLA公司协议价 13",
+"Corporate Rate (NLA) 13"
+],
+"NLA14": [
+"NLA公司协议价 14",
+"Corporate Rate (NLA) 14"
+],
+"NLA15": [
+"NLA公司协议价 15",
+"Corporate Rate (NLA) 15"
+],
+"NLA16": [
+"NLA公司协议价 16",
+"Corporate Rate (NLA) 16"
+],
+"NLA17": [
+"NLA公司协议价 17",
+"Corporate Rate (NLA) 17"
+],
+"NLA18": [
+"NLA公司协议价 18",
+"Corporate Rate (NLA) 18"
+],
+"NLA19": [
+"NLA公司协议价 19",
+"Corporate Rate (NLA) 19"
+],
+"NLA20": [
+"NLA公司协议价 20",
+"Corporate Rate (NLA) 20"
+],
+"NLA21": [
+"NLA公司协议价 21",
+"Corporate Rate (NLA) 21"
+],
+"NLA22": [
+"NLA公司协议价 22",
+"Corporate Rate (NLA) 22"
+],
+"NLA23": [
+"NLA公司协议价 23",
+"Corporate Rate (NLA) 23"
+],
+"NLA24": [
+"NLA公司协议价 24",
+"Corporate Rate (NLA) 24"
+],
+"NLA25": [
+"NLA公司协议价 25",
+"Corporate Rate (NLA) 25"
+],
+"NLA26": [
+"NLA公司协议价 26",
+"Corporate Rate (NLA) 26"
+],
+"NLA27": [
+"NLA公司协议价 27",
+"Corporate Rate (NLA) 27"
+],
+"NLA28": [
+"NLA公司协议价 28",
+"Corporate Rate (NLA) 28"
+],
+"NLA29": [
+"NLA公司协议价 29",
+"Corporate Rate (NLA) 29"
+],
+"NLA30": [
+"NLA公司协议价 30",
+"Corporate Rate (NLA) 30"
+],
+"NLA31": [
+"NLA公司协议价 31",
+"Corporate Rate (NLA) 31"
+],
+"NLA32": [
+"NLA公司协议价 32",
+"Corporate Rate (NLA) 32"
+],
+"NLA33": [
+"NLA公司协议价 33",
+"Corporate Rate (NLA) 33"
+],
+"NLA34": [
+"NLA公司协议价 34",
+"Corporate Rate (NLA) 34"
+],
+"NLA35": [
+"NLA公司协议价 35",
+"Corporate Rate (NLA) 35"
+],
+"NLA36": [
+"NLA公司协议价 36",
+"Corporate Rate (NLA) 36"
+],
+"NLA37": [
+"NLA公司协议价 37",
+"Corporate Rate (NLA) 37"
+],
+"NLA38": [
+"NLA公司协议价 38",
+"Corporate Rate (NLA) 38"
+],
+"NLA39": [
+"NLA公司协议价 39",
+"Corporate Rate (NLA) 39"
+],
+"NLA40": [
+"NLA公司协议价 40",
+"Corporate Rate (NLA) 40"
+],
+"NLA41": [
+"NLA公司协议价 41",
+"Corporate Rate (NLA) 41"
+],
+"NLA42": [
+"NLA公司协议价 42",
+"Corporate Rate (NLA) 42"
+],
+"NLA43": [
+"NLA公司协议价 43",
+"Corporate Rate (NLA) 43"
+],
+"NLA44": [
+"NLA公司协议价 44",
+"Corporate Rate (NLA) 44"
+],
+"NLA45": [
+"NLA公司协议价 45",
+"Corporate Rate (NLA) 45"
+],
+"NLA46": [
+"NLA公司协议价 46",
+"Corporate Rate (NLA) 46"
+],
+"NLA47": [
+"NLA公司协议价 47",
+"Corporate Rate (NLA) 47"
+],
+"NLA48": [
+"NLA公司协议价 48",
+"Corporate Rate (NLA) 48"
+],
+"NLA49": [
+"NLA公司协议价 49",
+"Corporate Rate (NLA) 49"
+],
+"NLA50": [
+"NLA公司协议价 50",
+"Corporate Rate (NLA) 50"
+],
+"NLA51": [
+"NLA公司协议价 51",
+"Corporate Rate (NLA) 51"
+],
+"NLA52": [
+"NLA公司协议价 52",
+"Corporate Rate (NLA) 52"
+],
+"NLA53": [
+"NLA公司协议价 53",
+"Corporate Rate (NLA) 53"
+],
+"NLA54": [
+"NLA公司协议价 54",
+"Corporate Rate (NLA) 54"
+],
+"NLA55": [
+"NLA公司协议价 55",
+"Corporate Rate (NLA) 55"
+],
+"NLA56": [
+"NLA公司协议价 56",
+"Corporate Rate (NLA) 56"
+],
+"NLA57": [
+"NLA公司协议价 57",
+"Corporate Rate (NLA) 57"
+],
+"NLA58": [
+"NLA公司协议价 58",
+"Corporate Rate (NLA) 58"
+],
+"NLA59": [
+"NLA公司协议价 59",
+"Corporate Rate (NLA) 59"
+],
+"NLA60": [
+"NLA公司协议价 60",
+"Corporate Rate (NLA) 60"
+],
+"CNLA1": [
+"集团用A类协议价单早",
+"Group Corporate Rate (NLA) 1"
+],
+"CNLA2": [
+"集团用A类协议价双早",
+"Group Corporate Rate (NLA) 2"
+],
+"CNLA3": [
+"集团用B类协议价单早",
+"Group Corporate Rate (NLA) 3"
+],
+"CNLA4": [
+"集团用B类协议价双早",
+"Group Corporate Rate (NLA) 4"
+],
+"CNLA5": [
+"集团用NLA公司协议价 5",
+"Group Corporate Rate (NLA) 5"
+],
+"CNLA6": [
+"集团用NLA公司协议价 6",
+"Group Corporate Rate (NLA) 6"
+],
+"CNLA7": [
+"集团用NLA公司协议价 7",
+"Group Corporate Rate (NLA) 7"
+],
+"CNLA8": [
+"集团用NLA公司协议价 8",
+"Group Corporate Rate (NLA) 8"
+],
+"CNLA9": [
+"集团用NLA公司协议价 9",
+"Group Corporate Rate (NLA) 9"
+],
+"CNLA10": [
+"集团用NLA公司协议价 10",
+"Group Corporate Rate (NLA) 10"
+],
+"CNLA11": [
+"集团用NLA公司协议价 11",
+"Group Corporate Rate (NLA) 11"
+],
+"CNLA12": [
+"集团用NLA公司协议价 12",
+"Group Corporate Rate (NLA) 12"
+],
+"CNLA13": [
+"集团用NLA公司协议价 13",
+"Group Corporate Rate (NLA) 13"
+],
+"CNLA14": [
+"集团用NLA公司协议价 14",
+"Group Corporate Rate (NLA) 14"
+],
+"CNLA15": [
+"集团用NLA公司协议价 15",
+"Group Corporate Rate (NLA) 15"
+],
+"CNLA16": [
+"集团用NLA公司协议价 16",
+"Group Corporate Rate (NLA) 16"
+],
+"CNLA17": [
+"集团用NLA公司协议价 17",
+"Group Corporate Rate (NLA) 17"
+],
+"CNLA18": [
+"集团用NLA公司协议价 18",
+"Group Corporate Rate (NLA) 18"
+],
+"CNLA19": [
+"集团用NLA公司协议价 19",
+"Group Corporate Rate (NLA) 19"
+],
+"CNLA20": [
+"集团用NLA公司协议价 20",
+"Group Corporate Rate (NLA) 20"
+],
+"CNLA21": [
+"集团用NLA公司协议价 21",
+"Group Corporate Rate (NLA) 21"
+],
+"CNLA22": [
+"集团用NLA公司协议价 22",
+"Group Corporate Rate (NLA) 22"
+],
+"CNLA23": [
+"集团用NLA公司协议价 23",
+"Group Corporate Rate (NLA) 23"
+],
+"CNLA24": [
+"集团用NLA公司协议价 24",
+"Group Corporate Rate (NLA) 24"
+],
+"CNLA25": [
+"集团用NLA公司协议价 25",
+"Group Corporate Rate (NLA) 25"
+],
+"CNLA26": [
+"集团用NLA公司协议价 26",
+"Group Corporate Rate (NLA) 26"
+],
+"CNLA27": [
+"集团用NLA公司协议价 27",
+"Group Corporate Rate (NLA) 27"
+],
+"CNLA28": [
+"集团用NLA公司协议价 28",
+"Group Corporate Rate (NLA) 28"
+],
+"CNLA29": [
+"集团用NLA公司协议价 29",
+"Group Corporate Rate (NLA) 29"
+],
+"CNLA30": [
+"集团用NLA公司协议价 30",
+"Group Corporate Rate (NLA) 30"
+],
+"CNLA31": [
+"集团用NLA公司协议价 31",
+"Group Corporate Rate (NLA) 31"
+],
+"CNLA32": [
+"集团用NLA公司协议价 32",
+"Group Corporate Rate (NLA) 32"
+],
+"CNLA33": [
+"集团用NLA公司协议价 33",
+"Group Corporate Rate (NLA) 33"
+],
+"CNLA34": [
+"集团用NLA公司协议价 34",
+"Group Corporate Rate (NLA) 34"
+],
+"CNLA35": [
+"集团用NLA公司协议价 35",
+"Group Corporate Rate (NLA) 35"
+],
+"CNLA36": [
+"集团用NLA公司协议价 36",
+"Group Corporate Rate (NLA) 36"
+],
+"CNLA37": [
+"集团用NLA公司协议价 37",
+"Group Corporate Rate (NLA) 37"
+],
+"CNLA38": [
+"集团用NLA公司协议价 38",
+"Group Corporate Rate (NLA) 38"
+],
+"CNLA39": [
+"集团用NLA公司协议价 39",
+"Group Corporate Rate (NLA) 39"
+],
+"CNLA40": [
+"集团用NLA公司协议价 40",
+"Group Corporate Rate (NLA) 40"
+],
+"GOV1": [
+"政府散客采购价",
+"Government 1"
+],
+"GOV2": [
+"政府散客采购价",
+"Government 2"
+],
+"GOV3": [
+"政府散客采购价",
+"Government 3"
+],
+"GOV4": [
+"政府散客采购价",
+"Government 4"
+],
+"GOV5": [
+"政府散客采购价",
+"Government 5"
+],
+"GOV6": [
+"政府散客采购价",
+"Government 6"
+],
+"GOV7": [
+"政府散客采购价",
+"Government 7"
+],
+"GOV8": [
+"政府散客采购价",
+"Government 8"
+],
+"GOV9": [
+"政府散客采购价",
+"Government 9"
+],
+"GOV10": [
+"政府散客采购价",
+"Government 10"
+],
+"GOV11": [
+"政府散客采购价",
+"Government 11"
+],
+"GOV12": [
+"政府散客采购价",
+"Government 12"
+],
+"GOV13": [
+"政府散客采购价",
+"Government 13"
+],
+"GOV14": [
+"政府散客采购价",
+"Government 14"
+],
+"GOV15": [
+"政府散客采购价",
+"Government 15"
+],
+"GOV16": [
+"政府散客采购价",
+"Government 16"
+],
+"GOV17": [
+"政府散客采购价",
+"Government 17"
+],
+"GOV18": [
+"政府散客采购价",
+"Government 18"
+],
+"GOV19": [
+"政府散客采购价",
+"Government 19"
+],
+"GOV20": [
+"政府散客采购价",
+"Government 20"
+],
+"GOV21": [
+"政府散客采购价",
+"Government 21"
+],
+"GOV22": [
+"政府散客采购价",
+"Government 22"
+],
+"GOV23": [
+"政府散客采购价",
+"Government 23"
+],
+"GOV24": [
+"政府散客采购价",
+"Government 24"
+],
+"GOV25": [
+"政府散客采购价",
+"Government 25"
+],
+"GOV26": [
+"政府散客采购价",
+"Government 26"
+],
+"GOV27": [
+"政府散客采购价",
+"Government 27"
+],
+"GOV28": [
+"政府散客采购价",
+"Government 28"
+],
+"GOV29": [
+"政府散客采购价",
+"Government 29"
+],
+"GOV30": [
+"政府散客采购价",
+"Government 30"
+],
+"GOV31": [
+"政府散客采购价",
+"Government 31"
+],
+"GOV32": [
+"政府散客采购价",
+"Government 32"
+],
+"GOV33": [
+"政府散客采购价",
+"Government 33"
+],
+"GOV34": [
+"政府散客采购价",
+"Government 34"
+],
+"GOV35": [
+"政府散客采购价",
+"Government 35"
+],
+"GOV36": [
+"政府散客采购价",
+"Government 36"
+],
+"GOV37": [
+"政府散客采购价",
+"Government 37"
+],
+"GOV38": [
+"政府散客采购价",
+"Government 38"
+],
+"GOV39": [
+"政府散客采购价",
+"Government 39"
+],
+"GOV40": [
+"政府散客采购价",
+"Government 40"
+],
+"CGOV1": [
+"集团用政府散客采购价",
+"Group Government 1"
+],
+"CGOV2": [
+"集团用政府散客采购价",
+"Group Government 2"
+],
+"CGOV3": [
+"集团用政府散客采购价",
+"Group Government 3"
+],
+"CGOV4": [
+"集团用政府散客采购价",
+"Group Government 4"
+],
+"CGOV5": [
+"集团用政府散客采购价",
+"Group Government 5"
+],
+"CGOV6": [
+"集团用政府散客采购价",
+"Group Government 6"
+],
+"CGOV7": [
+"集团用政府散客采购价",
+"Group Government 7"
+],
+"CGOV8": [
+"集团用政府散客采购价",
+"Group Government 8"
+],
+"CGOV9": [
+"集团用政府散客采购价",
+"Group Government 9"
+],
+"CGOV10": [
+"集团用政府散客采购价",
+"Group Government 10"
+],
+"CGOV11": [
+"集团用政府散客采购价",
+"Group Government 11"
+],
+"CGOV12": [
+"集团用政府散客采购价",
+"Group Government 12"
+],
+"CGOV13": [
+"集团用政府散客采购价",
+"Group Government 13"
+],
+"CGOV14": [
+"集团用政府散客采购价",
+"Group Government 14"
+],
+"CGOV15": [
+"集团用政府散客采购价",
+"Group Government 15"
+],
+"LSR1": [
+"长住价",
+"Long Stay 1"
+],
+"LSR2": [
+"长住价",
+"Long Stay 2"
+],
+"LSR3": [
+"长住价",
+"Long Stay 3"
+],
+"LSR4": [
+"长住价",
+"Long Stay 4"
+],
+"LSR5": [
+"长住价",
+"Long Stay 5"
+],
+"LSR6": [
+"长住价",
+"Long Stay 6"
+],
+"LSR7": [
+"长住价",
+"Long Stay 7"
+],
+"LSR8": [
+"长住价",
+"Long Stay 8"
+],
+"LSR9": [
+"长住价",
+"Long Stay 9"
+],
+"LSR10": [
+"长住价",
+"Long Stay 10"
+],
+"LSR11": [
+"长住价",
+"Long Stay 11"
+],
+"LSR12": [
+"长住价",
+"Long Stay 12"
+],
+"LSR13": [
+"长住价",
+"Long Stay 13"
+],
+"LSR14": [
+"长住价",
+"Long Stay 14"
+],
+"LSR15": [
+"长住价",
+"Long Stay 15"
+],
+"LSR16": [
+"长住价",
+"Long Stay 16"
+],
+"LSR17": [
+"长住价",
+"Long Stay 17"
+],
+"LSR18": [
+"长住价",
+"Long Stay 18"
+],
+"LSR19": [
+"长住价",
+"Long Stay 19"
+],
+"LSR20": [
+"长住价",
+"Long Stay 20"
+],
+"WSR1B": [
+"批发商最优卖价（含单早）",
+"Wholesale Best Rate (Single Breakfast)"
+],
+"WSR2B": [
+"批发商最优卖价（含双早）",
+"Wholesale Best Rate (Double Breakfast)"
+],
+"WSRNB": [
+"批发商最优卖价（含单或双或多人早餐）",
+"Wholesale Best Rate (Multiple Breakfasts)"
+],
+"CWSR1B": [
+"集团用批发商价格（含单早）",
+"Group Wholesale Rate (Single Breakfast)"
+],
+"CWSR2B": [
+"集团用批发商价格（含双早）",
+"Group Wholesale Rate (Double Breakfast)"
+],
+"CWSRNB": [
+"集团用批发商价格（含单或双或多人早餐）",
+"Group Wholesale Rate (Multiple Breakfasts)"
+],
+"MTC1": [
+"公司会议价",
+"Meeting Corporate 1"
+],
+"MTC2": [
+"公司会议价",
+"Meeting Corporate 2"
+],
+"MTC3": [
+"公司会议价",
+"Meeting Corporate 3"
+],
+"MTC4": [
+"公司会议价",
+"Meeting Corporate 4"
+],
+"MTC5": [
+"公司会议价",
+"Meeting Corporate 5"
+],
+"MTC6": [
+"公司会议价",
+"Meeting Corporate 6"
+],
+"MTC7": [
+"公司会议价",
+"Meeting Corporate 7"
+],
+"MTC8": [
+"公司会议价",
+"Meeting Corporate 8"
+],
+"MTC9": [
+"公司会议价",
+"Meeting Corporate 9"
+],
+"MTC10": [
+"公司会议价",
+"Meeting Corporate 10"
+],
+"MTC11": [
+"公司会议价",
+"Meeting Corporate 11"
+],
+"MTC12": [
+"公司会议价",
+"Meeting Corporate 12"
+],
+"MTC13": [
+"公司会议价",
+"Meeting Corporate 13"
+],
+"MTC14": [
+"公司会议价",
+"Meeting Corporate 14"
+],
+"MTC15": [
+"公司会议价",
+"Meeting Corporate 15"
+],
+"MTC16": [
+"公司会议价",
+"Meeting Corporate 16"
+],
+"MTC17": [
+"公司会议价",
+"Meeting Corporate 17"
+],
+"MTC18": [
+"公司会议价",
+"Meeting Corporate 18"
+],
+"MTC19": [
+"公司会议价",
+"Meeting Corporate 19"
+],
+"MTC20": [
+"公司会议价",
+"Meeting Corporate 20"
+],
+"MET1": [
+"交易会/展会价",
+"Exhibition & Trade Fair 1"
+],
+"MET2": [
+"交易会/展会价",
+"Exhibition & Trade Fair 2"
+],
+"MET3": [
+"交易会/展会价",
+"Exhibition & Trade Fair 3"
+],
+"MET4": [
+"交易会/展会价",
+"Exhibition & Trade Fair 4"
+],
+"MET5": [
+"交易会/展会价",
+"Exhibition & Trade Fair 5"
+],
+"MET6": [
+"交易会/展会价",
+"Exhibition & Trade Fair 6"
+],
+"MET7": [
+"交易会/展会价",
+"Exhibition & Trade Fair 7"
+],
+"MET8": [
+"交易会/展会价",
+"Exhibition & Trade Fair 8"
+],
+"MET9": [
+"交易会/展会价",
+"Exhibition & Trade Fair 9"
+],
+"MET10": [
+"交易会/展会价",
+"Exhibition & Trade Fair 10"
+],
+"MET11": [
+"交易会/展会价",
+"Exhibition & Trade Fair 11"
+],
+"MET12": [
+"交易会/展会价",
+"Exhibition & Trade Fair 12"
+],
+"MET13": [
+"交易会/展会价",
+"Exhibition & Trade Fair 13"
+],
+"MET14": [
+"交易会/展会价",
+"Exhibition & Trade Fair 14"
+],
+"MET15": [
+"交易会/展会价",
+"Exhibition & Trade Fair 15"
+],
+"MET16": [
+"交易会/展会价",
+"Exhibition & Trade Fair 16"
+],
+"MET17": [
+"交易会/展会价",
+"Exhibition & Trade Fair 17"
+],
+"MET18": [
+"交易会/展会价",
+"Exhibition & Trade Fair 18"
+],
+"MET19": [
+"交易会/展会价",
+"Exhibition & Trade Fair 19"
+],
+"MET20": [
+"交易会/展会价",
+"Exhibition & Trade Fair 20"
+],
+"MGM1": [
+"政府会议",
+"Government Meeting 1"
+],
+"MGM2": [
+"政府会议",
+"Government Meeting 2"
+],
+"MGM3": [
+"政府会议",
+"Government Meeting 3"
+],
+"MGM4": [
+"政府会议",
+"Government Meeting 4"
+],
+"MGM5": [
+"政府会议",
+"Government Meeting 5"
+],
+"MGM6": [
+"政府会议",
+"Government Meeting 6"
+],
+"MGM7": [
+"政府会议",
+"Government Meeting 7"
+],
+"MGM8": [
+"政府会议",
+"Government Meeting 8"
+],
+"MGM9": [
+"政府会议",
+"Government Meeting 9"
+],
+"MGM10": [
+"政府会议",
+"Government Meeting 10"
+],
+"MGM11": [
+"政府会议",
+"Government Meeting 11"
+],
+"MGM12": [
+"政府会议",
+"Government Meeting 12"
+],
+"MGM13": [
+"政府会议",
+"Government Meeting 13"
+],
+"MGM14": [
+"政府会议",
+"Government Meeting 14"
+],
+"MGM15": [
+"政府会议",
+"Government Meeting 15"
+],
+"MGM16": [
+"政府会议",
+"Government Meeting 16"
+],
+"MGM17": [
+"政府会议",
+"Government Meeting 17"
+],
+"MGM18": [
+"政府会议",
+"Government Meeting 18"
+],
+"MGM19": [
+"政府会议",
+"Government Meeting 19"
+],
+"MGM20": [
+"政府会议",
+"Government Meeting 20"
+],
+"TSR1": [
+"系列团队",
+"Tour Series 1"
+],
+"TSR2": [
+"系列团队",
+"Tour Series 2"
+],
+"TSR3": [
+"系列团队",
+"Tour Series 3"
+],
+"TSR4": [
+"系列团队",
+"Tour Series 4"
+],
+"TSR5": [
+"系列团队",
+"Tour Series 5"
+],
+"TSR6": [
+"系列团队",
+"Tour Series 6"
+],
+"TSR7": [
+"系列团队",
+"Tour Series 7"
+],
+"TSR8": [
+"系列团队",
+"Tour Series 8"
+],
+"TSR9": [
+"系列团队",
+"Tour Series 9"
+],
+"TSR10": [
+"系列团队",
+"Tour Series 10"
+],
+"ADH1": [
+"一次性团队",
+"Ad Hoc Group 1"
+],
+"ADH2": [
+"一次性团队",
+"Ad Hoc Group 2"
+],
+"ADH3": [
+"一次性团队",
+"Ad Hoc Group 3"
+],
+"ADH4": [
+"一次性团队",
+"Ad Hoc Group 4"
+],
+"ADH5": [
+"一次性团队",
+"Ad Hoc Group 5"
+],
+"ADH6": [
+"一次性团队",
+"Ad Hoc Group 6"
+],
+"ADH7": [
+"一次性团队",
+"Ad Hoc Group 7"
+],
+"ADH8": [
+"一次性团队",
+"Ad Hoc Group 8"
+],
+"ADH9": [
+"一次性团队",
+"Ad Hoc Group 9"
+],
+"ADH10": [
+"一次性团队",
+"Ad Hoc Group 10"
+],
+"ADH11": [
+"一次性团队",
+"Ad Hoc Group 11"
+],
+"ADH12": [
+"一次性团队",
+"Ad Hoc Group 12"
+],
+"ADH13": [
+"一次性团队",
+"Ad Hoc Group 13"
+],
+"ADH14": [
+"一次性团队",
+"Ad Hoc Group 14"
+],
+"ADH15": [
+"一次性团队",
+"Ad Hoc Group 15"
+],
+"ALO1": [
+"误机团团队",
+"Airline Layover 1"
+],
+"ALO2": [
+"误机团团队",
+"Airline Layover 2"
+],
+"ALO3": [
+"误机团团队",
+"Airline Layover 3"
+],
+"ALO4": [
+"误机团团队",
+"Airline Layover 4"
+],
+"ALO5": [
+"误机团团队",
+"Airline Layover 5"
+],
+"ACW1": [
+"机组团队",
+"Airline Crew 1"
+],
+"ACW2": [
+"机组团队",
+"Airline Crew 2"
+],
+"ACW3": [
+"机组团队",
+"Airline Crew 3"
+],
+"ACW4": [
+"机组团队",
+"Airline Crew 4"
+],
+"ACW5": [
+"机组团队",
+"Airline Crew 5"
+],
+"HOUSE": [
+"内用房",
+"House Use"
+],
+"COMP": [
+"免费房",
+"Complimentary"
+]
+}

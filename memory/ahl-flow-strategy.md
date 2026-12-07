@@ -1,13 +1,13 @@
 # AHL流量入口解决方案 - 摘要
 
 > **存储位置**: `memory/ahl-flow-strategy.md`  
-> **源文件**: `C:\Users\ericz\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL流量入口解决方案-多入口架构.md`
+> **源文件**: `D:\B166ER-openclaw\workspace\AHL项目\raw\sources\张实项目总控\06-AHL-去中心化旅行平台\AHL流量入口解决方案-多入口架构.md`
 
 ---
 
 ## 新业务方向：TOKEN经销商
 
-> 参考文档: `C:\Users\ericz\Desktop\张实项目总控\09-TOKEN经销商商业模式预测.md`
+> 参考文档: `D:\B166ER-openclaw\workspace\obsidian-vault\50-外部接入\张实项目总控\09-TOKEN经销商商业模式预测.md`
 
 ### 核心发现
 
