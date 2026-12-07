@@ -689,7 +689,7 @@
   "scripts": 3,
   "refs": 0,
   "bytes": 2407,
-  "files": 5,
+  "files": 6,
   "exec": [
    "scripts/biji_index.py",
    "scripts/biji_sync.py",
@@ -1852,6 +1852,28 @@
   "idle_verdict": ""
  },
  {
+  "name": "hotel-investment-model",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\hotel-investment-model\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "酒店投资经营测算完全体（分级分类 + 会提问 + 建表 + 校验 + 展示）。基于标准模版 有限服务/全服务 两版（USALI 损益、四段式开发预算、年序现金流、品牌预设驱动），按全市场全景生态的分级分类定位参数基准（城市线级/区位/物业类型/档次/规模/客群/季节性），标准市场直接套基准值、非标市场自建口径并降级置信度；当 Eric 提出测算需求时，先反问缺什么信息、该去哪取数，再出表（xlsx + 可展示表格）。触发：酒店测算、投资测算、经营测算、可研测算、测一版、算一下这个项目、这个酒店值多少钱、IRR多少、回收期多久、改造测算、新建测算、租赁测算、全服务测算、有限服务测算、出个测算表、测算模板、ADR OCC RevPAR 怎么算、测算口径、标准非标。",
+  "scripts": 3,
+  "refs": 5,
+  "bytes": 3216,
+  "files": 9,
+  "exec": [
+   "scripts/build_model.py",
+   "scripts/intake.py",
+   "scripts/probe_model.py"
+  ],
+  "docs": 5,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "hotel-new-media",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\hotel-new-media\\SKILL.md",
   "canonical_loc": "WS",
@@ -1924,6 +1946,24 @@
   "docs": 3,
   "all_locs": [
    "HOME",
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
+  "name": "hotel-revenue-management-standardization",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\hotel-revenue-management-standardization\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "酒店集团收益管理体系的标准化诊断与横向对标：六大体系（客源与市场细分／价格体系／指标体系／数据颗粒度／渠道体系／预订管理）逐项体检，识别各店不可比之处，输出集团应统一事项与单店应差异事项，以及立标尺→建机制→上工具的落地顺序。触发：收益管理、RevPAR、TRevPAR、Net RevPAR、GOPPAR、ADR、出租率、房价体系、价格倒挂、BAR、围栏、价格弹性、客源结构、渠道结构、佣金、净RevPAR、预订管理、超售、取消率、会员价格体系、OTA佣金、协议价、团队价、散客、门市价、市场细分、竞对集、comp set、booking pace、pickup、RMS、收益管理岗、收益会、营业日报表、客源标准码、酒店集团对标、集团标准化、单店自主。",
+  "scripts": 0,
+  "refs": 0,
+  "bytes": 3308,
+  "files": 1,
+  "exec": [],
+  "docs": 0,
+  "all_locs": [
    "WS"
   ],
   "has_desc": true,
@@ -3450,7 +3490,7 @@
   "scripts": 1,
   "refs": 0,
   "bytes": 3185,
-  "files": 3,
+  "files": 4,
   "exec": [
    "scripts/ops_kit.py"
   ],
@@ -3674,14 +3714,16 @@
   "name": "poster-light",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\poster-light\\SKILL.md",
   "canonical_loc": "WS",
-  "desc": "哲思金句海报生成器（HTML+CSS+Playwright，复用 source-matrix-infographic 的 PROBE/FITJS/截图口径，不另造质检器）：把一句金句做成有光学隐喻的暗场海报 —— 垂直锥形光柱中的逆光人形剪影，命题三句用光学语义排版（核心句=亮色实体，次级句=半透明退后，否定句=空心描边）。输出 3:4 与 9:16 两版 2x 高清 PNG。触发：做一张海报、金句海报、哲思海报、认知笔记海报、朋友圈海报、小红书海报、竖版海报、站在光里、海报生成、视觉输出、把这句话做成图。",
-  "scripts": 2,
+  "desc": "哲思金句海报生成器（HTML+CSS+Playwright，复用 source-matrix-infographic 的 PROBE/FITJS/截图口径，不另造质检器）：把一句金句做成有光学隐喻的暗场海报 —— 垂直锥形光柱中的逆光人形剪影，命题三句用光学语义排版（核心句=亮色实体，次级句=半透明退后，否定句=空心描边）。输出 3:4 与 9:16 两版 2x 高清 PNG。触发：做一张海报、金句海报、哲思海报、认知笔记海报、朋友圈海报、小红书海报、竖版海报、站在光里、海报生成、视觉输出、把这句话做成图。AI 底图版（用 MiniMax H3-Image 生成光柱与人形剪影底图再叠文案）：用 AI 生成的底图做海报、AI 底图、生成式底图、H3 出图、真实光影质感版。",
+  "scripts": 4,
   "refs": 0,
-  "bytes": 1283,
-  "files": 5,
+  "bytes": 2203,
+  "files": 9,
   "exec": [
    "scripts/make_light_poster.py",
-   "scripts/probe_compose.py"
+   "scripts/make_light_poster_h3.py",
+   "scripts/probe_compose.py",
+   "scripts/probe_h3.py"
   ],
   "docs": 0,
   "all_locs": [
@@ -4084,11 +4126,12 @@
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\source-matrix-infographic\\SKILL.md",
   "canonical_loc": "WS",
   "desc": "全部信源矩阵信息图生成器（9:16 手机版 2160×3840 ＋ 3:4 版 2160×2880）：把 B166ER 信源矩阵 13 大类 79 源的体系层、4 档置信度门控与 4 级取数 SOP、两轮实检结果、逐类取得率、已知缺口五层，画成可发可查的信息图。数据全部取自官方排查总表原文（含逐源表机构名与取得状态色标），内置三层质检与数据/尺寸闸门。触发：信源矩阵信息图、信源体系图、全部信源矩阵、79 源可视化、信源命中率、哪些类真能拿到数据、信源体系说明页、知识卡片信源页；**入境游数据卡**（入境游客同比、免签红利前后、入境外国人口径、四川/成都入境增幅、全国入境游对比、免签政策时间轴、入境游信息图）；**B166ER 与 STR 数据能力对照**（B166ER vs STR、同一批问题两种解法、数据商模式与矩阵模式、覆盖层级、颗粒度与口径归属、交付形态、可复制性、盲区、数据能力对照信息图、谁在供给）；**美股/AI 算力链事件数据卡**（黄仁勋辞职复职、英伟达股价轨迹、复职日涨幅榜、投行目标价腰斩、情景区间预测、事件复盘信息图、关键人折价、12月听证节点）；**宏观经济周期定位信息图**（四条周期分层时间线、名义与实际剪刀差、出口金额与数量拆分、下行期结束方式四路径概率、全球传导链流程图、十个先行指标、宏观信息图、经济下行期判断、周期定位图）。",
-  "scripts": 8,
+  "scripts": 9,
   "refs": 0,
   "bytes": 5837,
-  "files": 16,
+  "files": 17,
   "exec": [
+   "scripts/make_audit_topology.py",
    "scripts/make_inbound_chart.py",
    "scripts/make_macro_chart.py",
    "scripts/make_nvda_infographic.py",
@@ -4237,6 +4280,24 @@
   "files": 13,
   "exec": [],
   "docs": 10,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
+  "name": "three-institution-reform-analysis",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\three-institution-reform-analysis\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "国企三项制度改革（人事／劳动／分配）结合企业现状的深度分析框架：校准口径、检验改革载体覆盖度、逐项对照约束、设计落地顺序与前置条件、挂接成效考核口径、收敛待决策事项。触发：三项制度改革、店长负责制、职业经理人、任期经营契约、人事能上能下、劳动能进能出、收入能增能减、轻重资产分离、分配制度改革、末位淘汰、增量利润提成、灵活用工、国企改革攻坚。",
+  "scripts": 0,
+  "refs": 0,
+  "bytes": 1731,
+  "files": 1,
+  "exec": [],
+  "docs": 0,
   "all_locs": [
    "WS"
   ],
