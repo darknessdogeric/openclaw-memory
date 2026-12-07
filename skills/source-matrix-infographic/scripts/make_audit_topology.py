@@ -61,8 +61,8 @@ DECIDE = [
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#EDE9E0;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif;color:#241F1A;-webkit-font-smoothing:antialiased}
-.fit{width:1080px;margin:0 auto;transform-origin:top left;background:linear-gradient(180deg,#FBF8F2 0%,#F4EFE6 100%)}
-.page{width:1080px;padding:40px 56px 34px;background:transparent;transform-origin:top left}
+.fit{width:1080px;margin:0 auto;transform-origin:50% 0;background:linear-gradient(180deg,#FBF8F2 0%,#F4EFE6 100%)}
+.page{width:1080px;padding:40px 56px 34px;background:transparent;transform-origin:50% 0}
 .kicker{display:flex;justify-content:space-between;font-size:22px;color:#6E6555;letter-spacing:.06em;margin-bottom:10px}
 .rule{height:3px;background:#241F1A;margin:10px 0 22px}
 h1{font-size:50px;line-height:1.34;font-weight:800;letter-spacing:.01em}
