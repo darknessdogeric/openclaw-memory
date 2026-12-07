@@ -35,8 +35,8 @@ GATES = ["C74", "C75", "C76", "C77", "C78"]
 GATE_TXT = ["事实卡时效", "指针数字一致", "路径必须存在", "正本唯一", "无一次性脚本"]
 
 P0 = [
-    ("十五五规划综合意见 v4.0", "现行版自身带 784 处 U+FFFD", "不可对外使用 · 须回源重取"),
-    ("酒店智能网关 v11.0", "只有 md，docx 停在 v10.0", "对外会静默交付旧版"),
+    ("现行版文档编码损伤", "某现行版自身带 784 处 U+FFFD", "不可对外使用 · 须回源重取"),
+    ("文档版本不同步", "md 已更新，docx 仍停在旧版", "对外会静默交付旧版"),
     ("文档路径引用", "1,131 处中 527 处失效（46.6%）", "本轮已修 95 处 + 61 条豁免"),
 ]
 ERR_MINE = [
@@ -48,9 +48,9 @@ ERR_MINE = [
     "B 路审计子代理跑满 2 小时超时失败、零产出 → 规则技能层改由主会话补做",
 ]
 DECIDE = [
-    "十五五 v4.0 编码损坏 784 处：原件在哪、谁去取、取回前是否禁止对外引用",
-    "酒店智能网关 v11.0 的 docx：我按 md 生成，还是走正式排版流程",
-    "索引补写范围：先补体量前 5 名（安逸茶山 1,001 MB 等），还是全量 439 个目录",
+    "现行版编码损坏 784 处：原件在哪、谁去取、取回前是否禁止对外引用",
+    "docx 与 md 不同步：我按 md 生成，还是走正式排版流程",
+    "索引补写范围：先补体量前 5 名，还是全量 439 个目录",
     "跨目录重复 108 组：逐组定正本（我出对照表您点头），还是按规则自动定",
     "命名整改：历史 2,300 个文件批量改名，还是只对新增文件强制",
     "rules.md 重编号 4 组真重号（R047/R254/R255/R278）：涉及 85+ 编号同步，建议点头再动",
@@ -61,8 +61,8 @@ DECIDE = [
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#EDE9E0;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif;color:#241F1A;-webkit-font-smoothing:antialiased}
-.fit{width:1080px;margin:0 auto;transform-origin:top left}
-.page{width:1080px;padding:40px 56px 34px;background:linear-gradient(180deg,#FBF8F2 0%,#F4EFE6 100%);transform-origin:top left}
+.fit{width:1080px;margin:0 auto;transform-origin:top left;background:linear-gradient(180deg,#FBF8F2 0%,#F4EFE6 100%)}
+.page{width:1080px;padding:40px 56px 34px;background:transparent;transform-origin:top left}
 .kicker{display:flex;justify-content:space-between;font-size:22px;color:#6E6555;letter-spacing:.06em;margin-bottom:10px}
 .rule{height:3px;background:#241F1A;margin:10px 0 22px}
 h1{font-size:50px;line-height:1.34;font-weight:800;letter-spacing:.01em}
@@ -160,7 +160,7 @@ def build(key):
     p3 = key == "3x4"
     kpi = "".join([
         '<div><b>4,809</b><span>受审文件</span></div>',
-        '<div><b>12.45 GiB</b><span>产发＋KB 总体量</span></div>',
+        '<div><b>12.45 GiB</b><span>知识库与工作区</span></div>',
         '<div><b>527</b><span>失效路径引用（46.6%）</span></div>',
         '<div><b>77/77</b><span>自检全绿（C74–C78 新增）</span></div>',
     ])
@@ -176,8 +176,8 @@ def build(key):
     p0 = "".join('<div class="card p0"><div class="t">%s</div><div class="d">%s</div><div class="a">→ %s</div></div>' % x for x in P0)
     errs = "".join("<li>%s</li>" % e for e in ERR_MINE)
     DECIDE_SHORT = [
-        "十五五 v4.0 编码损坏 784 处：原件在哪、谁去取",
-        "酒店智能网关 v11.0 的 docx：md 生成还是正式排版",
+        "现行版编码损坏 784 处：原件在哪、谁去取",
+        "docx 与 md 不同步：md 生成还是正式排版",
         "索引补写：先补体量前 5 名，还是全量 439 目录",
         "跨目录重复 108 组：逐组定正本还是按规则自动定",
         "命名整改：历史 2,300 个改名，还是只管新增",
