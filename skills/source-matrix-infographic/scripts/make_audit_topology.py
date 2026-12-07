@@ -22,6 +22,8 @@ ROOT = MSM.ROOT
 OUT = os.path.join(ROOT, "output", "info_audit_topology")
 os.makedirs(OUT, exist_ok=True)
 PAGES = {"9x16": (1080, 1920), "3x4": (1080, 1440)}
+OPT_TOPO_9 = 490
+OPT_TOPO_3 = 458
 RED, GOLD, BLUE, GREEN, MUT = "#A82A26", "#B08A46", "#3A6B8A", "#2E7D5B", "#6E6555"
 
 LAYERS = [
@@ -104,6 +106,17 @@ ul.gap li{font-size:19px;line-height:1.52;color:#3B342C;padding:7px 0 7px 20px;b
 ul.gap li:before{content:'';position:absolute;left:2px;top:15px;width:7px;height:7px;background:#A82A26;border-radius:50%}
 ul.gap.mine li:before{background:#6E6555}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #241F1A;margin-top:18px;padding-top:12px}
+
+.p0grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.p0grid .card{background:#fff;border:1px solid #D8D0C2;border-left:6px solid #A82A26;border-radius:3px;padding:11px 12px}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+.twocol ul.gap li{border-bottom:1px dashed #E4DCCC}
+.p3 h1{font-size:50px;line-height:1.32}
+.p3 .lede{font-size:21px;line-height:1.48;margin:12px 0 14px}
+.p3 .kpi div{padding:9px 13px}
+.p3 .kpi b{font-size:32px}
+.p3 .sec h2{font-size:25px;margin-bottom:9px}
+.p3 .sec{margin-bottom:17px}
 .foot .b{font-size:21px;line-height:1.6;font-weight:800;color:#241F1A}
 .foot .it{font-size:14px;color:#8A8074;line-height:1.62;max-width:640px;text-align:right}
 """
@@ -114,13 +127,13 @@ def topo_svg(hh=520, small=False):
     W, H = 968, hh
     HUB = 150 if small else 180
     SATW = 196 if small else 224
-    SATH = 80 if small else 92
+    SATH = 92
     SATF = 116 if small else 112
     cx, cy = W / 2, H / 2
     n = len(LAYERS)
     step = 2 * math.pi / n
-    srx, sry = 336, (166 if hh > 440 else 150)
-    grx, gry = 408, (216 if hh > 440 else 182)
+    srx, sry = 336, min(166, hh / 2 - 52)
+    grx, gry = 408, min(216, hh / 2 - 34)
     out = []
     sat_pos, gate_pos = [], []
     for i2 in range(n):
@@ -152,7 +165,7 @@ def topo_svg(hh=520, small=False):
            '<b>内部审计<br>全盘校准</b>'
            '<span>2026-12-07<br>4,809 文件 · 12.45 GiB<br>77 条断言</span></div>'
            % (HUB, HUB, cx - HUB / 2, cy - HUB / 2))
-    return ('<div class="topo">' + hub + "".join(out) + "</div>")
+    return ('<div class="topo" style="height:%dpx">' % hh + hub + "".join(out) + "</div>")
 
 
 def build(key):
@@ -162,19 +175,10 @@ def build(key):
         '<div><b>4,809</b><span>受审文件</span></div>',
         '<div><b>12.45 GiB</b><span>知识库与工作区</span></div>',
         '<div><b>527</b><span>失效路径引用（46.6%）</span></div>',
-        '<div><b>77/77</b><span>自检全绿（C74–C78 新增）</span></div>',
+        '<div><b>77/77</b><span>自检全绿（C74–C78）</span></div>',
     ])
-    rows = "".join(
-        '<div class="row"><div class="c1">%s</div><div class="c2">%s</div><div class="c3">%s</div><div class="c4">%s</div></div>' % r
-        for r in [
-            ("事实层", "793 文件词频互证", "襄阳 0 次 → 字段退役", "个人基线事实卡（含凭据/as-of）"),
-            ("记忆层", "HOT 层多期计数混杂", "旧数字留在正文会误导", "顶部现状指针 + 刷新工具"),
-            ("知识交付物层", "4,809 文件 / 12.45 GiB", "P0×3｜孤儿 4,035｜重复 136 组", "索引与路径修复已成清单"),
-            ("规则技能层", "85 规则 / 127 技能", "真重号 4 组｜孤儿 65｜一次性脚本 7", "归档（移动不是删除）＋受保护集合"),
-            ("断言体系", "75 → 77 条", "旧断言只测「在不在」不测「对不对」", "C74–C78 五道闸"),
-        ])
     p0 = "".join('<div class="card p0"><div class="t">%s</div><div class="d">%s</div><div class="a">→ %s</div></div>' % x for x in P0)
-    errs = "".join("<li>%s</li>" % e for e in ERR_MINE)
+
     DECIDE_SHORT = [
         "现行版编码损坏 784 处：原件在哪、谁去取",
         "docx 与 md 不同步：md 生成还是正式排版",
@@ -183,38 +187,42 @@ def build(key):
         "命名整改：历史 2,300 个改名，还是只管新增",
         "rules.md 重编号 4 组真重号：建议点头再动",
         "rules/ 目录 65 个孤儿文件：保留还是收敛",
-        "corrections.md 94 KB：是否收到最近 50 条",
+        "纠错记录 94 KB：是否收到最近 50 条",
     ]
-    DECIDE_3X4 = DECIDE_SHORT[:6]
-    use = DECIDE_3X4 if p3 else DECIDE
-    decs = "".join("<li>%s</li>" % d for d in use)
+    dec_items = DECIDE_SHORT if p3 else DECIDE
 
-    n_rows = "二" if not p3 else ""
-    n_p0 = "二" if not p3 else "二"
-    n_err = "三" if not p3 else ""
-    n_dec = "四" if not p3 else "三"
+    def two_col(items):
+        half = (len(items) + 1) // 2
+        a = "".join("<li>%s</li>" % x for x in items[:half])
+        b = "".join("<li>%s</li>" % x for x in items[half:])
+        return ("<div class='twocol'><ul class='gap'>" + a + "</ul><ul class='gap'>" + b + "</ul></div>")
 
     parts = []
-    parts.append("<div class='page'>")
-    parts.append("<div class='kicker'><span>B166ER · 内部审计</span><span class='r'>2026-12-07 · v1.0</span></div>")
+    parts.append("<div class='page%s'>" % (" p3" if p3 else ""))
+    parts.append("<div class='kicker'><span>B166ER · 内部审计</span><span class='r'>2026-12-07 · v1.2</span></div>")
     parts.append("<div class='rule'></div>")
     parts.append("<h1>全面梳理，全盘校准：<br><span class='dim'>五层拓扑与五道闸门</span></h1>")
-    lede = ("这次不是把一份报告写完，而是把<b>自己整个内部系统</b>审一遍：事实层、记忆层、知识与交付物层、规则与技能层、断言体系。"
-            "审计结论不是感想 —— <b>每条发现要么当场修，要么变成一条会失败的断言</b>。")
     if p3:
         lede = "把<b>自己整个内部系统</b>审一遍：五层 ＋ 五道闸门。<b>每条发现要么当场修，要么变成一条会失败的断言</b>。"
+    else:
+        lede = ("这次不是把一份报告写完，而是把<b>自己整个内部系统</b>审一遍：事实层、记忆层、知识与交付物层、规则与技能层、断言体系。"
+                "<b>每条发现要么当场修，要么变成一条会失败的断言</b>。")
     parts.append("<p class='lede'>" + lede + "</p>")
     parts.append("<div class='kpi'>" + kpi + "</div>")
-    parts.append("<div class='sec' style='margin-bottom:12px'><h2>一、拓扑：中心核 → 五层扇区 → 外圈五道闸<span class='note'>红线＝新增断言</span></h2>")
-    parts.append(topo_svg(500 if not p3 else 400, small=p3))
+
+    parts.append("<div class='sec'><h2>一、拓扑：中心核 → 五层扇区 → 外圈五道闸<span class='note'>红线＝新增断言</span></h2>")
+    parts.append(topo_svg(OPT_TOPO_9 if not p3 else OPT_TOPO_3, small=p3))
     parts.append("</div>")
-    if False:
-        parts.append("<div class='sec'><h2>二、五层明细</h2><div class='rows'>" + rows + "</div></div>")
-    parts.append("<div class='sec'><h2>" + n_p0 + "、P0 三条（对外可用性，须先处置）</h2><div class='rows'>" + p0 + "</div></div>")
+
+    parts.append("<div class='sec'><h2>二、P0 三条（对外可用性，须先处置）</h2><div class='p0grid'>" + p0 + "</div></div>")
+
     if not p3:
-        parts.append("<div class='sec'><h2>" + n_err + "、我在这一轮自己犯的六个错</h2><div class='card plain'><ul class='gap mine'>" + errs + "</ul></div></div>")
-    dec_title = "待裁决八项" if not p3 else "待裁决六项（3:4 版择要）"
-    parts.append("<div class='sec'><h2>" + n_dec + "、" + dec_title + "</h2><div class='card plain'><ul class='gap'>" + decs + "</ul></div></div>")
+        errs = two_col(ERR_MINE)
+        parts.append("<div class='sec'><h2>三、我在这一轮自己犯的六个错</h2><div class='card plain'>" + errs + "</div></div>")
+        parts.append("<div class='sec'><h2>四、待裁决八项</h2><div class='card plain'>" + two_col(dec_items) + "</div></div>")
+    else:
+        parts.append("<div class='sec'><h2>三、待裁决六项（3:4 版择要）</h2><div class='card plain'>" + two_col(dec_items) + "</div></div>")
+
     parts.append("<div class='foot'><span class='b'>ERIC &amp; B166ER</span>")
     parts.append("<span class='it'>源：方法论目录《内部审计总报告 v1.0》《内部审计 A：知识库与交付物》"
                  "｜自检断言 C74–C78｜口径：全部为实测统计，取数日 2026-12-07</span></div>")
