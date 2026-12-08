@@ -1549,6 +1549,24 @@
   "idle_verdict": ""
  },
  {
+  "name": "graphify",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\graphify\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+  "scripts": 0,
+  "refs": 8,
+  "bytes": 6000,
+  "files": 9,
+  "exec": [],
+  "docs": 8,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "gstack",
   "canonical": "C:\\Users\\ericz\\.claude\\skills\\gstack\\SKILL.md",
   "canonical_loc": "CLAUDE",
@@ -4128,8 +4146,8 @@
   "desc": "全部信源矩阵信息图生成器（9:16 手机版 2160×3840 ＋ 3:4 版 2160×2880）：把 B166ER 信源矩阵 13 大类 79 源的体系层、4 档置信度门控与 4 级取数 SOP、两轮实检结果、逐类取得率、已知缺口五层，画成可发可查的信息图。数据全部取自官方排查总表原文（含逐源表机构名与取得状态色标），内置三层质检与数据/尺寸闸门。触发：信源矩阵信息图、信源体系图、全部信源矩阵、79 源可视化、信源命中率、哪些类真能拿到数据、信源体系说明页、知识卡片信源页；**入境游数据卡**（入境游客同比、免签红利前后、入境外国人口径、四川/成都入境增幅、全国入境游对比、免签政策时间轴、入境游信息图）；**B166ER 与 STR 数据能力对照**（B166ER vs STR、同一批问题两种解法、数据商模式与矩阵模式、覆盖层级、颗粒度与口径归属、交付形态、可复制性、盲区、数据能力对照信息图、谁在供给）；**美股/AI 算力链事件数据卡**（黄仁勋辞职复职、英伟达股价轨迹、复职日涨幅榜、投行目标价腰斩、情景区间预测、事件复盘信息图、关键人折价、12月听证节点）；**宏观经济周期定位信息图**（四条周期分层时间线、名义与实际剪刀差、出口金额与数量拆分、下行期结束方式四路径概率、全球传导链流程图、十个先行指标、宏观信息图、经济下行期判断、周期定位图）。",
   "scripts": 9,
   "refs": 0,
-  "bytes": 5837,
-  "files": 17,
+  "bytes": 6000,
+  "files": 18,
   "exec": [
    "scripts/make_audit_topology.py",
    "scripts/make_inbound_chart.py",
