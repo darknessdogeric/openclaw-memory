@@ -80,6 +80,26 @@
   "idle_verdict": ""
  },
  {
+  "name": "ahl-graph",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\ahl-graph\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "AHL 知识图谱 —— 把 AHL 项目的概念体系与源代码建成可随时调阅的图：代码依赖、概念关系、产品标识体系。触发：AHL 是什么、AHL 架构、AHL 某个产品码在哪实现、AHL 图谱、查 AHL 文档、AGENT/SKILL 体系、数据底座、产品清单、架构图、代码依赖、AHL 概念关系、AHL 进度查证。",
+  "scripts": 1,
+  "refs": 0,
+  "bytes": 1571,
+  "files": 2,
+  "exec": [
+   "scripts/ahl_q.py"
+  ],
+  "docs": 0,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "amazon-fba-prep",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\amazon-fba-prep\\SKILL.md",
   "canonical_loc": "WS",
