@@ -145,3 +145,5 @@ output/graphify_anyi/*.json
 .last30days-skill/
 --help
 .0_*.md
+output/graphify_anyi/ahl/
+output/graphify_anyi/_v62_chapters.md

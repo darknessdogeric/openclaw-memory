@@ -1,0 +1,16 @@
+{
+ "nodes": 1405,
+ "links": 1729,
+ "communities": 122,
+ "code_files": 9,
+ "text_files": 270,
+ "graphs": 7,
+ "canonicalize": {
+  "before_nodes": 1578,
+  "after_nodes": 1406,
+  "before_links": 1767,
+  "after_links": 1730,
+  "merged_nodes": 172
+ },
+ "built_at": "2026-12-10 01:15"
+}

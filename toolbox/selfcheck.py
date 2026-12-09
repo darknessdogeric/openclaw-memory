@@ -2948,3 +2948,24 @@ def c81():
 
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
+# ---------------- C82 AHL 知识图谱在位且新鲜（2026-12-10） ----------------
+@check("C82", "AHL 知识图谱在位、规模达标且不过期（30 天）",
+       "Eric 2026-12-10：把 AHL 的概念与源代码建成可随时调阅的图；图谱必须可被抽查，且不悄悄过期")
+def c82():
+    g = os.path.join(ROOT, "AHL项目", "_图谱", "ahl_graph.json")
+    sp = os.path.join(ROOT, "AHL项目", "_图谱", "ahl_graph_stats.json")
+    if not os.path.exists(g):
+        return False, "AHL 图谱缺失：AHL项目/_图谱/ahl_graph.json（跑 build_ahl_graph.py 重建）", []
+    if not os.path.exists(sp):
+        return False, "AHL 图谱统计缺失：ahl_graph_stats.json", []
+    try:
+        s = json.load(open(sp, encoding="utf-8"))
+    except Exception as e:
+        return False, "图谱统计不可读 %s" % str(e)[:40], []
+    age = (time.time() - os.path.getmtime(g)) / 86400.0
+    n = int(s.get("nodes", 0))
+    if age > 30:
+        return False, "AHL 图谱已过期 %.0f 天（上限 30），需重建" % age, []
+    if n < 500:
+        return False, "AHL 图谱规模异常：节点 %d（下限 500）" % n, []
+    return True, "AHL 图谱在位：%d 节点 / %d 关系 / %d 社区 ｜ 距今 %.1f 天" % (n, s.get("links",0), s.get("communities",0), age), []
