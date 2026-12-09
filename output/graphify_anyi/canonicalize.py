@@ -77,6 +77,7 @@ def canonicalize(graph_path, out_path):
             m = members[0]
             c = dict(m)
             c["canonical_label"] = cname
+            c["repos"] = list(m.get("repos") or [m.get("repo")])
             new_nodes.append(c)
             id_map[m["id"]] = m["id"]
             continue
@@ -87,6 +88,13 @@ def canonicalize(graph_path, out_path):
         aliases = sorted({str(m.get("label", "")) for m in members} - {cname})
         rep["aliases"] = aliases
         rep["aliases_count"] = len(aliases) + 1
+        # ★ 保留全部来源分图标签：合并会把跨层实体压到单一 repo，层分布信息会丢
+        reps = []
+        for m in members:
+            for r in (m.get("repos") or [m.get("repo")]):
+                if r and r not in reps:
+                    reps.append(r)
+        rep["repos"] = reps
         comms = [m.get("community") for m in members if m.get("community") is not None]
         if comms:
             rep["community"] = collections.Counter(comms).most_common(1)[0][0]

@@ -43,10 +43,20 @@ def scan(root, out_dir, label):
         lines.append("### %s（%d）" % (e, len(items)))
         for rel, size, mt in items:
             lines.append("- %s ｜ %.1f MB ｜ %s" % (rel, size / 1024 / 1024, mt))
-    out = os.path.join(out_dir, "资产清单_%s.txt" % label)
-    with open(out, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(lines) + "\n")
-    return {"file": out, "count": len(rows)}
+    # 大清单自动分片：单文件过长会被 LLM 端 max_completion_tokens 截断（实测 7/41 失败），
+    # 导致最重要的目录反而缺失 → 每片最多 CHUNK 行
+    CHUNK = 260
+    head = lines[:lines.index("## 清单明细")] if "## 清单明细" in lines else lines[:12]
+    body = lines[lines.index("## 清单明细"):] if "## 清单明细" in lines else []
+    outs = []
+    chunks = [body[i:i + CHUNK] for i in range(0, len(body), CHUNK)] or [body]
+    for idx, ch in enumerate(chunks, 1):
+        name = "资产清单_%s.txt" % label if len(chunks) == 1 else "资产清单_%s_片%d.txt" % (label, idx)
+        out = os.path.join(out_dir, name)
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(head + ch) + "\n")
+        outs.append(out)
+    return {"file": outs[0], "files": outs, "count": len(rows)}
 
 if __name__ == "__main__":
     root, out_dir, label = sys.argv[1], sys.argv[2], sys.argv[3]

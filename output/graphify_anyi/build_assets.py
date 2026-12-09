@@ -11,6 +11,8 @@ ASSETS = os.path.join(WORK, "asset_stage")
 GRAPHS = os.path.join(WORK, "graphs_office")
 shutil.rmtree(ASSETS, ignore_errors=True)
 os.makedirs(ASSETS, exist_ok=True)
+if os.path.isdir(os.path.join(GRAPHS, "_assets")):
+    shutil.rmtree(os.path.join(GRAPHS, "_assets"), ignore_errors=True)
 
 ROOTS = []
 for base in (r"D:\产业发展部\旗下酒店", r"D:\产业发展部", r"D:\B166ER-openclaw\workspace\anyi-ops-kb"):
