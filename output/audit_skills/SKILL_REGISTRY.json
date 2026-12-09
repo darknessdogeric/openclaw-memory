@@ -1094,6 +1094,26 @@
   "idle_verdict": ""
  },
  {
+  "name": "corpus-discipline",
+  "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\corpus-discipline\\SKILL.md",
+  "canonical_loc": "WS",
+  "desc": "语料纪律 —— 按《数据原理与技术实战》的多维体检框架管理我自己的语料：解析优先、去重先行、溯源强制、评测隔离、合成不替代真实、价值分优先。触发：语料体检、语料质量、去重、MinHash、LSH、版本族、溯源率、评测集污染、合成数据坍缩、知识库重复、语料分层阈值、corpus health、记忆膨胀、知识资产盘点。",
+  "scripts": 1,
+  "refs": 0,
+  "bytes": 2639,
+  "files": 2,
+  "exec": [
+   "scripts/corpus_health.py"
+  ],
+  "docs": 0,
+  "all_locs": [
+   "WS"
+  ],
+  "has_desc": true,
+  "status": "active",
+  "idle_verdict": ""
+ },
+ {
   "name": "cost-governor",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\cost-governor\\SKILL.md",
   "canonical_loc": "WS",
@@ -2592,11 +2612,11 @@
   "name": "music-aesthetic-judgment",
   "canonical": "D:\\B166ER-openclaw\\workspace\\skills\\music-aesthetic-judgment\\SKILL.md",
   "canonical_loc": "WS",
-  "desc": "## 定位 Eric的音乐审美是**审美能力最集中的体现**。这份专项将Eric的音乐基因转化为可执行的审美判断工具。 ---",
+  "desc": "音乐审美专项判断框架：五维度评价一首歌、意境与场景适配分析、曲目对比。用于判断「这首歌怎么样」「适合放在哪个场景」「两首歌哪个更好」以及 Eric 音乐审美的判断依据。",
   "scripts": 0,
   "refs": 0,
-  "bytes": 4057,
-  "files": 1,
+  "bytes": 3826,
+  "files": 2,
   "exec": [],
   "docs": 0,
   "all_locs": [

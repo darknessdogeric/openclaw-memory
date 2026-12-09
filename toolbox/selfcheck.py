@@ -2871,5 +2871,80 @@ def run(as_json=False):
         print("  %d/%d 通过" % (npass, len(res)))
     return 0 if npass == len(res) else 1
 
+# ---------------- C80/C81 语料纪律（2026-12-09 内化《大模型数据：原理、技术与实战》） ----------------
+def _corpus_mod():
+    import importlib.util
+    p = os.path.join(ROOT, "skills", "corpus-discipline", "scripts", "corpus_health.py")
+    if not os.path.exists(p):
+        return None
+    sp = importlib.util.spec_from_file_location("corpus_health", p)
+    m = importlib.util.module_from_spec(sp)
+    try:
+        sp.loader.exec_module(m)
+    except Exception:
+        return None
+    return m
+
+
+@check("C80", "语料近似重复率不得高于棘轮基线（去重先行，价值分优先）",
+       "Eric 2026-12-09 内化《大模型数据：原理、技术与实战》：语料入库前必须 MinHash+LSH 去重，重复率只能降不能升")
+def c80():
+    m = _corpus_mod()
+    if m is None:
+        return False, "corpus_health 模块缺失", []
+    bl = os.path.join(SI, "eval", "corpus_health_baseline.json")
+    if not os.path.exists(bl):
+        return False, "体检基线缺失：self-improving/eval/corpus_health_baseline.json", []
+    try:
+        base = json.load(open(bl, encoding="utf-8"))
+    except Exception as e:
+        return False, "基线不可读 %s" % str(e)[:40], []
+    files = m.collect_text_files([os.path.join(ROOT, "memory"), os.path.join(ROOT, "anyi-ops-kb")])
+    if len(files) < 50:
+        return False, "语料样本异常（%d）" % len(files), []
+    # 复用体检脚本的分层逻辑（流水账层不判重复），不在断言里重复实现
+    res = m.analyze(files)
+    groups = res["dup_top_groups"]
+    ratio = res["dup_ratio"]
+    lim = float(base.get("dup_ratio", 0.30)) + 0.02
+    if ratio > lim:
+        return False, "语料近似重复率 %.4f 高于棘轮上限 %.4f（基线 %.4f）" % (ratio, lim, base.get("dup_ratio")), groups[:5]
+    return True, "语料近似重复率 %.4f（上限 %.4f，基线 %.4f）｜重复组 %d" % (ratio, lim, base.get("dup_ratio"), len(groups)), []
+
+
+@check("C81", "评测集不得与语料重叠（评测隔离；污染即评测失效）",
+       "《大模型数据：原理、技术与实战》3.2.2＋七环节：训练语料与评测集必须用同一套去重方法做隔离校验")
+def c81():
+    m = _corpus_mod()
+    if m is None:
+        return False, "corpus_health 模块缺失", []
+    ev = os.path.join(SI, "eval")
+    if not os.path.isdir(ev):
+        return True, "评测目录不存在，跳过", []
+    files = m.collect_text_files([os.path.join(ROOT, "memory"), os.path.join(ROOT, "anyi-ops-kb")])
+    efiles = m.collect_text_files([ev])
+    if not efiles:
+        return True, "评测目录无可比对文件，跳过", []
+    sigs = m.build_index(files)
+    esigs = m.build_index(efiles)
+    bad = []
+    skipped = 0
+    for ep, es in esigs.items():
+        if m.is_registry_like(ep):
+            skipped += 1
+            continue
+        for p, s in sigs.items():
+            if len(m.shingles_cache.get(ep, ())) < m.MIN_SH or len(m.shingles_cache.get(p, ())) < m.MIN_SH:
+                continue
+            if m.is_registry_like(p):
+                continue          # 索引/清单类语料文件不承载训练内容，其「包含」不构成污染
+            if m.jaccard(es, s) >= m.THRESH_DOC:
+                bad.append((os.path.basename(ep), os.path.basename(p)))
+                break
+    if bad:
+        return False, "评测集与语料重叠 %d 个：%s" % (len(bad), bad[:5]), bad
+    return True, "评测集 %d 个（清单类豁免 %d），与语料零重叠" % (len(efiles), skipped), []
+
+
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
