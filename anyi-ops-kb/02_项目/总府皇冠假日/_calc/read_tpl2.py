@@ -7,7 +7,7 @@ def L(*a):
     LOG.write(" ".join(str(z) for z in a) + "\n"); LOG.flush()
 def esc(s): return s.encode("unicode_escape").decode("ascii")
 
-PDF = r"C:\Users\ericz\Desktop\产业发展部\安逸酒店集团改革发展工作专题汇报材料（715定稿）.pdf"
+PDF = r"D:\产业发展部\安逸酒店集团改革发展工作专题汇报材料（715定稿）.pdf"
 import pymupdf
 d = pymupdf.open(PDF)
 L("总页数:", d.page_count)
@@ -38,7 +38,7 @@ for i in range(3, 9):
             L("   " + esc(ln.strip()[:100]))
 
 L("\n=== 空白格上下文（成品 docx）===")
-DOC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
+DOC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
 from docx import Document
 doc = Document(DOC)
 for ti, tb in enumerate(doc.tables, 1):

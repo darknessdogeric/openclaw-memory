@@ -2,7 +2,7 @@ import os
 import sys
 from docx import Document
 
-folder = r'C:\Users\ericz\Desktop\产业发展部\周例会内容'
+folder = r'D:\产业发展部\周例会内容'
 out_folder = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\02_项目\周例会-2026-08-W2'
 os.makedirs(out_folder, exist_ok=True)
 

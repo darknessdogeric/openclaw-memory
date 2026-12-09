@@ -3,7 +3,7 @@ import io, os, sys
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 def esc(s): return s.encode("unicode_escape").decode("ascii")
 TARGET = 60568
-ROOTS = [r"C:\Users\ericz\Desktop\产业发展部", r"C:\Users\ericz\Documents",
+ROOTS = [r"D:\产业发展部", r"C:\Users\ericz\Documents",
          r"C:\Users\ericz\Downloads", r"C:\Users\ericz\AppData\Local\Temp",
          r"D:\B166ER-openclaw"]
 print("=== 找 %d 字节 / 或 23,803 字节 的 md ===" % TARGET)

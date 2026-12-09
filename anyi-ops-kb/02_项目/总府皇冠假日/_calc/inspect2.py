@@ -64,7 +64,7 @@ if m:
     print(src[j:k + 1][:1500])
 
 print("\n=== 5. 九表 Excel 模版结构 ===")
-XL = r"C:\Users\ericz\Desktop\产业发展部\改造测算\酒店投资测算通用模版_v1.0.xlsx"
+XL = r"D:\产业发展部\改造测算\酒店投资测算通用模版_v1.0.xlsx"
 if os.path.exists(XL):
     try:
         import openpyxl

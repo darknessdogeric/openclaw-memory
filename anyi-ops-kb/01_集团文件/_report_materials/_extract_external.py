@@ -5,7 +5,7 @@ import openpyxl
 from pptx import Presentation
 import pdfplumber
 
-root = r'C:\Users\ericz\Desktop\产业发展部\外部相关资料'
+root = r'D:\产业发展部\外部相关资料'
 dst_root = r'D:\B166ER-OpenClaw\workspace\anyi-ops-kb\01_集团文件\_report_materials'
 os.makedirs(dst_root, exist_ok=True)
 

@@ -138,3 +138,10 @@ output/graphify_anyi/merged2/
 output/graphify_anyi/merged3/
 output/graphify_anyi/logs/
 output/graphify_anyi/*.json
+
+# 临时/垃圾产物（不入库）
+.tmp_*/
+.hb_*.py
+.last30days-skill/
+--help
+.0_*.md

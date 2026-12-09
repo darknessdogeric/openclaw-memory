@@ -62,6 +62,20 @@ def set_font(run, name, size):
     rf.set(qn('w:cs'), EN_FONT)
 
 
+def add_runs(p, text, font, size, bold=False):
+    """把 Markdown 的 **加粗** 标记转成真正的加粗 run（不做则 Word 里会原样印出星号）"""
+    for part in re.split(r'(\*\*.+?\*\*)', str(text)):
+        if not part:
+            continue
+        if part.startswith('**') and part.endswith('**') and len(part) > 4:
+            run = p.add_run(part[2:-2])
+            run.bold = True
+        else:
+            run = p.add_run(part)
+            run.bold = bold
+        set_font(run, font, size)
+
+
 def add_para(doc, text, font=BODY_FONT, size=16,
              align=None, indent=True, sa=None, sb=None,
              bold=False, line_spacing=None):
@@ -77,9 +91,7 @@ def add_para(doc, text, font=BODY_FONT, size=16,
         pf.space_before = sb
     # 行距：默认固定 28 磅（标题/正文/各级标题统一；代码块另设 1.15）
     pf.line_spacing = LS_EXACT if line_spacing is None else line_spacing
-    run = p.add_run(text)
-    run.bold = bold
-    set_font(run, font, size)
+    add_runs(p, text, font, size, bold=bold)
     return p
 
 
@@ -92,10 +104,9 @@ def add_title(doc, text):
     pf.line_spacing = LS_EXACT
     parts = [x for x in text.split('｜') if x.strip()]
     for i, seg in enumerate(parts):
-        run = p.add_run(seg)
-        set_font(run, TITLE_FONT, 22)
+        add_runs(p, seg, TITLE_FONT, 22)
         if i < len(parts) - 1:
-            run.add_break()
+            p.runs[-1].add_break()
     return p
 
 
@@ -111,9 +122,8 @@ def add_table(doc, rows, size=11):
         for i, val in enumerate(row):
             if i < len(cells):
                 cells[i].text = ''
-                run = cells[i].paragraphs[0].add_run(str(val))
-                run.bold = (ri == 0)  # 表头加粗
-                set_font(run, BODY_FONT, size)
+                add_runs(cells[i].paragraphs[0], str(val), BODY_FONT, size,
+                         bold=(ri == 0))
     P(doc, '')  # 表格后空行
     return t
 
@@ -142,7 +152,7 @@ def add_code_block(doc, lines, size=11):
 
 # 标题识别
 RE_TITLE = re.compile(r'^(.{2,})$')           # 第一行（标题）
-RE_H1    = re.compile(r'^[一二三四五六七八九十]+、')   # 一、（公文）
+RE_H1    = re.compile(r'^[〇一二三四五六七八九十]+、')   # 一、（公文）
 RE_H2    = re.compile(r'^（[一二三四五六七八九十]+）')    # （一）（公文）
 RE_H3    = re.compile(r'^\d+\.\s')                # 1. （三级）
 RE_HR    = '---'                                 # 分隔线
@@ -232,14 +242,22 @@ def md_to_gongwen_docx(src_md, dst_docx):
             continue
 
         # 引用
+        # Markdown 标题标记：记录层级并剥离井号（否则 Word 里会印出 #）
+        md_level = 0
+        _mh = re.match(r'^(#{1,6})\s+(.*)$', s)
+        if _mh:
+            md_level = len(_mh.group(1))
+            s = _mh.group(2).strip()
+        # 行内代码标记：统一去掉反引号（覆盖引用/落款等所有分支）
+        s = re.sub(r'`(.+?)`', r'\1', s)
+
         if s.startswith('>'):
             txt = s.lstrip('> ').strip()
             p = doc.add_paragraph()
             pf = p.paragraph_format
             pf.left_indent = IND
             pf.space_after = Emu(25400)
-            run = p.add_run(txt)
-            set_font(run, BODY_FONT, 13)
+            add_runs(p, txt, BODY_FONT, 13)
             i += 1
             is_first = False
             continue
@@ -294,6 +312,13 @@ def md_to_gongwen_docx(src_md, dst_docx):
             i += 1
             continue
 
+        # Markdown 二级及以下标题：按层级降级为楷体小节标题
+        if md_level >= 2:
+            add_para(doc, s, font=H2_FONT, size=16,
+                     indent=True, sb=H2_SB, sa=H2_SA)
+            i += 1
+            continue
+
         # 列表：纯文字（无项目符号，符合公文规范）
         #   - "- xxx" 或 "* xxx"  → 序号或换行
         #   - "数字. xxx"  → 三级标题（上面已处理）
@@ -301,15 +326,12 @@ def md_to_gongwen_docx(src_md, dst_docx):
         m = re.match(r'^[-*]\s+(.*)', s)
         if m:
             txt = m.group(1)
-            # 去粗体（保留语义）
-            txt = re.sub(r'\*\*(.+?)\*\*', r'\1', txt)
             add_para(doc, txt, font=BODY_FONT, size=15)
             i += 1
             continue
 
         # 普通正文
-        txt = re.sub(r'\*\*(.+?)\*\*', r'\1', s)
-        txt = re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'\1', txt)
+        txt = re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'\1', s)
         txt = re.sub(r'`(.+?)`', r'\1', txt)
         add_para(doc, txt, font=BODY_FONT, size=16)
         i += 1

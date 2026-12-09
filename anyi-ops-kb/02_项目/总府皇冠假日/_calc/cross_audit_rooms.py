@@ -56,7 +56,7 @@ with open(DST, "w", encoding="utf-8") as o:
     o.write("> 意义：**品牌方抽查的房，恰好落在我方内部已标记为问题房的区间** —— 这说明问题不是不可知，而是从未按标准整改。\n\n")
     roommap = json.load(open(os.path.join(OUT, "room_map_by_floor.json"), encoding="utf-8"))
     # 重建房号 → (楼层, 标签集合, 颜色)
-    src = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\1. 物业基础档案 工程部 2026. 11.2\② 客房总数与房型构成（标准间、大床房、套房、无障碍房）及各房型净面积 OK\房间分布表.xls"
+    src = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\1. 物业基础档案 工程部 2026. 11.2\② 客房总数与房型构成（标准间、大床房、套房、无障碍房）及各房型净面积 OK\房间分布表.xls"
     import xlrd
     bk = xlrd.open_workbook(src, formatting_info=True)
     sh = bk.sheet_by_index(0)

@@ -2815,6 +2815,35 @@ def c78():
         return False, "toolbox 根目录残留一次性脚本 %d 个: %s（应归档到 toolbox/_archive/）" % (len(bad), "、".join(bad[:5])), bad
     return True, "toolbox 根目录无一次性脚本残留", []
 
+
+@check("C79", "toolbox 根目录下划线前缀一次性脚本须已归档或登记为受保护集合",
+       "C78 只拦日期前缀与 debug_/tmp_ 等前缀，_ 前缀的一次性脚本长期漏过；受保护集合须显式登记，登记文件是唯一来源")
+def c79():
+    tb = os.path.join(ROOT, "toolbox")
+    reg = os.path.join(tb, "_archive", "_protected_root_scripts.txt")
+    if not os.path.isfile(reg):
+        return False, "受保护集合登记文件缺失: toolbox/_archive/_protected_root_scripts.txt", []
+    protected = set()
+    for line in io.open(reg, encoding="utf-8").read().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("|")
+        if len(parts) != 2 or not parts[0].strip() or not parts[1].strip():
+            return False, "受保护集合登记格式错误: %s（须为 脚本名 | 原因）" % line[:60], []
+        protected.add(parts[0].strip())
+    actual = set()
+    for fn in os.listdir(tb):
+        p = os.path.join(tb, fn)
+        if os.path.isfile(p) and fn.startswith("_") and fn.endswith((".py", ".ps1", ".bat", ".cmd")):
+            actual.add(fn)
+    stray = sorted(actual - protected)
+    if stray:
+        return False, "根目录下划线一次性脚本未归档且未登记 %d 个: %s" % (len(stray), "、".join(stray[:5])), stray
+    ghost = sorted(protected - actual)
+    if ghost:
+        return False, "受保护集合登记了已不存在的脚本 %d 个: %s" % (len(ghost), "、".join(ghost[:5])), ghost
+    return True, "根目录下划线脚本 %d 个全部登记为受保护集合，无未归档残留" % len(actual), []
 def run(as_json=False):
     res = []
     npass = 0

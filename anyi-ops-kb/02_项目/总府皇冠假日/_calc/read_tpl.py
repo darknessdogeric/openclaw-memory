@@ -7,7 +7,7 @@ def L(*a):
     LOG.write(" ".join(str(z) for z in a) + "\n"); LOG.flush()
 def esc(s): return s.encode("unicode_escape").decode("ascii")
 
-ROOTS = [r"C:\Users\ericz\Desktop\产业发展部", r"D:\B166ER-openclaw"]
+ROOTS = [r"D:\产业发展部", r"D:\B166ER-openclaw"]
 def find_by(kw, exts):
     out = []
     for root in ROOTS:
@@ -52,7 +52,7 @@ for p in find_by("川宾口径", (".docx",))[:1]:
             L("     " + " | ".join(esc(c.text.strip()[:26]) for c in r.cells))
 
 L("\n=== 3. 成品 docx 表格空白格扫描 ===")
-DOC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
+DOC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
 from docx import Document
 d2 = Document(DOC)
 tot = 0

@@ -8,9 +8,9 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
 PDFS = [
-    ("乐山锦江嘉州宾馆", r"C:\Users\ericz\Desktop\产业发展部\酒店调研\乐山锦江嘉州宾馆考察调研会议纪要0813.pdf"),
-    ("安逸花园宾馆", r"C:\Users\ericz\Desktop\产业发展部\酒店调研\安逸花园宾馆考察调研会议纪要0813.pdf"),
-    ("都江堰国堰宾馆", r"C:\Users\ericz\Desktop\产业发展部\酒店调研\都江堰国堰宾馆考察调研会议纪要0810.pdf"),
+    ("乐山锦江嘉州宾馆", r"D:\产业发展部\酒店调研\乐山锦江嘉州宾馆考察调研会议纪要0813.pdf"),
+    ("安逸花园宾馆", r"D:\产业发展部\酒店调研\安逸花园宾馆考察调研会议纪要0813.pdf"),
+    ("都江堰国堰宾馆", r"D:\产业发展部\酒店调研\都江堰国堰宾馆考察调研会议纪要0810.pdf"),
 ]
 
 OUTPUT_DIR = Path(r"D:\B166ER-OpenClaw\workspace\anyi-ops-kb\10_政策追踪\02_政策档案库")

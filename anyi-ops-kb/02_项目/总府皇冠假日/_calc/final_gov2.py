@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import io, os, sys, re, glob
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 REP = os.path.join(TGT, "改造报告交付")
 LOG = open(r"D:\B166ER-openclaw\workspace\.tmp\final_gov.log", "w", encoding="utf-8")
 def L(*a):

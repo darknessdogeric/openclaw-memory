@@ -6,7 +6,7 @@ LOG = open(os.path.join(T, "govfmt.log"), "w", encoding="utf-8")
 def L(*a):
     LOG.write(" ".join(str(z) for z in a) + "\n"); LOG.flush()
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 REP = os.path.join(TGT, "改造报告交付")
 A_FILE = "总府皇冠改造_整体方案报告_v1.0_2026-11-13.md"
 B_FILE = "总府皇冠改造_可行性研究报告_公文版_v1.0_2026-11-09.md"

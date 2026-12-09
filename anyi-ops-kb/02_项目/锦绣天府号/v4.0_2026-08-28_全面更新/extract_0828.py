@@ -1,7 +1,7 @@
 import sys, os
 sys.stdout = sys.stdout  # no encoding override needed for file write
 
-PATH = r"C:\Users\ericz\Desktop\产业发展部\熊猫专列\安逸-铁路成都局-心已远-锦绣天府号经营转委确认书（三方）0828.docx"
+PATH = r"D:\产业发展部\熊猫专列\安逸-铁路成都局-心已远-锦绣天府号经营转委确认书（三方）0828.docx"
 OUT_DIR = r"D:\B166ER-OpenClaw\workspace\anyi-ops-kb\02_项目\锦绣天府号\v4.0_2026-08-28_全面更新"
 
 # 1. Unzip docx and inspect structure

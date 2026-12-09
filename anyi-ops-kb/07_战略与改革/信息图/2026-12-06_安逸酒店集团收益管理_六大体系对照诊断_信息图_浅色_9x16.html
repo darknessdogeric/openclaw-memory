@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>安逸酒店集团收益管理 · 六大体系对照诊断（竖版）</title>
+<style>
+:root{
+  --gold:#e3bc63; --gold2:#f4dda4; --cyan:#54cfc2; --red:#f0765f; --red2:#ffb3a3;
+  --ink:#eaf2fb; --ink2:#a6bdd4; --ink3:#7590ad;
+  --line:rgba(120,165,210,.24); --card:rgba(16,44,78,.62);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;
+  background:
+    radial-gradient(900px 520px at 92% -6%, rgba(84,207,194,.16), transparent 62%),
+    radial-gradient(760px 480px at -6% 104%, rgba(227,188,99,.13), transparent 62%),
+    linear-gradient(158deg,#07111f 0%, #0a1c31 46%, #0b2138 100%);
+  font-family:'Noto Sans SC','Source Han Sans SC','Microsoft YaHei',sans-serif;
+  color:var(--ink); -webkit-font-smoothing:antialiased;}
+.grid{position:absolute;inset:0;
+  background-image:linear-gradient(rgba(120,165,210,.055) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(120,165,210,.055) 1px,transparent 1px);
+  background-size:64px 64px;}
+.page{position:relative;width:1080px;height:1920px;padding:44px 48px 40px;display:flex;flex-direction:column;}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:17px;letter-spacing:.2em;color:var(--cyan);font-weight:700}
+.eyebrow i{display:block;width:46px;height:3px;background:linear-gradient(90deg,var(--cyan),transparent);font-style:normal}
+h1{margin-top:12px;font-size:52px;line-height:1.12;font-weight:900;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{margin-top:11px;font-size:17px;color:var(--ink2);line-height:1.6}
+.kpis{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{padding:14px 16px 13px;border:1px solid var(--line);border-radius:12px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,rgba(24,60,102,.72),rgba(12,32,58,.5))}
+.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+.kpi:nth-child(2)::before{background:var(--cyan)}
+.kpi:nth-child(3)::before{background:var(--red)}
+.kpi b{display:block;font-size:38px;font-weight:900;letter-spacing:-1px;color:var(--gold2);line-height:1.05}
+.kpi:nth-child(2) b{color:var(--cyan)}
+.kpi:nth-child(3) b{color:var(--red2)}
+.kpi em{display:block;margin-top:2px;font-style:normal;font-size:16px;font-weight:700;color:var(--gold2)}
+.kpi:nth-child(2) em{color:var(--cyan)}
+.kpi:nth-child(3) em{color:var(--red2)}
+.kpi span{display:block;margin-top:7px;font-size:14px;color:var(--ink2);line-height:1.45}
+.lede{margin-top:16px;padding:11px 18px;border-left:4px solid var(--gold);
+  background:linear-gradient(90deg,rgba(227,188,99,.13),rgba(227,188,99,0));
+  font-size:19px;line-height:1.5;font-weight:600}
+.grid6{margin-top:14px;display:grid;grid-template-columns:1fr;grid-auto-rows:auto;
+  align-content:space-between;gap:14px;flex:1;min-height:0}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--card);
+  padding:13px 17px 12px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.card .no{position:absolute;right:14px;top:6px;font-size:42px;font-weight:900;color:rgba(160,200,235,.11);line-height:1}
+.ctitle{display:flex;align-items:center;gap:9px}
+.ctitle .num{font-size:12px;font-weight:900;letter-spacing:.1em;color:#0b1c2f;background:var(--gold);
+  padding:3px 8px;border-radius:4px}
+.ctitle h2{font-size:22px;font-weight:800}
+.row{display:flex;gap:10px;margin-top:9px;font-size:16px;line-height:1.5}
+.tag{flex:0 0 70px;height:22px;border-radius:4px;display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;font-weight:800;margin-top:1px}
+.tag.s{background:rgba(84,207,194,.16);color:var(--cyan);border:1px solid rgba(84,207,194,.38)}
+.tag.a{background:rgba(240,118,95,.15);color:var(--red2);border:1px solid rgba(240,118,95,.40)}
+.row p{flex:1;color:var(--ink2)}
+.row.a p{color:#e2eaf4}
+.row b{color:var(--gold2);font-weight:800}
+.row.a b{color:var(--red2)}
+.stat{margin-top:9px;display:flex;align-items:center;gap:10px}
+.stat u{flex:0 0 70px;text-decoration:none;font-size:12.5px;font-weight:800;color:#0b1c2f;
+  background:linear-gradient(90deg,var(--gold),var(--gold2));padding:3px 0;text-align:center;border-radius:4px}
+.stat b{flex:1;font-size:15px;font-weight:800;color:var(--gold2)}
+.impact{margin-top:8px;padding-top:9px;border-top:1px dashed rgba(120,165,210,.26);
+  display:flex;gap:10px;font-size:14.5px;line-height:1.4}
+.impact u{flex:0 0 70px;text-decoration:none;font-size:12.5px;font-weight:800;color:var(--ink3);margin-top:1px}
+.impact p{flex:1;color:var(--ink3)}
+.band{grid-column:1 / -1;display:grid;grid-template-columns:104px 1fr;align-items:center;gap:9px 12px;
+  border:1px solid var(--line);border-radius:12px;padding:12px 18px;
+  background:linear-gradient(90deg,rgba(84,207,194,.10),rgba(240,118,95,.10))}
+.band .bk{flex:0 0 104px;font-size:13.5px;font-weight:900;color:#0b1c2f;background:var(--cyan);
+  padding:4px 0;text-align:center;border-radius:4px}
+.band .bk.w{background:var(--red);color:#2a0f0a}
+.band .chips{display:flex;gap:14px;flex-wrap:wrap}
+.band .chips i{font-style:normal;white-space:nowrap;position:relative}
+.band .chips i+ i::before{content:"·";position:absolute;left:-9px;color:var(--ink3);font-weight:700}
+.band .bv{font-size:17px;font-weight:700}
+.band .bv.w{color:var(--red2);font-weight:800}
+.foot{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(13,35,63,.55)}
+.step{padding:11px 16px 10px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step:nth-child(2n){border-right:none}
+.step:nth-child(3),.step:nth-child(4){border-bottom:none}
+.step .st{display:flex;align-items:baseline;gap:8px}
+.step .ph{font-size:12.5px;font-weight:900;color:#0b1c2f;background:var(--cyan);padding:2px 7px;border-radius:3px}
+.step:nth-child(4) .ph{background:var(--gold)}
+.step .tm{font-size:14.5px;font-weight:800;color:var(--ink)}
+.step p{margin-top:5px;font-size:14px;color:var(--ink2);line-height:1.4}
+.credit{position:absolute;right:48px;bottom:11px;font-size:13px;letter-spacing:.14em;color:var(--ink3);font-weight:600}
+.note{position:absolute;left:48px;bottom:11px;font-size:13px;color:var(--ink3)}
+@media print{body{width:1080px;height:1920px}}
+
+/* ===== 浅色主题（投影/打印口径） ===== */
+body{background:
+    radial-gradient(900px 520px at 92% -8%, rgba(15,125,114,.07), transparent 60%),
+    radial-gradient(760px 480px at -6% 104%, rgba(168,128,26,.08), transparent 60%),
+    linear-gradient(168deg,#fcfdfe 0%,#f3f7fb 55%,#eef3f8 100%);
+  color:#16283c}
+.grid{background-image:linear-gradient(rgba(30,70,110,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(30,70,110,.045) 1px,transparent 1px)}
+.eyebrow{color:#0f7d72}
+.eyebrow i{background:linear-gradient(90deg,#0f7d72,transparent)}
+h1{color:#12263a}
+h1 em{color:#a8801a}
+.sub{color:#5b7089}
+.kpi{background:#ffffff;border-color:#d9e3ee;box-shadow:0 1px 4px rgba(20,45,70,.07)}
+.kpi::before{background:#c9a23f}
+.kpi:nth-child(2)::before{background:#0f7d72}
+.kpi:nth-child(3)::before{background:#b3381f}
+.kpi b{color:#8a6512}
+.kpi:nth-child(2) b{color:#0f7d72}
+.kpi:nth-child(3) b{color:#b3381f}
+.kpi em{color:#8a6512}
+.kpi:nth-child(2) em{color:#0f7d72}
+.kpi:nth-child(3) em{color:#b3381f}
+.kpi span{color:#5b7089}
+.lede{background:linear-gradient(90deg,rgba(168,128,26,.13),rgba(168,128,26,0));
+  border-left-color:#c9a23f;color:#1c3349}
+.card{background:#ffffff;border-color:#d9e3ee;box-shadow:0 1px 4px rgba(20,45,70,.055)}
+.card .no{color:rgba(30,70,110,.085)}
+.ctitle .num{background:#c9a23f;color:#ffffff}
+.ctitle h2{color:#12263a}
+.tag.s{background:#e3f5f2;border-color:#9ed7d0;color:#0b6b61}
+.tag.a{background:#fdeae5;border-color:#f2c0b4;color:#a8341b}
+.row p{color:#42566d}
+.row.a p{color:#2c3f55}
+.row b{color:#8a6512}
+.row.a b{color:#a8341b}
+.stat u{background:linear-gradient(90deg,#dcbb6b,#c9a23f);color:#ffffff}
+.stat b{color:#8a6512}
+.impact{border-top-color:#e3eaf2}
+.impact u{color:#8496aa}
+.impact p{color:#6b7f95}
+.band{background:linear-gradient(90deg,rgba(15,125,114,.08),rgba(179,56,31,.08));border-color:#d9e3ee}
+.band .bk{background:#0f7d72;color:#ffffff}
+.band .bk.w{background:#b3381f;color:#ffffff}
+.band .chips i+ i::before{color:#a3b3c4}
+.band .bv{color:#1c3349}
+.band .bv.w{color:#a8341b}
+.foot{background:#ffffff;border-color:#d9e3ee}
+.step{border-color:#e6ecf3}
+.step .ph{background:#0f7d72;color:#ffffff}
+.step:nth-child(4) .ph{background:#c9a23f;color:#ffffff}
+.step .tm{color:#16283c}
+.step p{color:#5b7089}
+.credit{color:#8496aa}
+.note{color:#8496aa}
+/* ===== 浅色主题结束 ===== */
+
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="page">
+
+  <div class="eyebrow"><i></i>安逸酒店集团 · 收益管理体系诊断</div>
+  <h1>对照专业标尺，<em>六大体系</em>差距</h1>
+  <div class="sub">标尺＝《集团价格代码字典》《酒店价格体系》两份专业表格　｜　诊断范围：集团旗下酒店　｜　数据截至 2026-12-04</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>61</b><em>个百分点</em><span>各店出租率跨度<br>38.47% → 99.45%</span></div>
+    <div class="kpi"><b>3.3</b><em>倍</em><span>平均房价跨度<br>146.61 → 488 元</span></div>
+    <div class="kpi"><b>15/16</b><em>家</em><span>自营酒店缺分客源房晚数</span></div>
+  </div>
+
+  <div class="lede">不是缺方法，是方法没有落成集团码、落进每一家店、写进系统与报表</div>
+
+  <div class="grid6">
+
+    <div class="card">
+      <div class="no">01</div>
+      <div class="ctitle"><span class="num">体系一</span><h2>市场细分</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p>市场码五级、<b>27 个</b>，各带销售指向定义与 <b>CRS/PMS 序列号</b></p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>16 家各店自设科目；<b>组团三类不分</b>；旅行社批发被并入散客</p></div>
+      <div class="stat"><u>数据</u><b>16 家自设科目，集团零客源标准码</b></div>
+      <div class="impact"><u>后果</u><p>横向对标不可行，汇总即失真</p></div>
+    </div>
+
+    <div class="card">
+      <div class="no">02</div>
+      <div class="ctitle"><span class="num">体系二</span><h2>价格锚点</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p><b>BAR 为唯一锚点</b>，含早与会员价皆由 BAR 派生</p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>无基准价；四类倒挂——协议价 <b>369.21</b> 高于散客 <b>362.01</b></p></div>
+      <div class="stat"><u>数据</u><b>四类倒挂同时出现在同一家酒店</b></div>
+      <div class="impact"><u>后果</u><p>倒挂无人可管，全靠人盯</p></div>
+    </div>
+
+    <div class="card">
+      <div class="no">03</div>
+      <div class="ctitle"><span class="num">体系三</span><h2>价格分档</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p>按出租率分档 <b>A 至 I 九档</b>，随需求逐级上移</p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>全程一价；99.45% 出租率下 ADR 148.76 元，<b>仍亏 52 万</b></p></div>
+      <div class="stat"><u>数据</u><b>各店出租率跨度 61 个百分点</b></div>
+      <div class="impact"><u>后果</u><p>填满了，却填错了人</p></div>
+    </div>
+
+    <div class="band">
+      <span class="bk">标尺有六件</span>
+      <span class="chips"><i>客源标准码</i><i>价格基准</i><i>出租率分档</i><i>季节价盘</i><i>取消政策绑定</i><i>净价口径</i></span>
+      <span class="bk w">安逸现状</span>
+      <span class="bv w">六件皆无 —— 这正是六项差距的共同底色</span>
+    </div>
+
+    <div class="card">
+      <div class="no">04</div>
+      <div class="ctitle"><span class="num">体系四</span><h2>季节价盘</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p>淡平旺季 × 市场 × 房型价差 的二维矩阵</p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>无价盘；7 月降价 12% → 入住率反降 12% → <b>RevPAR 跌 23%</b></p></div>
+      <div class="stat"><u>数据</u><b>7 月一次降价，RevPAR 跌掉 23%</b></div>
+      <div class="impact"><u>后果</u><p>旺季定价能力无处兑现</p></div>
+    </div>
+
+    <div class="card">
+      <div class="no">05</div>
+      <div class="ctitle"><span class="num">体系五</span><h2>预订政策</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p>取消、付款、连住限制 <b>写进价格限定条件</b></p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>取消占订房量 <b>17.1%</b>；无预付与不可取消价</p></div>
+      <div class="stat"><u>数据</u><b>每六间已确认的房有一间中途消失</b></div>
+      <div class="impact"><u>后果</u><p>取消是不可见的收益漏损</p></div>
+    </div>
+
+    <div class="card">
+      <div class="no">06</div>
+      <div class="ctitle"><span class="num">体系六</span><h2>渠道净价</h2></div>
+      <div class="row"><span class="tag s">专业标尺</span><p>批发商按 BAR 折扣取价，<b>净价口径明确</b></p></div>
+      <div class="row a"><span class="tag a">安逸现状</span><p>无佣金字段，<b>净 RevPAR 算不出</b>；OTA 与中介占收入 42.9%</p></div>
+      <div class="stat"><u>数据</u><b>42.9% 的房费收入在佣金渠道</b></div>
+      <div class="impact"><u>后果</u><p>只知营收，不知收益</p></div>
+    </div>
+
+  </div>
+
+  <div class="foot">
+    <div class="step"><div class="st"><span class="ph">第一步</span><span class="tm">0–30 天</span></div><p>立集团市场码与价格码<br>各店客源科目按码改版</p></div>
+    <div class="step"><div class="st"><span class="ph">第二步</span><span class="tm">30–60 天</span></div><p>定义 BAR 取值规则<br>重建 A–I 分档与三季价盘</p></div>
+    <div class="step"><div class="st"><span class="ph">第三步</span><span class="tm">60–90 天</span></div><p>政策绑定价格、佣金口径表<br>建周收益会机制</p></div>
+    <div class="step"><div class="st"><span class="ph">第四步</span><span class="tm">90 天起</span></div><p>按序列号落码进系统<br>RMS 选型与单店试点</p></div>
+  </div>
+
+  <div class="note">标尺给的是方法与结构，不是数值</div>
+  <div class="credit">ERIC &amp; B166ER</div>
+
+</div>
+</body>
+</html>

@@ -5,7 +5,7 @@ from collections import defaultdict
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import xlrd
 
-P = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\4. 经营基线数据 财务部 2026. 11.2\近24个月总府皇冠假日酒店主要经营指标.xls"
+P = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\4. 经营基线数据 财务部 2026. 11.2\近24个月总府皇冠假日酒店主要经营指标.xls"
 OUT = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc"
 
 bk = xlrd.open_workbook(P)

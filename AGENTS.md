@@ -672,7 +672,7 @@ print(result.min_price, result.max_price, result.avg_price)
 - **Edge**: 148.0.3967.83 (CDP 端口 9222 已配置)
 - **UI-TARS Desktop**: v0.2.4 (C:\Users\ericz\AppData\Local\UiTars\app-0.2.4)
 - **工作区**: `C:\Users\ericz\.openclaw\workspace`
-- **项目**: `C:\Users\ericz\Desktop\张实项目总控\`
+- **项目**: `D:\B166ER-openclaw\workspace\AHL项目\raw\sources\张实项目总控\`
 - **Gateway**: 127.0.0.1:18789 | Web: http://127.0.0.1:18789/
 
 ---

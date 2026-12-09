@@ -8,7 +8,7 @@ from openpyxl.utils import get_column_letter
 sys.stdout.reconfigure(encoding="utf-8")
 T = r"D:\B166ER-openclaw\workspace\.tmp"
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 CAL = os.path.join(TGT, "测算与中间产物")
 os.makedirs(CAL, exist_ok=True)
 XLSX = os.path.join(CAL, "总府皇冠改造_可行性研究报告_测算附表_v6.0_2026-11-15.xlsx")

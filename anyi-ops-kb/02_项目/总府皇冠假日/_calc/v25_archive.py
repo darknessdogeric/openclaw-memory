@@ -5,7 +5,7 @@ import io, os, sys, re, glob, shutil, subprocess, json
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 CALC=r'D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc'
 KB=r'D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日'
-TGT=r'C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店'
+TGT=r'D:\产业发展部\旗下酒店\总府皇冠假日酒店'
 REP=os.path.join(TGT,'改造报告交付'); CO=os.path.join(TGT,'测算与中间产物')
 FIGD=os.path.join(CALC,'fig')
 PY=r'C:\Users\ericz\AppData\Local\Programs\Python\Python314\python.exe'

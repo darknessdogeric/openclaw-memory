@@ -7,7 +7,7 @@ def L(*a):
     LOG.write(" ".join(str(z) for z in a) + "\n"); LOG.flush()
 def esc(s): return s.encode("unicode_escape").decode("ascii")
 from docx import Document
-DOC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
+DOC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
 d = Document(DOC)
 n = 0
 for ti, tb in enumerate(d.tables, 1):

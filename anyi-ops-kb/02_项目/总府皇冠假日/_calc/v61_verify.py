@@ -3,7 +3,7 @@
 import io, os, re, json, glob
 T = r"D:\B166ER-openclaw\workspace\.tmp"
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日"
-REP = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付"
+REP = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付"
 LOG = open(os.path.join(T, "v61.log"), "w", encoding="utf-8")
 def L(*a):
     LOG.write(" ".join(str(z) for z in a) + "\n"); LOG.flush()

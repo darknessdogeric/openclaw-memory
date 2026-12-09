@@ -7,7 +7,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 T = r"D:\B166ER-openclaw\workspace\.tmp"
 KB = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 REP = os.path.join(TGT, "改造报告交付")
 CAL = os.path.join(TGT, "测算与中间产物")
 DOCX = os.path.join(REP, "总府皇冠改造_可行性研究报告_v6.0_2026-11-15.docx")

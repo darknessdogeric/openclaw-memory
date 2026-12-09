@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 
 sys.stdout.reconfigure(encoding="utf-8")
 T = r"D:\B166ER-openclaw\workspace\.tmp"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 REP = os.path.join(TGT, "改造报告交付")
 D = json.load(open(os.path.join(T, "v98.json"), encoding="utf-8"))
 B = D["base"]

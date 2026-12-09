@@ -3,7 +3,7 @@
 import io, os, sys, re, json, importlib.util
 T = r"D:\B166ER-openclaw\workspace\.tmp"
 D = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc"
-TGT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+TGT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 CAL = os.path.join(TGT, "测算与中间产物")
 LOG = open(os.path.join(T, "v16.log"), "w", encoding="utf-8")
 def L(*a):

@@ -1092,7 +1092,7 @@
   "scope_note": ""
  },
  "toolbox/chengdu_lyric_poster.py": {
-  "bytes": 9806,
+  "bytes": 9803,
   "category": "capability",
   "purpose": "Take Me to Chengdu — Lyric Poster",
   "owner_skill": "image-gen",
@@ -1117,7 +1117,39 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/chk_cf.py",
-  "family_size": 1,
+  "family_size": 3,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/chk_ea.py": {
+  "bytes": 573,
+  "category": "orphan",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "chk",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/chk_ea.py",
+  "family_size": 3,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/chk_fmt.py": {
+  "bytes": 1044,
+  "category": "orphan",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "chk",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/chk_fmt.py",
+  "family_size": 3,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1725,6 +1757,23 @@
   "skill_equivalent": "",
   "scope_note": ""
  },
+ "toolbox/docx2md_gongwen.py": {
+  "bytes": 2185,
+  "category": "orphan",
+  "purpose": "﻿import re, io",
+  "owner_skill": "",
+  "family": "docx2md",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx",
+   "encoding"
+  ],
+  "path": "toolbox/docx2md_gongwen.py",
+  "family_size": 1,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
  "toolbox/docx2txt.py": {
   "bytes": 1689,
   "category": "orphan",
@@ -1770,7 +1819,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_15n.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1788,7 +1837,7 @@
    "pdf"
   ],
   "path": "toolbox/dump_chashan.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1805,7 +1854,24 @@
    "fetch"
   ],
   "path": "toolbox/dump_cron_jobs.py",
-  "family_size": 12,
+  "family_size": 13,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/dump_cushman.py": {
+  "bytes": 974,
+  "category": "oneoff_family",
+  "purpose": "﻿import io, sys",
+  "owner_skill": "",
+  "family": "dump",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "encoding",
+   "pdf"
+  ],
+  "path": "toolbox/dump_cushman.py",
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1822,7 +1888,7 @@
    "index"
   ],
   "path": "toolbox/dump_fills.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1839,7 +1905,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_mod.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1856,7 +1922,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_mod2.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1874,7 +1940,7 @@
    "index"
   ],
   "path": "toolbox/dump_para.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1890,7 +1956,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_rb.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1907,7 +1973,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_runs.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1923,7 +1989,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_xlsx.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1939,7 +2005,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_xlsx2.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -1955,7 +2021,7 @@
    "encoding"
   ],
   "path": "toolbox/dump_yqyz.py",
-  "family_size": 12,
+  "family_size": 13,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2336,7 +2402,7 @@
    "index"
   ],
   "path": "toolbox/fix_all_sqlite.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2352,7 +2418,7 @@
    "encoding"
   ],
   "path": "toolbox/fix_anYi_column.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2368,7 +2434,7 @@
    "encoding"
   ],
   "path": "toolbox/fix_daily_r66.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2384,7 +2450,7 @@
    "fetch"
   ],
   "path": "toolbox/fix_failed_cron_jobs.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2400,7 +2466,7 @@
    "encoding"
   ],
   "path": "toolbox/fix_hb_1627_metrics.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2417,7 +2483,7 @@
    "repair"
   ],
   "path": "toolbox/fix_mixed_encoding.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "doc-encoding-repair",
   "scope_note": "编码修复器（本技能正主）"
  },
@@ -2433,7 +2499,23 @@
    "docx"
   ],
   "path": "toolbox/fix_p5_numbers.py",
-  "family_size": 9,
+  "family_size": 10,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/fix_patch.py": {
+  "bytes": 905,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "fix",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "encoding"
+  ],
+  "path": "toolbox/fix_patch.py",
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2450,7 +2532,7 @@
    "fetch"
   ],
   "path": "toolbox/fix_sqlite_wal.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2466,7 +2548,7 @@
    "encoding"
   ],
   "path": "toolbox/fix_v3.py",
-  "family_size": 9,
+  "family_size": 10,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2578,7 +2660,7 @@
    "image"
   ],
   "path": "toolbox/gen_2026_summer_xhs_9.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2596,7 +2678,7 @@
    "index"
   ],
   "path": "toolbox/gen_2026_summer_xhs_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2612,7 +2694,21 @@
    "image"
   ],
   "path": "toolbox/gen_ahl_xhs_v1.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_ai_platform_v3_xlsx.py": {
+  "bytes": 13443,
+  "category": "oneoff_family",
+  "purpose": "import os",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [],
+  "path": "toolbox/gen_ai_platform_v3_xlsx.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2628,7 +2724,7 @@
    "agent"
   ],
   "path": "toolbox/gen_ai_procurement_xlsx.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2642,7 +2738,23 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_ai_procurement_xlsx_v2.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_ai_rfp_xlsx_v2.py": {
+  "bytes": 14772,
+  "category": "oneoff_family",
+  "purpose": "import io, os, re",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "encoding"
+  ],
+  "path": "toolbox/gen_ai_rfp_xlsx_v2.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2659,7 +2771,7 @@
    "docx"
   ],
   "path": "toolbox/gen_ai_rms.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2675,7 +2787,7 @@
    "docx"
   ],
   "path": "toolbox/gen_ai_rms_gw.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2691,7 +2803,55 @@
    "docx"
   ],
   "path": "toolbox/gen_all_collection_forms.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_chair_final.py": {
+  "bytes": 32138,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_chair_final.py",
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_chair_report.py": {
+  "bytes": 31580,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_chair_report.py",
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_chair_v20.py": {
+  "bytes": 31731,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_chair_v20.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2707,7 +2867,7 @@
    "docx"
   ],
   "path": "toolbox/gen_collection_form.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2723,7 +2883,7 @@
    "docx"
   ],
   "path": "toolbox/gen_dagan100_addlist.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2739,7 +2899,7 @@
    "docx"
   ],
   "path": "toolbox/gen_dagan100_review.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2755,7 +2915,7 @@
    "docx"
   ],
   "path": "toolbox/gen_dimensions_doc.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2769,7 +2929,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_fazhan_taizhang.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2783,7 +2943,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_fazhan_taizhang_final.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2797,7 +2957,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_fazhan_taizhang_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2811,7 +2971,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_fazhan_taizhang_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2827,7 +2987,23 @@
    "encoding"
   ],
   "path": "toolbox/gen_firstyear_target.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_gugou.py": {
+  "bytes": 23507,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_gugou.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2843,7 +3019,7 @@
    "pptx"
   ],
   "path": "toolbox/gen_guoqing_panorama_pptx.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2859,7 +3035,7 @@
    "docx"
   ],
   "path": "toolbox/gen_hongyuan_brief.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2876,7 +3052,7 @@
    "eval"
   ],
   "path": "toolbox/gen_hotel_brand_report.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2893,7 +3069,7 @@
    "eval"
   ],
   "path": "toolbox/gen_hotel_brand_report_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2910,7 +3086,7 @@
    "eval"
   ],
   "path": "toolbox/gen_hotel_brand_report_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2927,7 +3103,26 @@
    "pptx"
   ],
   "path": "toolbox/gen_hotel_monthly_report_pptx.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_index_chair.py": {
+  "bytes": 4783,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "github",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx",
+   "encoding",
+   "index",
+   "pdf"
+  ],
+  "path": "toolbox/gen_index_chair.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2945,7 +3140,7 @@
    "scrap"
   ],
   "path": "toolbox/gen_kb02_word.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2962,7 +3157,7 @@
    "scrap"
   ],
   "path": "toolbox/gen_kb02_word_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2978,7 +3173,7 @@
    "docx"
   ],
   "path": "toolbox/gen_kb02_word_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -2994,7 +3189,7 @@
    "docx"
   ],
   "path": "toolbox/gen_lingbo_fee.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3010,7 +3205,7 @@
    "docx"
   ],
   "path": "toolbox/gen_lingbo_report.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3027,7 +3222,23 @@
    "index"
   ],
   "path": "toolbox/gen_mindmap_html.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_path_guoyan.py": {
+  "bytes": 24860,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_path_guoyan.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3043,7 +3254,7 @@
    "pptx"
   ],
   "path": "toolbox/gen_region_market_pptx.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3057,7 +3268,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_renbao_hotel.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3071,7 +3282,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_renbao_hotel2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3085,7 +3296,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_renbao_hotel3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3101,7 +3312,7 @@
    "docx"
   ],
   "path": "toolbox/gen_report.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3117,7 +3328,7 @@
    "docx"
   ],
   "path": "toolbox/gen_report_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3133,7 +3344,23 @@
    "docx"
   ],
   "path": "toolbox/gen_resort_brand.py",
-  "family_size": 67,
+  "family_size": 76,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/gen_resort_managed.py": {
+  "bytes": 21253,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "gen",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/gen_resort_managed.py",
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3149,7 +3376,7 @@
    "docx"
   ],
   "path": "toolbox/gen_split_docs.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3165,7 +3392,7 @@
    "docx"
   ],
   "path": "toolbox/gen_split_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3181,7 +3408,7 @@
    "docx"
   ],
   "path": "toolbox/gen_str_calib.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3197,7 +3424,7 @@
    "docx"
   ],
   "path": "toolbox/gen_tea_plan.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3213,7 +3440,7 @@
    "docx"
   ],
   "path": "toolbox/gen_tea_plan_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3229,7 +3456,7 @@
    "docx"
   ],
   "path": "toolbox/gen_tea_plan_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3246,7 +3473,7 @@
    "docx"
   ],
   "path": "toolbox/gen_v5_plan.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3264,7 +3491,7 @@
    "index"
   ],
   "path": "toolbox/gen_xhs_6grid_hotel.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3280,7 +3507,7 @@
    "image"
   ],
   "path": "toolbox/gen_xhs_carousel.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3296,7 +3523,7 @@
    "image"
   ],
   "path": "toolbox/gen_xhs_carousel_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3312,12 +3539,12 @@
    "image"
   ],
   "path": "toolbox/gen_xhs_carousel_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
  "toolbox/gen_xhs_supply_chain_v10.py": {
-  "bytes": 7923,
+  "bytes": 7922,
   "category": "oneoff_family",
   "purpose": "import sys, io",
   "owner_skill": "",
@@ -3330,12 +3557,12 @@
    "pdf"
   ],
   "path": "toolbox/gen_xhs_supply_chain_v10.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
  "toolbox/gen_xhs_v6_dongfang.py": {
-  "bytes": 11938,
+  "bytes": 11937,
   "category": "oneoff_family",
   "purpose": "小红书多图笔记 - 「酒店退款，钱到底在谁那里？」",
   "owner_skill": "",
@@ -3347,7 +3574,7 @@
    "render"
   ],
   "path": "toolbox/gen_xhs_v6_dongfang.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3364,7 +3591,7 @@
    "pdf"
   ],
   "path": "toolbox/gen_xiaohongshu_supply_chain.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3380,7 +3607,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xiongmao_docx.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3396,7 +3623,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xiongmao_v2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3412,7 +3639,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xiongmao_v3.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3428,7 +3655,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xizhang.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3444,7 +3671,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xizhang_gw.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3460,7 +3687,7 @@
    "docx"
   ],
   "path": "toolbox/gen_xizhang_gw2.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3476,7 +3703,7 @@
    "docx"
   ],
   "path": "toolbox/gen_yqyz_fashi.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3490,7 +3717,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_yqyz_template.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3504,7 +3731,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_yqyz_v11.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3518,7 +3745,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/gen_yqyz_v13.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3534,7 +3761,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_final.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3550,7 +3777,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v5.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3566,7 +3793,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v51.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3582,7 +3809,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v52.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3598,7 +3825,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v53.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3614,7 +3841,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v54.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -3630,7 +3857,7 @@
    "docx"
   ],
   "path": "toolbox/gen_zou_v55.py",
-  "family_size": 67,
+  "family_size": 76,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -4193,6 +4420,22 @@
   "skill_equivalent": "",
   "scope_note": ""
  },
+ "toolbox/make_fde_map.py": {
+  "bytes": 20470,
+  "category": "oneoff_family",
+  "purpose": "用途：把「FDE 该长在哪」的行业判断做成可对外的信息图（不含任何个人/企业内部内容）。",
+  "owner_skill": "",
+  "family": "make",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "encoding"
+  ],
+  "path": "toolbox/make_fde_map.py",
+  "family_size": 2,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
  "toolbox/make_topology.py": {
   "bytes": 20150,
   "category": "oneoff_family",
@@ -4208,7 +4451,7 @@
    "topology"
   ],
   "path": "toolbox/make_topology.py",
-  "family_size": 1,
+  "family_size": 2,
   "skill_equivalent": "topology-infographic",
   "scope_note": "拓扑图生成器（本技能正主）"
  },
@@ -4281,6 +4524,57 @@
   "skill_equivalent": "",
   "scope_note": ""
  },
+ "toolbox/mem_gugou.py": {
+  "bytes": 8850,
+  "category": "orphan",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "github",
+  "family": "mem",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx",
+   "encoding"
+  ],
+  "path": "toolbox/mem_gugou.py",
+  "family_size": 4,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/mem_managed.py": {
+  "bytes": 7729,
+  "category": "orphan",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "github",
+  "family": "mem",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx",
+   "encoding"
+  ],
+  "path": "toolbox/mem_managed.py",
+  "family_size": 4,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/mem_path.py": {
+  "bytes": 7637,
+  "category": "orphan",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "github",
+  "family": "mem",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx",
+   "encoding"
+  ],
+  "path": "toolbox/mem_path.py",
+  "family_size": 4,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
  "toolbox/mem_str.py": {
   "bytes": 4569,
   "category": "orphan",
@@ -4295,7 +4589,7 @@
    "pdf"
   ],
   "path": "toolbox/mem_str.py",
-  "family_size": 1,
+  "family_size": 4,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -4817,7 +5111,39 @@
    "search"
   ],
   "path": "toolbox/patch_auth.py",
-  "family_size": 1,
+  "family_size": 3,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/patch_chair_v21.py": {
+  "bytes": 10242,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "patch",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/patch_chair_v21.py",
+  "family_size": 3,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/patch_managed_v11.py": {
+  "bytes": 4991,
+  "category": "oneoff_family",
+  "purpose": "﻿# -*- coding: utf-8 -*-",
+  "owner_skill": "",
+  "family": "patch",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/patch_managed_v11.py",
+  "family_size": 3,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -4954,6 +5280,50 @@
   "skill_equivalent": "",
   "scope_note": ""
  },
+ "toolbox/rd3.py": {
+  "bytes": 431,
+  "category": "orphan",
+  "purpose": "﻿import openpyxl",
+  "owner_skill": "",
+  "family": "rd3",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [],
+  "path": "toolbox/rd3.py",
+  "family_size": 1,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/rd4.py": {
+  "bytes": 764,
+  "category": "orphan",
+  "purpose": "﻿import openpyxl",
+  "owner_skill": "",
+  "family": "rd4",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [],
+  "path": "toolbox/rd4.py",
+  "family_size": 1,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/rd5.py": {
+  "bytes": 1127,
+  "category": "orphan",
+  "purpose": "﻿from docx import Document",
+  "owner_skill": "",
+  "family": "rd5",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "docx"
+  ],
+  "path": "toolbox/rd5.py",
+  "family_size": 1,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
  "toolbox/read_docx_batch.py": {
   "bytes": 1452,
   "category": "orphan",
@@ -4966,7 +5336,7 @@
    "docx"
   ],
   "path": "toolbox/read_docx_batch.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -4983,7 +5353,35 @@
    "pptx"
   ],
   "path": "toolbox/read_garden_ppt.py",
-  "family_size": 7,
+  "family_size": 9,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/read_ledger.py": {
+  "bytes": 689,
+  "category": "orphan",
+  "purpose": "﻿import openpyxl, sys",
+  "owner_skill": "",
+  "family": "read",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [],
+  "path": "toolbox/read_ledger.py",
+  "family_size": 9,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
+ "toolbox/read_ledger2.py": {
+  "bytes": 587,
+  "category": "orphan",
+  "purpose": "﻿import openpyxl",
+  "owner_skill": "",
+  "family": "read",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [],
+  "path": "toolbox/read_ledger2.py",
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -4999,7 +5397,7 @@
    "pdf"
   ],
   "path": "toolbox/read_pdf.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5016,7 +5414,7 @@
    "encoding"
   ],
   "path": "toolbox/read_tianfu_files.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5033,7 +5431,7 @@
    "pdf"
   ],
   "path": "toolbox/read_tianfu_pdfs.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5049,7 +5447,7 @@
    "encoding"
   ],
   "path": "toolbox/read_xlsx.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5066,7 +5464,7 @@
    "encoding"
   ],
   "path": "toolbox/read_zongfu_files.py",
-  "family_size": 7,
+  "family_size": 9,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5139,7 +5537,7 @@
   "scope_note": ""
  },
  "toolbox/rebuild_obsidian_vault.py": {
-  "bytes": 4225,
+  "bytes": 4224,
   "category": "orphan",
   "purpose": "保守恢复 obsidian-vault (方案 1)",
   "owner_skill": "",
@@ -5173,7 +5571,7 @@
   "scope_note": ""
  },
  "toolbox/redbook_poster.py": {
-  "bytes": 25383,
+  "bytes": 25382,
   "category": "capability",
   "purpose": "小红书既定范式海报生成器 — 深蓝金奢华版 (PIL 本地渲染)",
   "owner_skill": "",
@@ -5264,39 +5662,6 @@
   ],
   "path": "toolbox/remove_text_promotional.py",
   "family_size": 1,
-  "skill_equivalent": "",
-  "scope_note": ""
- },
- "toolbox/render_h1_xhs.py": {
-  "bytes": 2173,
-  "category": "capability",
-  "purpose": "Render 12 张 2026 H1 酒店行业 小红书 麦肯锡风 滑片",
-  "owner_skill": "",
-  "family": "render",
-  "has_docstring": true,
-  "embedded_id": false,
-  "keywords": [
-   "encoding",
-   "render"
-  ],
-  "path": "toolbox/render_h1_xhs.py",
-  "family_size": 2,
-  "skill_equivalent": "",
-  "scope_note": ""
- },
- "toolbox/render_hotel_benchmark.py": {
-  "bytes": 900,
-  "category": "capability",
-  "purpose": "Render hotel_benchmark.html → 1920x1080 PNG (Retina 2x).",
-  "owner_skill": "",
-  "family": "render",
-  "has_docstring": true,
-  "embedded_id": false,
-  "keywords": [
-   "render"
-  ],
-  "path": "toolbox/render_hotel_benchmark.py",
-  "family_size": 2,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5445,7 +5810,7 @@
   "scope_note": ""
  },
  "toolbox/selfcheck.py": {
-  "bytes": 50854,
+  "bytes": 106102,
   "category": "orphan",
   "purpose": "用法:",
   "owner_skill": "",
@@ -5553,6 +5918,22 @@
   "skill_equivalent": "",
   "scope_note": ""
  },
+ "toolbox/strip_bold.py": {
+  "bytes": 264,
+  "category": "orphan",
+  "purpose": "﻿import io",
+  "owner_skill": "",
+  "family": "strip",
+  "has_docstring": false,
+  "embedded_id": false,
+  "keywords": [
+   "encoding"
+  ],
+  "path": "toolbox/strip_bold.py",
+  "family_size": 4,
+  "skill_equivalent": "",
+  "scope_note": ""
+ },
  "toolbox/strip_ctg_terms.py": {
   "bytes": 1682,
   "category": "capability",
@@ -5563,7 +5944,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/strip_ctg_terms.py",
-  "family_size": 3,
+  "family_size": 4,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5577,7 +5958,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/strip_ctg_terms_v2.py",
-  "family_size": 3,
+  "family_size": 4,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -5591,7 +5972,7 @@
   "embedded_id": false,
   "keywords": [],
   "path": "toolbox/strip_ctg_terms_v3.py",
-  "family_size": 3,
+  "family_size": 4,
   "skill_equivalent": "",
   "scope_note": ""
  },
@@ -6059,7 +6440,7 @@
   "scope_note": ""
  },
  "toolbox/v6_dongfang.py": {
-  "bytes": 16970,
+  "bytes": 16966,
   "category": "capability",
   "purpose": "V6 · 东方气韵 master — Eric's primary production visual.",
   "owner_skill": "",
@@ -6075,7 +6456,7 @@
   "scope_note": ""
  },
  "toolbox/v8_kimi_data.py": {
-  "bytes": 13987,
+  "bytes": 13986,
   "category": "capability",
   "purpose": "V8 · KIMI PPT 数据报告蓝灰版 master.",
   "owner_skill": "",

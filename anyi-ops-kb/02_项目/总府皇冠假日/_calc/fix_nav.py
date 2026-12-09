@@ -4,7 +4,7 @@ import re, os, shutil
 from docx import Document
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
-DOC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v3.0_2026-11-14.docx"
+DOC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v3.0_2026-11-14.docx"
 TMP = r"D:\B166ER-openclaw\workspace\.tmp\_v3_nav.docx"
 d = Document(DOC)
 

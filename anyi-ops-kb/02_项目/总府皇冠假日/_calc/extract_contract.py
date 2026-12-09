@@ -3,7 +3,7 @@
 import io, sys, os, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-DIR = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店"
+DIR = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店"
 OUT = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc\contract_text.txt"
 
 cands = [f for f in glob.glob(os.path.join(DIR, "*.pdf")) if "总府实业" in f or "合同" in f or "延期" in f]

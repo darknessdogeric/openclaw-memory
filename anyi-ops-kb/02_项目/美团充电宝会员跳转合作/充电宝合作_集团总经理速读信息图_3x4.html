@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1440px;overflow:hidden;background:#EEF1F5;
+ font-family:"Microsoft YaHei","微软雅黑","Noto Sans CJK SC",sans-serif;color:#14202E}
+.canvas{width:1080px;height:1440px;overflow:hidden;display:flex;flex-direction:column}
+.hd{background:linear-gradient(135deg,#0A2540 0%,#153E63 62%,#1E5F8C 100%);padding:30px 44px 24px;position:relative;flex-shrink:0}
+.hd:after{content:"";position:absolute;right:-70px;top:-70px;width:250px;height:250px;border-radius:50%;background:rgba(232,131,58,.16)}
+.kicker{font-size:20px;letter-spacing:5px;color:#E8833A;font-weight:700;margin-bottom:10px}
+h1{font-size:50px;line-height:1.1;color:#fff;font-weight:800;letter-spacing:1px}
+.sub{font-size:23px;color:#AFC9E2;margin-top:10px;letter-spacing:.3px}
+.body{flex:1 1 auto;min-height:0;overflow:hidden;padding:16px 44px 0;display:flex;flex-direction:column;gap:12px}
+.concl{background:#fff;border-radius:12px;padding:16px 22px;display:flex;align-items:center;gap:18px;
+ box-shadow:0 2px 10px rgba(10,37,64,.07);border-left:6px solid #E8833A;flex-shrink:0}
+.concl .ml{font-size:25px;font-weight:800;color:#0A2540;white-space:nowrap;flex-shrink:0}
+.concl .mt{font-size:21px;color:#3D4E60;line-height:1.4;flex:1 1 auto;min-width:0}
+.concl .mt b{color:#C26A22;font-weight:800}
+.points{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:12px}
+.pt{flex:1 1 0;min-height:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(10,37,64,.07);display:flex}
+.pt .tag{width:196px;flex-shrink:0;background:#0A2540;color:#fff;padding:14px 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.pt .tag .no{font-size:15px;color:#E8833A;font-weight:800;letter-spacing:2px;margin-bottom:5px}
+.pt .tag .t1{font-size:25px;font-weight:800;line-height:1.25;letter-spacing:.5px}
+.pt .tag .t2{font-size:15px;color:#9DBBDA;margin-top:4px;line-height:1.3}
+.pt.p2 .tag{background:#123A5E}.pt.p3 .tag{background:#16496F}
+.pt .tag .bar{width:34px;height:4px;background:#E8833A;border-radius:2px;margin-top:8px}
+.pt .ct{flex:1 1 auto;min-width:0;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;gap:5px;overflow:hidden}
+.pt .line{font-size:18px;line-height:1.4;color:#3D4E60;display:flex;gap:7px}
+.pt .line i{font-style:normal;color:#E8833A;font-weight:800;flex-shrink:0}
+.pt .line b{color:#C26A22;font-weight:800}
+.pt .line em{font-style:normal;color:#0A2540;font-weight:800}
+.bound{background:#F4F6F9;border:1px solid #E0E6EC;border-radius:10px;padding:11px 16px;flex-shrink:0}
+.bound .bh{font-size:16px;color:#5A6B7B;font-weight:800;letter-spacing:1px;margin-bottom:5px}
+.bound .bi{font-size:15.5px;line-height:1.45;color:#6B7A89}
+.bound .bi b{color:#0A2540}
+.ft{flex-shrink:0;padding:10px 44px 0;font-size:14px;color:#7A8896;line-height:1.5;display:flex;flex-direction:column;gap:2px}
+.ft .b2{color:#0A2540;font-weight:700}
+</style></head><body>
+<div class="canvas">
+<div class="hd">
+  <div class="kicker">集团标准化赋能 · 管道费用框架</div>
+  <h1>共享充电宝合作 · 集团总经理速读</h1>
+  <div class="sub">为什么要做：会员战略 + 品宣战略 + 集团统一赋能</div>
+</div>
+<div class="body">
+
+<div class="concl">
+  <div class="ml">一句话结论</div>
+  <div class="mt">这不是充电宝生意，是<b>用酒店高频场景，换「会员入口 + 品宣阵地 + 数据归因」</b>。集团统一标识去谈，单店拿不到的价和入口，集团一次谈定。</div>
+</div>
+
+<div class="points">
+
+  <div class="pt">
+    <div class="tag"><div class="no">要点一</div><div class="t1">集团统一标识<br>分成压到 1:9</div><div class="t2">品宣战略</div><div class="bar"></div></div>
+    <div class="ct">
+      <div class="line"><i>▍</i><span>税前净利<b>酒店 90 : 平台 10</b>，为通行最终结算比例</span></div>
+      <div class="line"><i>▍</i><span>单店单独谈拿不到这个比例，<b>集团统一标识赋能</b>才压得下来</span></div>
+      <div class="line"><i>▍</i><span>箱体定制集团标识纹样，<b>甲方书面确认后投放</b>，合作期外不得他用</span></div>
+      <div class="line"><i>▍</i><span><b>美团本地生活已含在服务内容中</b>：周边商家充电宝可显示酒店信息</span></div>
+    </div>
+  </div>
+
+  <div class="pt p2">
+    <div class="tag"><div class="no">要点二</div><div class="t1">介入会员体系<br>公共区域会员入口</div><div class="t2">会员战略</div><div class="bar"></div></div>
+    <div class="ct">
+      <div class="line"><i>▍</i><span>客人扫码后<b>第一页即会员入口</b>，一键入会，落在大堂等公共区域</span></div>
+      <div class="line"><i>▍</i><span>入会配套<b>免费时长（1小时／2小时）</b>＋积分兑换权益</span></div>
+      <div class="line"><i>▍</i><span><b>会员增长是集团对下属酒店的核心考核指标</b>，此场景直接贡献</span></div>
+      <div class="line"><i>▍</i><span>覆盖<b>约 60 家酒店</b>，后续持续扩充，可复制至景区、旅行社</span></div>
+    </div>
+  </div>
+
+  <div class="pt p3">
+    <div class="tag"><div class="no">要点三</div><div class="t1">头部两家<br>不排他 · 后台统一归因</div><div class="t2">集团统一赋能</div><div class="bar"></div></div>
+    <div class="ct">
+      <div class="line"><i>▍</i><span>现阶段只谈<b>美团、怪兽两家头部</b>，<b>协议均不排他</b>，保留后续引入空间</span></div>
+      <div class="line"><i>▍</i><span><b>数据埋点与归因口径统一</b>，会员增长数据真实、准确、<b>可核验</b></span></div>
+      <div class="line"><i>▍</i><span>架构分层：<b>集团签框架 · 单店签执行 · 数据集团核</b>，统一赋能、分店落地</span></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="bound">
+  <div class="bh">两个边界（口头汇报时须讲清）</div>
+  <div class="bi">① <b>1:9 是框架「通行结算比例」</b>，最终以各单店与乙方合作商签的《专项执行合同》为准；② 会员入口<b>权益档位、核销规则待专项执行合同约定</b>。</div>
+</div>
+
+</div>
+<div class="ft">
+  <span>来源：安逸—美团充电宝战略合作框架协议（2026-11-10 法务审核版）、安逸集团与怪兽充电战略合作框架协议（2026-11-27）、与美团充电宝合作业务洽谈会议纪要（2026-10-29）</span>
+  <span class="b2">整理：安逸酒店集团产业发展部　｜　本图为汇报底稿，非对外发布件</span>
+</div>
+</div>
+</div>
+</body></html>

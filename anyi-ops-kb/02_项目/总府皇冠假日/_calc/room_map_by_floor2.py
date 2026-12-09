@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 import xlrd
 
-P = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\1. 物业基础档案 工程部 2026. 11.2\② 客房总数与房型构成（标准间、大床房、套房、无障碍房）及各房型净面积 OK\房间分布表.xls"
+P = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件\1. 物业基础档案 工程部 2026. 11.2\② 客房总数与房型构成（标准间、大床房、套房、无障碍房）及各房型净面积 OK\房间分布表.xls"
 OUT = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc"
 
 bk = xlrd.open_workbook(P, formatting_info=True)

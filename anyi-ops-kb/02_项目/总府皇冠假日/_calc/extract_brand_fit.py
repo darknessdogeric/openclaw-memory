@@ -3,7 +3,7 @@
 import io, os, sys, re, glob
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
-SRC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件"
+SRC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\第一批次文件"
 OUT = r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府皇冠假日\_calc\brand_fit"
 os.makedirs(OUT, exist_ok=True)
 D22 = os.path.join(SRC, "22.  品牌标准与 PIP 文件 总经理办公室 2026. 11.2")

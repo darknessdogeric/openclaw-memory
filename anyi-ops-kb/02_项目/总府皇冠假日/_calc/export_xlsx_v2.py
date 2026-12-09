@@ -14,7 +14,7 @@ V = importlib.util.module_from_spec(spec)
 try: spec.loader.exec_module(V)
 except Exception as e: L("note:", str(e)[:160])
 DIRS, RES, run, PUBLIC = V.DIRS, V.RES, V.run, V.PUBLIC
-OUT = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\测算与中间产物\总府皇冠改造_立项方案_细项概算表_v2.0_2026-11-13.xlsx"
+OUT = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\测算与中间产物\总府皇冠改造_立项方案_细项概算表_v2.0_2026-11-13.xlsx"
 
 wb = Workbook(); wb.remove(wb.active)
 THIN = Side(style="thin", color="BFBFBF"); BD = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)

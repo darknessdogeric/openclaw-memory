@@ -1,7 +1,7 @@
 import docx, sys, io
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
-PATH = r"C:\Users\ericz\Desktop\产业发展部\熊猫专列\安逸-铁路成都局-心已远-锦绣天府号经营转委确认书（三方）0828.docx"
+PATH = r"D:\产业发展部\熊猫专列\安逸-铁路成都局-心已远-锦绣天府号经营转委确认书（三方）0828.docx"
 d = docx.Document(PATH)
 print(f'=== 0828 转委确认书 全文打印 ===')
 print(f'段落数: {len(d.paragraphs)}, 表格数: {len(d.tables)}')

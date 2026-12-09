@@ -43,13 +43,13 @@ def extract_pdf(src, dst):
     return len(full), page_count
 
 # 715 定稿
-r = extract_pdf(r'C:\Users\ericz\Desktop\产业发展部\安逸酒店集团改革发展工作专题汇报材料（715定稿）.pdf',
+r = extract_pdf(r'D:\产业发展部\安逸酒店集团改革发展工作专题汇报材料（715定稿）.pdf',
                 os.path.join(dst_root, '715定稿.txt'))
 print(f'[715定稿] {r[0]} chars / {r[1]} pages')
 
 # 3 份酒店调研
 for name in ['都江堰国堰宾馆考察调研会议纪要0810', '安逸花园宾馆考察调研会议纪要0813', '乐山锦江嘉州宾馆考察调研会议纪要0813']:
-    r = extract_pdf(rf'C:\Users\ericz\Desktop\产业发展部\酒店调研\{name}.pdf',
+    r = extract_pdf(rf'D:\产业发展部\酒店调研\{name}.pdf',
                     os.path.join(dst_root, f'{name}.txt'))
     print(f'[{name}] {r[0]} chars / {r[1]} pages')
 

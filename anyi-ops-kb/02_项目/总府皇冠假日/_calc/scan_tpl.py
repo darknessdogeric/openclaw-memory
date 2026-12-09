@@ -8,7 +8,7 @@ def L(*a):
 def esc(s): return s.encode("unicode_escape").decode("ascii")
 
 L("=== 1. 搜公文/汇报/模板 文件 ===")
-ROOTS = [r"C:\Users\ericz\Desktop\产业发展部", r"C:\Users\ericz\Desktop",
+ROOTS = [r"D:\产业发展部", r"C:\Users\ericz\Desktop",
          r"D:\B166ER-openclaw\workspace", r"D:\B166ER-openclaw"]
 KEY = ("公文", "模板", "汇报", "红头", "template", "模版")
 seen = set()
@@ -37,7 +37,7 @@ for root in ROOTS[:3]:
 
 L("\n=== 3. 成品 docx 表格空白格扫描 ===")
 from docx import Document
-DOC = r"C:\Users\ericz\Desktop\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
+DOC = r"D:\产业发展部\旗下酒店\总府皇冠假日酒店\改造报告交付\总府皇冠改造_立项报告_集团汇报件_v1.0_2026-11-13.docx"
 d = Document(DOC)
 empty_total = 0
 for ti, tb in enumerate(d.tables, 1):

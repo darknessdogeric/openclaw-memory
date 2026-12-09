@@ -43,8 +43,8 @@ for i, l in enumerate(lines, 1):
         print(f"L{i}: {l.strip()[:130]}")
 
 print("\n=== Excel 模版定位 ===")
-for d in [r"C:\Users\ericz\Desktop\产业发展部\改造测算",
-          r"C:\Users\ericz\Desktop\产业发展部",
+for d in [r"D:\产业发展部\改造测算",
+          r"D:\产业发展部",
           r"D:\B166ER-openclaw\workspace\anyi-ops-kb\02_项目\总府四川宾馆",
           r"D:\B166ER-openclaw\workspace\toolbox"]:
     if os.path.isdir(d):

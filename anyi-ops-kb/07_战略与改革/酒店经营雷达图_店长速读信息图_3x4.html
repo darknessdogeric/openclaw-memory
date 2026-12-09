@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1440px;overflow:hidden;background:#EEF1F5;
+ font-family:"Microsoft YaHei","微软雅黑","Noto Sans CJK SC",sans-serif;color:#14202E}
+.canvas{width:1080px;height:1440px;overflow:hidden;display:flex;flex-direction:column}
+.hd{background:linear-gradient(135deg,#0A2540 0%,#153E63 62%,#1E5F8C 100%);padding:30px 44px 26px;position:relative;flex-shrink:0}
+.hd:after{content:"";position:absolute;right:-70px;top:-70px;width:250px;height:250px;border-radius:50%;background:rgba(232,131,58,.16)}
+.kicker{font-size:20px;letter-spacing:5px;color:#E8833A;font-weight:700;margin-bottom:10px}
+h1{font-size:50px;line-height:1.1;color:#fff;font-weight:800;letter-spacing:1px}
+.sub{font-size:23px;color:#AFC9E2;margin-top:10px;letter-spacing:.3px}
+.body{flex:1 1 auto;min-height:0;overflow:hidden;padding:16px 44px 0;display:flex;flex-direction:column;gap:12px}
+.mech{background:#fff;border-radius:12px;padding:14px 20px;display:flex;align-items:center;gap:16px;
+ box-shadow:0 2px 10px rgba(10,37,64,.07);border-left:6px solid #E8833A;flex-shrink:0}
+.mech .ml{font-size:24px;font-weight:800;color:#0A2540;white-space:nowrap;flex-shrink:0}
+.mech .mt{font-size:19px;color:#5A6B7B;line-height:1.35;flex:1 1 auto;min-width:0}
+.grade{display:flex;gap:6px;margin-top:9px;flex-wrap:nowrap}
+.g{border-radius:6px;padding:4px 10px;font-size:18px;font-weight:800;color:#fff;line-height:1.05;white-space:nowrap}
+.gA{background:#1F7A4D}.gB{background:#2E7D9A}.gC{background:#C9973A}.gD{background:#9AA7B4}
+.gs{font-size:15px;color:#7A8896;align-self:center;margin-right:2px}
+.tbl{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(10,37,64,.07);
+ flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.row{flex:1 1 0;min-height:0;display:flex;align-items:stretch;border-bottom:1px solid #EDF0F4}
+.row:last-child{border-bottom:none}
+.fk{width:142px;flex-shrink:0;background:#0A2540;color:#fff;padding:10px 8px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.fk .n{font-size:26px;font-weight:800;letter-spacing:1px}
+.fk .w{font-size:14px;color:#9DBBDA;margin-top:3px;letter-spacing:.3px;line-height:1.25}
+.fk.g2{background:#123A5E}.fk.g3{background:#16496F}.fk.g4{background:#1B5683}.fk.g5{background:#20649A}
+.fk .bar{width:32px;height:4px;background:#E8833A;border-radius:2px;margin-top:6px}
+.mid{flex:1 1 auto;min-width:0;padding:9px 13px;display:flex;flex-direction:column;justify-content:center;border-right:1px dashed #E3E8EE;overflow:hidden}
+.lbl{font-size:14px;color:#1E5F8C;font-weight:800;letter-spacing:1px;margin-bottom:3px}
+.txt{font-size:17px;line-height:1.38;color:#3D4E60}
+.txt b{color:#C26A22;font-weight:800}
+.do{width:312px;flex-shrink:0;min-width:0;padding:9px 13px;background:#FBFAF7;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.do .lbl{color:#B4762C}
+.do .txt{color:#4A4238;font-size:16.5px;line-height:1.38}
+.foot{display:flex;gap:12px;height:238px;flex-shrink:0;padding-bottom:2px}
+.card{flex:1 1 0;min-width:0;background:#fff;border-radius:12px;padding:13px 16px;box-shadow:0 2px 10px rgba(10,37,64,.07);border-top:5px solid #1E5F8C;overflow:hidden}
+.card.c2{border-top-color:#E8833A}.card.c3{border-top-color:#1F7A4D}
+.ch{font-size:20px;font-weight:800;color:#0A2540;margin-bottom:8px;letter-spacing:.4px}
+.ci{font-size:16px;line-height:1.45;color:#45566A;display:flex;gap:6px;margin-bottom:4px}
+.ci i{font-style:normal;color:#E8833A;font-weight:800;flex-shrink:0}
+.ci b{color:#0A2540}
+.ft{flex-shrink:0;padding:11px 44px 0;font-size:14px;color:#7A8896;line-height:1.5;display:flex;flex-direction:column;gap:2px}
+.ft .b2{color:#0A2540;font-weight:700}
+</style></head><body>
+<div class="canvas">
+<div class="hd">
+  <div class="kicker">携程 2026.11 ｜ 面向酒店一线</div>
+  <h1>酒店经营雷达图 · 店长速读</h1>
+  <div class="sub">按「入住日期」评分 · 五维打分 · 同城同档对标 · 看的是相对位置，不是绝对标准</div>
+</div>
+<div class="body">
+
+<div class="mech">
+  <div class="ml">你的评级从哪来</div>
+  <div class="mt">同城市、同城市星级、同商圈、同类酒店四种范围里，按每一项得分排出名次。
+  <span class="grade"><span class="gs">评级</span><span class="g gA">A 前10%</span><span class="g gB">B+ 前30%</span><span class="g gB">B 前50%</span><span class="g gC">C 前80%</span><span class="g gD">D 其他</span></span></div>
+</div>
+
+<div class="tbl">
+  <div class="row">
+    <div class="fk"><div class="n">信息分</div><div class="w">用户看到的第一印象</div><div class="bar"></div></div>
+    <div class="mid">
+      <div class="lbl">看什么 · 满分门槛</div>
+      <div class="txt">信息完整度：图片、房型、政策、设施齐全。<b>≥90% 得5分</b>，≥80%得4分，≥70%得3分，&lt;70%得0分<br>
+      信息真实度：当前生效的「信息类违规」<b>每扣1分少1分</b>，扣满5分本项归零</div>
+    </div>
+    <div class="do">
+      <div class="lbl">今天该做什么</div>
+      <div class="txt">补齐缺失字段；<b>装修、设施、房型一改，当天更新</b>线上信息；被判定违规的问题立刻整改</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="fk g2"><div class="n">友好度</div><div class="w">用户预订的决策成本</div><div class="bar"></div></div>
+    <div class="mid">
+      <div class="lbl">看什么 · 满分门槛</div>
+      <div class="txt">价格体验：实际支付价<b>高于</b>同城同等级得5分，持平得4分，<b>低于</b>得3分｜起价涨幅：无异常5分，有异常3分<br>
+      房态良好度：可订率 ≥30%得5分，≥10%得3分，<b>满房只计1分</b>｜取消政策：近30天可取消占比 ≥90%得5分，<b>房型产量越高影响越大</b></div>
+    </div>
+    <div class="do">
+      <div class="lbl">今天该做什么</div>
+      <div class="txt">对标价不要低于同城同等级；<b>节假日查起价涨幅是否异常</b>；<b>以真实库存关房</b>，杜绝超售虚假房态；低产高价房型收紧取消政策</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="fk g3"><div class="n">品质度</div><div class="w">用户体验的真实反馈</div><div class="bar"></div></div>
+    <div class="mid">
+      <div class="lbl">看什么 · 满分门槛</div>
+      <div class="txt">点评分 ≥4.7得5分｜点评数进<b>城市前50%</b>得5分｜即时确认率（近30天）≥90%得5分<br>
+      服务缺陷率：&lt;0.1%得5分，&lt;1%得4分，&lt;3%得3分，<b>≥3% 本项归零</b></div>
+    </div>
+    <div class="do">
+      <div class="lbl">今天该做什么</div>
+      <div class="txt">盯住清洁、设施、接待三类共性差评；<b>优化保留房、FreeSale与直连配置</b>；建满房、涨价、到店无房的异常预警；查房量同步、系统对接、前台交接</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="fk g4"><div class="n">欢迎度</div><div class="w">用户选择的长效积累</div><div class="bar"></div></div>
+    <div class="mid">
+      <div class="lbl">看什么 · 满分门槛</div>
+      <div class="txt">历史间夜量与营业额（30天／7天）：进<b>城市前2%</b>得5分，每2%递减0.1分<br>
+      历史成交率：离店订单中成交占比，城市前50%得5分｜当日取消率<b>越小越好</b>｜诚信违规扣分，满5分归零</div>
+    </div>
+    <div class="do">
+      <div class="lbl">今天该做什么</div>
+      <div class="txt">查离店订单<b>未成交未入住</b>原因；盯当日取消率；<b>杜绝切客</b>；定期看诚信类违约明细并整改</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="fk g5"><div class="n">服务费</div><div class="w">生态合作基础</div><div class="bar"></div></div>
+    <div class="mid">
+      <div class="lbl">看什么 · 满分门槛</div>
+      <div class="txt">实际服务费率：<b>平台补贴后</b>费率按在售房型与产量衡量，≥14%得5分，逐档递减，&lt;5%仅得1分，<b>满房按10%折算计3分</b><br>
+      结算健康度：当前生效的「财务类违规」扣分，满5分归零</div>
+    </div>
+    <div class="do">
+      <div class="lbl">今天该做什么</div>
+      <div class="txt">核对补贴后真实费率，结合获客效果评估合作方案；<b>设置财务对账、开票与异常处理节点</b>，及时处理结算问题并确认违约状态是否解除</div>
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  <div class="card">
+    <div class="ch">怎么用：三步</div>
+    <div class="ci"><i>1</i><span><b>选日期</b>　选要关注的入住日期，可看未来30天</span></div>
+    <div class="ci"><i>2</i><span><b>看对标</b>　看各维度与单项得分，优先找日常经营能调的指标</span></div>
+    <div class="ci"><i>3</i><span><b>查详情做调整</b>　核对规则和数据，按指引改动作，更新后持续观察</span></div>
+  </div>
+  <div class="card c2">
+    <div class="ch">三个易踩的坑</div>
+    <div class="ci"><i>·</i><span>满房时房态仅1分、费率按10%折算计3分，<b>满房不等于满分</b></span></div>
+    <div class="ci"><i>·</i><span>评级是A但单项只有3分<b>很正常</b>，单项仍要单独处理</span></div>
+    <div class="ci"><i>·</i><span>新店30天内按同城平均得分，<b>扶持期一过立刻回真实数据</b></span></div>
+  </div>
+  <div class="card c3">
+    <div class="ch">一个你能自己控的变量</div>
+    <div class="ci"><i>▸</i><span><b>竞争圈可以自己维护</b></span></div>
+    <div class="ci"><i></i><span>路径：EBK—数据中心—竞争圈动态—设置竞争圈酒店。无人维护时，平台按距离、星级与顾客共同浏览自动匹配。</span></div>
+    <div class="ci"><i>▸</i><span>对标组定成你真正的对手，<b>分位数才不冤枉</b></span></div>
+  </div>
+</div>
+
+<div class="ft">
+  <span>来源：携程《2026 酒店经营雷达图》（2026.11.04，19 页）｜整理：安逸酒店集团产业发展部｜评分与分档以平台实际上线规则为准</span>
+  <span class="b2">信息分次日更新 · 价格、房态、服务费率实时更新</span>
+</div>
+
+</div>
+</div>
+</body></html>
