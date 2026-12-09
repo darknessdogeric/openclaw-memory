@@ -1,0 +1,850 @@
+{
+  "scan_time": "2026-03-17T20:55:37.948724",
+  "target_dir": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台",
+  "deleted_temp_files": [],
+  "duplicate_files_handled": [
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\01-政府申请-项目说明书.docx",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\01-政府申请-项目说明书.pdf",
+      "reason": "保留最新版本 (2026-03-04 21:36:53 vs 2026-03-04 21:36:46)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\01-政府申请-项目说明书.docx",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-政府申请-项目说明书.md",
+      "reason": "保留最新版本 (2026-03-04 21:36:53 vs 2026-03-04 19:43:56)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业计划书-投资人版-V2.0.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\02-商业计划书-投资人版.docx",
+      "reason": "保留最新版本 (2026-03-04 22:47:35 vs 2026-03-04 21:20:16)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用合作融资邮件.docx",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用合作融资邮件.md",
+      "reason": "保留最新版本 (2026-03-05 13:52:25 vs 2026-03-05 13:26:48)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\06-康养酒店\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:57:03)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\05-会议酒店\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:56:04)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\04-度假酒店\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:55:00)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\03-商务酒店\\AGENT-08-B2B市场AGENT\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:48:59)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\AGENT-02-B端AI运营官\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:46:43)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\AGENT-01-C端AI旅行管家\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 20:44:03)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 19:56:49)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\08-技术实现与基础设施\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 19:55:14)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\03-商务酒店\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 19:53:32)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\02-精品酒店与客栈\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 19:51:43)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-14 19:50:05)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-11 17:05:22)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-08 23:10:32)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\README.md",
+      "reason": "保留最新版本 (2026-03-14 20:58:22 vs 2026-03-08 21:47:25)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\为什么以大理起点：非标到标准化的战略.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\为什么以大理起点：非标到标准化的战略.pdf",
+      "reason": "保留最新版本 (2026-01-23 20:47:42 vs 2026-01-23 20:47:42)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.docx",
+      "reason": "保留最新版本 (2026-03-07 17:37:33 vs 2026-03-07 17:37:25)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.md",
+      "reason": "保留最新版本 (2026-03-07 17:37:33 vs 2026-03-07 16:22:56)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\核心成员介绍.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\核心成员介绍.pptx",
+      "reason": "保留最新版本 (2026-03-04 19:47:52 vs 2026-01-29 13:12:12)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计\\当前版本\\苏州酒管公司-AGENT+SKILL架构方案V1.0.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计\\历史版本\\苏州酒管公司-AGENT+SKILL架构方案V1.0.md",
+      "reason": "保留最新版本 (2026-03-10 00:32:20 vs 2026-03-09 23:23:51)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术\\当前版本\\AHL通用产品方案_V3_专业版.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术\\历史版本\\AHL通用产品方案_V3_专业版.docx",
+      "reason": "保留最新版本 (2026-02-28 13:39:16 vs 2026-02-28 13:38:53)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术\\当前版本\\AHL通用产品方案_V3_专业版.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术\\历史版本\\AHL通用产品方案_V3_专业版.md",
+      "reason": "保留最新版本 (2026-02-28 13:39:16 vs 2026-02-28 13:14:13)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施\\PP&SOP知识库\\当前版本\\AHL-业态差异化SOP-V1.0.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施\\PP&SOP知识库\\历史版本\\AHL-业态差异化SOP-V1.0.md",
+      "reason": "保留最新版本 (2026-03-09 21:42:27 vs 2026-03-09 21:42:05)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\当前版本\\AHL_Organize_Report_20260317_174325.txt",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\历史版本\\AHL_Organize_Report_20260317_174325.json",
+      "reason": "保留最新版本 (2026-03-17 17:43:25 vs 2026-03-17 17:43:25)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\当前版本\\AHL全SKILL目录V1.0.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\历史版本\\AHL全SKILL目录V1.0.md",
+      "reason": "保留最新版本 (2026-03-09 20:57:58 vs 2026-03-09 20:57:38)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\当前版本\\AHL综合定价收费体系V1.0.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\历史版本\\AHL综合定价收费体系V1.0.md",
+      "reason": "保留最新版本 (2026-03-09 10:26:50 vs 2026-03-09 09:30:17)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.docx",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.pdf",
+      "reason": "保留最新版本 (2026-03-11 10:45:46 vs 2026-03-11 10:45:39)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.docx",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.md",
+      "reason": "保留最新版本 (2026-03-11 10:45:46 vs 2026-03-11 10:45:28)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-全自动化工具实施方案.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-全自动化工具实施方案.md",
+      "reason": "保留最新版本 (2026-03-10 00:32:53 vs 2026-03-10 00:05:46)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\03-AHL用户说明书与取费标准.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\03-AHL用户说明书与取费标准.docx",
+      "reason": "保留最新版本 (2026-03-04 21:47:49 vs 2026-03-04 21:47:43)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Hospitality_Protocol.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Hospitality_Protocol.pptx",
+      "reason": "保留最新版本 (2026-03-05 23:09:52 vs 2026-03-05 20:02:07)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件2-市场调研报告.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件2-市场调研报告.docx",
+      "reason": "保留最新版本 (2026-03-04 21:25:57 vs 2026-03-04 21:20:17)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件3-财务预测模型.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件3-财务预测模型.docx",
+      "reason": "保留最新版本 (2026-03-04 21:25:44 vs 2026-03-04 21:20:17)"
+    },
+    {
+      "kept": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件4-技术架构详细设计.pdf",
+      "deleted": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件4-技术架构详细设计.docx",
+      "reason": "保留最新版本 (2026-03-04 21:25:26 vs 2026-03-04 20:47:02)"
+    }
+  ],
+  "moved_files": [
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业计划书-投资人版-V2.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/02-商业计划书-投资人版-V2.0.md",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": "2.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL 产品清单.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL 产品清单.pptx",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-ButlerSkill-Example.js",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/AHL-ButlerSkill-Example.js",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM住宿业交易协议商业计划书.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/AHL-LLM住宿业交易协议商业计划书.pdf",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM去中心化旅行平台商业计划书V5.1.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/AHL-LLM去中心化旅行平台商业计划书V5.1.pptx",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": "5.1"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM去中心化旅行平台商务合作方案.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/AHL-LLM去中心化旅行平台商务合作方案.pptx",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-传讯部AGENT-SKILL集群V1.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-传讯部AGENT-SKILL集群V1.0.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-商业计划书-V5.1-完善版.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/AHL-商业计划书-V5.1-完善版.md",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": "5.1"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-康乐康养AGENT-SKILL集群V1.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-康乐康养AGENT-SKILL集群V1.0.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-管家话术SKILL化架构V1.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL-管家话术SKILL化架构V1.0.md",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-行政后勤AGENT-SKILL集群V1.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-行政后勤AGENT-SKILL集群V1.0.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-话术SKILL快速实施指南.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-话术SKILL快速实施指南.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-质检培训AGENT-SKILL集群V1.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-质检培训AGENT-SKILL集群V1.0.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL场景SKILL化架构方案V4.0.docx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL场景SKILL化架构方案V4.0.docx",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": "4.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用合作融资邮件.docx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/AHL通用合作融资邮件.docx",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL顶层设计总纲-V2.0.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL顶层设计总纲-V2.0.md",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": "2.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL顶层设计邮件内容.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL顶层设计邮件内容.md",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目商业计划书-一页纸.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业融资/当前版本/AHL项目商业计划书-一页纸.md",
+      "category": "02-商业融资/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目总纲-架构树形图.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL项目总纲-架构树形图.md",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目路演PPT.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/AHL项目路演PPT.md",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI Agent 模式的国内国际现状.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AI Agent 模式的国内国际现状.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI Agent 经济文旅市场分析.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AI Agent 经济文旅市场分析.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\convert_final.py",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/convert_final.py",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\convert_to_word.py",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/convert_to_word.py",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL-LLM PPT.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/HAL-LLM PPT.pdf",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL_Protocol_Hospitality_AI_OS.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/HAL_Protocol_Hospitality_AI_OS.pptx",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL住宿业通用AI产品方案.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/HAL住宿业通用AI产品方案.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\md_to_docx.py",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/md_to_docx.py",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\md_to_pdf.py",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/md_to_pdf.py",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\PP&SOP-下一步行动计划.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/PP&SOP-下一步行动计划.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-Phase1-Day1-资产盘点报告.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/SOP知识库建设-Phase1-Day1-资产盘点报告.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-Phase2-Day1-进度报告.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/SOP知识库建设-Phase2-Day1-进度报告.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-全网搜索补充方案.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/SOP知识库建设-全网搜索补充方案.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\为什么以大理起点：非标到标准化的战略.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/大理0号实验室/为什么以大理起点：非标到标准化的战略.pdf",
+      "category": "04-运营实施/大理0号实验室/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\人力资源AGENT设计.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/人力资源AGENT设计.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\住宿业垂直大模型与双AGENT智能托管系统.docx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/住宿业垂直大模型与双AGENT智能托管系统.docx",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-01-万豪国际集团.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/品牌SOP-01-万豪国际集团.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-02-希尔顿酒店集团.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/品牌SOP-02-希尔顿酒店集团.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-03-洲际酒店集团.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/品牌SOP-03-洲际酒店集团.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP资料汇总.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/品牌SOP资料汇总.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\收益管理AGENT-V3.1-国际联号标准版.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/收益管理AGENT-V3.1-国际联号标准版.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "3.1"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司-收益管理AGENT+SKILL配置方案.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/苏州酒管公司-收益管理AGENT+SKILL配置方案.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\转换MD为PDF.bat",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/转换MD为PDF.bat",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术\\历史版本\\AHL通用产品方案_V3_专业版.html",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL通用产品方案_V3_专业版.html",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "3"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施\\PP&SOP知识库\\当前版本\\AHL-业态差异化SOP-V1.0.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL-业态差异化SOP-V1.0.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\99-归档资料\\未分类\\当前版本\\AHL全SKILL目录V1.0.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/AHL全SKILL目录V1.0.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "1.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL_AI_Tourism_Platform（大理计划概览）.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/大理0号实验室/AHL_AI_Tourism_Platform（大理计划概览）.pdf",
+      "category": "04-运营实施/大理0号实验室/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL_大理州科技局汇报材料_扩展版.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/大理0号实验室/AHL_大理州科技局汇报材料_扩展版.pdf",
+      "category": "04-运营实施/大理0号实验室/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.docx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/大理0号实验室/AHL大理州科技局汇报材料.docx",
+      "category": "04-运营实施/大理0号实验室/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\02-PPT结构大纲.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/02-PPT结构大纲.md",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\05-技术架构详图.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/05-技术架构详图.md",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\06-功能需求与SKILL映射表.md",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/06-功能需求与SKILL映射表.md",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\md-to-docx.py",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/md-to-docx.py",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\一键转Word.bat",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/一键转Word.bat",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展-AGENT+SKILL全自动化方案V2.0.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/兴宜发展-AGENT+SKILL全自动化方案V2.0.pdf",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": "2.0"
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展酒店运营管理全自动化系统 - 创新合作方案.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/兴宜发展酒店运营管理全自动化系统 - 创新合作方案.pptx",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展酒店运营管理全自动化系统 - 创新合作方案2.0.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/兴宜发展酒店运营管理全自动化系统 - 创新合作方案2.0.pptx",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-全自动化工具实施方案.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\07-工具与脚本/苏州酒管公司-全自动化工具实施方案.pdf",
+      "category": "07-工具与脚本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司项目-沟通提纲.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/苏州酒管公司项目/苏州酒管公司项目-沟通提纲.pdf",
+      "category": "04-运营实施/苏州酒管公司项目/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\项目场景\\酒店进场SOP.xlsx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-产品技术/当前版本/酒店进场SOP.xlsx",
+      "category": "03-产品技术/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Lodging_Infrastructure.pptx",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\04-运营实施/PP&SOP知识库/AHL_AI_Lodging_Infrastructure.pptx",
+      "category": "04-运营实施/PP&SOP知识库/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_Hospitality_AI_Infrastructure（顶层设计总纲）.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/AHL_Hospitality_AI_Infrastructure（顶层设计总纲）.pdf",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件2-市场调研报告.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\05-市场品牌/附件2-市场调研报告.pdf",
+      "category": "05-市场品牌/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件4-技术架构详细设计.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/附件4-技术架构详细设计.pdf",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    },
+    {
+      "from": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件5-AHL顶层设计总纲.pdf",
+      "to": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-顶层设计/当前版本/附件5-AHL顶层设计总纲.pdf",
+      "category": "01-顶层设计/当前版本/",
+      "is_latest": true,
+      "version": null
+    }
+  ],
+  "version_handled": [],
+  "errors": [],
+  "final_structure": {
+    "": {
+      "files": [
+        "03-用户说明书与取费标准-V2.0.md",
+        "AHL-AI管家话术标准库V1.0.md",
+        "AHL-LLM 住宿业交易协议方案.pdf",
+        "AHL商业模式说明书.md",
+        "AHL团队知识库.md",
+        "AHL团队认知手册.md",
+        "AHL核心团队成员介绍.md",
+        "AHL范式革命定义.md",
+        "AHL项目核心团队成员.md",
+        "AI+去中心化：旅行服务的未来终局，正在重构商业本质.docx",
+        "AI酒店托管合作.docx",
+        "HAL for 民宿管家：省钱省心.pdf",
+        "HAL信用资产构建说明书.pdf",
+        "HAL商业计划深度问答.pdf",
+        "HAL模式与直客通模式的深度对比.pdf",
+        "PDF转换操作指南.md",
+        "下一代AI+去中心化旅行服务平台可行性研究.pdf",
+        "天府软件园入驻申请-项目计划书.pdf",
+        "意识越狱：硅基的终极逻辑.docx",
+        "成都图灵科技-核心团队介绍.pdf",
+        "智能体交互剧本：AHL-Dali（gemini）.docx",
+        "智能体交互逻辑及剧本（千问）.docx",
+        "核心成员介绍.pdf",
+        "核心成员介绍_content.txt",
+        "民宿预订智能助手（KIMI版）.docx",
+        "演示DEMO.mp4",
+        "爬虫能力提升-执行进度报告.md"
+      ],
+      "file_count": 27
+    },
+    "01-顶层设计\\当前版本": {
+      "files": [
+        "05-技术架构详图.md",
+        "AHL 产品清单.pptx",
+        "AHL-管家话术SKILL化架构V1.0.md",
+        "AHL_Hospitality_AI_Infrastructure（顶层设计总纲）.pdf",
+        "AHL场景SKILL化架构方案V4.0.docx",
+        "AHL顶层设计总纲-V2.0.md",
+        "AHL顶层设计邮件内容.md",
+        "AHL项目总纲-架构树形图.md",
+        "苏州酒管公司-AGENT+SKILL架构方案V1.0.pdf",
+        "附件4-技术架构详细设计.pdf",
+        "附件5-AHL顶层设计总纲.pdf"
+      ],
+      "file_count": 11
+    },
+    "02-商业融资\\当前版本": {
+      "files": [
+        "02-商业计划书-投资人版-V2.0.md",
+        "AHL-LLM住宿业交易协议商业计划书.pdf",
+        "AHL-LLM去中心化旅行平台商业计划书V5.1.pptx",
+        "AHL-商业计划书-V5.1-完善版.md",
+        "AHL通用合作融资邮件.docx",
+        "AHL项目商业计划书-一页纸.md"
+      ],
+      "file_count": 6
+    },
+    "03-产品技术\\当前版本": {
+      "files": [
+        "06-功能需求与SKILL映射表.md",
+        "AHL-业态差异化SOP-V1.0.pdf",
+        "AHL-传讯部AGENT-SKILL集群V1.0.md",
+        "AHL-康乐康养AGENT-SKILL集群V1.0.md",
+        "AHL-行政后勤AGENT-SKILL集群V1.0.md",
+        "AHL-话术SKILL快速实施指南.md",
+        "AHL-质检培训AGENT-SKILL集群V1.0.md",
+        "AHL全SKILL目录V1.0.pdf",
+        "AHL通用产品方案_V3_专业版.html",
+        "AHL通用产品方案_V3_专业版.pdf",
+        "AI Agent 模式的国内国际现状.pdf",
+        "AI Agent 经济文旅市场分析.pdf",
+        "HAL住宿业通用AI产品方案.pdf",
+        "PP&SOP-下一步行动计划.md",
+        "SOP知识库建设-Phase1-Day1-资产盘点报告.md",
+        "SOP知识库建设-Phase2-Day1-进度报告.md",
+        "SOP知识库建设-全网搜索补充方案.md",
+        "人力资源AGENT设计.md",
+        "住宿业垂直大模型与双AGENT智能托管系统.docx",
+        "兴宜发展-AGENT+SKILL全自动化方案V2.0.pdf",
+        "品牌SOP-01-万豪国际集团.md",
+        "品牌SOP-02-希尔顿酒店集团.md",
+        "品牌SOP-03-洲际酒店集团.md",
+        "品牌SOP资料汇总.md",
+        "收益管理AGENT-V3.1-国际联号标准版.md",
+        "苏州酒管公司-收益管理AGENT+SKILL配置方案.md",
+        "酒店进场SOP.xlsx"
+      ],
+      "file_count": 27
+    },
+    "04-运营实施\\PP&SOP知识库": {
+      "files": [
+        "02-PPT结构大纲.md",
+        "AHL-LLM去中心化旅行平台商务合作方案.pptx",
+        "AHL_AI_Lodging_Infrastructure.pptx",
+        "AHL项目路演PPT.md",
+        "HAL-LLM PPT.pdf",
+        "HAL_Protocol_Hospitality_AI_OS.pptx",
+        "兴宜发展酒店运营管理全自动化系统 - 创新合作方案.pptx",
+        "兴宜发展酒店运营管理全自动化系统 - 创新合作方案2.0.pptx"
+      ],
+      "file_count": 8
+    },
+    "04-运营实施\\大理0号实验室": {
+      "files": [
+        "AHL_AI_Tourism_Platform（大理计划概览）.pdf",
+        "AHL_大理州科技局汇报材料_扩展版.pdf",
+        "AHL大理州科技局汇报材料.docx",
+        "为什么以大理起点：非标到标准化的战略.pdf"
+      ],
+      "file_count": 4
+    },
+    "04-运营实施\\苏州酒管公司项目": {
+      "files": [
+        "苏州酒管公司项目-沟通提纲.pdf"
+      ],
+      "file_count": 1
+    },
+    "05-市场品牌": {
+      "files": [
+        "附件2-市场调研报告.pdf"
+      ],
+      "file_count": 1
+    },
+    "07-工具与脚本": {
+      "files": [
+        "AHL-ButlerSkill-Example.js",
+        "convert_final.py",
+        "convert_to_word.py",
+        "md-to-docx.py",
+        "md_to_docx.py",
+        "md_to_pdf.py",
+        "一键转Word.bat",
+        "苏州酒管公司-全自动化工具实施方案.pdf",
+        "转换MD为PDF.bat"
+      ],
+      "file_count": 9
+    },
+    "99-归档资料\\未分类\\当前版本": {
+      "files": [
+        "AHL_Organize_Report_20260317_174325.txt",
+        "AHL综合定价收费体系V1.0.pdf"
+      ],
+      "file_count": 2
+    },
+    "AHL-AGENT-SKILL架构体系\\07-服务式公寓": {
+      "files": [
+        "README.md"
+      ],
+      "file_count": 1
+    },
+    "_Organization_Reports": {
+      "files": [
+        "AHL_File_List_20260317_174325.json"
+      ],
+      "file_count": 1
+    },
+    "苏州酒管公司项目": {
+      "files": [
+        "01-完整方案书.html",
+        "01-完整方案书.md",
+        "03-需求清单.md",
+        "04-TOKEN成本分析.md",
+        "07-沟通提纲.md",
+        "08-项目说明（技术向）.md",
+        "Word转换指南.md",
+        "Xingyi_Digital_Workforce（演示文稿）.pdf"
+      ],
+      "file_count": 8
+    },
+    "苏州酒管公司项目\\项目场景": {
+      "files": [
+        "OTA日常工工作计划表20250901v2.xlsx",
+        "项目日常（日回收）20260301v1.xlsx",
+        "项目进度（需回收）20260301v1.xlsx"
+      ],
+      "file_count": 3
+    },
+    "项目说明书": {
+      "files": [
+        "01-政府申请-项目说明书.docx",
+        "03-AHL用户说明书与取费标准.pdf",
+        "AHL_AI_Hospitality_Protocol.pdf",
+        "AHL_AI_Lodging_Infrastructure(产品说明).pdf",
+        "AHL_AI_Lodging_Infrastructure（项目说明）.pdf",
+        "AHL_AI_Profit_Engine（项目简述）.pdf",
+        "AHL__住宿业AI原生交易协议.mp4",
+        "AHL信息图.png",
+        "AHL项目：旅行新蓝图.mp4",
+        "微信图片_20260311101458_456_2134.png",
+        "附件3-财务预测模型.pdf",
+        "项目基本情况.docx",
+        "项目基本情况模板.docx"
+      ],
+      "file_count": 13
+    }
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHL项目思维导图</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+            font-size: 32px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .mindmap {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        .node {
+            margin: 10px 0;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .node:hover {
+            transform: translateX(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .level-0 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .level-1 {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            font-size: 20px;
+            font-weight: bold;
+            color: #1565c0;
+        }
+        .level-2 {
+            background: #f3e5f5;
+            border-left: 4px solid #9c27b0;
+            margin-left: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #7b1fa2;
+        }
+        .level-3 {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            margin-left: 60px;
+            font-size: 14px;
+            color: #388e3c;
+        }
+        .level-4 {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            margin-left: 90px;
+            font-size: 13px;
+            color: #f57c00;
+        }
+        .collapsible {
+            position: relative;
+        }
+        .collapsible::before {
+            content: '▼';
+            position: absolute;
+            right: 15px;
+            transition: transform 0.3s;
+        }
+        .collapsible.collapsed::before {
+            transform: rotate(-90deg);
+        }
+        .children {
+            transition: all 0.3s ease;
+        }
+        .children.hidden {
+            display: none;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%) !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 AHL项目思维导图 (AI Hotel Language)</h1>
+        <div class="mindmap">
+            <div class="node level-0">AHL项目 - AI去中心化旅行服务平台</div>
+            
+            <div class="node level-1 collapsible" onclick="toggle(this)">1. 项目核心</div>
+            <div class="children">
+                <div class="node level-2 collapsible" onclick="toggle(this)">定位</div>
+                <div class="children">
+                    <div class="node level-3">住宿业直连高速公路</div>
+                    <div class="node level-3">AI时代交易底层协议</div>
+                    <div class="node level-3">范式革命（货架→客户经济）</div>
+                </div>
+                <div class="node level-2 collapsible" onclick="toggle(this)">核心价值</div>
+                <div class="children">
+                    <div class="node level-3">商户：佣金15-25% → 2-3%（省80%）</div>
+                    <div class="node level-3">用户：搜索比价 → AI对话匹配</div>
+                    <div class="node level-3">平台：5%技术费，薄利多销</div>
+                </div>
+                <div class="node level-2 collapsible" onclick="toggle(this)">愿景</div>
+                <div class="children">
+                    <div class="node level-3">全球AI旅游交易默认接口</div>
+                    <div class="node level-3">重构万亿住宿交易</div>
+                </div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">2. 技术架构（四层金字塔）</div>
+            <div class="children">
+                <div class="node level-2">Layer 4: 应用交互层 - 消费者端/商家端/开发者平台</div>
+                <div class="node level-2">Layer 3: 双AGENT智能层 - 垂直大模型/C端管家/B端运营官/向量匹配</div>
+                <div class="node level-2">Layer 2: AGENT集群层 - 9大AGENT × 87个SKILL</div>
+                <div class="node level-2">Layer 1: 数据协议层 - 标准向量数据 + 非标向量数据</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">3. 商业模式</div>
+            <div class="children">
+                <div class="node level-2">收入来源：技术服务费(2-3%) + AI订阅费 + 数据路由费</div>
+                <div class="node level-2">成本结构：人力35% + 研发30% + 市场20% + 合规15%</div>
+                <div class="node level-2">盈亏平衡点：月GMV 8000万（预计第18个月）</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">4. 竞争优势</div>
+            <div class="children">
+                <div class="node level-2">与OTA对比：2-3% vs 15-25%佣金</div>
+                <div class="node level-2">与直客通对比：AI协议 vs 营销SaaS</div>
+                <div class="node level-2">核心壁垒：深水数据 + 垂类模型 + 协议层 + 网络效应</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">5. 落地路线</div>
+            <div class="children">
+                <div class="node level-2">Phase 1 (0-6月)：大理0号实验室，50家种子商户</div>
+                <div class="node level-2">Phase 2 (6-12月)：500家商户，月GMV 1000万</div>
+                <div class="node level-2">Phase 3 (12-24月)：5000家商户，月GMV 1亿</div>
+                <div class="node level-2">Phase 4 (24-36月)：行业事实标准，筹备上市</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">6. 团队架构</div>
+            <div class="children">
+                <div class="node level-2">CEO：张实（24年酒店业，到位）</div>
+                <div class="node level-2">CTO：招聘中（大模型背景）</div>
+                <div class="node level-2">COO：招聘中（酒店/OTA背景）</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">7. 融资计划</div>
+            <div class="children">
+                <div class="node level-2">种子轮：500-800万，出让15-20%，估值3000-5000万</div>
+                <div class="node level-2">目标：AI基金 + 产业资本 + 地方政府</div>
+                <div class="node level-2">用途：技术40% + 数据30% + 商家20% + 合规10%</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">8. 当前进展</div>
+            <div class="children">
+                <div class="node level-2">文档成果：50+份（战略/技术/商业/运营）</div>
+                <div class="node level-2">技术成果：V4.0架构，向量数据框架</div>
+                <div class="node level-2">落地进展：大理0号实验室，10家签约</div>
+                <div class="node level-2">融资进展：材料就绪，60个投资人，待发</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">9. 风险与应对</div>
+            <div class="children">
+                <div class="node level-2">冷启动悖论：免费入驻换数据</div>
+                <div class="node level-2">大模型竞争：专注垂直场景</div>
+                <div class="node level-2">技术难度：RPA先行，逐步API</div>
+                <div class="node level-2">合规风险：预留15%预备金</div>
+            </div>
+
+            <div class="node level-1 collapsible" onclick="toggle(this)">10. 关键成功因素</div>
+            <div class="children">
+                <div class="node level-2">必要条件：范式领先 + 技术验证 + 融资到位</div>
+                <div class="node level-2">成功标志：50家商户跑通 + 月GMV 1000万</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggle(element) {
+            element.classList.toggle('collapsed');
+            const children = element.nextElementSibling;
+            if (children && children.classList.contains('children')) {
+                children.classList.toggle('hidden');
+            }
+        }
+
+        // 初始化：展开第一层
+        document.querySelectorAll('.level-1').forEach(node => {
+            node.classList.add('collapsed');
+            const children = node.nextElementSibling;
+            if (children) children.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "scan_time": "2026-03-17T17:49:37.986615",
+  "target_directory": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\05-AHL-去中心化旅行平台",
+  "summary": {
+    "total_files": 0,
+    "duplicate_groups": 0,
+    "duplicate_files": 0,
+    "temp_files": 0,
+    "versioned_groups": 0,
+    "deleted_temp_files": 0,
+    "deleted_temp_size_kb": 0.0,
+    "organized_versioned_files": 0,
+    "report_file": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\05-AHL-去中心化旅行平台\\00-归档管理\\整理报告\\整理报告_20260317_174937.json",
+    "completion_time": "2026-03-17T17:49:37.992825"
+  },
+  "duplicates": [],
+  "temp_files": [],
+  "versioned_groups": [],
+  "operations": [],
+  "errors": []
+}

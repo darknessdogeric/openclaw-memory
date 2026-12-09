@@ -1,0 +1,123 @@
+@startmindmap
+* AHL技术架构\n四层金字塔
+** Layer 4: 应用交互层
+*** 消费者端
+**** 微信小程序
+**** 抖音小程序
+**** 小红书
+**** 自然语言对话
+*** 商家管理端
+**** Dashboard看板
+**** AI运营助手
+**** SKILL管理
+*** 开发者平台
+**** SKILL市场
+**** SDK/API文档
+**** 开发者社区
+
+** Layer 3: 双AGENT智能层\n（核心）
+*** 住宿业垂直大模型
+**** 基座：DeepSeek-V3
+**** 领域微调：SFT 10万+对话
+**** RAG增强：Milvus向量库
+*** C端AI管家
+**** NLU自然语言理解
+**** 多轮对话管理
+**** 偏好学习
+**** 需求向量化
+*** B端AI运营官
+**** 产品向量化
+**** 智能运营
+**** 自动化响应
+**** 供给向量化
+*** 向量匹配引擎
+**** Milvus检索（Top-K）
+**** 语义重排序（RAG）
+**** 匹配准确率>95%
+**** 响应延迟<200ms
+
+** Layer 2: AGENT集群层\n（9大AGENT × 87 SKILL）
+*** 核心运营AGENT(OPS)
+**** 智能客服SKILL
+**** 智能排房SKILL
+**** AI客房质检SKILL
+**** 预测性维护SKILL
+*** 营销增长AGENT(GRW)
+**** 主动雷达获客SKILL
+**** 线索评分引擎SKILL
+**** AIGC营销文案SKILL
+*** 收益管理AGENT(REV)
+**** 动态定价引擎SKILL
+**** 库存优化模型SKILL
+*** 工程维保AGENT(ENG)
+**** 设备监控SKILL
+**** 工单管理SKILL
+*** 安防监控AGENT(SEC)
+**** 视频监控SKILL
+**** 门禁管理SKILL
+*** 宴会销售AGENT(MICE)
+**** 宴会销售SKILL
+**** 客户LTV运营SKILL
+*** 财务风控AGENT(FIN)
+**** 自动对账SKILL
+**** 收入审计SKILL
+*** 人力行政AGENT(HR)
+**** 智能排班SKILL
+**** 培训管理SKILL
+*** 供应链AGENT(SCM)
+**** 库存预警SKILL
+**** 采购优化SKILL
+
+** Layer 1: 数据协议层
+*** 向量数据库集群
+**** Milvus（主力）
+**** 亿级向量支持
+**** 检索<100ms
+*** 标准向量数据
+**** 地理位置维度
+**** 物理属性维度
+**** 设施标签维度
+**** 价格体系维度
+**** 评分数据维度
+*** 非标向量数据
+**** 氛围特征（CV）
+**** 服务风格（NLP）
+**** 主理人特质
+**** UGC内容
+*** 数据采集机制
+**** PMS系统API对接
+**** AI自动提取
+**** 人工标注
+
+** 技术栈
+*** 后端
+**** Python/Go
+**** FastAPI/Gin
+**** PostgreSQL/MongoDB
+*** AI/ML
+**** DeepSeek/Qwen
+**** Milvus向量检索
+**** PyTorch/Transformers
+*** 基础设施
+**** 阿里云/腾讯云
+**** Docker/K8s
+**** Prometheus/Grafana
+
+** 技术演进
+*** Phase 1 MVP（0-6月）
+**** 大模型SFT v1.0
+**** 双AGENT基础功能
+**** 50家商户验证
+*** Phase 2 完善（6-12月）
+**** 大模型v2.0
+**** 9大AGENT上线
+**** 87个SKILL完成
+*** Phase 3 规模（12-24月）
+**** 多模型支持
+**** SKILL开放平台
+**** 亿级向量
+*** Phase 4 领先（24-36月）
+**** 自研大模型
+**** 行业标准
+**** 国际拓展
+@endmindmap

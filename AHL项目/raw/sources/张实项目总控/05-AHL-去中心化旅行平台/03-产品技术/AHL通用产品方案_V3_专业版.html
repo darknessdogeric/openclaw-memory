@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAL-Protocol 通用产品方案 V3.0（专业版）</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+        body {
+            font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #1a5276;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            font-size: 24px;
+            page-break-after: avoid;
+        }
+        h2 {
+            color: #2874a6;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-top: 30px;
+            font-size: 20px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #2e86c1;
+            margin-top: 25px;
+            font-size: 16px;
+            page-break-after: avoid;
+        }
+        h4 {
+            color: #5499c7;
+            font-size: 14px;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 11px;
+            page-break-inside: avoid;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: Consolas, monospace;
+            font-size: 12px;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 11px;
+            page-break-inside: avoid;
+        }
+        blockquote {
+            border-left: 4px solid #3498db;
+            margin: 15px 0;
+            padding: 10px 20px;
+            background-color: #ebf5fb;
+            page-break-inside: avoid;
+        }
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .header-info {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+        }
+        .header-info h1 {
+            color: white;
+            border: none;
+            margin: 0;
+        }
+        .version-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            font-size: 12px;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+            .no-print {
+                display: none;
+            }
+            h1, h2, h3, h4 {
+                page-break-after: avoid;
+            }
+            table, blockquote, pre {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-info">
+        <h1>HAL-Protocol 住宿业智能体操作系统</h1>
+        <h2>通用产品方案 V3.0（专业版）</h2>
+        <p>从民宿到五星酒店，一套协议重构住宿业生产关系</p>
+    </div>
+
+    <div class="version-info">
+        <strong>文档信息：</strong><br>
+        版本：V3.0 专业增强版 | 日期：2026.02.28<br>
+        适用对象：酒店集团、公寓运营商、民宿集群、单体酒店、服务式公寓、康养酒店、联合办公<br>
+        核心架构：HAL-Brain + Twin-Agent + HAL-Protocol + HAL-Data
+    </div>
+
+    <h1>核心架构升级</h1>
+    
+    <pre>
+┌─────────────────────────────────────────────────────────────┐
+│                    HAL-Brain 住宿业垂类大模型                │
+│              (DeepSeek/Qwen微调 + 深水数据注入)               │
+└─────────────────────────────────────────────────────────────┘
+                              │
+          ┌───────────────────┼───────────────────┐
+          ▼                   ▼                   ▼
+┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
+│   C端 AI管家     │  │   B端 AI运营官   │  │  HAL-Protocol   │
+│ Concierge Agent │  │ Operation Agent │  │   交易协议层     │
+│                 │  │                 │  │                 │
+│ • 对客服务      │  │ • 收益管理      │  │ • 直连交易      │
+│ • 场景匹配      │  │ • 成本优化      │  │ • 合规分账      │
+│ • 私域转化      │  │ • 餐饮/宴会赋能 │  │ • 数据确权      │
+│ • 第四空间零售  │  │ • 闲置空间运营  │  │ • API开放       │
+└─────────────────┘  └─────────────────┘  └─────────────────┘
+    </pre>
+
+    <h1>一、Executive Summary（一页纸说清楚）</h1>
+
+    <h2>一句话定义</h2>
+    <p><strong>HAL-Protocol 是首个面向全住宿业的垂直大模型操作系统</strong>，通过"C端AI管家（对客）"与"B端AI运营官（对店）"的协同，实现：</p>
+    <ul>
+        <li><strong>零佣金私域直连交易</strong>（OTA 15% → HAL 2%）</li>
+        <li><strong>全自动化运营托管</strong>（替代60%重复人力）</li>
+        <li><strong>全业态收入优化</strong>（客房+餐饮+宴会+闲置空间+第四空间零售）</li>
+    </ul>
+
+    <p><em>完整内容请查看Markdown源文件...</em></p>
+
+    <div class="no-print" style="margin-top: 50px; padding: 20px; background-color: #f0f0f0; border-radius: 10px;">
+        <h3>🖨️ 打印为PDF说明</h3>
+        <ol>
+            <li>在浏览器中打开此HTML文件</li>
+            <li>按 Ctrl+P (Windows) 或 Cmd+P (Mac) 打开打印对话框</li>
+            <li>目标打印机选择 "另存为PDF" / "Save as PDF"</li>
+            <li>纸张大小选择 A4</li>
+            <li>边距选择 "默认" 或 "20mm"</li>
+            <li>勾选 "背景图形" (Background graphics)</li>
+            <li>点击保存</li>
+        </ol>
+    </div>
+</body>
+</html>

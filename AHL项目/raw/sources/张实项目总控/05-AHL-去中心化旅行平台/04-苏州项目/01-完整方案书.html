@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>苏州XX酒店管理公司 - AI收益管理系统解决方案</title>
+    <style>
+        body {
+            font-family: "微软雅黑", "SimHei", sans-serif;
+            line-height: 1.8;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-size: 10.5pt;
+            color: #333;
+        }
+        h1 {
+            font-size: 22pt;
+            text-align: center;
+            color: #1E3A5F;
+            border-bottom: 3px solid #1E3A5F;
+            padding-bottom: 10px;
+        }
+        h2 {
+            font-size: 16pt;
+            color: #1E3A5F;
+            border-left: 5px solid #FF6B35;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        h3 {
+            font-size: 13pt;
+            color: #333;
+            margin-top: 20px;
+        }
+        h4 {
+            font-size: 11pt;
+            color: #555;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 9.5pt;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1E3A5F;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .highlight {
+            background-color: #FFF3CD;
+            padding: 2px 5px;
+            font-weight: bold;
+        }
+        .key-point {
+            background-color: #E8F4F8;
+            border-left: 4px solid #1E3A5F;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .roi-box {
+            background: linear-gradient(135deg, #1E3A5F, #2E5A8F);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .roi-box h3 {
+            color: white;
+            margin: 0;
+        }
+        .roi-number {
+            font-size: 36pt;
+            font-weight: bold;
+            color: #FF6B35;
+        }
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .header-info {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        .toc {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+        }
+        @media print {
+            body {
+                padding: 10mm;
+            }
+            h2 {
+                page-break-before: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>苏州XX酒店管理公司<br>AI收益管理系统解决方案</h1>
+
+<div class="header-info">
+    <p><strong>提案方</strong>：[您的公司名称]</p>
+    <p><strong>日期</strong>：2026年3月8日 | <strong>版本</strong>：V1.0 | <strong>机密等级</strong>：商业机密</p>
+</div>
+
+<div class="toc">
+    <h3>目录</h3>
+    <ol>
+        <li>项目背景与现状分析</li>
+        <li>需求理解与目标设定</li>
+        <li>解决方案架构</li>
+        <li>功能模块详解</li>
+        <li>收费模型与报价</li>
+        <li>投资回报分析</li>
+        <li>实施计划与里程碑</li>
+        <li>风险控制与保障措施</li>
+        <li>合作模式与服务承诺</li>
+        <li>附录</li>
+    </ol>
+</div>
+
+<h2>一、项目背景与现状分析</h2>
+
+<h3>1.1 客户概况</h3>
+<p>苏州XX酒店管理公司目前管理<span class="highlight">80余家酒店</span>，分布在全国多个省市，以中端商务酒店为主，平均单店规模约200间客房。公司现有<span class="highlight">20人规模的OTA代运营团队</span>，负责旗下所有酒店的线上渠道管理和收益优化工作。</p>
+
+<h3>1.2 当前运营模式分析</h3>
+<p><strong>组织架构</strong>：</p>
+<ul>
+    <li>数据分析师：4人，负责日报、复盘、报表制作</li>
+    <li>调价专员：6人，负责日常调价、远期铺价、竞品监控</li>
+    <li>OTA运营：6人，负责平台巡检、活动配置、图片优化</li>
+    <li>策略专员：2人，负责大促方案、运营策略制定</li>
+    <li>客服回复：2人，负责差评回复、客诉处理</li>
+</ul>
+
+<p><strong>工作负荷</strong>：</p>
+<ul>
+    <li>人均管理4家酒店，精力高度分散</li>
+    <li>每日处理数据量大，响应时效受限</li>
+    <li>策略质量高度依赖个人经验和能力</li>
+</ul>
+
+<h3>1.3 核心痛点识别</h3>
+<table>
+    <tr>
+        <th>痛点类别</th>
+        <th>具体表现</th>
+        <th>业务影响</th>
+    </tr>
+    <tr>
+        <td><strong>数据滞后</strong></td>
+        <td>日报隔天出具，复盘周期长达1周</td>
+        <td>错过最佳调价窗口，响应速度慢于竞品</td>
+    </tr>
+    <tr>
+        <td><strong>人工效率瓶颈</strong></td>
+        <td>人工调价每天1-2次，OTA巡检难以全覆盖</td>
+        <td>价格竞争力不足，违规风险高</td>
+    </tr>
+    <tr>
+        <td><strong>经验依赖</strong></td>
+        <td>优秀策略难以标准化复制</td>
+        <td>各店表现参差不齐，优质经验流失</td>
+    </tr>
+    <tr>
+        <td><strong>错误风险</strong></td>
+        <td>人工操作易出错，违规罚款频发</td>
+        <td>直接经济损失，平台信誉下降</td>
+    </tr>
+    <tr>
+        <td><strong>无法规模化</strong></td>
+        <td>每增加10家店需新增2-3人</td>
+        <td>人力成本线性增长，边际效益递减</td>
+    </tr>
+</table>
+
+<h3>1.4 转型契机</h3>
+<p>随着酒店行业竞争加剧和OTA平台算法迭代加速，传统的"人力密集型"代运营模式已触及效率天花板。通过AI技术实现收益管理自动化，不仅是降本增效的手段，更是构建核心竞争力的战略选择。</p>
+
+<h2>二、需求理解与目标设定</h2>
+
+<h3>2.1 14项核心需求清单</h3>
+<p>基于与贵司的深入沟通，我们将需求归纳为四大类14项：</p>
+
+<h4>A类：数据自动化（2项）</h4>
+<ol>
+    <li><strong>自动完成酒店每日金字塔复盘</strong>：自动抓取数据、生成总结、识别问题并输出可执行优化建议</li>
+    <li><strong>自动生成每日运营简报</strong>：包含数据汇总、趋势、竞品对比、问题与亮点</li>
+</ol>
+
+<h4>B类：运营自动化（5项）</h4>
+<ol start="3">
+    <li><strong>自动巡检OTA后台违规违约</strong>：覆盖标题、图片、价格、房型、活动、禁词等，自动生成违规清单与整改方案</li>
+    <li><strong>自动进行日常订单调价</strong>：依据竞品、满房率、节假日、天气、历史数据智能计算建议价并支持批量执行</li>
+    <li><strong>自动完成远期铺价</strong>：按周期与节假日生成价格表，确保无断档、无异常、无价格倒挂</li>
+    <li><strong>7×24小时自动监控热点日期价格</strong>：实时对比竞品，异常情况立即预警</li>
+    <li><strong>自动监控差评并生成高转化回复模板</strong></li>
+</ol>
+
+<h4>C类：策略生成（3项）</h4>
+<ol start="8">
+    <li><strong>自动生成店铺整体运营策略</strong>：每周输出策略方案、执行步骤、效果预测与资源建议</li>
+    <li><strong>自动生成大促与活动策略</strong>：包括活动方案、价格体系、库存规划、推广节奏</li>
+    <li><strong>自动提供店铺优化创新建议</strong>：主动发现图片、标题、点评、服务、价格带等优化机会</li>
+</ol>
+
+<h4>D类：系统集成（4项）</h4>
+<ol start="11">
+    <li><strong>支持平台接口授权后全流程自动化执行</strong>：无需人工值守</li>
+    <li><strong>关键操作支持人工审核闸口</strong>：大额调价、主图更换、活动上线需人工确认</li>
+    <li><strong>支持接入自有运营数据持续训练</strong>：不断提升策略准确性</li>
+    <li><strong>实现重复工作替代60%以上</strong>：人力专注审核、沟通、核心决策</li>
+</ol>
+
+<h3>2.2 目标设定</h3>
+<p><strong>量化目标</strong>：</p>
+<ul>
+    <li>替代率：重复工作替代60%以上（<span class="highlight">实际可达75-80%</span>）</li>
+    <li>响应速度：从"工作日"提升至"7×24小时实时"</li>
+    <li>调价频次：从"每天1-2次"提升至"动态实时"</li>
+    <li>RevPAR提升：通过智能策略实现3-8%的增长</li>
+</ul>
+
+<h2>三、解决方案架构</h2>
+
+<h3>3.1 总体架构：集团大脑+单店执行</h3>
+<p>我们提出"集团大脑+单店执行"的协同架构，既保证集团层面的统一管控和策略一致性，又确保单店层面的灵活响应和快速执行。</p>
+
+<div class="key-point">
+    <strong>架构组成</strong>：<br>
+    • 集团指挥中心（AI大脑）：数据中台 + 策略引擎 + 监控中心<br>
+    • 单店执行端：80个轻量化AGENT，负责具体运营动作
+</div>
+
+<h3>3.2 架构优势</h3>
+<table>
+    <tr>
+        <th>维度</th>
+        <th>传统模式</th>
+        <th>AI协同模式</th>
+    </tr>
+    <tr>
+        <td><strong>数据层面</strong></td>
+        <td>各店数据孤岛，无法横向对比</td>
+        <td>集团统一数据湖，80店数据实时汇聚</td>
+    </tr>
+    <tr>
+        <td><strong>策略层面</strong></td>
+        <td>依赖个人经验，质量参差不齐</td>
+        <td>AI统一生成，策略标准化可复用</td>
+    </tr>
+    <tr>
+        <td><strong>执行层面</strong></td>
+        <td>人工操作，响应慢易出错</td>
+        <td>自动执行+人工审核，高效安全</td>
+    </tr>
+    <tr>
+        <td><strong>知识层面</strong></td>
+        <td>随人员流失，经验难以沉淀</td>
+        <td>持续学习进化，知识永久积累</td>
+    </tr>
+    <tr>
+        <td><strong>扩展层面</strong></td>
+        <td>加人才能加店，边际成本高</td>
+        <td>边际成本趋零，快速复制推广</td>
+    </tr>
+</table>
+
+<h2>四、功能模块详解</h2>
+
+<h3>4.1 A模块：数据自动化</h3>
+
+<h4>4.1.1 每日金字塔复盘（需求1）</h4>
+<p><strong>功能描述</strong>：系统自动连接PMS和各大OTA平台，每日自动抓取关键运营数据，生成金字塔复盘报告。</p>
+<p><strong>工作流程</strong>：</p>
+<ol>
+    <li><strong>数据抓取</strong>：凌晨自动抓取昨日PMS数据、OTA销售数据、竞品价格数据</li>
+    <li><strong>智能分析</strong>：AI分析入住率、RevPAR、ADR等核心指标的变化趋势</li>
+    <li><strong>异常识别</strong>：自动标红异常数据（如RevPAR环比下降超过5%）</li>
+    <li><strong>诊断建议</strong>：基于历史数据和行业知识库，生成可执行的优化建议</li>
+</ol>
+
+<h4>4.1.2 每日运营简报（需求9）</h4>
+<p><strong>功能描述</strong>：每日自动生成运营简报，以可视化方式呈现关键数据、趋势分析和行动建议，支持推送到管理层手机端。</p>
+
+<h3>4.2 B模块：运营自动化</h3>
+
+<h4>4.2.1 OTA后台自动巡检（需求2）</h4>
+<p><strong>巡检范围</strong>：标题规范、图片质量、价格一致性、房型信息、活动配置、敏感词</p>
+<p><strong>输出成果</strong>：违规清单（分级：紧急/重要/一般）+ 整改方案 + 一键修复</p>
+
+<h4>4.2.2 智能调价（需求3）</h4>
+<p><strong>调价公式</strong>：<code>建议价格 = 基础价格 × 需求系数 × 竞争系数 × 时间系数</code></p>
+<p><strong>执行模式</strong>：</p>
+<ul>
+    <li>全自动模式：小额调价（<10%）自动执行</li>
+    <li>半自动模式：中等调价（10-20%）推送建议，人工一键确认</li>
+    <li>人工模式：大幅调价（>20%）必须人工审核</li>
+</ul>
+
+<h4>4.2.3 远期铺价（需求4）</h4>
+<p>根据节假日、周末、当地活动等因素，自动生成未来90-180天的价格表，确保价格连续性、竞争力和收益最大化。</p>
+
+<h4>4.2.4 7×24小时监控预警（需求5）</h4>
+<p><strong>监控维度</strong>：竞品价格突变、自身价格异常、热点日期库存紧张、OTA排名下降</p>
+
+<h4>4.2.5 差评自动监控与回复（需求10）</h4>
+<p><strong>功能流程</strong>：实时监控 → 情感分析 → 分类归档 → 回复生成 → 人工审核</p>
+
+<h3>4.3 C模块：策略生成</h3>
+<ul>
+    <li><strong>整体运营策略（需求6）</strong>：每周一自动生成本周运营策略方案</li>
+    <li><strong>大促活动策略（需求7）</strong>：覆盖早鸟促销、连住优惠、会员专享、节日大促、尾房清仓</li>
+    <li><strong>优化创新建议（需求8）</strong>：AI主动发现图片优化、标题优化、服务改进、价格带调整等机会</li>
+</ul>
+
+<h3>4.4 D模块：系统集成与安全</h3>
+<ul>
+    <li><strong>全流程自动化（需求11）</strong>：平台接口授权后无需人工值守</li>
+    <li><strong>人工审核闸口（需求12）</strong>：大额调价、主图更换、活动上线需人工确认</li>
+    <li><strong>持续训练优化（需求13）</strong>：月度模型微调 + 季度策略复盘 + 年度大版本升级</li>
+</ul>
+
+<h2>五、收费模型与报价</h2>
+
+<h3>5.1 模块化收费结构</h3>
+<p><strong>收费公式</strong>：总费用 = 集团平台费 + 单店服务费 × 酒店数量</p>
+
+<h4>集团平台层（必选）：¥80,000/月</h4>
+<ul>
+    <li>基础平台（数据中台+监控中心+权限管理）：¥20,000</li>
+    <li>代运营替代（替代20人团队核心工作）：¥60,000</li>
+</ul>
+
+<h4>单店服务层（可选模块）：</h4>
+<table>
+    <tr>
+        <th>模块</th>
+        <th>功能</th>
+        <th>月费/店</th>
+        <th>替代人力</th>
+    </tr>
+    <tr>
+        <td>A-数据模块</td>
+        <td>金字塔复盘+运营简报</td>
+        <td>¥300</td>
+        <td>0.5人</td>
+    </tr>
+    <tr>
+        <td>B-运营模块</td>
+        <td>OTA巡检+调价+铺价+监控</td>
+        <td>¥800</td>
+        <td>1人</td>
+    </tr>
+    <tr>
+        <td>C-策略模块</td>
+        <td>策略生成+大促方案+创新建议</td>
+        <td>¥500</td>
+        <td>0.3人</td>
+    </tr>
+    <tr>
+        <td>D-客服模块</td>
+        <td>差评监控+智能回复</td>
+        <td>¥200</td>
+        <td>0.2人</td>
+    </tr>
+</table>
+
+<h3>5.2 三档套餐报价（80店）</h3>
+<table>
+    <tr>
+        <th>套餐</th>
+        <th>包含模块</th>
+        <th>单店价格</th>
+        <th>80店月费</th>
+        <th>年费</th>
+        <th>替代率</th>
+    </tr>
+    <tr>
+        <td><strong>基础版</strong></td>
+        <td>集团层+A+B</td>
+        <td>¥1,100</td>
+        <td>¥168,000</td>
+        <td>¥201.6万</td>
+        <td>60%</td>
+    </tr>
+    <tr style="background-color: #E8F4F8;">
+        <td><strong>专业版 ⭐推荐</strong></td>
+        <td>集团层+A+B+C</td>
+        <td>¥1,600</td>
+        <td>¥208,000</td>
+        <td><strong>¥249.6万</strong></td>
+        <td>70%</td>
+    </tr>
+    <tr>
+        <td><strong>旗舰版</strong></td>
+        <td>集团层+A+B+C+D</td>
+        <td>¥1,800</td>
+        <td>¥224,000</td>
+        <td>¥268.8万</td>
+        <td>75%</td>
+    </tr>
+</table>
+
+<h3>5.3 付款方式</h3>
+<table>
+    <tr>
+        <th>阶段</th>
+        <th>付款比例</th>
+        <th>金额</th>
+        <th>节点</th>
+    </tr>
+    <tr>
+        <td>合同签署</td>
+        <td>30%</td>
+        <td>¥74.88万</td>
+        <td>启动项目</td>
+    </tr>
+    <tr>
+        <td>试点上线</td>
+        <td>30%</td>
+        <td>¥74.88万</td>
+        <td>首批5店上线</td>
+    </tr>
+    <tr>
+        <td>全面覆盖</td>
+        <td>30%</td>
+        <td>¥74.88万</td>
+        <td>80店全部上线</td>
+    </tr>
+    <tr>
+        <td>验收完成</td>
+        <td>10%</td>
+        <td>¥24.96万</td>
+        <td>系统稳定运行3个月</td>
+    </tr>
+</table>
+
+<h2>六、投资回报分析</h2>
+
+<h3>6.1 直接成本节省</h3>
+<p><strong>人力成本优化</strong>：年节省¥145.92万</p>
+<table>
+    <tr>
+        <th>原岗位</th>
+        <th>人数</th>
+        <th>替代比例</th>
+        <th>保留人数</th>
+        <th>年节省</th>
+    </tr>
+    <tr>
+        <td>数据分析师</td>
+        <td>4人</td>
+        <td>90%</td>
+        <td>0.4人</td>
+        <td>¥34.56万</td>
+    </tr>
+    <tr>
+        <td>调价专员</td>
+        <td>6人</td>
+        <td>80%</td>
+        <td>1.2人</td>
+        <td>¥46.08万</td>
+    </tr>
+    <tr>
+        <td>OTA运营</td>
+        <td>6人</td>
+        <td>70%</td>
+        <td>1.8人</td>
+        <td>¥40.32万</td>
+    </tr>
+    <tr>
+        <td>策略专员</td>
+        <td>2人</td>
+        <td>50%</td>
+        <td>1人</td>
+        <td>¥9.6万</td>
+    </tr>
+    <tr>
+        <td>客服回复</td>
+        <td>2人</td>
+        <td>80%</td>
+        <td>0.4人</td>
+        <td>¥15.36万</td>
+    </tr>
+</table>
+
+<h3>6.2 收益增益测算</h3>
+<p><strong>RevPAR提升模型</strong>（80店×200间×当前RevPAR¥250）</p>
+<table>
+    <tr>
+        <th>场景</th>
+        <th>提升幅度</th>
+        <th>年增收</th>
+        <th>净增益</th>
+    </tr>
+    <tr>
+        <td>保守</td>
+        <td>3%</td>
+        <td>¥4,380万</td>
+        <td>¥4,307万</td>
+    </tr>
+    <tr style="background-color: #E8F4F8;">
+        <td><strong>中性（推荐）</strong></td>
+        <td><strong>5%</strong></td>
+        <td><strong>¥7,300万</strong></td>
+        <td><strong>¥7,227万</strong></td>
+    </tr>
+    <tr>
+        <td>乐观</td>
+        <td>8%</td>
+        <td>¥11,680万</td>
+        <td>¥11,607万</td>
+    </tr>
+</table>
+
+<h3>6.3 ROI综合测算（中性场景）</h3>
+
+<div class="roi-box">
+    <h3>首年投资回报率</h3>
+    <div class="roi-number">2,405%</div>
+    <p>净收益 ¥7,195万 | 回收期 <1个月</p>
+</div>
+
+<table>
+    <tr>
+        <th colspan="2">投入</th>
+    </tr>
+    <tr>
+        <td>AI系统年费</td>
+        <td>¥249.6万</td>
+    </tr>
+    <tr>
+        <td>实施服务</td>
+        <td>¥50万</td>
+    </tr>
+    <tr style="background-color: #FFF3CD;">
+        <td><strong>总投入</strong></td>
+        <td><strong>¥299.6万</strong></td>
+    </tr>
+    <tr>
+        <th colspan="2">回报</th>
+    </tr>
+    <tr>
+        <td>RevPAR提升收益（5%）</td>
+        <td>¥7,300万</td>
+    </tr>
+    <tr>
+        <td>人力成本节省</td>
+        <td>¥176.92万</td>
+    </tr>
+    <tr>
+        <td>错误损失规避</td>
+        <td>¥18万</td>
+    </tr>
+    <tr style="background-color: #D4EDDA;">
+        <td><strong>总回报</strong></td>
+        <td><strong>¥7,494.92万</strong></td>
+    </tr>
+</table>
+
+<h2>七、实施计划与里程碑</h2>
+
+<h3>7.1 四阶段实施计划</h3>
+<table>
+    <tr>
+        <th>阶段</th>
+        <th>周期</th>
+        <th>目标</th>
+        <th>交付</th>
+    </tr>
+    <tr>
+        <td>试点验证期</td>
+        <td>Month 1-2</td>
+        <td>验证技术可行性</td>
+        <td>5家店上线，效果基准</td>
+    </tr>
+    <tr>
+        <td>规模推广期</td>
+        <td>Month 3-4</td>
+        <td>扩展至30家</td>
+        <td>策略模型优化</td>
+    </tr>
+    <tr>
+        <td>全面覆盖期</td>
+        <td>Month 5-6</td>
+        <td>80家全部上线</td>
+        <td>团队转型完成</td>
+    </tr>
+    <tr>
+        <td>价值深化期</td>
+        <td>Month 7-12</td>
+        <td>持续优化</td>
+        <td>增值功能探索</td>
+    </tr>
+</table>
+
+<h3>7.2 关键里程碑</h3>
+<ul>
+    <li><strong>第30天</strong>：首家酒店上线</li>
+    <li><strong>第60天</strong>：试点效果验证</li>
+    <li><strong>第120天</strong>：30家稳定运行</li>
+    <li><strong>第180天</strong>：80家全面覆盖，项目验收</li>
+</ul>
+
+<h2>八、风险控制与保障措施</h2>
+
+<h3>8.1 六重保障体系</h3>
+<table>
+    <tr>
+        <th>保障</th>
+        <th>内容</th>
+    </tr>
+    <tr>
+        <td>效果对赌</td>
+        <td>未达60%替代率退还30%费用</td>
+    </tr>
+    <tr>
+        <td>数据安全</td>
+        <td>数据本地存储，仅算法云端，符合等保要求</td>
+    </tr>
+    <tr>
+        <td>审核机制</td>
+        <td>关键操作人工闸口，风险可控</td>
+    </tr>
+    <tr>
+        <td>平稳过渡</td>
+        <td>6个月并行期，人工逐步过渡</td>
+    </tr>
+    <tr>
+        <td>持续服务</td>
+        <td>7×12小时技术支持，月度优化</td>
+    </tr>
+    <tr>
+        <td>灵活退出</td>
+        <td>提前30天通知，数据完整归还</td>
+    </tr>
+</table>
+
+<h3>8.2 风险应对</h3>
+<table>
+    <tr>
+        <th>风险</th>
+        <th>应对措施</th>
+    </tr>
+    <tr>
+        <td>数据接口不稳定</td>
+        <td>多源数据备份，人工兜底机制</td>
+    </tr>
+    <tr>
+        <td>AI策略准确性不足</td>
+        <td>人工审核闸口，持续训练优化</td>
+    </tr>
+    <tr>
+        <td>人员抵触</td>
+        <td>渐进式替代，培训+激励机制</td>
+    </tr>
+    <tr>
+        <td>效果不达预期</td>
+        <td>效果对赌条款，未达标退款</td>
+    </tr>
+</table>
+
+<h2>九、合作模式与服务承诺</h2>
+
+<h3>9.1 合作模式</h3>
+<p><strong>模式</strong>：SaaS订阅 + 实施服务 + 持续运营支持</p>
+<p><strong>服务周期</strong>：首年为基础服务期，次年续费享受8折优惠</p>
+
+<h3>9.2 服务承诺</h3>
+<ul>
+    <li>系统可用性承诺：>99.5%（排除计划维护）</li>
+    <li>响应时效承诺：紧急问题2小时内响应，一般问题24小时内响应</li>
+    <li>效果承诺：6个月内达成60%替代率，未达标按对赌条款执行</li>
+</ul>
+
+<h3>9.3 知识产权</h3>
+<ul>
+    <li>系统知识产权归我方所有</li>
+    <li>客户运营数据归客户所有</li>
+    <li>双方共同优化的策略模型归双方共有</li>
+</ul>
+
+<h2>十、附录</h2>
+
+<h3>附录A：术语表</h3>
+<table>
+    <tr>
+        <th>术语</th>
+        <th>解释</th>
+    </tr>
+    <tr>
+        <td>RevPAR</td>
+        <td>Revenue Per Available Room，每间可售房收入</td>
+    </tr>
+    <tr>
+        <td>ADR</td>
+        <td>Average Daily Rate，平均房价</td>
+    </tr>
+    <tr>
+        <td>OTA</td>
+        <td>Online Travel Agency，在线旅行社（携程、美团等）</td>
+    </tr>
+    <tr>
+        <td>GOP</td>
+        <td>Gross Operating Profit，营业毛利</td>
+    </tr>
+    <tr>
+        <td>AGENT</td>
+        <td>智能代理，执行特定任务的AI程序</td>
+    </tr>
+</table>
+
+<h3>附录B：成功案例（待补充）</h3>
+<p>可补充同类型酒店集团的AI收益管理实践案例</p>
+
+<h3>附录C：技术架构详图（待补充）</h3>
+<p>系统技术架构、数据流图、接口规范等技术细节</p>
+
+<hr style="margin: 40px 0;">
+
+<div style="text-align: center; color: #666; font-size: 9pt;">
+    <p><strong>联系我们</strong></p>
+    <p>张实 / 项目总控</p>
+    <p>手机：17760348653 | 微信：17760348653 | 邮箱：ericzhangshi@163.com</p>
+    <br>
+    <p style="font-size: 8pt; color: #999;">本方案为商业机密，未经双方书面同意，不得向第三方披露。</p>
+</div>
+
+</body>
+</html>

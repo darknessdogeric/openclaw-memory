@@ -1,0 +1,129 @@
+================================================================================
+AHL Project Folder Organization Report
+================================================================================
+
+Scan Time: 2026-03-17 17:43:25
+Target Directory: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台
+Total Files: 159
+Total Size: 283.73 MB
+
+----------------------------------------
+File Type Distribution
+----------------------------------------
+  .md: 68 files
+  .pdf: 39 files
+  .docx: 23 files
+  .pptx: 9 files
+  .py: 5 files
+  .xlsx: 4 files
+  .mp4: 3 files
+  .html: 2 files
+  .bat: 2 files
+  .png: 2 files
+  .js: 1 files
+  .txt: 1 files
+
+----------------------------------------
+Duplicate File Analysis
+----------------------------------------
+
+[Exact Duplicates] 2 groups
+
+  Duplicate Group 1:
+    - ~$体交互剧本：AHL-Dali（gemini）.docx
+      Path: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\~$体交互剧本：AHL-Dali（gemini）.docx
+      Size: 162.00 B, Modified: 2026-02-08 17:53:42
+    - ~$软件园入驻申请-项目计划书.docx
+      Path: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\~$软件园入驻申请-项目计划书.docx
+      Size: 162.00 B, Modified: 2026-03-07 16:57:32
+    - ~$预订智能助手（KIMI版）.docx
+      Path: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\~$预订智能助手（KIMI版）.docx
+      Size: 162.00 B, Modified: 2026-02-08 20:13:27
+
+  Duplicate Group 2:
+    - 为什么以大理起点：非标到标准化的战略.pdf
+      Path: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\为什么以大理起点：非标到标准化的战略.pdf
+      Size: 174.11 KB, Modified: 2026-01-23 20:47:42
+    - 为什么以大理起点：非标到标准化的战略.pdf
+      Path: C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\大理项目\为什么以大理起点：非标到标准化的战略.pdf
+      Size: 174.11 KB, Modified: 2026-01-23 20:47:42
+
+[Same-Name Files] 2 groups
+
+  Same-Name Group 1: README.md
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\README.md
+      Size: 5.31 KB, Modified: 2026-03-08 23:10:32
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\README.md
+      Size: 15.62 KB, Modified: 2026-03-14 19:56:49
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\01-民宿与小型住宿\README.md
+      Size: 14.73 KB, Modified: 2026-03-14 19:50:05
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\01-民宿与小型住宿\AGENT-01-C端AI旅行管家\README.md
+      Size: 13.03 KB, Modified: 2026-03-14 20:44:03
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\01-民宿与小型住宿\AGENT-02-B端AI运营官\README.md
+      Size: 17.87 KB, Modified: 2026-03-14 20:46:43
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\02-精品酒店与客栈\README.md
+      Size: 15.33 KB, Modified: 2026-03-14 19:51:43
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\03-商务酒店\README.md
+      Size: 16.43 KB, Modified: 2026-03-14 19:53:32
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\03-商务酒店\AGENT-08-B2B市场AGENT\README.md
+      Size: 15.91 KB, Modified: 2026-03-14 20:48:59
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\04-度假酒店\README.md
+      Size: 8.76 KB, Modified: 2026-03-14 20:55:00
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\05-会议酒店\README.md
+      Size: 7.42 KB, Modified: 2026-03-14 20:56:04
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\06-康养酒店\README.md
+      Size: 7.74 KB, Modified: 2026-03-14 20:57:03
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\07-服务式公寓\README.md
+      Size: 7.25 KB, Modified: 2026-03-14 20:58:22
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\AHL-AGENT-SKILL架构体系\08-技术实现与基础设施\README.md
+      Size: 17.75 KB, Modified: 2026-03-14 19:55:14
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\大理项目\README.md
+      Size: 3.19 KB, Modified: 2026-03-11 17:05:22
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\苏州酒管公司项目\README.md
+      Size: 4.12 KB, Modified: 2026-03-08 21:47:25
+
+  Same-Name Group 2: 为什么以大理起点：非标到标准化的战略.pdf
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\为什么以大理起点：非标到标准化的战略.pdf
+      Size: 174.11 KB, Modified: 2026-01-23 20:47:42
+    - C:\Users\Administrator\Desktop\张实项目总控\06-AHL-去中心化旅行平台\大理项目\为什么以大理起点：非标到标准化的战略.pdf
+      Size: 174.11 KB, Modified: 2026-01-23 20:47:42
+
+----------------------------------------
+Version Evolution Analysis
+----------------------------------------
+
+No version files found
+
+================================================================================
+Archiving Recommendations
+================================================================================
+
+[Duplicate File Cleanup] Priority: High
+  Description: Found 2 groups of exact duplicate files
+  Recommended Actions:
+    - Keep the most recently modified file
+    - Delete other duplicate files
+    - Or create hard links to save space
+
+[Same-Name File Check] Priority: Medium
+  Description: Found 2 groups of same-name files
+  Recommended Actions:
+    - Check if content is the same
+    - If different, consider renaming to distinguish
+    - If same, keep the latest version
+
+[File Type Distribution] Priority: Low
+  Description: Main file types: .md(68), .pdf(39), .docx(23), .pptx(9), .py(5)
+  Recommended Actions:
+    - Consider organizing by file type
+    - e.g., Documents/, Images/, Data/, Archive/
+
+[Large File Management] Priority: Low
+  Description: Total file size: 283.73 MB
+  Recommended Actions:
+    - Consider compressing old files
+    - Move rarely used large files to external storage
+
+================================================================================
+End of Report
+================================================================================

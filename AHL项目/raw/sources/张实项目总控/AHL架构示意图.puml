@@ -1,0 +1,119 @@
+@startuml
+!define RECTANGLE class
+
+skinparam backgroundColor #FEFEFE
+skinparam componentStyle rectangle
+
+title AHL项目架构示意图 - 垂直大模型 + 双AGENT + AGENT集群 + SKILL集群
+
+package "应用交互层" {
+    [消费者端\n微信/抖音/小红书] as Consumer
+    [商家管理端\nDashboard/AI助手] as Merchant
+    [开发者平台\nSKILL市场] as Developer
+}
+
+package "双AGENT智能层" {
+    
+    rectangle "垂直大模型\n(DeepSeek-V3 + 领域微调)" as LLM #LightBlue {
+        [住宿业知识库]
+        [RAG增强]
+    }
+    
+    rectangle "向量匹配引擎\n(Milvus)" as Matching #LightGreen {
+        [需求向量]
+        [供给向量]
+        [相似度计算\n>95%准确率]
+    }
+    
+    rectangle "双AGENT" as DualAgent #LightYellow {
+        rectangle "C端AI管家" as CAgent {
+            [NLU理解]
+            [多轮对话]
+            [偏好学习]
+        }
+        
+        rectangle "B端AI运营官" as BAgent {
+            [产品向量化]
+            [智能定价]
+            [自动响应]
+        }
+    }
+}
+
+package "AGENT集群层\n(9大AGENT)" as AgentCluster #FFE4B5 {
+    [核心运营\nOPS] as OPS
+    [营销增长\nGRW] as GRW
+    [收益管理\nREV] as REV
+    [工程维保\nENG] as ENG
+    [安防监控\nSEC] as SEC
+    [宴会销售\nMICE] as MICE
+    [财务风控\nFIN] as FIN
+    [人力行政\nHR] as HR
+    [供应链\nSCM] as SCM
+}
+
+package "SKILL集群层\n(87个SKILL)" as SkillCluster #E6E6FA {
+    rectangle "核心运营SKILL" as OPS_Skill {
+        [智能客服]
+        [智能排房]
+        [AI质检]
+        [预测维护]
+    }
+    
+    rectangle "营销增长SKILL" as GRW_Skill {
+        [雷达获客]
+        [线索评分]
+        [AIGC文案]
+    }
+    
+    rectangle "收益管理SKILL" as REV_Skill {
+        [动态定价]
+        [库存优化]
+    }
+    
+    rectangle "其他SKILL..." as OtherSkill #F0F0F0 {
+        [78个SKILL]
+    }
+}
+
+package "数据协议层" as DataLayer #F5F5F5 {
+    database "向量数据库\nMilvus" as VectorDB {
+        [标准向量数据\n结构化]
+        [非标向量数据\n氛围/主理人/UGC]
+    }
+    
+    [PMS系统对接] as PMS
+    [OTA数据同步] as OTA
+}
+
+' 连接关系
+Consumer --> CAgent : 自然语言对话
+Merchant --> BAgent : 运营指令
+Developer --> SkillCluster : SKILL开发
+
+CAgent --> LLM : 调用
+BAgent --> LLM : 调用
+CAgent --> Matching : 需求向量
+BAgent --> Matching : 供给向量
+
+Matching --> VectorDB : 向量检索
+
+LLM --> Matching : 语义增强
+
+DualAgent --> AgentCluster : 调度
+
+OPS --> OPS_Skill : 调用
+GRW --> GRW_Skill : 调用
+REV --> REV_Skill : 调用
+ENG --> OtherSkill
+SEC --> OtherSkill
+MICE --> OtherSkill
+FIN --> OtherSkill
+HR --> OtherSkill
+SCM --> OtherSkill
+
+AgentCluster --> DataLayer : 数据读写
+VectorDB --> PMS : 实时同步
+VectorDB --> OTA : 数据补充
+
+@enduml

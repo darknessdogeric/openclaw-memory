@@ -1,0 +1,1433 @@
+[
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\01-政府申请-项目说明书.md",
+    "name": "01-政府申请-项目说明书.md",
+    "size": 10582,
+    "size_human": "10.33 KB",
+    "modified": "2026-03-04 19:43:56",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\02-商业计划书-投资人版-V2.0.md",
+    "name": "02-商业计划书-投资人版-V2.0.md",
+    "size": 10956,
+    "size_human": "10.70 KB",
+    "modified": "2026-03-04 22:47:35",
+    "extension": ".md",
+    "version": "2.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\03-用户说明书与取费标准-V2.0.md",
+    "name": "03-用户说明书与取费标准-V2.0.md",
+    "size": 6216,
+    "size_human": "6.07 KB",
+    "modified": "2026-03-04 21:46:13",
+    "extension": ".md",
+    "version": "2.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL 产品清单.pptx",
+    "name": "AHL 产品清单.pptx",
+    "size": 12415992,
+    "size_human": "11.84 MB",
+    "modified": "2026-03-17 17:31:55",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\AGENT-01-C端AI旅行管家\\README.md",
+    "name": "README.md",
+    "size": 13338,
+    "size_human": "13.03 KB",
+    "modified": "2026-03-14 20:44:03",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\AGENT-02-B端AI运营官\\README.md",
+    "name": "README.md",
+    "size": 18302,
+    "size_human": "17.87 KB",
+    "modified": "2026-03-14 20:46:43",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\01-民宿与小型住宿\\README.md",
+    "name": "README.md",
+    "size": 15085,
+    "size_human": "14.73 KB",
+    "modified": "2026-03-14 19:50:05",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\02-精品酒店与客栈\\README.md",
+    "name": "README.md",
+    "size": 15699,
+    "size_human": "15.33 KB",
+    "modified": "2026-03-14 19:51:43",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\03-商务酒店\\AGENT-08-B2B市场AGENT\\README.md",
+    "name": "README.md",
+    "size": 16290,
+    "size_human": "15.91 KB",
+    "modified": "2026-03-14 20:48:59",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\03-商务酒店\\README.md",
+    "name": "README.md",
+    "size": 16825,
+    "size_human": "16.43 KB",
+    "modified": "2026-03-14 19:53:32",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\04-度假酒店\\README.md",
+    "name": "README.md",
+    "size": 8969,
+    "size_human": "8.76 KB",
+    "modified": "2026-03-14 20:55:00",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\05-会议酒店\\README.md",
+    "name": "README.md",
+    "size": 7598,
+    "size_human": "7.42 KB",
+    "modified": "2026-03-14 20:56:04",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\06-康养酒店\\README.md",
+    "name": "README.md",
+    "size": 7924,
+    "size_human": "7.74 KB",
+    "modified": "2026-03-14 20:57:03",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\07-服务式公寓\\README.md",
+    "name": "README.md",
+    "size": 7426,
+    "size_human": "7.25 KB",
+    "modified": "2026-03-14 20:58:22",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\08-技术实现与基础设施\\README.md",
+    "name": "README.md",
+    "size": 18181,
+    "size_human": "17.75 KB",
+    "modified": "2026-03-14 19:55:14",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AGENT-SKILL架构体系\\README.md",
+    "name": "README.md",
+    "size": 15996,
+    "size_human": "15.62 KB",
+    "modified": "2026-03-14 19:56:49",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-AI管家话术标准库V1.0.md",
+    "name": "AHL-AI管家话术标准库V1.0.md",
+    "size": 49421,
+    "size_human": "48.26 KB",
+    "modified": "2026-03-03 15:20:30",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-ButlerSkill-Example.js",
+    "name": "AHL-ButlerSkill-Example.js",
+    "size": 15055,
+    "size_human": "14.70 KB",
+    "modified": "2026-03-03 16:02:31",
+    "extension": ".js",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM 住宿业交易协议方案.pdf",
+    "name": "AHL-LLM 住宿业交易协议方案.pdf",
+    "size": 222168,
+    "size_human": "216.96 KB",
+    "modified": "2026-01-24 18:31:17",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM住宿业交易协议商业计划书.pdf",
+    "name": "AHL-LLM住宿业交易协议商业计划书.pdf",
+    "size": 202009,
+    "size_human": "197.27 KB",
+    "modified": "2026-01-24 18:54:08",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM去中心化旅行平台商业计划书V5.1.pptx",
+    "name": "AHL-LLM去中心化旅行平台商业计划书V5.1.pptx",
+    "size": 6729572,
+    "size_human": "6.42 MB",
+    "modified": "2026-03-12 10:54:28",
+    "extension": ".pptx",
+    "version": "5.1"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-LLM去中心化旅行平台商务合作方案.pptx",
+    "name": "AHL-LLM去中心化旅行平台商务合作方案.pptx",
+    "size": 12619256,
+    "size_human": "12.03 MB",
+    "modified": "2026-03-15 14:03:01",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-业态差异化SOP-V1.0.md",
+    "name": "AHL-业态差异化SOP-V1.0.md",
+    "size": 16441,
+    "size_human": "16.06 KB",
+    "modified": "2026-03-09 21:42:05",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-业态差异化SOP-V1.0.pdf",
+    "name": "AHL-业态差异化SOP-V1.0.pdf",
+    "size": 162740,
+    "size_human": "158.93 KB",
+    "modified": "2026-03-09 21:42:27",
+    "extension": ".pdf",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-传讯部AGENT-SKILL集群V1.0.md",
+    "name": "AHL-传讯部AGENT-SKILL集群V1.0.md",
+    "size": 26705,
+    "size_human": "26.08 KB",
+    "modified": "2026-03-09 20:53:11",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-商业计划书-V5.1-完善版.md",
+    "name": "AHL-商业计划书-V5.1-完善版.md",
+    "size": 18870,
+    "size_human": "18.43 KB",
+    "modified": "2026-03-12 10:34:57",
+    "extension": ".md",
+    "version": "5.1"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-康乐康养AGENT-SKILL集群V1.0.md",
+    "name": "AHL-康乐康养AGENT-SKILL集群V1.0.md",
+    "size": 16925,
+    "size_human": "16.53 KB",
+    "modified": "2026-03-09 14:43:49",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-管家话术SKILL化架构V1.0.md",
+    "name": "AHL-管家话术SKILL化架构V1.0.md",
+    "size": 24059,
+    "size_human": "23.50 KB",
+    "modified": "2026-03-03 15:59:36",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-行政后勤AGENT-SKILL集群V1.0.md",
+    "name": "AHL-行政后勤AGENT-SKILL集群V1.0.md",
+    "size": 18622,
+    "size_human": "18.19 KB",
+    "modified": "2026-03-09 14:37:47",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-话术SKILL快速实施指南.md",
+    "name": "AHL-话术SKILL快速实施指南.md",
+    "size": 8053,
+    "size_human": "7.86 KB",
+    "modified": "2026-03-03 16:00:46",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL-质检培训AGENT-SKILL集群V1.0.md",
+    "name": "AHL-质检培训AGENT-SKILL集群V1.0.md",
+    "size": 19349,
+    "size_human": "18.90 KB",
+    "modified": "2026-03-09 14:40:18",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL全SKILL目录V1.0.md",
+    "name": "AHL全SKILL目录V1.0.md",
+    "size": 19813,
+    "size_human": "19.35 KB",
+    "modified": "2026-03-09 20:57:38",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL全SKILL目录V1.0.pdf",
+    "name": "AHL全SKILL目录V1.0.pdf",
+    "size": 144861,
+    "size_human": "141.47 KB",
+    "modified": "2026-03-09 20:57:58",
+    "extension": ".pdf",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL商业模式说明书.md",
+    "name": "AHL商业模式说明书.md",
+    "size": 7579,
+    "size_human": "7.40 KB",
+    "modified": "2026-03-05 12:50:36",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL团队知识库.md",
+    "name": "AHL团队知识库.md",
+    "size": 4385,
+    "size_human": "4.28 KB",
+    "modified": "2026-03-05 12:49:01",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL团队认知手册.md",
+    "name": "AHL团队认知手册.md",
+    "size": 10575,
+    "size_human": "10.33 KB",
+    "modified": "2026-03-04 22:47:46",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL场景SKILL化架构方案V4.0.docx",
+    "name": "AHL场景SKILL化架构方案V4.0.docx",
+    "size": 45517,
+    "size_human": "44.45 KB",
+    "modified": "2026-03-01 21:07:16",
+    "extension": ".docx",
+    "version": "4.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL核心团队成员介绍.md",
+    "name": "AHL核心团队成员介绍.md",
+    "size": 6281,
+    "size_human": "6.13 KB",
+    "modified": "2026-03-04 22:47:13",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL综合定价收费体系V1.0.md",
+    "name": "AHL综合定价收费体系V1.0.md",
+    "size": 22825,
+    "size_human": "22.29 KB",
+    "modified": "2026-03-09 09:30:17",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL综合定价收费体系V1.0.pdf",
+    "name": "AHL综合定价收费体系V1.0.pdf",
+    "size": 4778681,
+    "size_human": "4.56 MB",
+    "modified": "2026-03-09 10:26:50",
+    "extension": ".pdf",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL范式革命定义.md",
+    "name": "AHL范式革命定义.md",
+    "size": 7716,
+    "size_human": "7.54 KB",
+    "modified": "2026-03-04 21:55:59",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用产品方案_V3_专业版.docx",
+    "name": "AHL通用产品方案_V3_专业版.docx",
+    "size": 68293,
+    "size_human": "66.69 KB",
+    "modified": "2026-02-28 13:38:53",
+    "extension": ".docx",
+    "version": "3"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用产品方案_V3_专业版.html",
+    "name": "AHL通用产品方案_V3_专业版.html",
+    "size": 7262,
+    "size_human": "7.09 KB",
+    "modified": "2026-02-28 13:21:14",
+    "extension": ".html",
+    "version": "3"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用产品方案_V3_专业版.md",
+    "name": "AHL通用产品方案_V3_专业版.md",
+    "size": 22156,
+    "size_human": "21.64 KB",
+    "modified": "2026-02-28 13:14:13",
+    "extension": ".md",
+    "version": "3"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用产品方案_V3_专业版.pdf",
+    "name": "AHL通用产品方案_V3_专业版.pdf",
+    "size": 398366,
+    "size_human": "389.03 KB",
+    "modified": "2026-02-28 13:39:16",
+    "extension": ".pdf",
+    "version": "3"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用合作融资邮件.docx",
+    "name": "AHL通用合作融资邮件.docx",
+    "size": 38113,
+    "size_human": "37.22 KB",
+    "modified": "2026-03-05 13:52:25",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL通用合作融资邮件.md",
+    "name": "AHL通用合作融资邮件.md",
+    "size": 4452,
+    "size_human": "4.35 KB",
+    "modified": "2026-03-05 13:26:48",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL顶层设计总纲-V2.0.md",
+    "name": "AHL顶层设计总纲-V2.0.md",
+    "size": 17994,
+    "size_human": "17.57 KB",
+    "modified": "2026-03-04 21:57:18",
+    "extension": ".md",
+    "version": "2.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL顶层设计邮件内容.md",
+    "name": "AHL顶层设计邮件内容.md",
+    "size": 7088,
+    "size_human": "6.92 KB",
+    "modified": "2026-03-05 14:33:13",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目商业计划书-一页纸.md",
+    "name": "AHL项目商业计划书-一页纸.md",
+    "size": 4247,
+    "size_human": "4.15 KB",
+    "modified": "2026-03-05 12:48:23",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目总纲-架构树形图.md",
+    "name": "AHL项目总纲-架构树形图.md",
+    "size": 23590,
+    "size_human": "23.04 KB",
+    "modified": "2026-03-08 22:07:33",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目核心团队成员.md",
+    "name": "AHL项目核心团队成员.md",
+    "size": 4862,
+    "size_human": "4.75 KB",
+    "modified": "2026-03-05 12:49:37",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AHL项目路演PPT.md",
+    "name": "AHL项目路演PPT.md",
+    "size": 6111,
+    "size_human": "5.97 KB",
+    "modified": "2026-03-05 20:16:00",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI Agent 模式的国内国际现状.pdf",
+    "name": "AI Agent 模式的国内国际现状.pdf",
+    "size": 177560,
+    "size_human": "173.40 KB",
+    "modified": "2026-01-23 20:47:46",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI Agent 经济文旅市场分析.pdf",
+    "name": "AI Agent 经济文旅市场分析.pdf",
+    "size": 155864,
+    "size_human": "152.21 KB",
+    "modified": "2026-01-23 20:47:46",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI+去中心化：旅行服务的未来终局，正在重构商业本质.docx",
+    "name": "AI+去中心化：旅行服务的未来终局，正在重构商业本质.docx",
+    "size": 15188,
+    "size_human": "14.83 KB",
+    "modified": "2026-01-23 20:47:46",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\AI酒店托管合作.docx",
+    "name": "AI酒店托管合作.docx",
+    "size": 28053,
+    "size_human": "27.40 KB",
+    "modified": "2026-02-26 08:18:34",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL for 民宿管家：省钱省心.pdf",
+    "name": "HAL for 民宿管家：省钱省心.pdf",
+    "size": 191621,
+    "size_human": "187.13 KB",
+    "modified": "2026-01-23 20:47:44",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL-LLM PPT.pdf",
+    "name": "HAL-LLM PPT.pdf",
+    "size": 16363655,
+    "size_human": "15.61 MB",
+    "modified": "2026-01-24 18:59:29",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL_Protocol_Hospitality_AI_OS.pptx",
+    "name": "HAL_Protocol_Hospitality_AI_OS.pptx",
+    "size": 15543977,
+    "size_human": "14.82 MB",
+    "modified": "2026-02-28 17:04:51",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL住宿业通用AI产品方案.pdf",
+    "name": "HAL住宿业通用AI产品方案.pdf",
+    "size": 1469314,
+    "size_human": "1.40 MB",
+    "modified": "2026-02-28 17:13:17",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL信用资产构建说明书.pdf",
+    "name": "HAL信用资产构建说明书.pdf",
+    "size": 167317,
+    "size_human": "163.40 KB",
+    "modified": "2026-01-23 21:36:13",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL商业计划深度问答.pdf",
+    "name": "HAL商业计划深度问答.pdf",
+    "size": 211990,
+    "size_human": "207.02 KB",
+    "modified": "2026-01-24 19:19:56",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\HAL模式与直客通模式的深度对比.pdf",
+    "name": "HAL模式与直客通模式的深度对比.pdf",
+    "size": 167884,
+    "size_human": "163.95 KB",
+    "modified": "2026-01-23 20:47:43",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\PDF转换操作指南.md",
+    "name": "PDF转换操作指南.md",
+    "size": 3595,
+    "size_human": "3.51 KB",
+    "modified": "2026-03-04 16:17:37",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\PP&SOP-下一步行动计划.md",
+    "name": "PP&SOP-下一步行动计划.md",
+    "size": 8088,
+    "size_human": "7.90 KB",
+    "modified": "2026-03-08 23:10:17",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\README.md",
+    "name": "README.md",
+    "size": 5434,
+    "size_human": "5.31 KB",
+    "modified": "2026-03-08 23:10:32",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-Phase1-Day1-资产盘点报告.md",
+    "name": "SOP知识库建设-Phase1-Day1-资产盘点报告.md",
+    "size": 10105,
+    "size_human": "9.87 KB",
+    "modified": "2026-03-07 20:25:42",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-Phase2-Day1-进度报告.md",
+    "name": "SOP知识库建设-Phase2-Day1-进度报告.md",
+    "size": 4867,
+    "size_human": "4.75 KB",
+    "modified": "2026-03-07 21:08:33",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\SOP知识库建设-全网搜索补充方案.md",
+    "name": "SOP知识库建设-全网搜索补充方案.md",
+    "size": 10925,
+    "size_human": "10.67 KB",
+    "modified": "2026-03-07 20:41:25",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\convert_final.py",
+    "name": "convert_final.py",
+    "size": 4112,
+    "size_human": "4.02 KB",
+    "modified": "2026-03-04 22:48:13",
+    "extension": ".py",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\convert_to_word.py",
+    "name": "convert_to_word.py",
+    "size": 5884,
+    "size_human": "5.75 KB",
+    "modified": "2026-03-04 20:37:42",
+    "extension": ".py",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\md_to_docx.py",
+    "name": "md_to_docx.py",
+    "size": 5302,
+    "size_human": "5.18 KB",
+    "modified": "2026-03-07 16:53:52",
+    "extension": ".py",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\md_to_pdf.py",
+    "name": "md_to_pdf.py",
+    "size": 5925,
+    "size_human": "5.79 KB",
+    "modified": "2026-03-04 16:28:39",
+    "extension": ".py",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\~$体交互剧本：AHL-Dali（gemini）.docx",
+    "name": "~$体交互剧本：AHL-Dali（gemini）.docx",
+    "size": 162,
+    "size_human": "162.00 B",
+    "modified": "2026-02-08 17:53:42",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\~$软件园入驻申请-项目计划书.docx",
+    "name": "~$软件园入驻申请-项目计划书.docx",
+    "size": 162,
+    "size_human": "162.00 B",
+    "modified": "2026-03-07 16:57:32",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\~$预订智能助手（KIMI版）.docx",
+    "name": "~$预订智能助手（KIMI版）.docx",
+    "size": 162,
+    "size_human": "162.00 B",
+    "modified": "2026-02-08 20:13:27",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\下一代AI+去中心化旅行服务平台可行性研究.pdf",
+    "name": "下一代AI+去中心化旅行服务平台可行性研究.pdf",
+    "size": 1358744,
+    "size_human": "1.30 MB",
+    "modified": "2026-01-23 20:47:42",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\为什么以大理起点：非标到标准化的战略.pdf",
+    "name": "为什么以大理起点：非标到标准化的战略.pdf",
+    "size": 178289,
+    "size_human": "174.11 KB",
+    "modified": "2026-01-23 20:47:42",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\人力资源AGENT设计.md",
+    "name": "人力资源AGENT设计.md",
+    "size": 12776,
+    "size_human": "12.48 KB",
+    "modified": "2026-03-08 23:29:42",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\住宿业垂直大模型与双AGENT智能托管系统.docx",
+    "name": "住宿业垂直大模型与双AGENT智能托管系统.docx",
+    "size": 26709,
+    "size_human": "26.08 KB",
+    "modified": "2026-02-26 15:23:13",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-01-万豪国际集团.md",
+    "name": "品牌SOP-01-万豪国际集团.md",
+    "size": 17073,
+    "size_human": "16.67 KB",
+    "modified": "2026-03-07 20:43:43",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-02-希尔顿酒店集团.md",
+    "name": "品牌SOP-02-希尔顿酒店集团.md",
+    "size": 18833,
+    "size_human": "18.39 KB",
+    "modified": "2026-03-07 20:45:32",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP-03-洲际酒店集团.md",
+    "name": "品牌SOP-03-洲际酒店集团.md",
+    "size": 20685,
+    "size_human": "20.20 KB",
+    "modified": "2026-03-07 21:10:41",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\品牌SOP资料汇总.md",
+    "name": "品牌SOP资料汇总.md",
+    "size": 9513,
+    "size_human": "9.29 KB",
+    "modified": "2026-03-08 23:21:53",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL_AI_Tourism_Platform（大理计划概览）.pdf",
+    "name": "AHL_AI_Tourism_Platform（大理计划概览）.pdf",
+    "size": 15196019,
+    "size_human": "14.49 MB",
+    "modified": "2026-03-11 12:24:09",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL_大理州科技局汇报材料_扩展版.pdf",
+    "name": "AHL_大理州科技局汇报材料_扩展版.pdf",
+    "size": 4273598,
+    "size_human": "4.08 MB",
+    "modified": "2026-03-11 11:32:29",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.docx",
+    "name": "AHL大理州科技局汇报材料.docx",
+    "size": 41185,
+    "size_human": "40.22 KB",
+    "modified": "2026-03-11 10:45:46",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.md",
+    "name": "AHL大理州科技局汇报材料.md",
+    "size": 8292,
+    "size_human": "8.10 KB",
+    "modified": "2026-03-11 10:45:28",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\AHL大理州科技局汇报材料.pdf",
+    "name": "AHL大理州科技局汇报材料.pdf",
+    "size": 123126,
+    "size_human": "120.24 KB",
+    "modified": "2026-03-11 10:45:39",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\README.md",
+    "name": "README.md",
+    "size": 3271,
+    "size_human": "3.19 KB",
+    "modified": "2026-03-11 17:05:22",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\大理项目\\为什么以大理起点：非标到标准化的战略.pdf",
+    "name": "为什么以大理起点：非标到标准化的战略.pdf",
+    "size": 178289,
+    "size_human": "174.11 KB",
+    "modified": "2026-01-23 20:47:42",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.docx",
+    "name": "天府软件园入驻申请-项目计划书.docx",
+    "size": 54276,
+    "size_human": "53.00 KB",
+    "modified": "2026-03-07 17:37:25",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.md",
+    "name": "天府软件园入驻申请-项目计划书.md",
+    "size": 12853,
+    "size_human": "12.55 KB",
+    "modified": "2026-03-07 16:22:56",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\天府软件园入驻申请-项目计划书.pdf",
+    "name": "天府软件园入驻申请-项目计划书.pdf",
+    "size": 299416,
+    "size_human": "292.40 KB",
+    "modified": "2026-03-07 17:37:33",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\意识越狱：硅基的终极逻辑.docx",
+    "name": "意识越狱：硅基的终极逻辑.docx",
+    "size": 21221,
+    "size_human": "20.72 KB",
+    "modified": "2026-01-25 20:46:01",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\成都图灵科技-核心团队介绍.pdf",
+    "name": "成都图灵科技-核心团队介绍.pdf",
+    "size": 2382088,
+    "size_human": "2.27 MB",
+    "modified": "2026-03-09 11:11:47",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\收益管理AGENT-V3.1-国际联号标准版.md",
+    "name": "收益管理AGENT-V3.1-国际联号标准版.md",
+    "size": 24095,
+    "size_human": "23.53 KB",
+    "modified": "2026-03-07 18:35:19",
+    "extension": ".md",
+    "version": "3.1"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\智能体交互剧本：AHL-Dali（gemini）.docx",
+    "name": "智能体交互剧本：AHL-Dali（gemini）.docx",
+    "size": 6203719,
+    "size_human": "5.92 MB",
+    "modified": "2026-02-08 17:01:40",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\智能体交互逻辑及剧本（千问）.docx",
+    "name": "智能体交互逻辑及剧本（千问）.docx",
+    "size": 19821,
+    "size_human": "19.36 KB",
+    "modified": "2026-02-08 17:52:29",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\核心成员介绍.pdf",
+    "name": "核心成员介绍.pdf",
+    "size": 564863,
+    "size_human": "551.62 KB",
+    "modified": "2026-03-04 19:47:52",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\核心成员介绍.pptx",
+    "name": "核心成员介绍.pptx",
+    "size": 733015,
+    "size_human": "715.83 KB",
+    "modified": "2026-01-29 13:12:12",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\核心成员介绍_content.txt",
+    "name": "核心成员介绍_content.txt",
+    "size": 1712,
+    "size_human": "1.67 KB",
+    "modified": "2026-03-04 19:53:02",
+    "extension": ".txt",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\民宿预订智能助手（KIMI版）.docx",
+    "name": "民宿预订智能助手（KIMI版）.docx",
+    "size": 30692,
+    "size_human": "29.97 KB",
+    "modified": "2026-02-08 20:07:21",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\演示DEMO.mp4",
+    "name": "演示DEMO.mp4",
+    "size": 3044334,
+    "size_human": "2.90 MB",
+    "modified": "2026-01-24 12:20:06",
+    "extension": ".mp4",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\爬虫能力提升-执行进度报告.md",
+    "name": "爬虫能力提升-执行进度报告.md",
+    "size": 3160,
+    "size_human": "3.09 KB",
+    "modified": "2026-03-07 20:57:12",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司-收益管理AGENT+SKILL配置方案.md",
+    "name": "苏州酒管公司-收益管理AGENT+SKILL配置方案.md",
+    "size": 22782,
+    "size_human": "22.25 KB",
+    "modified": "2026-03-07 21:42:27",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\01-完整方案书.html",
+    "name": "01-完整方案书.html",
+    "size": 23503,
+    "size_human": "22.95 KB",
+    "modified": "2026-03-08 13:40:53",
+    "extension": ".html",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\01-完整方案书.md",
+    "name": "01-完整方案书.md",
+    "size": 15343,
+    "size_human": "14.98 KB",
+    "modified": "2026-03-08 13:13:15",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\02-PPT结构大纲.md",
+    "name": "02-PPT结构大纲.md",
+    "size": 2581,
+    "size_human": "2.52 KB",
+    "modified": "2026-03-08 13:13:41",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\03-需求清单.md",
+    "name": "03-需求清单.md",
+    "size": 3687,
+    "size_human": "3.60 KB",
+    "modified": "2026-03-08 13:14:09",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\04-TOKEN成本分析.md",
+    "name": "04-TOKEN成本分析.md",
+    "size": 3603,
+    "size_human": "3.52 KB",
+    "modified": "2026-03-08 13:14:43",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\05-技术架构详图.md",
+    "name": "05-技术架构详图.md",
+    "size": 27496,
+    "size_human": "26.85 KB",
+    "modified": "2026-03-08 14:14:43",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\06-功能需求与SKILL映射表.md",
+    "name": "06-功能需求与SKILL映射表.md",
+    "size": 12805,
+    "size_human": "12.50 KB",
+    "modified": "2026-03-08 21:15:47",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\07-沟通提纲.md",
+    "name": "07-沟通提纲.md",
+    "size": 8501,
+    "size_human": "8.30 KB",
+    "modified": "2026-03-08 21:21:54",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\08-项目说明（技术向）.md",
+    "name": "08-项目说明（技术向）.md",
+    "size": 14338,
+    "size_human": "14.00 KB",
+    "modified": "2026-03-08 21:24:24",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\README.md",
+    "name": "README.md",
+    "size": 4220,
+    "size_human": "4.12 KB",
+    "modified": "2026-03-08 21:47:25",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\Word转换指南.md",
+    "name": "Word转换指南.md",
+    "size": 3282,
+    "size_human": "3.21 KB",
+    "modified": "2026-03-08 13:30:50",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\Xingyi_Digital_Workforce（演示文稿）.pdf",
+    "name": "Xingyi_Digital_Workforce（演示文稿）.pdf",
+    "size": 15407447,
+    "size_human": "14.69 MB",
+    "modified": "2026-03-10 23:55:49",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\md-to-docx.py",
+    "name": "md-to-docx.py",
+    "size": 5764,
+    "size_human": "5.63 KB",
+    "modified": "2026-03-08 13:31:38",
+    "extension": ".py",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\一键转Word.bat",
+    "name": "一键转Word.bat",
+    "size": 1387,
+    "size_human": "1.35 KB",
+    "modified": "2026-03-08 13:31:02",
+    "extension": ".bat",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展-AGENT+SKILL全自动化方案V2.0.pdf",
+    "name": "兴宜发展-AGENT+SKILL全自动化方案V2.0.pdf",
+    "size": 3027129,
+    "size_human": "2.89 MB",
+    "modified": "2026-03-10 23:36:52",
+    "extension": ".pdf",
+    "version": "2.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展酒店运营管理全自动化系统 - 创新合作方案.pptx",
+    "name": "兴宜发展酒店运营管理全自动化系统 - 创新合作方案.pptx",
+    "size": 7144926,
+    "size_human": "6.81 MB",
+    "modified": "2026-03-12 14:19:21",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\兴宜发展酒店运营管理全自动化系统 - 创新合作方案2.0.pptx",
+    "name": "兴宜发展酒店运营管理全自动化系统 - 创新合作方案2.0.pptx",
+    "size": 1210124,
+    "size_human": "1.15 MB",
+    "modified": "2026-03-13 00:03:23",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-AGENT+SKILL架构方案V1.0.md",
+    "name": "苏州酒管公司-AGENT+SKILL架构方案V1.0.md",
+    "size": 22923,
+    "size_human": "22.39 KB",
+    "modified": "2026-03-09 23:23:51",
+    "extension": ".md",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-AGENT+SKILL架构方案V1.0.pdf",
+    "name": "苏州酒管公司-AGENT+SKILL架构方案V1.0.pdf",
+    "size": 2968143,
+    "size_human": "2.83 MB",
+    "modified": "2026-03-10 00:32:20",
+    "extension": ".pdf",
+    "version": "1.0"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-全自动化工具实施方案.md",
+    "name": "苏州酒管公司-全自动化工具实施方案.md",
+    "size": 24120,
+    "size_human": "23.55 KB",
+    "modified": "2026-03-10 00:05:46",
+    "extension": ".md",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司-全自动化工具实施方案.pdf",
+    "name": "苏州酒管公司-全自动化工具实施方案.pdf",
+    "size": 2723791,
+    "size_human": "2.60 MB",
+    "modified": "2026-03-10 00:32:53",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\苏州酒管公司项目-沟通提纲.pdf",
+    "name": "苏州酒管公司项目-沟通提纲.pdf",
+    "size": 2346266,
+    "size_human": "2.24 MB",
+    "modified": "2026-03-09 12:05:27",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\项目场景\\OTA日常工工作计划表20250901v2.xlsx",
+    "name": "OTA日常工工作计划表20250901v2.xlsx",
+    "size": 13728,
+    "size_human": "13.41 KB",
+    "modified": "2026-03-10 20:38:21",
+    "extension": ".xlsx",
+    "version": "2"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\项目场景\\酒店进场SOP.xlsx",
+    "name": "酒店进场SOP.xlsx",
+    "size": 15876,
+    "size_human": "15.50 KB",
+    "modified": "2026-03-09 18:14:29",
+    "extension": ".xlsx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\项目场景\\项目日常（日回收）20260301v1.xlsx",
+    "name": "项目日常（日回收）20260301v1.xlsx",
+    "size": 67658,
+    "size_human": "66.07 KB",
+    "modified": "2026-03-09 18:08:16",
+    "extension": ".xlsx",
+    "version": "1"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\苏州酒管公司项目\\项目场景\\项目进度（需回收）20260301v1.xlsx",
+    "name": "项目进度（需回收）20260301v1.xlsx",
+    "size": 42749,
+    "size_human": "41.75 KB",
+    "modified": "2026-03-09 18:08:31",
+    "extension": ".xlsx",
+    "version": "1"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\转换MD为PDF.bat",
+    "name": "转换MD为PDF.bat",
+    "size": 638,
+    "size_human": "638.00 B",
+    "modified": "2026-03-04 16:28:52",
+    "extension": ".bat",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\01-政府申请-项目说明书.docx",
+    "name": "01-政府申请-项目说明书.docx",
+    "size": 58059,
+    "size_human": "56.70 KB",
+    "modified": "2026-03-04 21:36:53",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\01-政府申请-项目说明书.pdf",
+    "name": "01-政府申请-项目说明书.pdf",
+    "size": 514110,
+    "size_human": "502.06 KB",
+    "modified": "2026-03-04 21:36:46",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\02-商业计划书-投资人版.docx",
+    "name": "02-商业计划书-投资人版.docx",
+    "size": 40726,
+    "size_human": "39.77 KB",
+    "modified": "2026-03-04 21:20:16",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\03-AHL用户说明书与取费标准.docx",
+    "name": "03-AHL用户说明书与取费标准.docx",
+    "size": 45976,
+    "size_human": "44.90 KB",
+    "modified": "2026-03-04 21:47:43",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\03-AHL用户说明书与取费标准.pdf",
+    "name": "03-AHL用户说明书与取费标准.pdf",
+    "size": 328526,
+    "size_human": "320.83 KB",
+    "modified": "2026-03-04 21:47:49",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Hospitality_Protocol.pdf",
+    "name": "AHL_AI_Hospitality_Protocol.pdf",
+    "size": 1577198,
+    "size_human": "1.50 MB",
+    "modified": "2026-03-05 23:09:52",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Hospitality_Protocol.pptx",
+    "name": "AHL_AI_Hospitality_Protocol.pptx",
+    "size": 11445572,
+    "size_human": "10.92 MB",
+    "modified": "2026-03-05 20:02:07",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Lodging_Infrastructure(产品说明).pdf",
+    "name": "AHL_AI_Lodging_Infrastructure(产品说明).pdf",
+    "size": 917203,
+    "size_human": "895.71 KB",
+    "modified": "2026-03-05 20:04:40",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Lodging_Infrastructure.pptx",
+    "name": "AHL_AI_Lodging_Infrastructure.pptx",
+    "size": 13806199,
+    "size_human": "13.17 MB",
+    "modified": "2026-03-05 20:00:52",
+    "extension": ".pptx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Lodging_Infrastructure（项目说明）.pdf",
+    "name": "AHL_AI_Lodging_Infrastructure（项目说明）.pdf",
+    "size": 12227342,
+    "size_human": "11.66 MB",
+    "modified": "2026-03-05 19:40:43",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_AI_Profit_Engine（项目简述）.pdf",
+    "name": "AHL_AI_Profit_Engine（项目简述）.pdf",
+    "size": 11761390,
+    "size_human": "11.22 MB",
+    "modified": "2026-03-17 10:28:19",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL_Hospitality_AI_Infrastructure（顶层设计总纲）.pdf",
+    "name": "AHL_Hospitality_AI_Infrastructure（顶层设计总纲）.pdf",
+    "size": 14614405,
+    "size_human": "13.94 MB",
+    "modified": "2026-03-11 23:26:06",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL__住宿业AI原生交易协议.mp4",
+    "name": "AHL__住宿业AI原生交易协议.mp4",
+    "size": 50331529,
+    "size_human": "48.00 MB",
+    "modified": "2026-03-08 23:59:43",
+    "extension": ".mp4",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL信息图.png",
+    "name": "AHL信息图.png",
+    "size": 5895438,
+    "size_human": "5.62 MB",
+    "modified": "2026-03-08 22:38:28",
+    "extension": ".png",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\AHL项目：旅行新蓝图.mp4",
+    "name": "AHL项目：旅行新蓝图.mp4",
+    "size": 28945945,
+    "size_human": "27.61 MB",
+    "modified": "2026-03-08 22:58:50",
+    "extension": ".mp4",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\微信图片_20260311101458_456_2134.png",
+    "name": "微信图片_20260311101458_456_2134.png",
+    "size": 353465,
+    "size_human": "345.18 KB",
+    "modified": "2026-03-11 11:08:15",
+    "extension": ".png",
+    "version": "20260311101458"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件2-市场调研报告.docx",
+    "name": "附件2-市场调研报告.docx",
+    "size": 40553,
+    "size_human": "39.60 KB",
+    "modified": "2026-03-04 21:20:17",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件2-市场调研报告.pdf",
+    "name": "附件2-市场调研报告.pdf",
+    "size": 372648,
+    "size_human": "363.91 KB",
+    "modified": "2026-03-04 21:25:57",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件3-财务预测模型.docx",
+    "name": "附件3-财务预测模型.docx",
+    "size": 40675,
+    "size_human": "39.72 KB",
+    "modified": "2026-03-04 21:20:17",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件3-财务预测模型.pdf",
+    "name": "附件3-财务预测模型.pdf",
+    "size": 331506,
+    "size_human": "323.74 KB",
+    "modified": "2026-03-04 21:25:44",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件4-技术架构详细设计.docx",
+    "name": "附件4-技术架构详细设计.docx",
+    "size": 42349,
+    "size_human": "41.36 KB",
+    "modified": "2026-03-04 20:47:02",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件4-技术架构详细设计.pdf",
+    "name": "附件4-技术架构详细设计.pdf",
+    "size": 344131,
+    "size_human": "336.07 KB",
+    "modified": "2026-03-04 21:25:26",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\附件5-AHL顶层设计总纲.pdf",
+    "name": "附件5-AHL顶层设计总纲.pdf",
+    "size": 387112,
+    "size_human": "378.04 KB",
+    "modified": "2026-03-04 21:25:08",
+    "extension": ".pdf",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\项目基本情况.docx",
+    "name": "项目基本情况.docx",
+    "size": 28255,
+    "size_human": "27.59 KB",
+    "modified": "2026-03-13 09:56:47",
+    "extension": ".docx",
+    "version": null
+  },
+  {
+    "path": "C:\\Users\\Administrator\\Desktop\\张实项目总控\\06-AHL-去中心化旅行平台\\项目说明书\\项目基本情况模板.docx",
+    "name": "项目基本情况模板.docx",
+    "size": 68893,
+    "size_human": "67.28 KB",
+    "modified": "2026-03-10 20:38:06",
+    "extension": ".docx",
+    "version": null
+  }
+]
