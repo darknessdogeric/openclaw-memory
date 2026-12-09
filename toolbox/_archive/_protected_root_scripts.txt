@@ -25,3 +25,4 @@ _struct.py | 被 toolbox/_finalize_lga.py 调用
 _websearch2.py | 历史日记有引用
 _f11.py | 非本项目脚本，2026-12-08 10:57 由其他任务写入的房价考核评分表处理脚本，内容与 AI 项目无关；非本人所建，不删除，登记保留以免被清理
 _xmt_assemble2.py | 被 toolbox/_patch_hc.py 调用
+_fix_mem.py | 并行任务在制脚本（另一工作流正在使用，任务完成后归档；根治＝迁入 toolbox/_wip/任务名/ 子目录）
