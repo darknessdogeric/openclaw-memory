@@ -13,6 +13,7 @@ import analyze_v21 as AN
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 EXE = r"C:\Users\ericz\.local\bin\graphify.exe"
 WORK = r"D:\B166ER-openclaw\workspace\output\graphify_anyi"
+VERSION = os.environ.get("GF_VERSION", "v2.2")
 MD = os.path.join(WORK, "merged4")
 PKG = r"D:\产业发展部\项目\安逸知识图谱_2026-12-09"
 os.makedirs(os.path.join(MD, "graphify-out"), exist_ok=True)
@@ -81,11 +82,12 @@ stats = {"nodes": len(final["nodes"]), "links": len(final["links"]),
          "hubs": [[final["lab"].get(n), k] for n, k in final["hubs"][:40]],
          "relations": dict(final["rel"])}
 json.dump(stats, open(os.path.join(MD, "v21_stats.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump({"version": VERSION}, open(os.path.join(MD, "version.json"), "w", encoding="utf-8"))
 
 print("⑦ 同步交付包...", flush=True)
-for src, dst in (("graph.html", "安逸知识图谱_交互视图_v2.1.html"),
-                 ("graphify-out/graph.json", "安逸知识图谱_graph_v2.1.json"),
-                 ("graphify-out/GRAPH_REPORT.md", "安逸知识图谱_自动产物_全量抽取_v2.1.md")):
+for src, dst in (("graphify-out/graph.html", "安逸知识图谱_交互视图_%s.html" % VERSION),
+                 ("graphify-out/graph.json", "安逸知识图谱_graph_%s.json" % VERSION),
+                 ("graphify-out/GRAPH_REPORT.md", "安逸知识图谱_自动产物_全量抽取_%s.md" % VERSION)):
     s = os.path.join(MD, src)
     if os.path.exists(s):
         shutil.copy2(s, os.path.join(PKG, dst))
