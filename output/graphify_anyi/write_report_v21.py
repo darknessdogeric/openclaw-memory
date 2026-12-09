@@ -7,6 +7,7 @@ WORK = r"D:\B166ER-openclaw\workspace\output\graphify_anyi"
 MD = os.path.join(WORK, "merged4")
 PKG = r"D:\产业发展部\项目\安逸知识图谱_2026-12-09"
 S = json.load(open(os.path.join(MD, "v21_stats.json"), encoding="utf-8"))
+VERSION = sys.argv[1] if len(sys.argv) > 1 else "v2.1"
 IP = S["interfaces"]
 names = {"方法层×集团层": "方法层 × 集团层", "行业层×集团层": "行业层 × 集团层",
          "行业层×方法层": "行业层 × 方法层", "行业层×单店层": "行业层 × 单店层",
@@ -23,7 +24,7 @@ uniq = S["unique"]
 cnt = S["counts"]
 st = S["canonicalize"]
 
-R = """# 安逸酒店集团 · 知识图谱与全局关联分析 v2.1
+R = """# 安逸酒店集团 · 知识图谱与全局关联分析 %s
 
 > 生成日期：2026-12-09 ｜ 引擎：graphify 0.9.128（本地 AST ＋ LLM 语义抽取）
 > 数据源：本机实际语料（产业发展部各业务线 ＋ 旗下酒店 ＋ 安逸知识库 ＋ 图片/CAD 资产清单），无外部推测
@@ -110,7 +111,7 @@ R = """# 安逸酒店集团 · 知识图谱与全局关联分析 v2.1
 
 见同目录 00_安逸知识图谱_文件索引.md。
 """
-R = R % {
+R = R % dict({"VERSION": VERSION}, **{
     "n": S["nodes"], "l": S["links"], "c": S["communities"], "g": S["graphs"], "a": S["aliased"],
     "ip": "\n".join("   %-16s A=%3d ｜ B=%3d ｜ C=%3d" % (names.get(k, k), v["A"], v["B"], v["C"]) for k, v in IP.items()),
     "iprows": "\n".join(rows),
@@ -119,7 +120,7 @@ R = R % {
     "bn": st["before_nodes"], "an": st["after_nodes"], "bl": st["before_links"], "al": st["after_links"],
     "rel": rel_txt, "hub": hub_rows,
 }
-open(os.path.join(PKG, "安逸知识图谱_全局关联分析_v2.1.md"), "w", encoding="utf-8", newline="\n").write(R)
+open(os.path.join(PKG, "安逸知识图谱_全局关联分析_%s.md" % VERSION), "w", encoding="utf-8", newline="\n").write(R)
 print("v2.1 报告已写：%d 字符" % len(R))
 PATS = ["更正","此前称","此前写","此前版","上一版","经复核","这是错的","我错","虚高","已更正","改错","我方更","有误","口径修正"]
 hit = [w for w in PATS if w in R]
