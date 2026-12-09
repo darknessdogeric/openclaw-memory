@@ -1,0 +1,94 @@
+{
+  "communities": {
+    "0": [
+      "v6_png_1"
+    ],
+    "1": [
+      "v6_png_2"
+    ],
+    "2": [
+      "v6_png_3"
+    ],
+    "3": [
+      "v6_png_4"
+    ],
+    "4": [
+      "v6_png_5"
+    ],
+    "5": [
+      "v6_png_6"
+    ],
+    "6": [
+      "v6_png_7"
+    ],
+    "7": [
+      "v6_png_8"
+    ],
+    "8": [
+      "v6_png_9"
+    ]
+  },
+  "cohesion": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+  },
+  "gods": [
+    {
+      "id": "v6_png_1",
+      "label": "Image 1 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_2",
+      "label": "Image 2 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_3",
+      "label": "Image 3 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_4",
+      "label": "Image 4 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_5",
+      "label": "Image 5 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_6",
+      "label": "Image 6 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_7",
+      "label": "Image 7 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_8",
+      "label": "Image 8 (unreadable)",
+      "degree": 0
+    },
+    {
+      "id": "v6_png_9",
+      "label": "Image 9 (unreadable)",
+      "degree": 0
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 1355,
+    "output": 621
+  }
+}

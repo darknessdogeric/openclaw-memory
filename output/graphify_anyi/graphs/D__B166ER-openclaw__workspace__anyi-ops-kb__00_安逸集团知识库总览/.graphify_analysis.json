@@ -1,0 +1,813 @@
+{
+  "communities": {
+    "0": [
+      "datetime",
+      "json",
+      "methodology_decision_tree_composite_matrix",
+      "methodology_decision_tree_decision_tree",
+      "methodology_decision_tree_industry_cycle",
+      "methodology_decision_tree_risk_preference",
+      "methodology_decision_tree_task_identification",
+      "methodology_readme_gen_single_store",
+      "methodology_readme_toolchain_automation",
+      "methodology_scripts_audit_34_dimensions",
+      "methodology_scripts_audit_34_dimensions_audit_report",
+      "methodology_scripts_audit_34_dimensions_rationale_2",
+      "methodology_scripts_build_pdf",
+      "methodology_scripts_build_pdf_build_pdf",
+      "methodology_scripts_build_pdf_rationale_10",
+      "methodology_scripts_build_pdf_rationale_2",
+      "methodology_scripts_call_deepseek",
+      "methodology_scripts_call_deepseek_call_deepseek",
+      "methodology_scripts_call_deepseek_rationale_2",
+      "methodology_scripts_call_deepseek_rationale_9",
+      "methodology_scripts_fetch_data",
+      "methodology_scripts_fetch_data_fetch",
+      "methodology_scripts_fetch_data_rationale_10",
+      "methodology_scripts_fetch_data_rationale_2",
+      "methodology_scripts_fill_schema",
+      "methodology_scripts_fill_schema_fill",
+      "methodology_scripts_fill_schema_rationale_12",
+      "methodology_scripts_fill_schema_rationale_2",
+      "methodology_scripts_gen_charts",
+      "methodology_scripts_gen_charts_gen_charts",
+      "methodology_scripts_gen_charts_rationale_10",
+      "methodology_scripts_gen_charts_rationale_2",
+      "methodology_scripts_gen_market_analysis",
+      "methodology_scripts_gen_market_analysis_gen_market_analysis",
+      "methodology_scripts_gen_market_analysis_rationale_11",
+      "methodology_scripts_gen_market_analysis_rationale_2",
+      "methodology_scripts_quality_check",
+      "methodology_scripts_quality_check_check_adr",
+      "methodology_scripts_quality_check_check_artifacts",
+      "methodology_scripts_quality_check_check_coverage",
+      "methodology_scripts_quality_check_check_finance",
+      "methodology_scripts_quality_check_check_policy",
+      "methodology_scripts_quality_check_check_schema",
+      "methodology_scripts_quality_check_check_sources",
+      "methodology_scripts_quality_check_rationale_2",
+      "methodology_scripts_quality_check_run_all",
+      "methodology_scripts_quality_check_v2",
+      "methodology_scripts_quality_check_v2_check_5d",
+      "methodology_scripts_quality_check_v2_check_coverage_industry",
+      "methodology_scripts_quality_check_v2_check_insights",
+      "methodology_scripts_quality_check_v2_check_policy_industry",
+      "methodology_scripts_quality_check_v2_check_schema_industry",
+      "methodology_scripts_quality_check_v2_check_sources_industry",
+      "methodology_scripts_quality_check_v2_check_yoy_baseline",
+      "methodology_scripts_quality_check_v2_rationale_2",
+      "methodology_scripts_quality_check_v2_run_industry",
+      "methodology_sop_region_analysis_step2_collect",
+      "os",
+      "pathlib",
+      "re",
+      "sys",
+      "urllib_request"
+    ],
+    "1": [
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_20260910_\u9526\u6c5f\u6982\u5ff5\u6f84\u6e05",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_anyi_ops_kb",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u54c1\u724c\u77e9\u9635",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u54c1\u724c\u8d44\u6599\u7d22\u5f15",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u5b50\u516c\u53f8",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u54c1\u724c\u624b\u518c_pdf",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_pdf",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u96c6\u56e2\u5bb6\u5e95_v1_1_\u7cbe\u5316\u7248",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u96c6\u56e2\u6cbb\u7406\u7ed3\u6784\u8ba4\u77e5_v1_3",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u9526\u5bbe\u56fd\u9645",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_pdf",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_pdf",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_00_\u54c1\u724c\u8d44\u6599\u7d22\u5f15_v1_0_2026_09_10_\u9526\u8457\u54c1\u724c\u54c1\u724c\u624b\u518c_pdf",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u9038\u54c1\u724c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u9038\u54c1\u724c\u624b\u518c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u9038\u9152\u5e97\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_01_\u5b89\u9038\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u8d44\u6e90\u878d\u5408\u5ba2\u6e90\u6e20\u9053",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u52a0\u76df\u653f\u7b56",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u9038\u96c6\u91c7",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u5bbe\u56fd\u9645",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_02_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u6c5f\u7ba1\u7406\u516c\u53f8",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u56db\u5ddd\u7701\u65c5\u6295\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u56db\u89c9\u4ea7\u54c1\u4f53\u7cfb",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038x",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038\u519c\u5e84",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038\u54c1\u724c\u6982\u5ff5",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038\u56fd\u9645\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038\u5ea6\u5047\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_01_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8\u54c1\u724c\u80cc\u666f_v1_0_\u5b89\u9038\u9152\u5e97\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u5b89\u9038\u96c6\u91c7",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u65c5\u6295\u5ba2\u6e90\u6e20\u9053",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u9526\u6c5f\u4f1a\u5458\u4f53\u7cfb",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_02_\u4ea7\u54c1\u5c55\u793a\u4e0e\u670d\u52a1\u7406\u5ff5_v1_0_\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_03_\u6838\u5fc3\u54c1\u724c\u8be6\u60c5_v1_0_\u56fd\u5bbe\u4f20\u627f\u4eba\u624d",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_03_\u6838\u5fc3\u54c1\u724c\u8be6\u60c5_v1_0_\u9526\u5bbe\u56fd\u9645\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_03_\u6838\u5fc3\u54c1\u724c\u8be6\u60c5_v1_0_\u9526\u5bbe\u56fd\u9645\u9152\u5e97\u52a0\u76df\u653f\u7b56",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_03_\u6838\u5fc3\u54c1\u724c\u8be6\u60c5_v1_0_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u53d1\u5c55\u6cbf\u9769",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_05_\u5e02\u573a\u7b56\u7565\u4e0e\u8fd0\u8425\u652f\u6301_v1_0_\u9526\u8457\u54c1\u724c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6210\u90fd\u53cc\u6d41\u56fd\u9645\u673a\u573a\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6210\u90fd\u6625\u7199\u7cbe\u9009\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6210\u90fd\u6625\u7199\u8def\u592a\u53e4\u91cc\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6210\u90fd\u6625\u7199\u8def\u65d7\u8230\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6b66\u4faf\u65b0\u57ce\u5e97"
+    ],
+    "2": [
+      "methodology_schema_ch10_policy",
+      "methodology_schema_ch1_overview",
+      "methodology_schema_ch2_pest",
+      "methodology_schema_ch3_supply",
+      "methodology_schema_ch4_demand",
+      "methodology_schema_ch5_operations",
+      "methodology_schema_ch6_competition",
+      "methodology_schema_ch7_marketing",
+      "methodology_schema_ch8_ai_pms",
+      "methodology_schema_ch9_capital",
+      "methodology_schema_chart_list",
+      "methodology_schema_data_source_34_dimensions",
+      "methodology_schema_decision_tiers",
+      "methodology_schema_dim_exit",
+      "methodology_schema_dim_finance",
+      "methodology_schema_dim_market",
+      "methodology_schema_dim_operations",
+      "methodology_schema_dim_policy",
+      "methodology_schema_finance_model",
+      "methodology_schema_five_constraints",
+      "methodology_schema_five_dim_matrix",
+      "methodology_schema_mandatory_rules",
+      "methodology_schema_output_checklist",
+      "methodology_schema_part1_macro",
+      "methodology_schema_part2_feasibility",
+      "methodology_schema_report_structure",
+      "methodology_sop_region_analysis_decision_tree",
+      "methodology_sop_region_analysis_mile_case",
+      "methodology_sop_region_analysis_quality_checklist",
+      "methodology_sop_region_analysis_region_sop",
+      "methodology_sop_region_analysis_single_store_sop",
+      "methodology_sop_region_analysis_step1_audit",
+      "methodology_sop_region_analysis_step3_fill",
+      "methodology_sop_region_analysis_step4_charts_pdf",
+      "methodology_sop_region_analysis_step5_quality",
+      "methodology_sop_single_store_analysis_decision_tree",
+      "methodology_sop_single_store_analysis_hotel_feasibility_skill",
+      "methodology_sop_single_store_analysis_huquan_case",
+      "methodology_sop_single_store_analysis_output_checklist",
+      "methodology_sop_single_store_analysis_quality_checklist",
+      "methodology_sop_single_store_analysis_single_store_sop",
+      "methodology_sop_single_store_analysis_six_certs",
+      "methodology_sop_single_store_analysis_startup_loan",
+      "methodology_sop_single_store_analysis_step1_dd",
+      "methodology_sop_single_store_analysis_step2_finance",
+      "methodology_sop_single_store_analysis_step3_positioning",
+      "methodology_sop_single_store_analysis_step4_operations",
+      "methodology_sop_single_store_analysis_step5_compliance",
+      "methodology_sop_single_store_analysis_step6_exit"
+    ],
+    "3": [
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_b166er\u5185\u5316\u57fa\u7ebf",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_r66\u504f\u5dee",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_self_improving",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u4e1d\u8def\u6613\u8d2d\u5546\u6807\u98ce\u9669",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u4ea7\u6295\u878d\u5408",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u524d\u4e2d\u540e\u53f0\u67b6\u6784",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u53e4\u5c14\u6c9f",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u56fd\u5830\u5bbe\u9986",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u5b89\u9038\u7504\u9009",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u5b89\u9038\u793c\u7269",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u65b0\u5a92\u4f53\u77e9\u9635",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u90b9\u58eb\u52c7\u53d1\u8a00\u7a3f",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u9152\u5e97\u52a0\u767e\u4e1a",
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_\u9526\u6c5f\u6a21\u5f0f",
+      "b166er_skill\u5de5\u4f5c\u6d41_evoclaw",
+      "b166er_skill\u5de5\u4f5c\u6d41_evolver",
+      "b166er_skill\u5de5\u4f5c\u6d41_hotel_feasibility_report",
+      "b166er_skill\u5de5\u4f5c\u6d41_hotel_new_media",
+      "b166er_skill\u5de5\u4f5c\u6d41_hotel_private_domain",
+      "b166er_skill\u5de5\u4f5c\u6d41_relayplane",
+      "b166er_skill\u5de5\u4f5c\u6d41_self_improving",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_p02\u5e95\u5c42\u903b\u8f91\u56fe",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_p03\u4e09\u5927\u4eba\u683c\u56fe",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u4e09\u5927\u4eba\u683c",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u4e09\u5927\u7edf\u4e00\u539f\u5219",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u535a\u5f08\u8bba",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u56fd\u5830\u5bbe\u9986\u6539\u9020",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u5ba1\u7f8e",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u5f3a\u8005\u5fc3\u6001",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u5f3a\u8005\u5fc3\u6001\u6587\u6863",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u6570\u636e\u56f0\u5c40\u7814\u7a76",
+      "b166er\u4e09\u5927\u4eba\u683c\u4e0e\u5e95\u5c42\u903b\u8f91v25_\u7fa4\u8bba",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_1244\u6218\u7565",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_6\u5927\u9152\u5e97\u6539\u9020",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_ahl\u5e73\u53f0",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u4e09\u529b\u5408\u4e00",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u65b0\u5a92\u4f53\u77e9\u9635",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u8f7b\u91cd\u5206\u79bb",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u9526\u6c5f\u5408\u8d44\u516c\u53f8",
+      "b166er\u5f3a\u8005\u5fc3\u6001\u4e0e\u6760\u6746v2_5_2026_10_08_23\u6761\u5fc3\u6cd5\u53e3\u8bc0",
+      "b166er\u5f3a\u8005\u5fc3\u6001\u4e0e\u6760\u6746v2_5_2026_10_08_p04\u5f3a\u8005\u6760\u6746",
+      "b166er\u5f3a\u8005\u5fc3\u6001\u4e0e\u6760\u6746v2_5_2026_10_08_\u5f3a\u8005\u5341\u5927\u5fc3\u6001",
+      "b166er\u5f3a\u8005\u5fc3\u6001\u4e0e\u6760\u6746v2_5_2026_10_08_\u6760\u6746\u56db\u6761\u9650"
+    ],
+    "4": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_1",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_2",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_3",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_4",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_5",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_6",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_7",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_8",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248_9",
+      "methodology_data_comparison_principles_check_yoy_baseline",
+      "methodology_data_comparison_principles_granularity_match",
+      "methodology_data_comparison_principles_missing_data",
+      "methodology_data_comparison_principles_special_low_exception",
+      "methodology_data_comparison_principles_v2_report",
+      "methodology_data_comparison_principles_yoy_principle",
+      "methodology_data_dimensions_checklist_data_source_58",
+      "methodology_data_dimensions_checklist_dimensions",
+      "methodology_data_dimensions_checklist_financial_dimensions",
+      "methodology_data_dimensions_checklist_geographic_dimensions",
+      "methodology_data_dimensions_checklist_guest_dimensions",
+      "methodology_data_dimensions_checklist_operational_dimensions",
+      "methodology_data_dimensions_checklist_policy_dimensions",
+      "methodology_data_dimensions_checklist_population_dimensions",
+      "methodology_data_dimensions_checklist_population_structure_dimension",
+      "methodology_data_dimensions_checklist_source_dimensions",
+      "methodology_data_dimensions_checklist_tier_dimensions",
+      "methodology_data_dimensions_checklist_time_dimensions",
+      "methodology_data_dimensions_checklist_trend_dimensions",
+      "methodology_readme_34_dimension_audit",
+      "methodology_readme_data_source_34_dimensions",
+      "methodology_readme_decision_tree",
+      "methodology_readme_hotel_feasibility_methodology",
+      "methodology_readme_hotel_feasibility_report_skill",
+      "methodology_readme_mile_case",
+      "methodology_readme_quality_checklist",
+      "methodology_readme_quality_checklist_md",
+      "methodology_readme_report_schema_10ch_5dim",
+      "methodology_readme_schema",
+      "methodology_readme_sop_process",
+      "methodology_readme_sop_region_analysis",
+      "methodology_readme_sop_single_store_analysis"
+    ],
+    "5": [
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u4e50\u5c71\u9526\u6c5f\u5609\u5dde\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u4f1a\u5458\u96c6\u6210",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5357\u6c5f\u5149\u96fe\u5c71\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5510\u5bb6\u6cb3\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u56fd\u5bbe\u670d\u52a1",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u5cb3\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5b89\u9038\u9152\u5e97\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u627f\u5178\u7115\u65b0",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6536\u8d39\u6807\u51c6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u7af9\u6e56\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u8d44\u9633\u4e34\u7a7a\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u53cc\u6d41\u56fd\u9645\u673a\u573a\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6210\u90fd\u5929\u5e9c\u5e7f\u573a\u65d7\u8230\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6625\u7199\u7cbe\u9009\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6625\u7199\u8def\u592a\u53e4\u91cc\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6625\u7199\u8def\u65d7\u8230\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u6b66\u4faf\u65b0\u57ce\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u771f\u8bda\u5584\u610f\u7f8e\u597d\u7cbe\u81f4",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u8457\u5ead\u5802",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u8457",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5546\u52a1\u6761\u6b3e",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u56db\u5883\u4ea7\u54c1",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u56db\u5ddd\u7701\u65c5\u6295\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038x",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038\u519c\u5e84",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038\u54c1\u724c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038\u56fd\u9645\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038\u5ea6\u5047\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u5b89\u9038\u9152\u5e97\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u8d44\u6e90\u878d\u5408",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u54c1\u724c\u624b\u518c_\u96c6\u7ea6\u96c6\u91c7"
+    ],
+    "6": [
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_eric\u81ea\u52a8\u5316\u5438\u6536\u7ba1\u9053",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6\u62c6\u5206\u7d22\u5f15",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u9526\u6c5f\u6982\u5ff5\u6f84\u6e05v1_0",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u9526\u6c5f\u996d\u5e97\u7ba1\u7406\u516c\u53f8",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u96c6\u56e2\u5bb6\u5e95v1_1\u7cbe\u5316\u7248",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_00_\u62c6\u5206\u7d22\u5f15_v1_0_2026_09_10_\u96c6\u56e2\u6cbb\u7406\u7ed3\u6784\u8ba4\u77e5v1_3",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_03_\u6838\u5fc3\u54c1\u724c\u8be6\u60c5_v1_0_\u9526\u5bbe\u56fd\u9645\u9152\u5e97\u6210\u90fd\u91d1\u5468\u8def\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_06_\u8054\u7cfb\u65b9\u5f0f\u4e0e\u54c1\u724c\u6545\u4e8b_v1_0_\u9526\u8457\u9152\u5e97\u6210\u90fd\u5929\u5e9c\u5e7f\u573a\u65d7\u8230\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u4f1a\u5458\u4f53\u7cfb",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u52a0\u76df\u653f\u7b56",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u54c1\u724c\u8c03\u6027",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u56fd\u5bbe\u670d\u52a1\u7406\u5ff5",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u5b89\u9038\u9152\u5e97\u96c6\u56e2",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u5b89\u9038\u96c6\u91c7",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u9526\u5bbe\u56fd\u9645\u9152\u5e97",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u5bbe\u56fd\u9645\u54c1\u724c\u624b\u518c_\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u4e50\u5c71\u9526\u6c5f\u5609\u5dde\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u52a0\u76df\u6761\u4ef6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u54c1\u724c\u5b9a\u4f4d",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u5510\u5bb6\u6cb3\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u6536\u8d39\u6807\u51c6",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_\u8d44\u9633\u4e34\u7a7a\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u8457\u54c1\u724c\u54c1\u724c\u624b\u518c_\u54c1\u724c\u4f53\u9a8c",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u8457\u54c1\u724c\u54c1\u724c\u624b\u518c_\u5546\u52a1\u653f\u7b56",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u8457\u54c1\u724c\u54c1\u724c\u624b\u518c_\u8457\u5ead\u5802",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u9526\u8457\u54c1\u724c\u54c1\u724c\u624b\u518c_\u9526\u8457\u9152\u5e97"
+    ],
+    "7": [
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_5\u6b65\u5de5\u4f5c\u6d41",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_b166er",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_kb_auto_r66_kb_auto_archive",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_kb_index_incremental",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_kb_scanner",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_kb_semantic_search",
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_\u4e3b\u4f1a\u8bdd",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_5\u6761\u5c42\u95f4\u53cd\u9988\u56de\u8def",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_5\u6b65\u5de5\u4f5c\u6d41",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l0_\u5143\u8ba4\u77e5",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l1_\u8ba4\u8bc6\u8bba",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l2_\u7b56\u7565\u8bba",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l3_\u4ef7\u503c\u8bba",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l4_\u5b66\u4e60\u8bba",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l5_\u6267\u884c\u8bba",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l_agent\u8c03\u5ea6\u5c42",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_l_vector\u68c0\u7d22\u5c42",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_p05\u516d\u5c42\u67b6\u6784jpeg",
+      "b166er\u516d\u5c42\u7406\u8bba\u67b6\u6784v2_5_2026_10_08_\u516d\u5c42\u67b6\u6784",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_subagent1",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_subagent2",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_subagent3",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_subagent4"
+    ],
+    "8": [
+      "methodology_data_source_34_dimensions_34_dimension_spec",
+      "methodology_data_source_34_dimensions_decision_tree",
+      "methodology_data_source_34_dimensions_l0_national",
+      "methodology_data_source_34_dimensions_l1_provincial",
+      "methodology_data_source_34_dimensions_l2_prefecture",
+      "methodology_data_source_34_dimensions_l3_county",
+      "methodology_data_source_34_dimensions_v3_0_34_dimension_spec",
+      "methodology_data_source_34_dimensions_v3_0_atour_vs_dongcheng",
+      "methodology_data_source_34_dimensions_v3_0_plan_a",
+      "methodology_data_source_34_dimensions_v3_0_plan_b",
+      "methodology_data_source_34_dimensions_v4_0_34_dimension_spec",
+      "methodology_data_source_34_dimensions_v4_0_h1_report",
+      "methodology_data_source_34_dimensions_v4_0_l0_default",
+      "methodology_population_structure_dimension_birth_decline",
+      "methodology_population_structure_dimension_data_comparison_principles",
+      "methodology_population_structure_dimension_education_impact",
+      "methodology_population_structure_dimension_four_layer_framework",
+      "methodology_population_structure_dimension_h1_report_v2",
+      "methodology_population_structure_dimension_population_structure",
+      "methodology_population_structure_dimension_sop_region_analysis",
+      "methodology_population_structure_dimension_sop_revision",
+      "methodology_population_structure_dimension_sop_single_store_analysis"
+    ],
+    "9": [
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_anyi_ops_kb",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u56db\u5ddd\u5bbe\u9986\u6539\u9020\u6bb5",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u5b89\u9038\u4e8b\u52a1\u7ebf\u5206\u7ec4",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u5b89\u9038\u96c6\u56e2\u4e8b\u52a1\u4f1a\u8bdd",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u5f52\u6863\u5373\u9690\u85cf\u6559\u8bad",
+      "\u5b89\u9038\u4e8b\u52a1\u7ebf_\u4f1a\u8bdd\u6062\u590d\u7d22\u5f15_2026_10_29_\u8ff0\u804c\u62a5\u544adocx",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_absorbed\u6e05\u5355",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_capabilities",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_gap\u6e05\u5355",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_kb",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_partial\u6e05\u5355",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_xcheck_json",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u5408\u4f5c\u8d44\u6e90\u5e93",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u56fd\u5830\u5bbe\u9986\u6587\u521b\u6539\u9020",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u6218\u7565\u4e0e\u6539\u9769",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u684c\u9762\u8f6c\u5f55\u4ef6",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u6df1\u5733\u56db\u5ddd\u5bbe\u9986",
+      "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u9526\u6c5f\u5408\u8d44\u8f7b\u8d44\u4ea7"
+    ],
+    "10": [
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_00_moc",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_00_readme",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_15\u4efdgap\u8f6c\u5f55\u4ef6",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_b166er",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_eric",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_g3\u62df\u7a3f\u975e\u51b3\u7b56",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u4ea7\u6295\u878d\u5408",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u5165\u804c\u7b2c\u4e00\u5468\u5168\u666f",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u524d\u4e2d\u540e\u53f0\u67b6\u6784",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u5b89\u9038\u793c\u7269",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u5b89\u9038\u96c6\u56e2",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u6218\u7565\u5efa\u8bae\u4e66",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u77e5\u8bc6\u5e93\u603b\u89c8",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u89c4\u5219\u533a\u5206\u5ba3\u793a\u4e0e\u843d\u5730",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u90b9\u58eb\u52c7",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u90b9\u58eb\u52c7\u53d1\u8a00\u7a3fv4",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u9152\u5e97\u52a0\u767e\u4e1a"
+    ],
+    "11": [
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_auto_archive",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_incremental_indexer",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_kb_search",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_maintenance",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_p10\u81ea\u8fed\u4ee3\u7cfb\u7edfjpeg",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_r66",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_scanner",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_semantic_search",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_v2_5\u5de5\u4f5c\u6d41",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_v3_0",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_v3_1",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_v3_2",
+      "b166er\u81ea\u8fed\u4ee3\u7cfb\u7edfv3_2_2026_10_08_\u81ea\u8fed\u4ee3\u534f\u8bae"
+    ],
+    "12": [
+      "methodology_quality_checklist_adr_check",
+      "methodology_quality_checklist_artifacts_check",
+      "methodology_quality_checklist_check_artifacts_py",
+      "methodology_quality_checklist_check_schema_py",
+      "methodology_quality_checklist_coverage_check",
+      "methodology_quality_checklist_finance_check",
+      "methodology_quality_checklist_policy_check",
+      "methodology_quality_checklist_quality_checklist",
+      "methodology_quality_checklist_schema_check",
+      "methodology_quality_checklist_schema_md",
+      "methodology_quality_checklist_sources_check",
+      "methodology_quality_checklist_validate_adr_py"
+    ],
+    "13": [
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_0_2026_10_08_b166er\u4fe1\u6e90\u77e9\u9635",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_0_2026_10_08_p14\u4fe1\u6e90\u77e9\u9635\u8bf4\u660e\u9875jpeg",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_0_2026_10_08_\u4e09\u6863\u7f6e\u4fe1\u5ea6",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_0_2026_10_08_\u4fe1\u6e90\u4f7f\u7528\u539f\u5219",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_b166er\u4fe1\u6e90\u77e9\u9635",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_b166er\u4fe1\u6e90\u77e9\u9635_v1_0_2026_10_08",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_klm\u6269\u5c55",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_\u4fe1\u6e90\u77e9\u9635\u6269\u5c55klm_\u8d44\u672c\u8d44\u4ea7\u91d1\u878d_v1_0_2026_10_25",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_\u56db\u6863\u7f6e\u4fe1\u5ea6",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_\u6570\u636e\u83b7\u53d6\u4f18\u5148\u7ea7sop",
+      "b166er\u4fe1\u6e90\u77e9\u9635_v1_1_2026_10_11_\u8c03\u7814\u4efb\u52a1\u6807\u51c6\u6267\u884c\u6e05\u5355"
+    ],
+    "14": [
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u5357\u6c5f\u5149\u96fe\u5c71\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u54c1\u724c\u7248\u56fe",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u5510\u5bb6\u6cb3\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u5b9a\u4f4d",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u76ee\u6807\u5ba2\u7fa4",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_05_\u5e02\u573a\u7b56\u7565\u4e0e\u8fd0\u8425\u652f\u6301_v1_0_\u4e50\u5c71\u9526\u6c5f\u5609\u5dde\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_05_\u5e02\u573a\u7b56\u7565\u4e0e\u8fd0\u8425\u652f\u6301_v1_0_\u5b89\u5cb3\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_05_\u5e02\u573a\u7b56\u7565\u4e0e\u8fd0\u8425\u652f\u6301_v1_0_\u7af9\u6e56\u9526\u6c5f\u5bbe\u9986",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_05_\u5e02\u573a\u7b56\u7565\u4e0e\u8fd0\u8425\u652f\u6301_v1_0_\u8d44\u9633\u4e34\u7a7a\u9526\u6c5f\u5bbe\u9986"
+    ],
+    "15": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p05_\u516d\u5c42\u67b6\u6784",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p06_\u77e5\u8bc6\u5e93\u5168\u666f",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p07_\u6280\u80fd\u5e93",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p08_\u9879\u76ee\u5e93",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p05_\u516d\u5c42\u67b6\u6784",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p06_\u77e5\u8bc6\u5e93\u5168\u666f",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p07_\u6280\u80fd\u5e93"
+    ],
+    "16": [
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_b166er\u9879\u76ee\u5e93v2_5",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_obsidian_vault",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_p08\u9879\u76ee\u5e93jpeg",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_\u533b\u517b\u9152\u5e97\u8f7b\u8d44\u4ea7\u6a21\u5f0f",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_\u884c\u4e1a\u7ea7ai_agent\u5e73\u53f0",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_\u9152\u5e97\u5883\u5916\u5e02\u573a\u62d3\u5c55",
+      "b166er\u9879\u76ee\u5e93v2_5_2026_10_08_\u9152\u5e97\u884c\u4e1a\u6218\u7565\u6574\u5408"
+    ],
+    "17": [
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_r264\u7559\u75d5\u534f\u8bae",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u65b9\u6cd5\u8bba\u94c1\u5f8b",
+      "b166er\u7814\u7a76\u65b9\u6cd5\u8bba\u4e0e\u4ef7\u503c\u5faa\u73afv2_5_2026_10_08_5\u5c42\u4ef7\u503c\u5faa\u73af",
+      "b166er\u7814\u7a76\u65b9\u6cd5\u8bba\u4e0e\u4ef7\u503c\u5faa\u73afv2_5_2026_10_08_\u5de5\u4f5c\u6d415\u6b65"
+    ],
+    "18": [
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_r66\u6821\u51c6\u534f\u8bae",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u8c03\u7814\u94c1\u5f8b",
+      "b166er\u6570\u636e\u7814\u7a76\u80fd\u529bv2_5_2026_10_08_\u4e09\u6863\u7f6e\u4fe1\u5ea6",
+      "b166er\u6570\u636e\u7814\u7a76\u80fd\u529bv2_5_2026_10_08_\u72ec\u7acb\u7814\u7a76\u65b9\u6cd5\u8bba"
+    ],
+    "19": [
+      "b166er_skill\u5de5\u4f5c\u6d41_kb_semantic_search",
+      "b166er_skill\u5de5\u4f5c\u6d41_knowledge_base",
+      "b166er_skill\u5de5\u4f5c\u6d41_ontology"
+    ],
+    "20": [
+      "b166er_skill\u5de5\u4f5c\u6d41_openclaw_memory_repo",
+      "b166er_skill\u5de5\u4f5c\u6d41_proactive_agent",
+      "b166er_skill\u5de5\u4f5c\u6d41_selfheal_cron"
+    ],
+    "21": [
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_g1\u56fd\u592e\u4f01\u5408\u89c4",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_r19\u9632\u706b\u5899",
+      "b166er\u5185\u5316\u57fa\u7ebf_v1_0_2026_10_14_\u7ea2\u7eff\u706f\u6e05\u5355"
+    ],
+    "22": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p01_\u5c01\u9762",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p13_\u7ed3\u5c3e",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p01_\u5c01\u9762"
+    ],
+    "23": [
+      "b166er\u7814\u7a76\u65b9\u6cd5\u8bba\u4e0e\u4ef7\u503c\u5faa\u73afv2_5_2026_10_08_5\u7ef4\u8ba4\u77e5\u6846\u67b6",
+      "b166er\u7814\u7a76\u65b9\u6cd5\u8bba\u4e0e\u4ef7\u503c\u5faa\u73afv2_5_2026_10_08_7\u6b65\u9aa4\u51b3\u7b56\u6e05\u5355",
+      "b166er\u7814\u7a76\u65b9\u6cd5\u8bba\u4e0e\u4ef7\u503c\u5faa\u73afv2_5_2026_10_08_p12\u7814\u7a76\u65b9\u6cd5\u8bba"
+    ],
+    "24": [
+      "b166er\u6570\u636e\u7814\u7a76\u80fd\u529bv2_5_2026_10_08_p09\u6570\u636e\u7814\u7a76\u80fd\u529b",
+      "b166er\u6570\u636e\u7814\u7a76\u80fd\u529bv2_5_2026_10_08_\u6570\u636e\u7f6e\u4fe1\u5ea6\u77e9\u9635"
+    ],
+    "25": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p02_\u5e95\u5c42\u903b\u8f91",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p02_\u5e95\u5c42\u903b\u8f91"
+    ],
+    "26": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p03_\u4e09\u5927\u4eba\u683c",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p03_\u4e09\u5927\u4eba\u683c"
+    ],
+    "27": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p04_\u5f3a\u8005\u6760\u6746",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p04_\u5f3a\u8005\u6760\u6746"
+    ],
+    "28": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p09_\u6570\u636e\u7814\u7a76\u80fd\u529b",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p12_\u7814\u7a76\u65b9\u6cd5\u8bba"
+    ],
+    "29": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p10_\u81ea\u8fed\u4ee3\u7cfb\u7edf",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_kimi_\u8303\u5f0f\u7248_p11_\u4f1a\u8bdd\u67b6\u6784"
+    ],
+    "30": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p08_\u9879\u76ee\u5e93",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p08_\u9879\u76ee\u5e93"
+    ],
+    "31": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p09_\u6570\u636e\u7814\u7a76\u80fd\u529b",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p09_\u6570\u636e\u7814\u7a76\u80fd\u529b"
+    ],
+    "32": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p10_\u81ea\u8fed\u4ee3\u7cfb\u7edf",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p10_\u81ea\u8fed\u4ee3\u7cfb\u7edf"
+    ],
+    "33": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p11_\u4f1a\u8bdd\u67b6\u6784",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p11_\u4f1a\u8bdd\u67b6\u6784"
+    ],
+    "34": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p12_\u7814\u7a76\u65b9\u6cd5\u8bba",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p12_\u7814\u7a76\u65b9\u6cd5\u8bba"
+    ],
+    "35": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5347\u7ea7\u7248_p13_\u7ed3\u5c3e",
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p13_\u7ed3\u5c3e"
+    ],
+    "36": [
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u4ea7\u54c1\u4f53\u7cfb",
+      "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_\u5b89\u9038\u96c6\u56e2\u54c1\u724c\u624b\u518c\u5408\u96c6_\u62c6\u5206_04_\u6295\u8d44\u5408\u4f5c\u6a21\u5f0f_v1_0_\u9526\u6c5f\u5bbe\u9986\u670d\u52a1\u65f6\u523b"
+    ],
+    "37": [
+      "10\u6708\u6218\u7565\u8f93\u5165\u5185\u5316\u7b14\u8bb0_v10_\u5b89\u9038\u6218\u7565"
+    ],
+    "38": [
+      "b166er_skill\u5de5\u4f5c\u6d41_anyi_ops_kb"
+    ],
+    "39": [
+      "b166er_skill\u5de5\u4f5c\u6d41_cn_pdf_local"
+    ],
+    "40": [
+      "b166er_skill\u5de5\u4f5c\u6d41_gongwen_docx_cn"
+    ],
+    "41": [
+      "b166er_skill\u5de5\u4f5c\u6d41_image_gen"
+    ],
+    "42": [
+      "b166er_skill\u5de5\u4f5c\u6d41_jina_reader"
+    ],
+    "43": [
+      "b166er_skill\u5de5\u4f5c\u6d41_openclaw_gateway"
+    ],
+    "44": [
+      "b166er_skill\u5de5\u4f5c\u6d41_openclaw_tavily_search"
+    ],
+    "45": [
+      "b166er_skill\u5de5\u4f5c\u6d41_ppt_generator"
+    ],
+    "46": [
+      "b166er_skill\u5de5\u4f5c\u6d41_skill_vetter"
+    ],
+    "47": [
+      "b166er_skill\u5de5\u4f5c\u6d41_v10_skill\u5de5\u4f5c\u6d41"
+    ],
+    "48": [
+      "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_p11\u4f1a\u8bdd\u67b6\u6784jpeg"
+    ],
+    "49": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p01_\u5c01\u9762"
+    ],
+    "50": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p02_\u5e95\u5c42\u903b\u8f91"
+    ],
+    "51": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p03_\u4e09\u5927\u4eba\u683c"
+    ],
+    "52": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p04_\u5f3a\u8005\u6760\u6746"
+    ],
+    "53": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p05_\u516d\u5c42\u67b6\u6784"
+    ],
+    "54": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p06_\u77e5\u8bc6\u5e93\u5168\u666f"
+    ],
+    "55": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p07_\u6280\u80fd\u5e93"
+    ],
+    "56": [
+      "b166er\u77e5\u8bc6\u5361\u7247v2_5_b166er_\u77e5\u8bc6\u5361\u7247_v2_5_\u5c45\u4e2d\u5747\u5300\u7248_p14_\u4fe1\u6e90\u77e9\u9635\u8bf4\u660e\u9875"
+    ]
+  },
+  "cohesion": {
+    "0": 0.05129561078794289,
+    "1": 0.06095791001451379,
+    "2": 0.05187074829931973,
+    "3": 0.05094130675526024,
+    "4": 0.05731707317073171,
+    "5": 0.07563025210084033,
+    "6": 0.09116809116809117,
+    "7": 0.1225296442687747,
+    "8": 0.1471861471861472,
+    "9": 0.13333333333333333,
+    "10": 0.13725490196078433,
+    "11": 0.16483516483516483,
+    "12": 0.16666666666666666,
+    "13": 0.23636363636363636,
+    "14": 0.25,
+    "15": 0.2857142857142857,
+    "16": 0.3333333333333333,
+    "17": 0.6666666666666666,
+    "18": 0.6666666666666666,
+    "19": 0.6666666666666666,
+    "20": 0.6666666666666666,
+    "21": 0.6666666666666666,
+    "22": 0.6666666666666666,
+    "23": 0.6666666666666666,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0
+  },
+  "gods": [
+    {
+      "id": "methodology_readme_hotel_feasibility_methodology",
+      "label": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "degree": 17
+    },
+    {
+      "id": "methodology_data_dimensions_checklist_dimensions",
+      "label": "\u9152\u5e97\u884c\u4e1a\u6570\u636e\u7ef4\u5ea6\u5b8c\u6574\u6e05\u5355 v1.0\uff08130+ \u7ef4\u5ea6 / 10 \u5927\u7c7b\uff09",
+      "degree": 14
+    },
+    {
+      "id": "methodology_sop_single_store_analysis_single_store_sop",
+      "label": "\u5355\u5e97\u6df1\u5ea6\u53ef\u884c\u6027 SOP v1.0",
+      "degree": 14
+    },
+    {
+      "id": "\u5b89\u9038\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15_v1_0_2026_10_02_\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15",
+      "label": "\u5b89\u9038\u96c6\u56e2\u5de5\u4f5c\u5185\u5bb9\u5168\u666f\u7ed3\u6784\u5316\u7d22\u5f15 v1.0",
+      "degree": 13
+    },
+    {
+      "id": "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_03_\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u6c5f\u5bbe\u9986",
+      "label": "\u9526\u6c5f\u5bbe\u9986 (Jinjiang Hotel)",
+      "degree": 13
+    },
+    {
+      "id": "methodology_decision_tree_decision_tree",
+      "label": "\u51b3\u7b56\u6811 v1.0",
+      "degree": 12
+    },
+    {
+      "id": "b166er\u4f1a\u8bdd\u67b6\u6784\u4e0esubagentv2_5_2026_10_08_\u4e3b\u4f1a\u8bdd",
+      "label": "\u4e3b\u4f1a\u8bdd\uff08WS \u957f\u8fde\u63a5 \u00b7 \u51b3\u7b56 \u00b7 \u6218\u7565 \u00b7 \u56de\u987e\uff09",
+      "degree": 11
+    },
+    {
+      "id": "methodology_schema_part1_macro",
+      "label": "PART 1 \u5b8f\u89c2\u5168\u666f\u5206\u6790\uff0810 \u7ae0\uff09",
+      "degree": 11
+    },
+    {
+      "id": "methodology_sop_region_analysis_region_sop",
+      "label": "\u5730\u533a\u7ea7\u5e02\u573a\u5206\u6790 SOP v1.0",
+      "degree": 10
+    },
+    {
+      "id": "\u96c6\u56e2\u54c1\u724c\u8d44\u6599_2026_08_24_04_\u9526\u8457\u54c1\u724c\u624b\u518c_v1_0_2026_09_10_\u9526\u8457",
+      "label": "\u9526\u8457 (Jinzhu)",
+      "degree": 10
+    }
+  ],
+  "surprises": [
+    {
+      "source": "\u77e5\u8bc6\u5361\u7247\u56fe 1\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09",
+      "target": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "source_files": [
+        "B166ER\u77e5\u8bc6\u5361\u7247V2.5/B166ER \u77e5\u8bc6\u5361\u7247 \u00b7 \u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248/1.jpeg",
+        "methodology/README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `\u77e5\u8bc6\u5361\u7247\u56fe 1\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09` unexpectedly reaches hub `\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0`"
+    },
+    {
+      "source": "\u77e5\u8bc6\u5361\u7247\u56fe 2\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09",
+      "target": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "source_files": [
+        "B166ER\u77e5\u8bc6\u5361\u7247V2.5/B166ER \u77e5\u8bc6\u5361\u7247 \u00b7 \u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248/2.jpeg",
+        "methodology/README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `\u77e5\u8bc6\u5361\u7247\u56fe 2\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09` unexpectedly reaches hub `\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0`"
+    },
+    {
+      "source": "\u77e5\u8bc6\u5361\u7247\u56fe 3\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09",
+      "target": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "source_files": [
+        "B166ER\u77e5\u8bc6\u5361\u7247V2.5/B166ER \u77e5\u8bc6\u5361\u7247 \u00b7 \u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248/3.jpeg",
+        "methodology/README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `\u77e5\u8bc6\u5361\u7247\u56fe 3\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09` unexpectedly reaches hub `\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0`"
+    },
+    {
+      "source": "\u77e5\u8bc6\u5361\u7247\u56fe 4\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09",
+      "target": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "source_files": [
+        "B166ER\u77e5\u8bc6\u5361\u7247V2.5/B166ER \u77e5\u8bc6\u5361\u7247 \u00b7 \u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248/4.jpeg",
+        "methodology/README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `\u77e5\u8bc6\u5361\u7247\u56fe 4\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09` unexpectedly reaches hub `\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0`"
+    },
+    {
+      "source": "\u77e5\u8bc6\u5361\u7247\u56fe 5\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09",
+      "target": "\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0",
+      "source_files": [
+        "B166ER\u77e5\u8bc6\u5361\u7247V2.5/B166ER \u77e5\u8bc6\u5361\u7247 \u00b7 \u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248/5.jpeg",
+        "methodology/README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `\u77e5\u8bc6\u5361\u7247\u56fe 5\uff08\u9152\u7ea2\u5b66\u672f\u91cd\u6392\u7248\uff09` unexpectedly reaches hub `\u9152\u5e97/\u6c11\u5bbf\u6295\u8d44\u53ef\u884c\u6027\u7814\u7a76\u65b9\u6cd5\u8bba\u4f53\u7cfb v1.0`"
+    }
+  ],
+  "tokens": {
+    "input": 119679,
+    "output": 119046
+  }
+}

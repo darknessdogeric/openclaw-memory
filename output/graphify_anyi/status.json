@@ -1,0 +1,394 @@
+[
+ {
+  "dir": "D:\\产业发展部\\重要文件",
+  "status": "ok",
+  "name": "D__产业发展部__重要文件",
+  "sec": 364.1,
+  "tail": "[graphify] note: node '0_截止2026年6月应收款项清收台账_逾期基准日7月1日_安逸酒店集团汇总_曹珣' was extracted twice from '0-截止2026年6月应收款项清收台账（逾期基准日7月1日）-安逸酒店集团汇总.pdf' under different labels "
+ },
+ {
+  "dir": "D:\\产业发展部\\综合汇报材料",
+  "status": "ok",
+  "name": "D__产业发展部__综合汇报材料",
+  "sec": 71.0,
+  "tail": "[graphify extract] semantic extraction is incomplete: 11 dispatched file(s) produced no nodes and 1 came back truncated or hollow. The shrink guard stays armed "
+ },
+ {
+  "dir": "D:\\产业发展部\\给董事长的单独汇报",
+  "status": "ok",
+  "name": "D__产业发展部__给董事长的单独汇报",
+  "sec": 264.2,
+  "tail": "[graphify extract] semantic extraction is incomplete: 2 dispatched file(s) produced no nodes and 2 came back truncated or hollow. The shrink guard stays armed f"
+ },
+ {
+  "dir": "D:\\产业发展部\\意见建议",
+  "status": "ok",
+  "name": "D__产业发展部__意见建议",
+  "sec": 45.6,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\意见建议` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\安逸集团集团组织架构",
+  "status": "rc1",
+  "name": "D__产业发展部__安逸集团集团组织架构",
+  "sec": 12.2,
+  "tail": "[graphify extract] graph is empty — extraction produced no nodes. Possible causes: all files skipped, binary-only corpus, or LLM returned no edges."
+ },
+ {
+  "dir": "D:\\产业发展部\\集团制度与授权体系",
+  "status": "ok",
+  "name": "D__产业发展部__集团制度与授权体系",
+  "sec": 49.1,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\集团制度与授权体系` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\十五五规划",
+  "status": "ok",
+  "name": "D__产业发展部__十五五规划",
+  "sec": 136.6,
+  "tail": "[graphify] note: node '安逸酒店集团十五五规划修订稿_安逸会' was extracted twice from '安逸酒店集团十五五规划修订稿.pdf' under different labels — keeping '“安逸会”会员体系', dropping '安逸会（集团唯一会员品牌）'."
+ },
+ {
+  "dir": "D:\\产业发展部\\品牌战略",
+  "status": "ok",
+  "name": "D__产业发展部__品牌战略",
+  "sec": 82.8,
+  "tail": "[graphify extract] semantic extraction is incomplete: 2 dispatched file(s) produced no nodes and 0 came back truncated or hollow. None of this run's chunks came"
+ },
+ {
+  "dir": "D:\\产业发展部\\集团品牌资料",
+  "status": "ok",
+  "name": "D__产业发展部__集团品牌资料",
+  "sec": 50.3,
+  "tail": "Ignoring wrong pointing object 227 0 (offset 0)"
+ },
+ {
+  "dir": "D:\\产业发展部\\数智化",
+  "status": "ok",
+  "name": "D__产业发展部__数智化",
+  "sec": 80.4,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\数智化` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\改造测算",
+  "status": "ok",
+  "name": "D__产业发展部__改造测算",
+  "sec": 46.6,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\改造测算` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\酒店行业研判",
+  "status": "ok",
+  "name": "D__产业发展部__酒店行业研判",
+  "sec": 229.9,
+  "tail": "[graphify] note: node '复苏时点判断_中国酒店行业复苏时点判断_全量合订本_v1_2_2026_11_10_供给出清' was extracted twice from '复苏时点判断/中国酒店行业复苏时点判断_全量合订本_v1.2_2026-11-10.md' under different l"
+ },
+ {
+  "dir": "D:\\产业发展部\\行业观点",
+  "status": "ok",
+  "name": "D__产业发展部__行业观点",
+  "sec": 111.5,
+  "tail": "[graphify] chunk of 15 truncated at depth 0, splitting into halves of 7 and 8"
+ },
+ {
+  "dir": "D:\\产业发展部\\外部相关资料",
+  "status": "ok",
+  "name": "D__产业发展部__外部相关资料",
+  "sec": 178.9,
+  "tail": "[graphify] Extraction warning (1 issues): 1x missing required field 'target' (e.g. Edge 277 missing required field 'target')"
+ },
+ {
+  "dir": "D:\\产业发展部\\新业态服务商调研",
+  "status": "ok",
+  "name": "D__产业发展部__新业态服务商调研",
+  "sec": 17.3,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\新业态服务商调研` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\酒店调研及会议纪要",
+  "status": "ok",
+  "name": "D__产业发展部__酒店调研及会议纪要",
+  "sec": 683.3,
+  "tail": "[graphify] note: node '花园酒店改造投资项目汇报材料框架与工作安排讨论_2026年08月26日_来自_得到大脑_朱迅' was extracted twice from '花园酒店改造投资项目汇报材料框架与工作安排讨论-2026年08月26日-来自【得到大脑】.md' under differen"
+ },
+ {
+  "dir": "D:\\产业发展部\\酒店摸排",
+  "status": "ok",
+  "name": "D__产业发展部__酒店摸排",
+  "sec": 38.9,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\酒店摸排` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\经营分析会",
+  "status": "ok",
+  "name": "D__产业发展部__经营分析会",
+  "sec": 139.5,
+  "tail": "[graphify] chunk of 8 truncated at depth 0, splitting into halves of 4 and 4"
+ },
+ {
+  "dir": "D:\\产业发展部\\战略与改革",
+  "status": "ok",
+  "name": "D__产业发展部__战略与改革",
+  "sec": 125.7,
+  "tail": "[graphify] chunk of 16 truncated at depth 0, splitting into halves of 8 and 8"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\00_安逸集团知识库总览",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__00_安逸集团知识库总览",
+  "sec": 259.8,
+  "tail": "  _scs("
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\00_全域商业市场认知",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__00_全域商业市场认知",
+  "sec": 416.1,
+  "tail": "[graphify] note: node '_外部事实底稿_2026_11_08_02_投资退出金融_事实底稿_自检表v1_1' was extracted twice from '_外部事实底稿_2026-11-08/02_投资退出金融_事实底稿.md' under different labels — keepi"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\01_集团文件",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__01_集团文件",
+  "sec": 847.3,
+  "tail": "[graphify] note: node 'c_users_ericz_desktop_重要文件_00_应收催收吸收_2026_09_07_02_原文件_2026年6月应收清收台账_集团汇总_坏账核销' was extracted twice from 'C__Users_ericz_Desktop_重要文件/00_"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\04_行业研究",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__04_行业研究",
+  "sec": 166.6,
+  "tail": "[graphify] chunk of 2 truncated at depth 1, splitting into halves of 1 and 1"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\04_情报",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__04_情报",
+  "sec": 185.4,
+  "tail": "  _scs("
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\04_方法论",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__04_方法论",
+  "sec": 283.4,
+  "tail": "[graphify] chunk of 6 truncated at depth 2, splitting into halves of 3 and 3"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\06_调研",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__06_调研",
+  "sec": 330.7,
+  "tail": "[graphify] note: node '得到大脑纪要_总索引_v1_1_2026_12_01_总索引' was extracted twice from '得到大脑纪要_总索引_v1.1_2026-12-01.md' under different labels — keeping '得到大脑纪要总索引 v1.1"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\11_方法论",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__11_方法论",
+  "sec": 111.1,
+  "tail": "  _scs("
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\12_战略研究",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__12_战略研究",
+  "sec": 98.0,
+  "tail": "[graphify] chunk of 4 truncated at depth 0, splitting into halves of 2 and 2"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\10_政策追踪",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__10_政策追踪",
+  "sec": 308.1,
+  "tail": "[graphify] note: node '07_十五五政策全景_l4_市州_成都平原经济区_十五五文旅政策_成都平原经济区_v1_0_引客入川奖补' was extracted twice from '07_十五五政策全景/L4_市州/成都平原经济区/十五五文旅政策_成都平原经济区_v1.0.md' under d"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\08_培训手册",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__08_培训手册",
+  "sec": 380.9,
+  "tail": "[graphify] note: node '培训_全专业内容_2小时_13ppt叠加版_v2_2026_08_07_安逸集团' was extracted twice from '培训_全专业内容_2小时_13PPT叠加版_v2_2026-08-07.md' under different labels — keep"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\03_组织人事",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__03_组织人事",
+  "sec": 120.7,
+  "tail": "[graphify] chunk of 11 truncated at depth 0, splitting into halves of 5 and 6"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\华龙宾馆",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__华龙宾馆",
+  "sec": 122.0,
+  "tail": "[graphify] note: node '四川旅投与美团李白酒店合作打造三国文化主题酒店及文旅产品洽谈_花园宾馆' was extracted twice from '四川旅投与美团李白酒店合作打造三国文化主题酒店及文旅产品洽谈-2026年08月04日-来自【得到大脑】.md' under different la"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\花园宾馆改造",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__花园宾馆改造",
+  "sec": 69.4,
+  "tail": "[graphify extract] semantic extraction is incomplete: 38 dispatched file(s) produced no nodes and 1 came back truncated or hollow. The shrink guard stays armed "
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\总府皇冠假日酒店",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__总府皇冠假日酒店",
+  "sec": 222.5,
+  "tail": "[graphify extract] semantic extraction is incomplete: 421 dispatched file(s) produced no nodes and 13 came back truncated or hollow. The shrink guard stays arme"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\国堰宾馆",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__国堰宾馆",
+  "sec": 267.7,
+  "tail": "[graphify] note: node '营销培训_2026_10_25_国堰宾馆营销培训手册_v5_1_r1锚点校准版_双低诊断' was extracted twice from '营销培训/2026-10-25_国堰宾馆营销培训手册_v5.1_R1锚点校准版.md' under different label"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\川宾改造",
+  "status": "rc1",
+  "name": "D__产业发展部__旗下酒店__川宾改造",
+  "sec": 189.0,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (5 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\安逸茶山",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__安逸茶山",
+  "sec": 85.2,
+  "tail": "[graphify extract] semantic extraction is incomplete: 1 dispatched file(s) produced no nodes and 0 came back truncated or hollow. None of this run's chunks came"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\各子公司10月汇报材料(全) - 2026年子公司口径",
+  "status": "rc1",
+  "name": "D__产业发展部__旗下酒店__各子公司10月汇报材料全_-_2026年子公司口径",
+  "sec": 11.5,
+  "tail": "[graphify extract] graph is empty — extraction produced no nodes. Possible causes: all files skipped, binary-only corpus, or LLM returned no edges."
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\锦宾国际",
+  "status": "ok",
+  "name": "D__产业发展部__旗下酒店__锦宾国际",
+  "sec": 42.5,
+  "tail": "[graphify extract] next: run `graphify cluster-only D:\\产业发展部\\旗下酒店\\锦宾国际` to generate GRAPH_REPORT.md and name communities"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\乐山锦江嘉州宾馆",
+  "status": "rc1",
+  "name": "D__产业发展部__旗下酒店__乐山锦江嘉州宾馆",
+  "sec": 14.1,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (7 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\古尔沟华美达",
+  "status": "rc1",
+  "name": "D__产业发展部__旗下酒店__古尔沟华美达",
+  "sec": 38.9,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (7 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\旗下酒店\\天府山庄",
+  "status": "rc1",
+  "name": "D__产业发展部__旗下酒店__天府山庄",
+  "sec": 22.6,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (69 uncached files) - see per-chunk errors above. If you see 'requires the X package"
+ },
+ {
+  "dir": "D:\\产业发展部\\新媒体业务",
+  "status": "rc1",
+  "name": "D__产业发展部__新媒体业务",
+  "sec": 35.5,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (9 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\培训资料",
+  "status": "rc1",
+  "name": "D__产业发展部__培训资料",
+  "sec": 50.2,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (6 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\安逸臻选",
+  "status": "rc1",
+  "name": "D__产业发展部__安逸臻选",
+  "sec": 17.1,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (28 uncached files) - see per-chunk errors above. If you see 'requires the X package"
+ },
+ {
+  "dir": "D:\\产业发展部\\国堰品牌拓展",
+  "status": "rc1",
+  "name": "D__产业发展部__国堰品牌拓展",
+  "sec": 19.9,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (2 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\合作方资料",
+  "status": "rc1",
+  "name": "D__产业发展部__合作方资料",
+  "sec": 38.1,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (5 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\人事组织职能绩效",
+  "status": "rc1",
+  "name": "D__产业发展部__人事组织职能绩效",
+  "sec": 17.4,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (6 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\考核与工作计划",
+  "status": "rc1",
+  "name": "D__产业发展部__考核与工作计划",
+  "sec": 15.9,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (3 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\年底冲刺措施",
+  "status": "rc1",
+  "name": "D__产业发展部__年底冲刺措施",
+  "sec": 15.7,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (1 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\出差咨询",
+  "status": "rc1",
+  "name": "D__产业发展部__出差咨询",
+  "sec": 24.0,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (34 uncached files) - see per-chunk errors above. If you see 'requires the X package"
+ },
+ {
+  "dir": "D:\\产业发展部\\集团产业发展部",
+  "status": "rc1",
+  "name": "D__产业发展部__集团产业发展部",
+  "sec": 16.3,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (1 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ },
+ {
+  "dir": "D:\\产业发展部\\集团科创部",
+  "status": "rc1",
+  "name": "D__产业发展部__集团科创部",
+  "sec": 9.8,
+  "tail": "[graphify extract] graph is empty — extraction produced no nodes. Possible causes: all files skipped, binary-only corpus, or LLM returned no edges."
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\07_战略与改革",
+  "status": "ok",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__07_战略与改革",
+  "sec": 110.9,
+  "tail": "[graphify extract] semantic extraction is incomplete: 189 dispatched file(s) produced no nodes and 22 came back truncated or hollow. The shrink guard stays arme"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\02_项目",
+  "status": "rc1",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__02_项目",
+  "sec": 120.2,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (816 uncached files) - see per-chunk errors above. If you see 'requires the X packag"
+ },
+ {
+  "dir": "D:\\B166ER-openclaw\\workspace\\anyi-ops-kb\\08_入职后情报_2026-08-03至08-08",
+  "status": "rc1",
+  "name": "D__B166ER-openclaw__workspace__anyi-ops-kb__08_入职后情报_2026-08-03至08-08",
+  "sec": 17.7,
+  "tail": "[graphify extract] error: all semantic chunks failed for backend 'deepseek' (1 uncached files) - see per-chunk errors above. If you see 'requires the X package'"
+ }
+]

@@ -1,0 +1,608 @@
+{
+  "_report_materials/_extract.py": {
+    "mtime": 1796308520.719907,
+    "seen": 1796751446.3323045,
+    "ast_hash": "79d4debdbc55de6a036fae44d06b5107",
+    "semantic_hash": "79d4debdbc55de6a036fae44d06b5107"
+  },
+  "_report_materials/_extract_external.py": {
+    "mtime": 1796308520.7350833,
+    "seen": 1796751446.3323045,
+    "ast_hash": "8f5cb242344e00ad291920e01057b745",
+    "semantic_hash": "8f5cb242344e00ad291920e01057b745"
+  },
+  "2026-09-16_\u5b89\u9038\u96c6\u56e2\u9152\u5e97\u540d\u5f55\u4e09\u8868\u5185\u5316_v1.0.md": {
+    "mtime": 1789569200.4721947,
+    "seen": 1796751446.3323045,
+    "ast_hash": "b2a5d27a2767d27ad6a7e89046d55207",
+    "semantic_hash": "b2a5d27a2767d27ad6a7e89046d55207"
+  },
+  "2026-09-30_\u5b89\u9038\u4e0e\u81ea\u5728\u4e91\u5c0f\u7ea2\u4e66\u5408\u4f5c\u6d3d\u8c08_\u5185\u5316\u7b14\u8bb0_v1.0.md": {
+    "mtime": 1790897041.091758,
+    "seen": 1796751446.3323045,
+    "ast_hash": "5c75a09fc740b08de62a96c7223031ef",
+    "semantic_hash": "5c75a09fc740b08de62a96c7223031ef"
+  },
+  "2026-10-02_\u5b89\u9038\u96c6\u56e2\u65b0\u5a92\u4f53\u77e9\u9635\u65b9\u6848_v1.0.md": {
+    "mtime": 1790897057.835352,
+    "seen": 1796751446.3323045,
+    "ast_hash": "dadd2201c52316c8af65beea4b2e4fa1",
+    "semantic_hash": "dadd2201c52316c8af65beea4b2e4fa1"
+  },
+  "2026-10-21_\u5b89\u9038\u96c6\u56e2\u4e0e\u6210\u90fd\u81ea\u5728\u4e91_\u5c0f\u7ea2\u4e66\u672c\u5730\u751f\u6d3b\u5165\u9a7b\u5408\u4f5c\u6c9f\u901a\u4f1a_\u5185\u5316\u7b14\u8bb0_v1.0.md": {
+    "mtime": 1796308520.0563424,
+    "seen": 1796751446.3323045,
+    "ast_hash": "c7d9ed04b4879cefdbc591cd436d3fa2",
+    "semantic_hash": "c7d9ed04b4879cefdbc591cd436d3fa2"
+  },
+  "2026-10-23_\u552f\u4e00\u89e3\u547d\u9898\u6838\u67e5\u4e0e\u96c6\u56e2\u6c47\u62a5\u53cc\u7ebf\u9aa8\u67b6_v1.0.md": {
+    "mtime": 1792716701.045425,
+    "seen": 1796751446.3323045,
+    "ast_hash": "eed6b657194fc5f7f1b4961677ae9a1e",
+    "semantic_hash": "eed6b657194fc5f7f1b4961677ae9a1e"
+  },
+  "2026-10-23_\u5b89\u9038\u96c6\u56e2\u65b0\u5a92\u4f53\u7edf\u7b79\u4e1a\u52a1\u677f\u5757_\u524d\u671f\u5de5\u4f5c\u5168\u666f\u5f52\u96c6_v1.0.md": {
+    "mtime": 1792977415.7075746,
+    "seen": 1796751446.3323045,
+    "ast_hash": "a8cc8916d3a30496ac31a1371027e70f",
+    "semantic_hash": "a8cc8916d3a30496ac31a1371027e70f"
+  },
+  "2026-10-23_\u5c0f\u7ea2\u4e66\u79cd\u8349\u7cfb\u4e0e\u672c\u5730\u751f\u6d3b\u4e1a\u52a1\u7ebf\u62c6\u89e3_\u552f\u4e00\u6027\u91cd\u5224_\u6263\u70b9\u56db\u5957\u4f53\u7cfb_v2.0.md": {
+    "mtime": 1796096400.40675,
+    "seen": 1796751446.3323045,
+    "ast_hash": "07f669d9dd56a4b1400398eeac7efccf",
+    "semantic_hash": "07f669d9dd56a4b1400398eeac7efccf"
+  },
+  "2026-10-23_\u670d\u52a1\u5546\u552f\u4e00\u6027\u5370\u8bc1_\u5bf9\u63a5\u673a\u6784\u6e05\u5355_v1.0.md": {
+    "mtime": 1792717516.012223,
+    "seen": 1796751446.3323045,
+    "ast_hash": "f65c0c03eca00f83d07047b5f8bb6c33",
+    "semantic_hash": "f65c0c03eca00f83d07047b5f8bb6c33"
+  },
+  "2026-10-23_\u81ea\u5728\u4e91\u5c0f\u7ea2\u4e66\u65b9\u6848_\u8bc4\u5ba1\u5c3a\u5b50\u4e0e\u4e0a\u4f1a\u6c47\u62a5\u9aa8\u67b6_v1.0.md": {
+    "mtime": 1792716139.0969305,
+    "seen": 1796751446.3323045,
+    "ast_hash": "911ebfc04ceef5fc7c63b9abbe80d091",
+    "semantic_hash": "911ebfc04ceef5fc7c63b9abbe80d091"
+  },
+  "2026-10-26_\u6210\u90fd\u81ea\u5728\u4e91_\u7ade\u54c1\u56fe\u8c31\u4e0e\u4e3b\u4f53\u7ed3\u6784\u6838\u67e5_v1.0.md": {
+    "mtime": 1792977359.9000628,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d1660625342702a0a72e8652d7267775",
+    "semantic_hash": "d1660625342702a0a72e8652d7267775"
+  },
+  "2026-10-27_\u81ea\u5728\u4e91\u6388\u6743\u4e66\u6838\u9a8c\u8bb0\u5f55_v1.1.md": {
+    "mtime": 1793066010.3213418,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d8ae56ab6bc8ece3d77a655bf0943146",
+    "semantic_hash": "d8ae56ab6bc8ece3d77a655bf0943146"
+  },
+  "2026-10-27_\u81ea\u5728\u4e91\u65b9\u6848_\u8bc4\u5ba1\u610f\u89c1_v1.0.md": {
+    "mtime": 1793066290.5664167,
+    "seen": 1796751446.3323045,
+    "ast_hash": "b0ab0377beafe664a56b47b59ae848c5",
+    "semantic_hash": "b0ab0377beafe664a56b47b59ae848c5"
+  },
+  "2026-11-24_\u5b89\u9038\u96c6\u56e2\u6bcf\u623f\u6536\u76ca2026\u540c\u6bd4\u6d4b\u7b97.md": {
+    "mtime": 1795488803.7681408,
+    "seen": 1796751446.3323045,
+    "ast_hash": "bfe549507a87478b308e5c38cf755277",
+    "semantic_hash": "bfe549507a87478b308e5c38cf755277"
+  },
+  "202609_\u5b89\u9038\u96c6\u56e2\u5728\u8425\u9152\u5e97\u6e05\u5355_\u81ea\u6709\u8d44\u4ea7\u52a0\u8f7b\u8d44\u4ea7_v1.0_2026-09-10.md": {
+    "mtime": 1796308520.153248,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ea67de377ddf9f8e48045d6f25c9fba5",
+    "semantic_hash": "ea67de377ddf9f8e48045d6f25c9fba5"
+  },
+  "BU\u8fd0\u4f5c\u673a\u5236\u8bf4\u660e_v1.0_2026-09-29.md": {
+    "mtime": 1790636589.562796,
+    "seen": 1796751446.3323045,
+    "ast_hash": "1f48649b4eff7dbec6861da816fcee0a",
+    "semantic_hash": "1f48649b4eff7dbec6861da816fcee0a"
+  },
+  "C__Users_ericz_Desktop_\u4ea7\u4e1a\u53d1\u5c55\u90e8_text/\u5b89\u9038\u9152\u5e97\u96c6\u56e2&\u7701\u65c5\u6295\u96c6\u56e2\u7ec4\u7ec7\u6784\u67b6\u53ca\u901a\u8baf\u8868.txt": {
+    "mtime": 1796308520.3684149,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ddfda42a207f34260ab9af41a79d5220",
+    "semantic_hash": "ddfda42a207f34260ab9af41a79d5220"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/20260520 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u9526\u5f18\u96c6\u56e2\u878d\u8d44\u5de5\u4f5c\u6210\u6548\u7684\u901a\u62a5.txt": {
+    "mtime": 1787407569.8003373,
+    "seen": 1796751446.3323045,
+    "ast_hash": "069d7644dee9679a5dee3146c811e0c8",
+    "semantic_hash": "069d7644dee9679a5dee3146c811e0c8"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/2026\u5e741-5\u6708\u7701\u5c5e\u76d1\u7ba1\u4f01\u4e1a\u751f\u4ea7\u7ecf\u8425\u53ca\u8d22\u52a1\u72b6\u51b5\u7b80\u62a5.txt": {
+    "mtime": 1787407663.462955,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d549783fab40514f86ad78fd107ccba7",
+    "semantic_hash": "d549783fab40514f86ad78fd107ccba7"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/2026\u5e74\u4e0a\u534a\u5e74\u7701\u5c5e\u76d1\u7ba1\u4f01\u4e1a\u751f\u4ea7\u7ecf\u8425\u53ca\u8d22\u52a1\u72b6\u51b5\u7b80\u62a5.txt": {
+    "mtime": 1787407732.9319227,
+    "seen": 1796751446.3323045,
+    "ast_hash": "043c83e3a2e39b9d7acab6392cdc53a2",
+    "semantic_hash": "043c83e3a2e39b9d7acab6392cdc53a2"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/OCR_STATUS.md": {
+    "mtime": 1787407272.34539,
+    "seen": 1796751446.3323045,
+    "ast_hash": "cf6db269c493fa1f714eeefbe5c777bb",
+    "semantic_hash": "cf6db269c493fa1f714eeefbe5c777bb"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u3010\u4ee5\u6b64\u4e3a\u51c6\u30112026\u5e74\u4e2d\u592e\u5f15\u5bfc\u5730\u65b9\u79d1\u6280\u53d1\u5c55\u4e13\u9879\u8d44\u91d1\u652f\u6301\u79d1\u6280\u9886\u57df\u91cd\u5927\u573a\u666f\u793a\u8303\u63a8\u5e7f\u5e94\u7528\u65b0\u6280\u672f\u65b0\u4ea7\u54c1\u9879\u76ee\u7533\u62a5\u6307\u5357\u901a\u77e5.txt": {
+    "mtime": 1787406138.1321084,
+    "seen": 1796751446.3323045,
+    "ast_hash": "93dec3df98c44dafaadfbce514b27cea",
+    "semantic_hash": "93dec3df98c44dafaadfbce514b27cea"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u4e2d\u5171\u56db\u5ddd\u7701\u59d4\u529e\u516c\u5385 \u56db\u5ddd\u7701\u4eba\u6c11\u653f\u5e9c\u529e\u516c\u5385\u5173\u4e8e\u8fdb\u4e00\u6b65\u505a\u597d\u4e3b\u6c5b\u671f\u9632\u6c5b\u6297\u65f1\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787407764.204395,
+    "seen": 1796751446.3323045,
+    "ast_hash": "17310b7cd5d32e40cacfa0e729cdaa19",
+    "semantic_hash": "17310b7cd5d32e40cacfa0e729cdaa19"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u5207\u5b9e\u505a\u597d\u6cbb\u7406\u653f\u5e9c\u9879\u76ee\u56fd\u4f01\u9879\u76ee\u62d6\u6b20\u519c\u6c11\u5de5\u5de5\u8d44\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787407793.1157224,
+    "seen": 1796751446.3323045,
+    "ast_hash": "5e3bb109df984c76d8a012b41a6cb607",
+    "semantic_hash": "5e3bb109df984c76d8a012b41a6cb607"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u53d1\u5e032025\u5e74\u5ea6\u5168\u7701\u6587\u5316\u548c\u65c5\u6e38\u9886\u57df\u6539\u9769\u5178\u578b\u6848\u4f8b\u901a\u77e5.txt": {
+    "mtime": 1787407806.8703308,
+    "seen": 1796751446.3323045,
+    "ast_hash": "55c90dbbc600f8fd2fe752dc68ccc256",
+    "semantic_hash": "55c90dbbc600f8fd2fe752dc68ccc256"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u53d1\u5e032026\u5e74\u4e2d\u592e\u5f15\u5bfc\u5730\u65b9\u79d1\u6280\u53d1\u5c55\u4e13\u9879\u8d44\u91d1\u652f\u6301\u79d1\u6280\u9886\u57df\u91cd\u5927\u573a\u666f\u793a\u8303\u63a8\u5e7f\u5e94\u7528\u65b0\u6280\u672f\u65b0\u4ea7\u54c1\u9879\u76ee\u7533\u62a5\u6307\u5357\u7684\u901a\u77e5.txt": {
+    "mtime": 1787406138.5820334,
+    "seen": 1796751446.3323045,
+    "ast_hash": "46a9506efee2e381dd8860f30d707f72",
+    "semantic_hash": "46a9506efee2e381dd8860f30d707f72"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u65c5\u6295\u4e1d\u8def\u6587\u65c5\u516c\u53f8\u516c\u6587\u9519\u60c5\u7684\u901a\u62a5.txt": {
+    "mtime": 1787407817.6296823,
+    "seen": 1796751446.3323045,
+    "ast_hash": "88194d9f5a6a93c69da8c649a9ebe9b7",
+    "semantic_hash": "88194d9f5a6a93c69da8c649a9ebe9b7"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u7ec4\u7ec7\u53c2\u52a0\u65c5\u6295\u96c6\u56e22026\u5e74\u201c\u5b89\u5168\u751f\u4ea7\u6708\u201d\u6d88\u9632\u66a8\u9632\u6c5b\u7efc\u5408\u5e94\u6025\u6f14\u7ec3\u7684\u901a\u77e5\uff08\u5b89\u59d4\u529e[2026}1\u53f7\uff09.txt": {
+    "mtime": 1787407837.6943429,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d1b9f69af321c06a261391bbcd9ddc13",
+    "semantic_hash": "d1b9f69af321c06a261391bbcd9ddc13"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5173\u4e8e\u96c6\u56e2\u63d0\u8d28\u589e\u6548\u9ad8\u8d28\u91cf\u53d1\u5c55\u4e09\u5e74\u884c\u52a8\u4e13\u9879\u8003\u8bc42026\u5e741\u20144\u6708\u60c5\u51b5\u7684\u901a\u62a5.txt": {
+    "mtime": 1787407870.8448582,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ac8e7a629c6622b1a71216cbd785e8f6",
+    "semantic_hash": "ac8e7a629c6622b1a71216cbd785e8f6"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5236\u5ea6\u57f9\u8bad-\u5b89\u9038.txt": {
+    "mtime": 1787406139.060702,
+    "seen": 1796751446.3323045,
+    "ast_hash": "cf93b4d9558b60cb4f17b466c3254529",
+    "semantic_hash": "cf93b4d9558b60cb4f17b466c3254529"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u56db\u5ddd\u7701\u516c\u5171\u673a\u6784\u8282\u80fd\u5de5\u4f5c\u534f\u8c03\u5c0f\u7ec4\u529e\u516c\u5ba4\u5173\u4e8e2026\u5e74\u5168\u7701\u516c\u5171\u673a\u6784\u79d1\u5b66\u7528\u7535\u8282\u7ea6\u7528\u7535\u52a9\u529b\u8fce\u5cf0\u5ea6\u590f\u7535\u529b\u4fdd\u4f9b\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787406139.198682,
+    "seen": 1796751446.3323045,
+    "ast_hash": "3d7e426d60a6dcf73aaed9f37fa5c2ba",
+    "semantic_hash": "3d7e426d60a6dcf73aaed9f37fa5c2ba"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u56db\u5ddd\u7701\u653f\u5e9c\u56fd\u6709\u8d44\u4ea7\u76d1\u7763\u7ba1\u7406\u59d4\u5458\u4f1a\u5173\u4e8e\u5f00\u5c55\u516c\u52a1\u63a5\u5f85\u3001\u5546\u52a1\u63a5\u5f85\u3001\u5dee\u65c5\u7ba1\u7406\u5236\u5ea6\u6267\u884c\u60c5\u51b5\u4e13\u9879\u68c0\u67e5\u7684\u901a\u77e5.txt": {
+    "mtime": 1787406139.3653452,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d7948dc7d2f106e2714125a8243c1afa",
+    "semantic_hash": "d7948dc7d2f106e2714125a8243c1afa"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u529e\u516c\u5ba4\u5173\u4e8e\u5f00\u5c55\u7701\u65c5\u6295\u96c6\u56e22023\u20142025\u5e74\u6863\u6848\u8d44\u6599\u6574\u7406\u5f52\u6863\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787407958.2680182,
+    "seen": 1796751446.3323045,
+    "ast_hash": "7ece8df2c727f1bcb6e1bbfce7c8c3ca",
+    "semantic_hash": "7ece8df2c727f1bcb6e1bbfce7c8c3ca"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u5de5\u53d1\u30142026\u30155\u53f7\u5173\u4e8e\u53c2\u52a0\u7701\u65c5\u6295\u96c6\u56e22026\u5e74\u804c\u5de5\u8fd0\u52a8\u4f1a\u53c2\u8d5b\u961f\u4f0d\u901a\u62a5\u8868\u626c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787407984.963629,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4f4c9d9194fd852f249ff52c38e5307d",
+    "semantic_hash": "4f4c9d9194fd852f249ff52c38e5307d"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u3015104\u53f7 \u5b89\u9038\u9152\u5e97\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8fdb\u4e00\u6b65\u505a\u597d\u4e3b\u6c5b\u671f\u5b89\u5168\u9632\u8303\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408037.5067,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4bb64990262b05342ba6d2ec81284cca",
+    "semantic_hash": "4bb64990262b05342ba6d2ec81284cca"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u3015119\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5370\u53d12026\u5e74\u5e2e\u6276\u91cd\u70b9\u5de5\u4f5c\u4efb\u52a1\u7684\u901a\u77e5.txt": {
+    "mtime": 1787406139.4986918,
+    "seen": 1796751446.3323045,
+    "ast_hash": "a16adf304aace147dde7fdd485e26097",
+    "semantic_hash": "a16adf304aace147dde7fdd485e26097"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301566\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u6df1\u523b\u6c72\u53d6\u8fd1\u671f\u4e8b\u6545\u6559\u8bad\u5207\u5b9e\u505a\u597d\u5f53\u524d\u5b89\u5168\u751f\u4ea7\u53ca\u9632\u6c5b\u51cf\u707e\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408068.1809623,
+    "seen": 1796751446.3323045,
+    "ast_hash": "b162e1bb8ff3c66d35fb61cedbee3f5e",
+    "semantic_hash": "b162e1bb8ff3c66d35fb61cedbee3f5e"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301569\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u90ed\u7075\u82b3\u7b494\u540d\u540c\u5fd7\u804c\u52a1\u4efb\u514d\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408075.9725573,
+    "seen": 1796751446.3323045,
+    "ast_hash": "8dbd3da3b89e5f078c281793aba5e3f6",
+    "semantic_hash": "8dbd3da3b89e5f078c281793aba5e3f6"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301576\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8f6c\u53d1\u300a\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f82026\u5e74\u5b89\u5168\u751f\u4ea7\u5de5\u4f5c\u8981\u70b9\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408159.131801,
+    "seen": 1796751446.3323045,
+    "ast_hash": "3e2aa00da47257aae232664e6ad8ea4e",
+    "semantic_hash": "3e2aa00da47257aae232664e6ad8ea4e"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301577\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8c03\u6574\u56db\u5ddd\u5b89\u9038\u8fde\u9501\u9152\u5e97\u6709\u9650\u516c\u53f8\u91cd\u5927\u98ce\u9669\u4e8b\u4ef6\u4f9d\u6cd5\u59a5\u5584\u5904\u7f6e\u5de5\u4f5c\u9886\u5bfc\u5c0f\u7ec4\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408171.450688,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ed91d5869cb30297d1b9c19af86c24b5",
+    "semantic_hash": "ed91d5869cb30297d1b9c19af86c24b5"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301582\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8f6c\u53d1\u300a\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5207\u5b9e\u505a\u597d\u8fd1\u671f\u5b89\u5168\u751f\u4ea7\u5de5\u4f5c\u7684\u901a\u77e5\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408198.9539576,
+    "seen": 1796751446.3323045,
+    "ast_hash": "31d70bec23c1e42efbbb0059c48b9b3f",
+    "semantic_hash": "31d70bec23c1e42efbbb0059c48b9b3f"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301584\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5f00\u5c552026\u5e74\u201c\u5b89\u5168\u751f\u4ea7\u6708\u201d\u6d3b\u52a8\u7684\u5b9e\u65bd\u65b9\u6848.txt": {
+    "mtime": 1787408261.7911131,
+    "seen": 1796751446.3323045,
+    "ast_hash": "9667d050e7676beea18ba9f5aaa2bd9b",
+    "semantic_hash": "9667d050e7676beea18ba9f5aaa2bd9b"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301592\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8f6c\u53d1\u300a\u884c\u653f\u4e8b\u4e1a\u5355\u4f4d\u3001\u56fd\u6709\u4f01\u4e1a\u3001\u4e0a\u5e02\u516c\u53f8\u9009\u8058\u8d44\u4ea7\u8bc4\u4f30\u673a\u6784\u7ba1\u7406\u529e\u6cd5\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408312.5281327,
+    "seen": 1796751446.3323045,
+    "ast_hash": "1fb24165e770690ac9c1024ce46d25a2",
+    "semantic_hash": "1fb24165e770690ac9c1024ce46d25a2"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u30142026\u301597\u53f7 \u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e2026\u5e74\u7aef\u5348\u8282\u653e\u5047\u53ca\u503c\u73ed\u5b89\u6392\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408329.5395114,
+    "seen": 1796751446.3323045,
+    "ast_hash": "8d655b9aa28f254ebc3f5ddca5fc0a3a",
+    "semantic_hash": "8d655b9aa28f254ebc3f5ddca5fc0a3a"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u515a\u59d4\u30142026\u301530\u53f7 \u4e2d\u5171\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u90ed\u7075\u82b3\u7b492\u540d\u540c\u5fd7\u4efb\u804c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408338.4040394,
+    "seen": 1796751446.3323045,
+    "ast_hash": "c15e627cd3bc861d09be3f3133e8ba2f",
+    "semantic_hash": "c15e627cd3bc861d09be3f3133e8ba2f"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u515a\u59d4\u30142026\u301539\u53f7 \u4e2d\u5171\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u5370\u53d1\u300a\u4e2d\u5171\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a2026\u5e74\u5ea6\u515a\u98ce\u5ec9\u6d01\u5efa\u8bbe\u8d23\u4efb\u5206\u5de5\u53ca\u5de5\u4f5c\u6e05\u5355\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408384.2498035,
+    "seen": 1796751446.3323045,
+    "ast_hash": "340d07d4b7ac379008326c578073a99c",
+    "semantic_hash": "340d07d4b7ac379008326c578073a99c"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u515a\u59d4\u30142026\u301544\u53f7 \u4e2d\u5171\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u9009\u6d3e\u515a\u5efa\u5de5\u4f5c\u6307\u5bfc\u5458\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408408.4789188,
+    "seen": 1796751446.3323045,
+    "ast_hash": "6fd8bd542d7c02e8306fba13174c4a0e",
+    "semantic_hash": "6fd8bd542d7c02e8306fba13174c4a0e"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5b89\u59d4\u529e\u5173\u4e8e\u7ec4\u7ec7\u53c2\u52a0\u65c5\u6295\u96c6\u56e22026\u5e74\u201c\u5b89\u5168\u5ba3\u4f20\u54a8\u8be2\u65e5\u201d\u6d3b\u52a8\u7684\u901a\u77e5\uff08\u5b89\u59d4\u529e[2026}2\u53f7\uff09.txt": {
+    "mtime": 1787408424.3146472,
+    "seen": 1796751446.3323045,
+    "ast_hash": "220f41b9e0141458b037e4ff741abe50",
+    "semantic_hash": "220f41b9e0141458b037e4ff741abe50"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u515a\u59d4\u53d1\u30142026\u301554\u53f7 \u4e2d\u5171\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u8c2d\u660e\u6c11\u540c\u5fd7\u4efb\u804c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408430.3606262,
+    "seen": 1796751446.3323045,
+    "ast_hash": "9d27fed5f65a3fa8dfb18b60cc3be941",
+    "semantic_hash": "9d27fed5f65a3fa8dfb18b60cc3be941"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u515a\u59d4\u53d1\u30142026\u301563\u53f7 \u4e2d\u5171\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u9886\u5bfc\u73ed\u5b50\u5de5\u4f5c\u5206\u5de5\u8c03\u6574\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408447.2346075,
+    "seen": 1796751446.3323045,
+    "ast_hash": "94d0fdbd0857e18bcc89bc7123017d2f",
+    "semantic_hash": "94d0fdbd0857e18bcc89bc7123017d2f"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u515a\u59d4\u53d1\u30142026\u301564\u53f7 \u4e2d\u5171\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u8c03\u6574\u4e2d\u5171\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u515a\u5efa\u9886\u5bfc\u5c0f\u7ec4\uff08\u515a\u98ce\u5ec9\u6d01\u5efa\u8bbe\u8d23\u4efb\u5236\u9886\u5bfc\u5c0f\u7ec4\uff09\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408453.3557312,
+    "seen": 1796751446.3323045,
+    "ast_hash": "7fb0c053d74eeef0f2d222c2188d0e8a",
+    "semantic_hash": "7fb0c053d74eeef0f2d222c2188d0e8a"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u515a\u59d4\u53d1\u30142026\u301572\u53f7 \u4e2d\u5171\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u59d4\u5458\u4f1a\u5173\u4e8e\u8868\u5f70\u4f18\u79c0\u5171\u4ea7\u515a\u5458\u3001\u4f18\u79c0\u515a\u52a1\u5de5\u4f5c\u8005\u3001\u5148\u8fdb\u57fa\u5c42\u515a\u7ec4\u7ec7\u7684\u51b3\u5b9a.txt": {
+    "mtime": 1787408493.9667873,
+    "seen": 1796751446.3323045,
+    "ast_hash": "13c3e03118b60850b63f1537d6072c88",
+    "semantic_hash": "13c3e03118b60850b63f1537d6072c88"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015105\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8fdd\u89c4\u7ecf\u8425\u6295\u8d44\u8d23\u4efb\u8ffd\u7a76\u5178\u578b\u6848\u4f8b\u7684\u901a\u62a5.txt": {
+    "mtime": 1787408536.5172446,
+    "seen": 1796751446.3323045,
+    "ast_hash": "1179dd2f0f4cb45bf35ff233489cb9e7",
+    "semantic_hash": "1179dd2f0f4cb45bf35ff233489cb9e7"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015121\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5370\u53d1\u300a\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f82026\u5e74\u5ea6\u4e1a\u52a1\u57f9\u8bad\u8ba1\u5212\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408774.9127338,
+    "seen": 1796751446.3323045,
+    "ast_hash": "017119783dda8e6bafcbb64374335e63",
+    "semantic_hash": "017119783dda8e6bafcbb64374335e63"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015127\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u674e\u656c\u8d6b\u540c\u5fd7\u514d\u804c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408904.4720185,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4eedf8c1b98cff3c99c4a8768413d5c8",
+    "semantic_hash": "4eedf8c1b98cff3c99c4a8768413d5c8"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015128\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u674e\u656c\u8d6b\u540c\u5fd7\u4efb\u804c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408908.3782458,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d20bd22f5da1cd775dd5c4986e51d041",
+    "semantic_hash": "d20bd22f5da1cd775dd5c4986e51d041"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015133\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e2026\u5e74\u7aef\u5348\u8282\u653e\u5047\u53ca\u503c\u73ed\u5b89\u6392\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408925.5620072,
+    "seen": 1796751446.3323045,
+    "ast_hash": "2893d7994dbc2a6a87128c26a1639431",
+    "semantic_hash": "2893d7994dbc2a6a87128c26a1639431"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015137\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8c03\u6574\u8fdd\u89c4\u7ecf\u8425\u6295\u8d44\u8d23\u4efb\u8ffd\u7a76\u9886\u5bfc\u5c0f\u7ec4\u6210\u5458\u7684\u901a\u77e5.txt": {
+    "mtime": 1787408931.942415,
+    "seen": 1796751446.3323045,
+    "ast_hash": "a856e7787ec298ec3ae73200198b580d",
+    "semantic_hash": "a856e7787ec298ec3ae73200198b580d"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015147\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5370\u53d1\u300a\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u62db\u6807\u53ca\u91c7\u8d2d\u7ba1\u7406\u529e\u6cd5\uff082026\u5e74\u4fee\u8ba2\uff09\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787409168.4571874,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ef8b0051dce0d32f79f9c7b70ed008ed",
+    "semantic_hash": "ef8b0051dce0d32f79f9c7b70ed008ed"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u3015159\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u6293\u5b9e\u5f53\u524d\u5b89\u5168\u751f\u4ea7\u53ca\u9632\u6c5b\u51cf\u707e\u91cd\u70b9\u5de5\u4f5c\u7684\u901a\u77e5.txt": {
+    "mtime": 1787409180.3646853,
+    "seen": 1796751446.3323045,
+    "ast_hash": "dd9b0699a2be8aa3d18d92a03a470a6b",
+    "semantic_hash": "dd9b0699a2be8aa3d18d92a03a470a6b"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u301592\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u5370\u53d1\u300a\u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5185\u90e8\u5fae\u4fe1\u5de5\u4f5c\u7fa4\u7ba1\u7406\u529e\u6cd5\uff08\u8bd5\u884c\uff09\u300b\u7684\u901a\u77e5.txt": {
+    "mtime": 1787409199.8118374,
+    "seen": 1796751446.3323045,
+    "ast_hash": "dfab7adfff9324b906c779b9d6ee334d",
+    "semantic_hash": "dfab7adfff9324b906c779b9d6ee334d"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u301596\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8bbe\u7acb\u5e76\u8d2d\u5de5\u4f5c\u9886\u5bfc\u5c0f\u7ec4\u53ca\u5de5\u4f5c\u4e13\u73ed\u7684\u901a\u77e5.txt": {
+    "mtime": 1787409212.2199955,
+    "seen": 1796751446.3323045,
+    "ast_hash": "fcf5cd11d8ea96208e18472b9e33f3a5",
+    "semantic_hash": "fcf5cd11d8ea96208e18472b9e33f3a5"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u5ddd\u65c5\u6295\u53d1\u30142026\u301598\u53f7 \u56db\u5ddd\u7701\u65c5\u6e38\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8\u5173\u4e8e\u8868\u5f702025\u5e74\u5b89\u5168\u751f\u4ea7\u5de5\u4f5c\u5148\u8fdb\u96c6\u4f53\u548c\u5148\u8fdb\u4e2a\u4eba\u7684\u51b3\u5b9a.txt": {
+    "mtime": 1787409229.1094618,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4cce2d29099bb83bbafcc145aba9ff68",
+    "semantic_hash": "4cce2d29099bb83bbafcc145aba9ff68"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u63d0\u8d28\u589e\u6548\u9ad8\u8d28\u91cf\u53d1\u5c55\u4e09\u5e74\u884c\u52a82026\u5e744\u6708\u63a8\u8fdb\u60c5\u51b5\u538b\u964d\u4e09\u516c\u7ecf\u8d39\u6570\u636e\u8868.txt": {
+    "mtime": 1787406140.4489167,
+    "seen": 1796751446.3323045,
+    "ast_hash": "5ee497c721d409434f769ef11a86416c",
+    "semantic_hash": "5ee497c721d409434f769ef11a86416c"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u6587\u5316\u548c\u65c5\u6e38\u6df1\u5ea6\u878d\u5408\u53d1\u5c55\u653f\u7b56\u6c47\u7f16.txt": {
+    "mtime": 1787406149.4651644,
+    "seen": 1796751446.3323045,
+    "ast_hash": "926193bf8eb5e8bb613ecc707d93a0c3",
+    "semantic_hash": "926193bf8eb5e8bb613ecc707d93a0c3"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u65c5\u6295\u4fe1\u606f\u7b80\u62a52026\u5e74\u7b2c10\u671f.txt": {
+    "mtime": 1787406150.6850493,
+    "seen": 1796751446.3323045,
+    "ast_hash": "fa443be01c62c1df9cc3bd8d14062eb3",
+    "semantic_hash": "fa443be01c62c1df9cc3bd8d14062eb3"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u7701\u65c5\u6295\u96c6\u56e22026\u5e74\u7b2c12\u6b21\u603b\u7ecf\u7406\u529e\u516c\u4f1a\u7eaa\u8981\uff088-2\u30018-3\u30018-6\u30018-7\u30018-8\uff09.txt": {
+    "mtime": 1787406151.9032476,
+    "seen": 1796751446.3323045,
+    "ast_hash": "23951466a3a50774b978e63150751719",
+    "semantic_hash": "23951466a3a50774b978e63150751719"
+  },
+  "C__Users_ericz_Desktop_\u5b89\u9038\u76f8\u5173\u6587\u4ef6_text/\u7701\u65c5\u6295\u96c6\u56e2\u5468\u4f8b\u4f1a\u7eaa\u8981(2026\u5e74\u7b2c24\u5468\u603b\u7b2c7\u671f).txt": {
+    "mtime": 1787406152.3736207,
+    "seen": 1796751446.3323045,
+    "ast_hash": "cdb2b0c10722e431791279223c61c2a4",
+    "semantic_hash": "cdb2b0c10722e431791279223c61c2a4"
+  },
+  "C__Users_ericz_Desktop_\u91cd\u8981\u6587\u4ef6/00_\u5e94\u6536\u50ac\u6536\u5438\u6536_2026-09-07/01_\u539f\u6587\u4ef6_\u515a\u59d459\u53f7_\u5e94\u6536\u50ac\u6536\u901a\u77e5_OCR\u5168\u6587_2026-09-07.txt": {
+    "mtime": 1796308520.704839,
+    "seen": 1796751446.3323045,
+    "ast_hash": "629cde1dc9991dbad53990c33940827c",
+    "semantic_hash": "629cde1dc9991dbad53990c33940827c"
+  },
+  "C__Users_ericz_Desktop_\u91cd\u8981\u6587\u4ef6/00_\u5e94\u6536\u50ac\u6536\u5438\u6536_2026-09-07/\u6838\u5fc3\u6458\u8981_\u5e94\u6536\u50ac\u6536\u901a\u77e5_2026-09-07.md": {
+    "mtime": 1788779374.9901235,
+    "seen": 1796751446.3323045,
+    "ast_hash": "edd642ac6925fe6d047b8562e106fd04",
+    "semantic_hash": "edd642ac6925fe6d047b8562e106fd04"
+  },
+  "_report_materials/715\u5b9a\u7a3f.txt": {
+    "mtime": 1787415035.9871094,
+    "seen": 1796751446.3323045,
+    "ast_hash": "b2a4b156ba4bcb181c6288a69e426008",
+    "semantic_hash": "b2a4b156ba4bcb181c6288a69e426008"
+  },
+  "_report_materials/\u4e50\u5c71\u9526\u6c5f\u5609\u5dde\u5bbe\u9986\u8003\u5bdf\u8c03\u7814\u4f1a\u8bae\u7eaa\u89810813.txt": {
+    "mtime": 1787415037.2621932,
+    "seen": 1796751446.3323045,
+    "ast_hash": "f9d6428f73b082c673b7da06b0e0e161",
+    "semantic_hash": "f9d6428f73b082c673b7da06b0e0e161"
+  },
+  "_report_materials/\u5916\u90e8\u76f8\u5173\u8d44\u6599_\u63d0\u53d6.txt": {
+    "mtime": 1787415082.3781116,
+    "seen": 1796751446.3323045,
+    "ast_hash": "b43d04a29dbf77983ce817b853a13bf9",
+    "semantic_hash": "b43d04a29dbf77983ce817b853a13bf9"
+  },
+  "_\u5f52\u6863_/\u5b89\u9038\u96c6\u56e2\u6cbb\u7406\u7ed3\u6784\u8ba4\u77e5_v1.2_2026-08-22.md": {
+    "mtime": 1788084590.847445,
+    "seen": 1796751446.3323045,
+    "ast_hash": "09a5eaa2a95ee173e35f3f632b85b17a",
+    "semantic_hash": "09a5eaa2a95ee173e35f3f632b85b17a"
+  },
+  "\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u8d44\u672c\u8fd0\u8425\u8c03\u7814\u62a5\u544a2023_\u5168\u6587\u63d0\u53d6.txt": {
+    "mtime": 1789117508.692167,
+    "seen": 1796751446.3323045,
+    "ast_hash": "a278aba47c16c470c0d5279eb998ceb6",
+    "semantic_hash": "a278aba47c16c470c0d5279eb998ceb6"
+  },
+  "\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u8d44\u672c\u8fd0\u8425\u8c03\u7814\u62a5\u544a2023_\u5438\u6536\u7b14\u8bb0_v1.0_2026-09-11.md": {
+    "mtime": 1796308520.1820989,
+    "seen": 1796751446.3323045,
+    "ast_hash": "5a8f55ad62d7d0b145a150645a2fc43b",
+    "semantic_hash": "5a8f55ad62d7d0b145a150645a2fc43b"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u4e1a\u52a1\u6761\u7ebf\u62d3\u6251\u56fe_v8.0_2026-10-04.md": {
+    "mtime": 1796596850.4031186,
+    "seen": 1796751446.3323045,
+    "ast_hash": "e2808a1732e2cda44e77a2623086ec77",
+    "semantic_hash": "e2808a1732e2cda44e77a2623086ec77"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u5bb6\u5e95_2026-08-26_v1.0.md": {
+    "mtime": 1796596850.4041386,
+    "seen": 1796751446.3323045,
+    "ast_hash": "6801a6a6bf29aa4ed59cc02f33835948",
+    "semantic_hash": "6801a6a6bf29aa4ed59cc02f33835948"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u5bb6\u5e95_2026-08-26_v1.1_\u7cbe\u5316\u7248.md": {
+    "mtime": 1796596850.4051373,
+    "seen": 1796751446.3323045,
+    "ast_hash": "448bddd40660dbc6db94256b05e72326",
+    "semantic_hash": "448bddd40660dbc6db94256b05e72326"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u5bb6\u5e95_2026-09-10_v1.2_\u542b\u9526\u5bbe\u56fd\u9645.md": {
+    "mtime": 1796596850.4061337,
+    "seen": 1796751446.3323045,
+    "ast_hash": "2159838c79f445539ff577f217475b4d",
+    "semantic_hash": "2159838c79f445539ff577f217475b4d"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u5bb6\u5e95_2026-09-10_v1.3_\u9526\u5bbe\u56fd\u9645\u786e\u8ba4.md": {
+    "mtime": 1796596850.4085057,
+    "seen": 1796751446.3323045,
+    "ast_hash": "6b5caf6d1d5edf7bed5435f2337542f8",
+    "semantic_hash": "6b5caf6d1d5edf7bed5435f2337542f8"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u6cbb\u7406\u7ed3\u6784\u8ba4\u77e5_v1.0_2026-08-22_old.md": {
+    "mtime": 1789807087.9139793,
+    "seen": 1796751446.3323045,
+    "ast_hash": "8873b99913e8a7fe69508ad405bed820",
+    "semantic_hash": "8873b99913e8a7fe69508ad405bed820"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u6cbb\u7406\u7ed3\u6784\u8ba4\u77e5_v1.3_2026-08-25.md": {
+    "mtime": 1787630833.6263063,
+    "seen": 1796751446.3323045,
+    "ast_hash": "d25b82df620000aad92597a254e2330d",
+    "semantic_hash": "d25b82df620000aad92597a254e2330d"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v1.0_2026-09-27.md": {
+    "mtime": 1790475544.1315897,
+    "seen": 1796751446.3323045,
+    "ast_hash": "e9d32e267d876d711332fb744692a364",
+    "semantic_hash": "e9d32e267d876d711332fb744692a364"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.0_\u7eaf\u5b89\u9038\u7248_2026-09-28.md": {
+    "mtime": 1796308520.2548728,
+    "seen": 1796751446.3323045,
+    "ast_hash": "f5d0479f6c9dc650e8a17e59e39eb95c",
+    "semantic_hash": "f5d0479f6c9dc650e8a17e59e39eb95c"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.10_\u5408\u8d44\u5408\u4f5cBU\u547d\u540d_2026-09-29.md": {
+    "mtime": 1796308520.2631135,
+    "seen": 1796751446.3323045,
+    "ast_hash": "3d05fa4b8c56f9fd9c97a09a16492e4c",
+    "semantic_hash": "3d05fa4b8c56f9fd9c97a09a16492e4c"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.1_\u5b89\u9038\u4f53\u7cfb\u5206\u652f\u7248_2026-09-28.md": {
+    "mtime": 1796308520.272879,
+    "seen": 1796751446.3323045,
+    "ast_hash": "1819cec3b892e47de14f8f30bc693d61",
+    "semantic_hash": "1819cec3b892e47de14f8f30bc693d61"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.2_\u9879\u76ee\u4e13\u73ed\u5d4c\u5165\u7248_2026-09-28.md": {
+    "mtime": 1796308520.2819192,
+    "seen": 1796751446.3323045,
+    "ast_hash": "6b3e99f5337385ba4c84172fb9ce0605",
+    "semantic_hash": "6b3e99f5337385ba4c84172fb9ce0605"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.3_\u6218\u4f01\u90e8\u7248_2026-09-28.md": {
+    "mtime": 1796308520.291883,
+    "seen": 1796751446.3323045,
+    "ast_hash": "06e7f39bf6c8ad23eb14c34401d5794a",
+    "semantic_hash": "06e7f39bf6c8ad23eb14c34401d5794a"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.4_\u53cc\u8f6e\u9a71\u52a8\u7248_2026-09-28.md": {
+    "mtime": 1796308520.303517,
+    "seen": 1796751446.3323045,
+    "ast_hash": "9f40c150d4573f67ad5f03eeb818214d",
+    "semantic_hash": "9f40c150d4573f67ad5f03eeb818214d"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.5_\u6863\u6b21BU\u7248_2026-09-28.md": {
+    "mtime": 1796308520.3136394,
+    "seen": 1796751446.3323045,
+    "ast_hash": "13db014a8f4afc58d465e8f334109f8d",
+    "semantic_hash": "13db014a8f4afc58d465e8f334109f8d"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.6_\u5b58\u91cf\u6539\u9020\u4e1a\u52a1\u6761\u7ebf\u7248_2026-09-28.md": {
+    "mtime": 1796308520.322795,
+    "seen": 1796751446.3323045,
+    "ast_hash": "5198338097868abd5096b983a55a4ce6",
+    "semantic_hash": "5198338097868abd5096b983a55a4ce6"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.7_\u7cbe\u8c03\u7248_2026-09-28.md": {
+    "mtime": 1796308520.3319461,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4632b4fe2704d6ec5eac8f3e311180fc",
+    "semantic_hash": "4632b4fe2704d6ec5eac8f3e311180fc"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.8_BU\u8fb9\u754c\u7ec8\u7248_2026-09-28.md": {
+    "mtime": 1796308520.3420765,
+    "seen": 1796751446.3323045,
+    "ast_hash": "9c18aa0543fcdbde2cdce44b1e64284a",
+    "semantic_hash": "9c18aa0543fcdbde2cdce44b1e64284a"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.9_BU\u4ee5\u4e0b\u7cbe\u7b80\u7248_2026-09-29.md": {
+    "mtime": 1796308520.3506987,
+    "seen": 1796751446.3323045,
+    "ast_hash": "bfc861ca50c148bb3a0077b607c51835",
+    "semantic_hash": "bfc861ca50c148bb3a0077b607c51835"
+  },
+  "\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u8bbe\u8ba1\u65b9\u6cd5\u8bba_v1.0_2026-09-29.md": {
+    "mtime": 1790613195.9924352,
+    "seen": 1796751446.3323045,
+    "ast_hash": "3b35e2ffee46d99f353633c0cc79143a",
+    "semantic_hash": "3b35e2ffee46d99f353633c0cc79143a"
+  },
+  "C__Users_ericz_Desktop_\u91cd\u8981\u6587\u4ef6/00_\u5e94\u6536\u50ac\u6536\u5438\u6536_2026-09-07/01_\u539f\u6587\u4ef6_\u515a\u59d459\u53f7_\u5e94\u6536\u50ac\u6536\u901a\u77e5_20260824.pdf": {
+    "mtime": 1788777195.1569402,
+    "seen": 1796751446.3323045,
+    "ast_hash": "bdda65ecf4902d93649890ff88dce5d8",
+    "semantic_hash": "bdda65ecf4902d93649890ff88dce5d8"
+  },
+  "2026-10-27_\u5148\u6a59\u670d\u52a1\u5e02\u573a\u622a\u56fe_\u539f\u56fe.png": {
+    "mtime": 1793065949.677353,
+    "seen": 1796751446.3323045,
+    "ast_hash": "ccdb83260415448fb6a8bee3ec1beae4",
+    "semantic_hash": "ccdb83260415448fb6a8bee3ec1beae4"
+  },
+  "2026-10-27_\u81ea\u5728\u4e91\u6388\u6743\u4e66_\u539f\u56fe.png": {
+    "mtime": 1793065819.1736975,
+    "seen": 1796751446.3323045,
+    "ast_hash": "e76b7f41d8d96f1c10a4cb7e7e1415a2",
+    "semantic_hash": "e76b7f41d8d96f1c10a4cb7e7e1415a2"
+  },
+  "\u5b89\u9038\u96c6\u56e2\u7ec4\u7ec7\u67b6\u6784\u62d3\u6251_v2.10_BU\u8fb9\u754c\u7ec8\u7248_2026-09-29.png": {
+    "mtime": 1790636940.1529763,
+    "seen": 1796751446.3323045,
+    "ast_hash": "4bf5b519fccf61f0a41d9c757bcfdb26",
+    "semantic_hash": "4bf5b519fccf61f0a41d9c757bcfdb26"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "v6_png/1.png": {
+    "mtime": 1789038584.2464736,
+    "seen": 1796750404.0027041,
+    "ast_hash": "9bb65033b9990521cab1780cf7124b62",
+    "semantic_hash": "9bb65033b9990521cab1780cf7124b62"
+  },
+  "v6_png/2.png": {
+    "mtime": 1789038586.5270855,
+    "seen": 1796750404.0027041,
+    "ast_hash": "76fb638be6a927e991a3877cacdbd332",
+    "semantic_hash": "76fb638be6a927e991a3877cacdbd332"
+  },
+  "v6_png/3.png": {
+    "mtime": 1789038588.5298345,
+    "seen": 1796750404.0027041,
+    "ast_hash": "db924e4bcdfd4f8d0d11982851193639",
+    "semantic_hash": "db924e4bcdfd4f8d0d11982851193639"
+  },
+  "v6_png/4.png": {
+    "mtime": 1789038590.46579,
+    "seen": 1796750404.0027041,
+    "ast_hash": "1918513cf870bbef6436fb835ea3aab7",
+    "semantic_hash": "1918513cf870bbef6436fb835ea3aab7"
+  },
+  "v6_png/5.png": {
+    "mtime": 1789038592.7508085,
+    "seen": 1796750404.0027041,
+    "ast_hash": "6c997b6776e7ac3dd680798069f886f4",
+    "semantic_hash": "6c997b6776e7ac3dd680798069f886f4"
+  },
+  "v6_png/6.png": {
+    "mtime": 1789038596.3538373,
+    "seen": 1796750404.0027041,
+    "ast_hash": "d89969da203b8fbc2a867cd95c360c7e",
+    "semantic_hash": "d89969da203b8fbc2a867cd95c360c7e"
+  },
+  "v6_png/7.png": {
+    "mtime": 1789038598.6063888,
+    "seen": 1796750404.0027041,
+    "ast_hash": "ff8492a57dbf84dcc9d05e0a3cbcafa6",
+    "semantic_hash": "ff8492a57dbf84dcc9d05e0a3cbcafa6"
+  },
+  "v6_png/8.png": {
+    "mtime": 1789038600.6173563,
+    "seen": 1796750404.0027041,
+    "ast_hash": "ee60d850ef1ea35e4abbacd6edca546f",
+    "semantic_hash": "ee60d850ef1ea35e4abbacd6edca546f"
+  },
+  "v6_png/9.png": {
+    "mtime": 1789038602.7117946,
+    "seen": 1796750404.0027041,
+    "ast_hash": "d606fe045f65de31ed9870b58b655817",
+    "semantic_hash": "d606fe045f65de31ed9870b58b655817"
+  }
+}

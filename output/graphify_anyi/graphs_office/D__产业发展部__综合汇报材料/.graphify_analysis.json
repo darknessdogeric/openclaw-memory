@@ -1,0 +1,197 @@
+{
+  "communities": {
+    "0": [
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_diagnosis",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_1",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_2",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_3",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_4",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_5",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_6",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_7",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_module_8",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_report"
+    ],
+    "1": [
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_capital_debt",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_core_conclusion",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_data_calibration",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_report",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_supply_calibers",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_timing_probability",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_tracking",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_update_template",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_forecast"
+    ],
+    "2": [
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_action_plan",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_assets",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_kpi_framework",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_regions",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_report",
+      "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_risk_opportunity"
+    ],
+    "3": [
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_haohua",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_hotel_association",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_source_matrix",
+      "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_str"
+    ],
+    "4": [
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_brand_authorization",
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_brand_output",
+      "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_risks"
+    ],
+    "5": [
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_data_confirmation",
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_industry_cooperation",
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_report"
+    ],
+    "6": [
+      "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_body",
+      "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_checks",
+      "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_report"
+    ],
+    "7": [
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_compliance_assessment",
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_guoyan_renovation"
+    ],
+    "8": [
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_panda_train",
+      "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_return_coordination"
+    ],
+    "9": [
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_pilot",
+      "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_rollout"
+    ],
+    "10": [
+      "\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u53d1\u5c55\u52a8\u80fd\u521b\u65b0\u8303\u4f8b_\u9644\u4ef6_\u5b89\u9038\u9152\u5e97\u96c6\u56e2\u53d1\u5c55\u52a8\u80fd\u521b\u65b0\u8303\u4f8b\u56fe\u7247__extracted_attachment"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.2777777777777778,
+    "2": 0.4666666666666667,
+    "3": 0.5,
+    "4": 0.6666666666666666,
+    "5": 0.6666666666666666,
+    "6": 0.6666666666666666,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "\u5468\u62a5\u5347\u7ea7\u65b9\u6848_v1_0_2026_08_22__extracted_report",
+      "label": "\u9152\u5e97\u5468\u5de5\u4f5c\u6c47\u62a5\u5347\u7ea7\u65b9\u6848",
+      "degree": 10
+    },
+    {
+      "id": "2026_12_04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1_0__extracted_report",
+      "label": "\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5\u00b7\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206",
+      "degree": 6
+    },
+    {
+      "id": "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_report",
+      "label": "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad\u5168\u91cf\u5408\u8ba2\u672c",
+      "degree": 6
+    },
+    {
+      "id": "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_report",
+      "label": "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a\u00b7Anyi\u533a\u57df\u805a\u7126",
+      "degree": 6
+    },
+    {
+      "id": "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_risks",
+      "label": "\u56db\u9879\u98ce\u9669\u4e0e\u5f85\u534f\u8c03\u4e8b\u9879",
+      "degree": 4
+    },
+    {
+      "id": "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_core_conclusion",
+      "label": "\u590d\u82cf\u65f6\u70b9\u6838\u5fc3\u5224\u65ad",
+      "degree": 4
+    },
+    {
+      "id": "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad_\u5168\u91cf\u5408\u8ba2\u672c_v1_0_\u6838\u5fc3\u62a5\u544a_v4_0__extracted_source_matrix",
+      "label": "79\u6e90\u4fe1\u6e90\u77e9\u9635",
+      "degree": 4
+    },
+    {
+      "id": "2026_12_05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1_0__extracted_report",
+      "label": "\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5\u6da6\u8272\u7a3f",
+      "degree": 3
+    },
+    {
+      "id": "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_forecast",
+      "label": "2026Q4\u81f32028H1\u590d\u82cf\u9884\u6d4b",
+      "degree": 3
+    },
+    {
+      "id": "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a_anyi\u533a\u57df\u805a\u7126__extracted_action_plan",
+      "label": "Anyi\u6539\u9020\u4e0e\u6269\u5f20\u884c\u52a8\u8ba1\u5212",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5\u6da6\u8272\u6b63\u6587",
+      "target": "\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5\u00b7\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206",
+      "source_files": [
+        "2026-12-05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1.0__extracted.txt",
+        "2026-12-04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1.0__extracted.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; semantically similar concepts with no structural link; peripheral node `\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5\u6da6\u8272\u6b63\u6587` unexpectedly reaches hub `\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5\u00b7\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206`"
+    },
+    {
+      "source": "\u56db\u9879\u98ce\u9669\u4e0e\u5f85\u534f\u8c03\u4e8b\u9879",
+      "target": "\u718a\u732b\u4e13\u5217\u56de\u7a0b\u63a5\u7eed\u534f\u8c03",
+      "source_files": [
+        "2026-12-05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1.0__extracted.txt",
+        "2026-12-04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1.0__extracted.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "\u56db\u9879\u98ce\u9669\u4e0e\u5f85\u534f\u8c03\u4e8b\u9879",
+      "target": "\u56fd\u5830\u6539\u9020\u5408\u89c4\u524d\u7f6e\u4e0e\u8206\u60c5\u8bc4\u4f30",
+      "source_files": [
+        "2026-12-05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1.0__extracted.txt",
+        "2026-12-04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1.0__extracted.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "\u56db\u9879\u98ce\u9669\u4e0e\u5f85\u534f\u8c03\u4e8b\u9879",
+      "target": "\u9526\u6c5f\u5bbe\u9986\u54c1\u724c\u6388\u6743\u5c55\u671f\u534f\u8c03",
+      "source_files": [
+        "2026-12-05_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u5e02\u573a\u5316\u5408\u4f5c\u63a8\u8fdb\u60c5\u51b5_\u6da6\u8272\u7a3f_v1.0__extracted.txt",
+        "2026-12-04_\u8fd1\u671f\u91cd\u70b9\u5de5\u4f5c\u60c5\u51b5_\u4ea7\u4e1a\u53d1\u5c55\u90e8\u586b\u62a5\u90e8\u5206_\u622a\u81f311\u6708\u5e95_v1.0__extracted.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "\u590d\u82cf\u65f6\u70b9\u6838\u5fc3\u5224\u65ad",
+      "target": "2026Q4\u81f32028H1\u590d\u82cf\u9884\u6d4b",
+      "source_files": [
+        "\u4e2d\u56fd\u9152\u5e97\u884c\u4e1a\u590d\u82cf\u65f6\u70b9\u5224\u65ad \u00b7 \u5168\u91cf\u5408\u8ba2\u672c v1.0\uff08\u6838\u5fc3\u62a5\u544a v4.0\uff09__extracted.txt",
+        "\u56fd\u5e862026\u9152\u5e97\u884c\u4e1a\u7efc\u5408\u62a5\u544a \u00b7 Anyi\u533a\u57df\u805a\u7126__extracted.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "tokens": {
+    "input": 35508,
+    "output": 14123
+  }
+}
