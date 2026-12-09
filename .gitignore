@@ -128,3 +128,13 @@ output/brand_rename_2026-11-21/backup/
 # 单文件 >15MB 的成图（GitHub 体积与加载代价）
 infographics/data-dimensions-v1_wm.png
 
+
+# graphify 工作产物（体积大、可重建，不入库）
+output/graphify_anyi/graphs/
+output/graphify_anyi/graphs_office/
+output/graphify_anyi/office_stage/
+output/graphify_anyi/merged/
+output/graphify_anyi/merged2/
+output/graphify_anyi/merged3/
+output/graphify_anyi/logs/
+output/graphify_anyi/*.json
