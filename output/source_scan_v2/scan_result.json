@@ -1,0 +1,1367 @@
+{
+ "scanned_at": "2026-12-12T00:34:12",
+ "elapsed_sec": 1043,
+ "rows": [
+  {
+   "id": "A1",
+   "cls": "A",
+   "name": "中国旅游饭店业协会 CHART",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.ctaweb.org.cn/",
+   "evidence": []
+  },
+  {
+   "id": "A2",
+   "cls": "A",
+   "name": "中国饭店协会 CHIDA",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.chinahotel.org.cn/",
+   "evidence": [
+    {
+     "title": "2026中国酒店业发展报告 :规模结构 连锁化率 分析 - 报告精读 - 未来智库 - 官方网站",
+     "url": "https://www.so.com/link?m=b4%2FzN499nvUXGf1%2FuOafu9aTeAknTr2aNs016X%2FenTDb3Jfk6P6leDzjP4oA6T7BLqGggLnUMSmh5kcKK8HOfzFaGF%2Fm3opRymSh8sXoOwQNyahe7Dajl0zD6a0JP3",
+     "via": "snippet",
+     "hit": [
+      "连锁化率"
+     ]
+    },
+    {
+     "title": "2026中国酒店业发展报告-研究报告正文 _ 数据中心 _ 东方财富网",
+     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202608181828119568",
+     "via": "fulltext",
+     "hit": [
+      "连锁化率"
+     ],
+     "snippet": "模前十位的城市分别是北京、上海、成都、广州、重庆、深圳、杭州、西安、长沙、武汉，客房总数都超过了25万间，规模第一的北京拥有50.5万间客房。       7.为分析中国酒店业整体连锁化率，在中国酒店业设施37.5万家中，我们设定连锁酒店的统计口径是同一品牌3家（含）门店以上，中国的连锁客房数约783万间，非连锁客房数约1090万间，酒店连锁化率约为41.80%，非连锁化率约占58.20%，酒店品牌化的空间仍较大，发达国家酒店品牌连锁化率可达70%以上。               "
+    },
+    {
+     "title": "报告发布 | 《2026年中国酒店业发展报告》重磅发布_中国饭店协会",
+     "url": "https://www.chinahotel.org.cn/articles/17733",
+     "via": "fulltext",
+     "hit": [
+      "连锁化率"
+     ],
+     "snippet": "化&rdquo;：头部连锁品牌、中高端及生活方式酒店持续增长，而近58.2%的非连锁单体酒店面临客源流失与盈利压力。未来三年，缺乏品牌竞争力和效率优势的酒店将加速被淘汰。   二、连锁化率重拾升势，头部马太效应凸显，但存量博弈特征渐显     从连锁化率看，2025年中国酒店业客房连锁化率回升至41.80%（2024年曾小幅回调至40.09%），门店连锁化率达28.37%。全年新增客房109万间，其中连锁品牌净增76万间，品牌化长期趋势未变。     从档次看，中档酒店连锁化率高达5"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "cls": "A",
+   "name": "中国旅游协会",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://wwwcta.org.cn/",
+   "evidence": [
+    {
+     "title": "中国旅游协会发布《2026年上半年旅游市场洞察报告》",
+     "url": "https://news.qq.com/rain/a/20260813A08MSC00",
+     "via": "fulltext",
+     "hit": [
+      "出游"
+     ],
+     "snippet": "半年旅游市场洞察报告》 品橙旅游 2026-08-13 14:34 发布于 上海 品橙旅游官方账号 来源：中国旅游协会 2026年是“十五五”开局之年，上半年旅游市场总体平稳。国内出游人次与总花费实现双增长，入境旅游实现跨越式增长，新业态新场景加速涌现，旅游消费对经济增长的拉动作用持续增强。与此同时，行业正处于从“规模增长”向“品质提升”的深度转型期，同质化供给过剩、淡旺季结构性失衡、市场主体经营承压等问题依然突出，倒逼全行业寻找破局之道。本报告基于15个省市旅游协会及携程、抖音"
+    },
+    {
+     "title": "数读：2026年春节假期各省及主要城市旅游&quot;成绩单&quot;_腾讯新闻",
+     "url": "https://news.qq.com/rain/a/20260225A03CAQ00",
+     "via": "fulltext",
+     "hit": [
+      "出游"
+     ],
+     "snippet": "海 品橙旅游官方账号 问AI · 三四线城市旅游增长迅猛的原因是什么？ 【品橙旅游】随着2026年农历丙午马年春节的落幕，为期9天的“史上最长春节假期”正式收官。全国、各省、城市的出游数据相继出炉，旅游市场迎来“开门红”。本文将从人次、收入、人均消费等维度，全面总结2026年春节假期旅游成绩单。 ©即梦AI 1 历年总结：全国旅游市场再创新高 经文化和旅游部数据中心测算，2026年春节假期，全国国内出游5.96亿人次，较2025年春节假日8天增加0.95亿人次；国内出游总花费80"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "cls": "A",
+   "name": "中国演出行业协会",
+   "tier": "G2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.capa.com.cn/",
+   "evidence": [
+    {
+     "title": "上半年演出市场活力足 - 中国能源报",
+     "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202607/25/content_30170944.html",
+     "via": "snippet",
+     "hit": [
+      "演出"
+     ]
+    },
+    {
+     "title": "票房同比增长9.41%!上半年全国演出市场发展简报出炉|演艺|剧场|演唱会|音乐节_网易订阅",
+     "url": "https://www.163.com/dy/article/L2KKQDJE05129QAF.html",
+     "via": "snippet",
+     "hit": [
+      "演出"
+     ]
+    },
+    {
+     "title": "2026 年上半年 全国 营业性 演出 票房收入超304亿元,同比增长9.41%_央广网",
+     "url": "https://www.so.com/link?m=wx7JqOTqM1UHxV%2Fs92ql%2FFXRiqhEiR6JDEVPU1xRrOp%2FgsiYXPMRWNQuNnM1KKSx3xMBaIALZaNWhU6Zy8ZExzEAbBAELWF%2FEnQEvsJogES9OGlWvM2qRC%2FQCtDr",
+     "via": "snippet",
+     "hit": [
+      "演出"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "cls": "A",
+   "name": "中国饭店与餐饮协会",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": [
+    {
+     "title": "报告发布 | 《2026年中国酒店业发展报告》重磅发布_中国饭店协会",
+     "url": "https://www.chinahotel.org.cn/articles/17733",
+     "via": "snippet",
+     "hit": [
+      "酒店"
+     ]
+    },
+    {
+     "title": "报告发布 | 《2026年中国酒店业发展报告》重磅发布_中国饭店协会",
+     "url": "https://www.chinahotel.org.cn/articles/17733",
+     "via": "fulltext",
+     "hit": [
+      "酒店"
+     ],
+     "snippet": "报告发布 | 《2026年中国酒店业发展报告》重磅发布_中国饭店协会                中国饭店协会       入会申请   会员登录   英文           搜 索                     首页         关于协会     会长致辞 协会简介 协会章程 领导机构 联系方式         "
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "cls": "A",
+   "name": "2026中国酒店集团及品牌发展报告",
+   "tier": "Y2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.chinahotel.org.cn/articles/17734",
+   "evidence": [
+    {
+     "title": "2026中国酒店集团及品牌发展报告",
+     "url": "https://www.chinahotel.org.cn/articles/17734",
+     "via": "snippet",
+     "hit": [
+      "前50"
+     ]
+    },
+    {
+     "title": "报告发布 | 《2026中国酒店集团及品牌发展报告》正式发布",
+     "url": "https://www.chinahotel.org.cn/articles/17734",
+     "via": "fulltext",
+     "hit": [
+      "前50"
+     ],
+     "snippet": "，揭示头部企业的战略动向与行业竞争格局，以及豪华、高端、中端和经济型连锁酒店的市场动态，揭示不同细分市场的增长潜力，并对各省市酒店类住宿业的发展趋势进行详细分析。   2026中国前50家酒店集团规模       一、连锁酒店市场稳健增长，头部集团马太效应凸显，存量博弈特征渐显   截至2025年12月31日，我国连锁酒店家数达10.63万家，连锁酒店客房总规模约783.18万间，同比增长75.94万间，增幅达10.74%，连锁酒店市场继续保持增长态势。规模前50家酒店集团营业客房"
+    },
+    {
+     "title": "2026中国酒店集团及品牌发展报告-研究报告正文 _ 数据中心 _ 东方财富网",
+     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202608211828234376",
+     "via": "fulltext",
+     "hit": [
+      "前50"
+     ],
+     "snippet": "75.94万间，增幅为10.74%，我国连锁酒店市场继续保持增长态势。       2.从结构性分析，我国连锁酒店市场中的头部企业增长仍较快。截至2025年12月31日， 我国规模前50家酒店集团营业客房总数约594万间，相比疫情前的2019年增长约271万间；相比2024年度客房增长约55万间，增幅为10.23%。大中型酒店集团通过保持较快增长，为国家稳经济、稳就业积极贡献力量。按照每100间房提供30人就业的比例大致测算，2025年这些大中型酒店集团为近178.3万人提供了就业"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "cls": "B",
+   "name": "STR Global CoStar",
+   "tier": "O2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": [
+    {
+     "title": "STR上调2026年全球酒店业增长预期：RevPAR预计提升4.4%，行业迎来稳健发展新纪元 | xiexieTrip",
+     "url": "https://xiexietrip.com/news/str-2026-hotel-revpar-forecast/",
+     "via": "snippet",
+     "hit": [
+      "RevPAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "cls": "B",
+   "name": "清华浩华 Horwath HTL",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.horwathhtl.com/",
+   "evidence": [
+    {
+     "title": "《厚海发布｜Msi·2026年第四季度中国酒店市场景气调查报告》 - 酒店管理,酒店咨询,酒店投资,战略咨询,浩华,浩华管理顾问公司 ...",
+     "url": "https://horwathhtl-cn.com/publications/89/%E3%80%8A%E5%8E%9A%E6%B5%B7%E5%8F%91%E5%B8%83%EF%BD%9CMSI%C2%B72026%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%BA%A6%E4%B8",
+     "via": "snippet",
+     "hit": [
+      "景气"
+     ]
+    },
+    {
+     "title": "2026年第三季度中国酒店市场景气调查报告 | PDF - Scribd",
+     "url": "https://www.scribd.com/document/1068516850/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E9%85%92%E5%BA%97%E5%B8%82%E5%9C%BA%E6%99%AF%E6%B",
+     "via": "snippet",
+     "hit": [
+      "景气"
+     ]
+    },
+    {
+     "title": "2026q4酒店景气报告：全国-22，华南唯一正值｜浩华",
+     "url": "https://www.sgpjbg.com.cn/labelsyh/zhongguojiudianshichangjingqidiaochabaogao2026q4/1/7726970.html",
+     "via": "snippet",
+     "hit": [
+      "景气"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "cls": "B",
+   "name": "HVS",
+   "tier": "G2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": [
+    {
+     "title": "Asia | Beijing | HVS Hotel Valuation Index | HVS",
+     "url": "https://hvi.hvs.com/market/asia/Beijing",
+     "via": "snippet",
+     "hit": [
+      "HVS"
+     ]
+    },
+    {
+     "title": "HVS | Market Snapshot: Asia Pacific 2026",
+     "url": "https://www.hvs.com/article/10588/market-snapshot-asia-pacific-2026/",
+     "via": "snippet",
+     "hit": [
+      "HVS"
+     ]
+    },
+    {
+     "title": "HVS | Market Insights",
+     "url": "https://www.hvs.com/marketreviews/region/asia",
+     "via": "snippet",
+     "hit": [
+      "HVS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "cls": "B",
+   "name": "CBRE 世邦魏理仕",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "https://www.cbre.com/",
+   "evidence": [
+    {
+     "title": "Hotel RevPAR Growth Accelerates on Strong Q3 Demand - CBRE",
+     "url": "https://www.cbre.com/insights/figures/q3-2026-us-hotel-figures",
+     "via": "snippet",
+     "hit": [
+      "RevPAR"
+     ]
+    },
+    {
+     "title": "美洲托底，中国疲软，翻牌占比扩大｜2026年Q3国际酒店集团财报解读_RevPAR_全球_大中华区",
+     "url": "https://www.sohu.com/a/1097473620_121211405",
+     "via": "snippet",
+     "hit": [
+      "RevPAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "cls": "B",
+   "name": "JLL 仲量联行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://www.jll.com.cn/",
+   "evidence": []
+  },
+  {
+   "id": "B6",
+   "cls": "B",
+   "name": "戴德梁行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://www.cushmanwakefield.com.cn/",
+   "evidence": []
+  },
+  {
+   "id": "C1",
+   "cls": "C",
+   "name": "迈点研究院 MBI",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.meadin.com/",
+   "evidence": []
+  },
+  {
+   "id": "C2",
+   "cls": "C",
+   "name": "环球旅讯 TravelDaily",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.traveldaily.cn/",
+   "evidence": [
+    {
+     "title": "2026环球旅讯住宿业峰会：存量变局下，住宿业的下一程怎么走？",
+     "url": "https://news.qq.com/rain/a/20260923A0BTRK00",
+     "via": "fulltext",
+     "hit": [
+      "RevPAR"
+     ],
+     "snippet": "中高端赛道， 亚朵集团 大住宿事业群 HBG 总裁兼集团联合首席财务官吴健锋与环球旅讯合伙人兼首席内容官彭涵围绕《体验破卷，中高端如何突围？》展开对话。 当产品同质化、价格内卷与 RevPAR 压力持续凸显，酒店品牌竞争正从“睡好觉”转向经营长期用户关系。亚朵的实践指向一个关键趋势：产品驱动正在让位于用户价值驱动。 （彭涵、吴健锋） 上海锦江国际酒店股份有限公司副总裁钱康与李超展开《规模红利之后，中国酒店拼什么？》主题对话，探讨规模扩张见顶后，中国酒店集团下一阶段的核心竞争力与增长逻辑。"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "cls": "C",
+   "name": "Fastdata 极数",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "C4",
+   "cls": "C",
+   "name": "思瀚 未来智库",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "C5",
+   "cls": "C",
+   "name": "酒店资产报告",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "C6",
+   "cls": "C",
+   "name": "Booking.com Insights",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "D1",
+   "cls": "D",
+   "name": "携程",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.ctrip.com/",
+   "evidence": [
+    {
+     "title": "【 携程 酒店】酒店预订,酒店价格查询,宾馆住宿推荐,网上订酒店",
+     "url": "https://hotels.ctrip.com/domestic/index.aspx",
+     "via": "snippet",
+     "hit": [
+      "住宿"
+     ]
+    },
+    {
+     "title": "携程 网机票预订，网上订机票，酒店旅游度假概况【 携程 ...",
+     "url": "https://pages.ctrip.com/public/ctripab/abctrip.htm",
+     "via": "fulltext",
+     "hit": [
+      "住宿"
+     ],
+     "snippet": "携程集团(Trip.com Group)  是全球领先的一站式旅行平台，公司旗下的平台可面向全球用户提供一套完整的旅行产品、 服务及差异化的旅行内容。集团能够提供超过120万种全球住宿服务，480多家国际航空公司，以及超过31万项目的地内活动。并与超过3万家其他合作伙伴一起满足客户不断变化的需求。     对于中国游客而言，以及对于越来越多的世界各地的游客而言， 携程是其可值得信赖的旅行平台，用户可以通过携程的平台进行任何类型的旅行预订，包括从目的地内活动、周末短假及短途旅行，到"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "cls": "D",
+   "name": "美团",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://www.meituan.com/",
+   "evidence": []
+  },
+  {
+   "id": "D3",
+   "cls": "D",
+   "name": "飞猪",
+   "tier": "R2",
+   "results": 2,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "D4",
+   "cls": "D",
+   "name": "Booking.com",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "D5",
+   "cls": "D",
+   "name": "Airbnb AirDNA",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "D6",
+   "cls": "D",
+   "name": "Booking Insights",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "E1",
+   "cls": "E",
+   "name": "文化和旅游部",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 0,
+   "direct_ok": true,
+   "direct_url": "https://www.mct.gov.cn/",
+   "evidence": [
+    {
+     "title": "文化和旅游部",
+     "url": "https://www.mct.gov.cn/",
+     "via": "snippet",
+     "hit": [
+      "出游"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "cls": "E",
+   "name": "国家统计局",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": true,
+   "direct_url": "https://www.stats.gov.cn/",
+   "evidence": []
+  },
+  {
+   "id": "E3",
+   "cls": "E",
+   "name": "去哪儿",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.qunar.com/",
+   "evidence": [
+    {
+     "title": "去哪儿",
+     "url": "https://www.qunar.com/",
+     "via": "snippet",
+     "hit": [
+      "酒店"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "cls": "E",
+   "name": "商务部",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://www.mofcom.gov.cn/",
+   "evidence": [
+    {
+     "title": "商务部",
+     "url": "https://www.mofcom.gov.cn/",
+     "via": "snippet",
+     "hit": [
+      "服务贸易"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "cls": "E",
+   "name": "税务总局",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.chinatax.gov.cn/",
+   "evidence": [
+    {
+     "title": "税务总局",
+     "url": "https://www.chinatax.gov.cn/",
+     "via": "snippet",
+     "hit": [
+      "增值税"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E6",
+   "cls": "E",
+   "name": "交通运输部",
+   "tier": "G2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.mot.gov.cn/",
+   "evidence": [
+    {
+     "title": "深度*行业*交通运输行业周报：2026年国庆假期客流总量总体平稳 铁路客运量同比增长12.7% 民航客运量与去年持平",
+     "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/industry/rptid/845042711985/index.phtml",
+     "via": "snippet",
+     "hit": [
+      "客运量"
+     ]
+    },
+    {
+     "title": "国庆铁路日均客运量增长12.7%，高铁自驾分流下民航量平价升",
+     "url": "https://finance.sina.com.cn/roll/2026-10-08/doc-iniuphpf7667317.shtml",
+     "via": "snippet",
+     "hit": [
+      "客运量"
+     ]
+    },
+    {
+     "title": "交通运输行业周报：2026年国庆假期客流总量总体平稳 铁路客运量同比增长12.7% 民航客运量与去年持平",
+     "url": "https://stock.hexun.com/2026-10-11/225102725.html",
+     "via": "snippet",
+     "hit": [
+      "客运量"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "cls": "F",
+   "name": "淮景数据库",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "F2",
+   "cls": "F",
+   "name": "浩华 DAST",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "F3",
+   "cls": "F",
+   "name": "酒店之家 HotelBank",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": [
+    {
+     "title": "40万+酒店贴身肉搏，如何生死突围?|2026中国酒店投资白皮书发布",
+     "url": "https://news.qq.com/rain/a/20260402A03N9R00",
+     "via": "fulltext",
+     "hit": [
+      "酒店之家"
+     ],
+     "snippet": "生长的增量时代进入了贴身肉搏的存量时代。面对存量博弈的下半场，结构性红利在哪里?增长的核心逻辑如何演变?价值洼地存在哪个城市?2026年酒店投资究竟路在何方? 2026年4月1日，酒店之家于2026 酒店流量与品牌 IP 营销论坛重磅发布《2026年中国酒店投资白皮书》，通过40万+酒店数据分析，300+城市深度扫描，从 存量格局、经营状况、用户结构、开业流向、连锁进程 五大投资维度全面剖析2025年酒店行业发展脉络，旨在为酒店从业者提供一份兼具宏观视野与落地参考的决策指南，在复杂多"
+    },
+    {
+     "title": "40万+酒店贴身肉博，如何生死突围？| 2026中国酒店投资白皮书发布",
+     "url": "https://m.traveldaily.cn/article/189641/",
+     "via": "fulltext",
+     "hit": [
+      "酒店之家"
+     ],
+     "snippet": " 原创 内容合作 快讯 报告 活动 企业服务 行业图谱 English 寻求报道 搜索 旅游科技 企业动态 40万+酒店贴身肉博，如何生死突围？| 2026中国酒店投资白皮书发布 酒店之家 2026-04-02 14:47 从价格驱动到服务认同 过去五年，中国酒店市场在波动中完成了深刻的格局重塑。从野蛮生长的增量时代进入了贴身肉搏的存量时代。面对存量博弈的下半场，结构性红利在哪里？增长的核心逻辑如何演变？价值洼地存在哪个城市？2026年酒店投资究竟路在何方？    2026年4月1日"
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "cls": "G",
+   "name": "第一财经 一财有看投",
+   "tier": "R2",
+   "results": 7,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://www.yicai.com/",
+   "evidence": []
+  },
+  {
+   "id": "G2",
+   "cls": "G",
+   "name": "DT 理财中心",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "G3",
+   "cls": "G",
+   "name": "36氪 虎嗅",
+   "tier": "Y2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://36kr.com/",
+   "evidence": [
+    {
+     "title": "酒店 业 2026 生死战:一场 时间革命 掀翻 行业 洗牌,谁能活下来?_核心_重构_品牌",
+     "url": "https://www.so.com/link?m=zSQ%2F9MpIRFcaRBV3R1LQCU6eYF1yduRr7e9WTC%2Bfx0Td9nWHkHhbyHxsRXm2ksJCa7vOOlelaagnrKKLMOwO6IlgVo6r9q1xqW0fRx0IKWTMo7AJQuqIi6Fufm3UVpa9fp",
+     "via": "snippet",
+     "hit": [
+      "酒店"
+     ]
+    },
+    {
+     "title": "2026 年 酒店 业形势如何_市场_ 行业 _需求",
+     "url": "https://www.so.com/link?m=z2oLLOuv2J6DD1e9RcCtnUBJP16d3Z830pbezyFCTdEuU%2B%2FKH%2FafzOR6D8%2FS48UOpHii3f5nQGMzn5MrWDMVK%2BBKMFZe%2B2UQ4CotkPxAU6yDgYOqeYb%2FpD1l",
+     "via": "snippet",
+     "hit": [
+      "酒店"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G4",
+   "cls": "G",
+   "name": "经济观察报 21世纪经济报道",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.eeo.com.cn/",
+   "evidence": []
+  },
+  {
+   "id": "H1",
+   "cls": "H",
+   "name": "中信建投",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": true,
+   "direct_url": "https://www.csc108.com/",
+   "evidence": []
+  },
+  {
+   "id": "H2",
+   "cls": "H",
+   "name": "中金公司",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.cicc.com/",
+   "evidence": []
+  },
+  {
+   "id": "H3",
+   "cls": "H",
+   "name": "国信证券",
+   "tier": "R2",
+   "results": 0,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "H4",
+   "cls": "H",
+   "name": "华泰证券",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "H5",
+   "cls": "H",
+   "name": "高盛",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "H6",
+   "cls": "H",
+   "name": "Wind 资讯",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "H7",
+   "cls": "H",
+   "name": "Bloomberg",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "I1",
+   "cls": "I",
+   "name": "锦江酒店",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.jinjianghotels.com.cn/",
+   "evidence": []
+  },
+  {
+   "id": "I2",
+   "cls": "I",
+   "name": "华住集团",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": false,
+   "direct_url": "https://ir.hworld.com/",
+   "evidence": []
+  },
+  {
+   "id": "I3",
+   "cls": "I",
+   "name": "首旅酒店",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://www.btghg.com/",
+   "evidence": []
+  },
+  {
+   "id": "I4",
+   "cls": "I",
+   "name": "亚朵集团",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://ir.yaduo.com/",
+   "evidence": []
+  },
+  {
+   "id": "I5",
+   "cls": "I",
+   "name": "万豪国际",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": false,
+   "direct_url": "https://marriott.gcs-web.com/",
+   "evidence": []
+  },
+  {
+   "id": "I6",
+   "cls": "I",
+   "name": "希尔顿",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://ir.hilton.com/",
+   "evidence": []
+  },
+  {
+   "id": "I7",
+   "cls": "I",
+   "name": "凯悦",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "https://investors.hyatt.com/",
+   "evidence": []
+  },
+  {
+   "id": "I8",
+   "cls": "I",
+   "name": "洲际 IHG",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": true,
+   "direct_url": "https://www.ihgplc.com/",
+   "evidence": []
+  },
+  {
+   "id": "I9",
+   "cls": "I",
+   "name": "雅高",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.accor.com/",
+   "evidence": []
+  },
+  {
+   "id": "I10",
+   "cls": "I",
+   "name": "格林 东呈 君亭",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J1",
+   "cls": "J",
+   "name": "普华永道 PwC",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J2",
+   "cls": "J",
+   "name": "德勤 Deloitte",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J3",
+   "cls": "J",
+   "name": "毕马威 KPMG",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J4",
+   "cls": "J",
+   "name": "安永 EY",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J5",
+   "cls": "J",
+   "name": "工商银行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J6",
+   "cls": "J",
+   "name": "中国银行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 1,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J7",
+   "cls": "J",
+   "name": "招商银行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "J8",
+   "cls": "J",
+   "name": "交通银行",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "K1",
+   "cls": "K",
+   "name": "交易所披露",
+   "tier": "O2",
+   "results": 1,
+   "fetched": 0,
+   "direct_ok": true,
+   "direct_url": "https://www.sse.com.cn/",
+   "evidence": [
+    {
+     "title": "交易所披露",
+     "url": "https://www.sse.com.cn/",
+     "via": "snippet",
+     "hit": [
+      "REITs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "cls": "K",
+   "name": "上市公司定期报告",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.cninfo.com.cn/",
+   "evidence": []
+  },
+  {
+   "id": "K3",
+   "cls": "K",
+   "name": "资产评估机构",
+   "tier": "R2",
+   "results": 0,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "K4",
+   "cls": "K",
+   "name": "券商研究 交易数据库",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "L1",
+   "cls": "L",
+   "name": "中国产权交易所",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "http://www.s产权.cn/",
+   "evidence": []
+  },
+  {
+   "id": "L2",
+   "cls": "L",
+   "name": "资产平台",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "L3",
+   "cls": "L",
+   "name": "酒店资产报告",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "L4",
+   "cls": "L",
+   "name": "戴德梁行交易数据库",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "L5",
+   "cls": "L",
+   "name": "仲量联行投资市场",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "L6",
+   "cls": "L",
+   "name": "世邦魏理仕投资市场",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "M1",
+   "cls": "M",
+   "name": "PwC 私募信贷调查",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "M2",
+   "cls": "M",
+   "name": "中国证券投资基金业协会",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.amac.org.cn/",
+   "evidence": [
+    {
+     "title": "中国证券投资基金业协会",
+     "url": "https://www.amac.org.cn/",
+     "via": "snippet",
+     "hit": [
+      "流动性错配"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "cls": "M",
+   "name": "Trepp 酒店 CMBS",
+   "tier": "R2",
+   "results": 0,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "M4",
+   "cls": "M",
+   "name": "Crittenden 贷款方展望",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "M5",
+   "cls": "M",
+   "name": "券商资产证券化研报",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "M6",
+   "cls": "M",
+   "name": "中国酒店抵押贷 信托实际口径",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "",
+   "evidence": []
+  },
+  {
+   "id": "N1",
+   "cls": "N",
+   "name": "公共资源交易中心 酒店工程招标",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://www.ccgp.gov.cn/",
+   "evidence": []
+  },
+  {
+   "id": "N2",
+   "cls": "N",
+   "name": "政府采购网 酒店",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": false,
+   "direct_url": "https://www.ccgp.gov.cn/",
+   "evidence": []
+  },
+  {
+   "id": "N3",
+   "cls": "N",
+   "name": "酒店供应链 造价",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.meadin.com/",
+   "evidence": []
+  },
+  {
+   "id": "N4",
+   "cls": "N",
+   "name": "品牌方技术标准公开",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.ihgplc.com/",
+   "evidence": []
+  },
+  {
+   "id": "O1",
+   "cls": "O",
+   "name": "招聘薪资 酒店岗位",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.meadin.com/mdgeoy/301146.html",
+   "evidence": [
+    {
+     "title": "招聘薪资 酒店岗位",
+     "url": "https://www.meadin.com/mdgeoy/301146.html",
+     "via": "snippet",
+     "hit": [
+      "薪资"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O2",
+   "cls": "O",
+   "name": "酒店用品上市公司",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://data.eastmoney.com/bbsj/",
+   "evidence": [
+    {
+     "title": "酒店用品上市公司",
+     "url": "https://data.eastmoney.com/bbsj/",
+     "via": "snippet",
+     "hit": [
+      "毛利率"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O3",
+   "cls": "O",
+   "name": "餐饮供应链上市公司",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.meadin.com/",
+   "evidence": []
+  },
+  {
+   "id": "O4",
+   "cls": "O",
+   "name": "OTA 酒店级 明细",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://www.ctrip.com/",
+   "evidence": []
+  },
+  {
+   "id": "P1",
+   "cls": "P",
+   "name": "文旅部 标准与规范",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://std.samr.gov.cn/",
+   "evidence": [
+    {
+     "title": "文旅部 标准与规范",
+     "url": "https://std.samr.gov.cn/",
+     "via": "snippet",
+     "hit": [
+      "标准"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "cls": "P",
+   "name": "四川文旅 统计",
+   "tier": "O2",
+   "results": 7,
+   "fetched": 2,
+   "direct_ok": true,
+   "direct_url": "https://wlt.sc.gov.cn/",
+   "evidence": [
+    {
+     "title": "四川文旅 统计",
+     "url": "https://wlt.sc.gov.cn/",
+     "via": "snippet",
+     "hit": [
+      "四川"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "cls": "P",
+   "name": "成都 文旅 酒店数据",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": false,
+   "direct_url": "https://cdct.gov.cn/",
+   "evidence": []
+  },
+  {
+   "id": "P4",
+   "cls": "P",
+   "name": "国家统计局 住宿业 产能",
+   "tier": "R2",
+   "results": 6,
+   "fetched": 0,
+   "direct_ok": true,
+   "direct_url": "https://www.stats.gov.cn/",
+   "evidence": []
+  }
+ ]
+}

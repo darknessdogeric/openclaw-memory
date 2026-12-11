@@ -1,0 +1,634 @@
+[
+ {
+  "id": "A1",
+  "cls": "A",
+  "name": "中国旅游饭店业协会 CHART",
+  "ok": true,
+  "url": "https://www.ctaweb.org.cn/gongzuodongtai/10451.html",
+  "len": 1253,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "A2",
+  "cls": "A",
+  "name": "中国饭店协会 CHIDA",
+  "ok": true,
+  "url": "https://www.chinahotel.org.cn/",
+  "len": 14638,
+  "hit": [],
+  "nums": [
+   "美食发展大会及7场平行会议和25场特色活动，汇聚全国餐饮及产业链上下游企业300余家，依托综合产值超800亿元",
+   "的南海食品康养产业集群链接全国餐饮市场，累计吸引市民游客超35万",
+   "党要管党，才能管好党；从严治党，才能治好党。对我们这样一个拥有8500多万党员、在一个13亿",
+   "美食发展大会及7场平行会议和25场特色活动，汇聚全国餐饮及产业链上下游企业300余家，依托综合产值超800亿元",
+   "的南海食品康养产业集群链接全国餐饮市场，累计吸引市民游客超35万"
+  ]
+ },
+ {
+  "id": "A3",
+  "cls": "A",
+  "name": "中国旅游协会",
+  "ok": false,
+  "url": "https://wwwcta.org.cn/"
+ },
+ {
+  "id": "A4",
+  "cls": "A",
+  "name": "中国演出行业协会",
+  "ok": true,
+  "url": "https://www.capa.com.cn/",
+  "len": 8,
+  "hit": [
+   "演出"
+  ],
+  "nums": []
+ },
+ {
+  "id": "A6",
+  "cls": "A",
+  "name": "2026中国酒店集团及品牌发展报告",
+  "ok": true,
+  "url": "https://www.chinahotel.org.cn/articles/17734",
+  "len": 2676,
+  "hit": [
+   "前50"
+  ],
+  "nums": [
+   "2026中国前50家",
+   "截至2025年12月31日，我国连锁酒店家数达10.63万家，连锁酒店客房总规模约783.18万",
+   "间，同比增长75.94万间，增幅达10.74%，连锁酒店市场继续保持增长态势。规模前50家",
+   "酒店集团营业客房总数约594万间，相比疫情前的2019年增长约271万间；前10家酒店集团客房总数近465万",
+   "间，在连锁酒店市场占有率达59.38%"
+  ]
+ },
+ {
+  "id": "B2",
+  "cls": "B",
+  "name": "清华浩华 Horwath HTL",
+  "ok": true,
+  "url": "https://www.horwathhtl.com/",
+  "len": 16783,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "B4",
+  "cls": "B",
+  "name": "CBRE 世邦魏理仕",
+  "ok": false,
+  "url": "https://www.cbre.com/"
+ },
+ {
+  "id": "B5",
+  "cls": "B",
+  "name": "JLL 仲量联行",
+  "ok": false,
+  "url": "https://www.jll.com.cn/zh/trends-and-insights/research/china-real-estate-market-dynamics"
+ },
+ {
+  "id": "B6",
+  "cls": "B",
+  "name": "戴德梁行",
+  "ok": false,
+  "url": "https://www.cushmanwakefield.com.cn/zh-cn/insights"
+ },
+ {
+  "id": "C1",
+  "cls": "C",
+  "name": "迈点研究院 MBI",
+  "ok": true,
+  "url": "https://www.meadin.com/report/304134.html",
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "C2",
+  "cls": "C",
+  "name": "环球旅讯 TravelDaily",
+  "ok": true,
+  "url": "https://www.traveldaily.cn/",
+  "len": 3006,
+  "hit": [],
+  "nums": [
+   "服务 行业图谱 English 寻求报道 搜索 从四组“数据落差”看香港酒店业的发展趋势与机遇 暴增30%",
+   "环球旅讯李超：旅游业下一道护城河，在AI背后 从四组“数据落差”看香港酒店业的发展趋势与机遇 暴增30%",
+   "27环球旅讯全年活动日历，敬请期待！ 11-20 16:19 商旅&MICE 华住Q3净利润同比增长22.6%",
+   "，全年收入增速指引上调至9%-10% 第三季度收入为78亿元，同比增长11.3%",
+   "sor前路茫茫 转型困局 11-18 19:06 OTA 评论 飞猪双11：落在商家口袋里的钱，多了60%"
+  ]
+ },
+ {
+  "id": "C3",
+  "cls": "C",
+  "name": "Fastdata 极数",
+  "ok": false,
+  "url": "https://www.fastdata.cn/"
+ },
+ {
+  "id": "C4",
+  "cls": "C",
+  "name": "思瀚 未来智库",
+  "ok": false,
+  "url": "https://www.weizhi.info/"
+ },
+ {
+  "id": "C5",
+  "cls": "C",
+  "name": "酒店资产报告",
+  "ok": false,
+  "url": "https://www.hotelasset.cn/"
+ },
+ {
+  "id": "C6",
+  "cls": "C",
+  "name": "Booking.com Insights",
+  "ok": true,
+  "url": "https://partner.booking.com/",
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "D1",
+  "cls": "D",
+  "name": "携程",
+  "ok": true,
+  "url": "https://www.ctrip.com/",
+  "len": 132,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "D2",
+  "cls": "D",
+  "name": "美团",
+  "ok": true,
+  "url": "https://www.meituan.com/",
+  "len": 1744,
+  "hit": [],
+  "nums": [
+   "更多创造社会价值。 了解更多 下载美团App 最新动态 查看全部 美团2026年三季报：营收增长至1156亿元",
+   "，季度研发投入同比增长11.3%",
+   "位美团骑手在全国职工技能大赛斩获佳绩 四名美团骑手在第九届全国职工职业技能获佳绩，美团已分别发放3-6万元",
+   "合。 2026-11-18 2027美团洗浴指南：南北洗浴“比学赶超”，暖经济闯出四季大市场 29城177家"
+  ]
+ },
+ {
+  "id": "D3",
+  "cls": "D",
+  "name": "飞猪",
+  "ok": true,
+  "url": "https://www.fliggy.com/",
+  "len": 2167,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "D4",
+  "cls": "D",
+  "name": "Booking.com",
+  "ok": false,
+  "url": "https://ir.bookingholdings.com/"
+ },
+ {
+  "id": "D5",
+  "cls": "D",
+  "name": "Airbnb AirDNA",
+  "ok": true,
+  "url": "https://www.airbnb.com/",
+  "len": 17,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "E1",
+  "cls": "E",
+  "name": "文化和旅游部",
+  "ok": true,
+  "url": "https://www.mct.gov.cn/",
+  "len": 7799,
+  "hit": [
+   "出游"
+  ],
+  "nums": []
+ },
+ {
+  "id": "E2",
+  "cls": "E",
+  "name": "国家统计局",
+  "ok": true,
+  "url": "https://www.stats.gov.cn/",
+  "len": 14306,
+  "hit": [],
+  "nums": [
+   "2025年全国1%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%"
+  ]
+ },
+ {
+  "id": "E3",
+  "cls": "E",
+  "name": "去哪儿",
+  "ok": true,
+  "url": "https://www.qunar.com/",
+  "len": 46,
+  "hit": [
+   "酒店"
+  ],
+  "nums": []
+ },
+ {
+  "id": "E4",
+  "cls": "E",
+  "name": "商务部",
+  "ok": true,
+  "url": "https://www.mofcom.gov.cn/",
+  "len": 3677,
+  "hit": [
+   "服务贸易"
+  ],
+  "nums": [
+   "2026年1-10月全国吸收外资6069.3亿元",
+   "2026年1—10月 我国服务进出口总额63993.9亿元",
+   "2026年1—10月 我国企业承接服务外包合同额16396.4亿元",
+   "2026年1—10月 全国吸收外资6069.3亿元"
+  ]
+ },
+ {
+  "id": "E5",
+  "cls": "E",
+  "name": "税务总局",
+  "ok": false,
+  "url": "https://www.chinatax.gov.cn/chinatax/n810341/index.html"
+ },
+ {
+  "id": "E6",
+  "cls": "E",
+  "name": "交通运输部",
+  "ok": true,
+  "url": "https://www.mot.gov.cn/",
+  "len": 5816,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "F1",
+  "cls": "F",
+  "name": "淮景数据库",
+  "ok": false,
+  "url": "https://www.hoteldatabank.com/"
+ },
+ {
+  "id": "F2",
+  "cls": "F",
+  "name": "浩华 DAST",
+  "ok": true,
+  "url": "https://www.horwathhtl-cn.com/",
+  "len": 2136,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "F3",
+  "cls": "F",
+  "name": "酒店之家 HotelBank",
+  "ok": false,
+  "url": "https://www.hotelbank.cn/"
+ },
+ {
+  "id": "G1",
+  "cls": "G",
+  "name": "第一财经 一财有看投",
+  "ok": true,
+  "url": "https://www.yicai.com/",
+  "len": 10672,
+  "hit": [],
+  "nums": [
+   "特表示，新政府在“非常紧张”的时期就职，以色列议会的“对立气氛”体现出社会部分 23:57 纳指涨超1%",
+   "| 美股三大股指走高，纳指涨超1%，标普500指数涨0.66%，道指涨0.5%",
+   "拉国王金融区的多座大楼发动袭击，并要求上述地区的人员撤离。 23:48 美股三大指数走高 | 道指涨0.39%",
+   "，标普500指数涨0.49%，纳指涨0.8%。 23:39 纳斯达克中国金龙指数涨幅扩大至3%",
+   "| 百度集团、理想汽车涨超7%，小鹏汽车、蔚来涨超4%"
+  ]
+ },
+ {
+  "id": "G2",
+  "cls": "G",
+  "name": "DT 理财中心",
+  "ok": true,
+  "url": "https://www.yicai.com/news/",
+  "len": 1643,
+  "hit": [],
+  "nums": [
+   "。 昨天 21:41 AI需求爆发带火RISC-V，规模应用还有多远 RISC-V已占全球处理器市场25%",
+   "的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能。 昨天 19:41 全球抗疟资金缺口57.5亿",
+   "美元 现有资金仅满足2025年年度资金需求的38.2%",
+   "经对一些重要公告的汇总，供投资者参考。 昨天 18:35 龙虎榜丨机构今日抛售这23股，买入领先股份2.61亿元",
+   "共38只个股出现了机构的身影。 昨天 18:13 万"
+  ]
+ },
+ {
+  "id": "G3",
+  "cls": "G",
+  "name": "36氪 虎嗅",
+  "ok": true,
+  "url": "https://36kr.com/",
+  "len": 56,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "G4",
+  "cls": "G",
+  "name": "经济观察报 21世纪经济报道",
+  "ok": true,
+  "url": "https://www.eeo.com.cn/",
+  "len": 7296,
+  "hit": [],
+  "nums": [
+   "国泰万通金控股价报56.190美元 跌幅0.86%",
+   "费城半导体指数日内涨幅扩大至4%",
+   "艾伦建材推出最高4亿",
+   "安阳经济开发集团有限公司名下工商登记的河南旭阳光电科技有限公司33%",
+   "纳斯达克中国金龙指数涨幅扩大至3% 百度、理想涨超7%"
+  ]
+ },
+ {
+  "id": "H1",
+  "cls": "H",
+  "name": "中信建投",
+  "ok": true,
+  "url": "https://www.csc108.com/",
+  "len": 6,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "H2",
+  "cls": "H",
+  "name": "中金公司",
+  "ok": true,
+  "url": "https://www.cicc.com/",
+  "len": 2036,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "I1",
+  "cls": "I",
+  "name": "锦江酒店",
+  "ok": true,
+  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648607.PDF",
+  "len": 136394,
+  "hit": [],
+  "nums": [
+   "%PDF-1.7\n%",
+   "\u0016r7�\u0006L/����b�sU�`�\u001a�\u0005�rSh��)V��\u0001�ج���\u000fM��\u001d�]�/����0%",
+   "\u0001��\u0005��`�~�Ir�:Up�ЁJ�t��4>�\u0003c,��1�K�^ڝf*yW�3*��i(�ʡ8%",
+   "�����#���1%",
+   "����y��G\u0003G ���L�\u000fп1ad����� �����-�\u001bSB[�7L�'\u0007\u0003�һ1%"
+  ]
+ },
+ {
+  "id": "I2",
+  "cls": "I",
+  "name": "华住集团",
+  "ok": false,
+  "url": "https://ir.hworld.com/"
+ },
+ {
+  "id": "I3",
+  "cls": "I",
+  "name": "首旅酒店",
+  "ok": false,
+  "url": "https://www.btghg.com/"
+ },
+ {
+  "id": "I4",
+  "cls": "I",
+  "name": "亚朵集团",
+  "ok": false,
+  "url": "https://ir.yaduo.com/"
+ },
+ {
+  "id": "I5",
+  "cls": "I",
+  "name": "万豪国际",
+  "ok": false,
+  "url": "https://marriott.gcs-web.com/"
+ },
+ {
+  "id": "I6",
+  "cls": "I",
+  "name": "希尔顿",
+  "ok": true,
+  "url": "https://ir.hilton.com/",
+  "len": 4521,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "I7",
+  "cls": "I",
+  "name": "凯悦",
+  "ok": false,
+  "url": "https://investors.hyatt.com/"
+ },
+ {
+  "id": "I8",
+  "cls": "I",
+  "name": "洲际 IHG",
+  "ok": true,
+  "url": "https://www.ihgplc.com/",
+  "len": 9198,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "I9",
+  "cls": "I",
+  "name": "雅高",
+  "ok": true,
+  "url": "https://www.accor.com/",
+  "len": 5403,
+  "hit": [],
+  "nums": [
+   "ab FIND A JOB Open in a new tab Search AC 00.000€ 0.00%"
+  ]
+ },
+ {
+  "id": "K1",
+  "cls": "K",
+  "name": "交易所披露",
+  "ok": true,
+  "url": "https://www.sse.com.cn/",
+  "len": 5451,
+  "hit": [
+   "REITs"
+  ],
+  "nums": []
+ },
+ {
+  "id": "K2",
+  "cls": "K",
+  "name": "上市公司定期报告",
+  "ok": true,
+  "url": "https://www.cninfo.com.cn/",
+  "len": 5994,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "L1",
+  "cls": "L",
+  "name": "中国产权交易所",
+  "ok": false,
+  "url": "https://www.s产权.cn/"
+ },
+ {
+  "id": "M2",
+  "cls": "M",
+  "name": "中国证券投资基金业协会",
+  "ok": true,
+  "url": "https://www.amac.org.cn/",
+  "len": 17379,
+  "hit": [
+   "流动性错配"
+  ],
+  "nums": [
+   "关于注销上海弘骥美泰私募基金管理有限公司等4家",
+   "关于注销义乌市东霖资产管理有限公司等6家",
+   "关于注销广州恒晟资产管理有限公司等4家",
+   "关于注销上海龙龟投资管理有限公司等3家",
+   "关于注销深圳高申资产管理有限公司等2家"
+  ]
+ },
+ {
+  "id": "N1",
+  "cls": "N",
+  "name": "公共资源交易中心 酒店工程招标",
+  "ok": false,
+  "url": "https://www.ccgp.gov.cn/"
+ },
+ {
+  "id": "N2",
+  "cls": "N",
+  "name": "政府采购网 酒店",
+  "ok": false,
+  "url": "https://www.ccgp.gov.cn/"
+ },
+ {
+  "id": "N3",
+  "cls": "N",
+  "name": "酒店供应链 造价",
+  "ok": true,
+  "url": "https://www.meadin.com/",
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "N4",
+  "cls": "N",
+  "name": "品牌方技术标准公开",
+  "ok": true,
+  "url": "https://www.ihgplc.com/",
+  "len": 9198,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "O1",
+  "cls": "O",
+  "name": "招聘薪资 酒店岗位",
+  "ok": true,
+  "url": "https://www.meadin.com/mdgeoy/301146.html",
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "O2",
+  "cls": "O",
+  "name": "酒店用品上市公司",
+  "ok": true,
+  "url": "https://data.eastmoney.com/bbsj/",
+  "len": 9024,
+  "hit": [
+   "毛利率"
+  ],
+  "nums": []
+ },
+ {
+  "id": "O3",
+  "cls": "O",
+  "name": "餐饮供应链上市公司",
+  "ok": true,
+  "url": "https://www.meadin.com/",
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "O4",
+  "cls": "O",
+  "name": "OTA 酒店级 明细",
+  "ok": true,
+  "url": "https://www.ctrip.com/",
+  "len": 132,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "id": "P1",
+  "cls": "P",
+  "name": "文旅部 标准与规范",
+  "ok": true,
+  "url": "https://std.samr.gov.cn/",
+  "len": 5659,
+  "hit": [
+   "标准"
+  ],
+  "nums": []
+ },
+ {
+  "id": "P2",
+  "cls": "P",
+  "name": "四川文旅 统计",
+  "ok": true,
+  "url": "https://wlt.sc.gov.cn/",
+  "len": 5806,
+  "hit": [
+   "四川"
+  ],
+  "nums": []
+ },
+ {
+  "id": "P3",
+  "cls": "P",
+  "name": "成都 文旅 酒店数据",
+  "ok": false,
+  "url": "https://cdct.gov.cn/"
+ },
+ {
+  "id": "P4",
+  "cls": "P",
+  "name": "国家统计局 住宿业 产能",
+  "ok": true,
+  "url": "https://www.stats.gov.cn/",
+  "len": 14306,
+  "hit": [],
+  "nums": [
+   "2025年全国1%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%"
+  ]
+ }
+]
