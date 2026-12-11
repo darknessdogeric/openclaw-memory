@@ -2999,8 +2999,6 @@ def c83():
     return m.check(ROOT)
 
 
-if __name__ == "__main__":
-    sys.exit(run("--json" in sys.argv))
 # ---------------- C84 信源注册表分隔符纪律（2026-12-12） ----------------
 @check("C84", "信源注册表分隔符无冲突：证据与检索式内部用 ; 不用 |（管道分隔承载不了自身分隔符）",
        "Eric 2026-12-12：注册表用 | 分列，检索式与证据正则内部必须用 ; ；混用会导致证据被当成 URL，13 个源误判失败")
@@ -3028,3 +3026,8 @@ def c84():
     if bad:
         return False, "信源注册表分隔符冲突 %d 处: %s" % (len(bad), ", ".join(bad[:5])), bad
     return True, "信源注册表 %d 源，字段分隔符无冲突" % n, []
+
+
+if __name__ == "__main__":
+    sys.exit(run("--json" in sys.argv))
+
