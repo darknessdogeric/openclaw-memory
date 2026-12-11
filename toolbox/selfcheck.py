@@ -1488,11 +1488,31 @@ def c49():
     out_file = os.path.join(cache_dir, "cron_list.out.json")
     cache = os.path.join(cache_dir, "cron_list_cache.json")
     jobs, note = None, ""
+    # 2026-12-10 修：subprocess.run 内部会调 communicate()，在 Windows 上它必须等所有
+    # 继承句柄的孙进程退出；openclaw.cmd 的 node 孙进程挂死时 communicate() 永不返回
+    # → timeout 形同虚设：一个 CLI 挂死就能把整套自检拖死（本轮实测 17 分钟 0 字节）。
+    # 改为 Popen + wait(timeout) + taskkill 杀进程树，全程不调 communicate()。
+    _flags = (getattr(_sp, "CREATE_NO_WINDOW", 0)
+              | getattr(_sp, "CREATE_NEW_PROCESS_GROUP", 0))
     for _attempt in (1, 2):
+        _p = None
         try:
             with open(out_file, "wb") as fh:
-                _sp.run([CLI, "cron", "list", "--json"], stdout=fh, stderr=_sp.DEVNULL,
-                        timeout=20, creationflags=getattr(_sp, "CREATE_NO_WINDOW", 0))
+                _p = _sp.Popen([CLI, "cron", "list", "--json"], stdout=fh,
+                               stderr=_sp.DEVNULL, creationflags=_flags)
+            try:
+                _p.wait(timeout=20)
+            except Exception:
+                try:
+                    _sp.run(["taskkill", "/F", "/T", "/PID", str(_p.pid)],
+                            stdout=_sp.DEVNULL, stderr=_sp.DEVNULL, timeout=15)
+                except Exception:
+                    pass
+                try:
+                    _p.kill()
+                except Exception:
+                    pass
+                raise TimeoutError("openclaw CLI 20s 未返回（已杀进程树）")
             raw = open(out_file, "rb").read().decode("utf-8", "replace")
             jobs = _json.loads(raw).get("jobs", [])
             try:
@@ -2946,12 +2966,11 @@ def c81():
     return True, "评测集 %d 个（清单类豁免 %d），与语料零重叠" % (len(efiles), skipped), []
 
 
-if __name__ == "__main__":
-    sys.exit(run("--json" in sys.argv))
 # ---------------- C82 AHL 知识图谱在位且新鲜（2026-12-10） ----------------
 @check("C82", "AHL 知识图谱在位、规模达标且不过期（30 天）",
        "Eric 2026-12-10：把 AHL 的概念与源代码建成可随时调阅的图；图谱必须可被抽查，且不悄悄过期")
 def c82():
+    import time  # ★ 2026-12-10 补：缺此行报 name time is not defined，整条断言静默失能
     g = os.path.join(ROOT, "AHL项目", "_图谱", "ahl_graph.json")
     sp = os.path.join(ROOT, "AHL项目", "_图谱", "ahl_graph_stats.json")
     if not os.path.exists(g):
@@ -2969,3 +2988,16 @@ def c82():
     if n < 500:
         return False, "AHL 图谱规模异常：节点 %d（下限 500）" % n, []
     return True, "AHL 图谱在位：%d 节点 / %d 关系 / %d 社区 ｜ 距今 %.1f 天" % (n, s.get("links",0), s.get("communities",0), age), []
+# ---------------- C83 对外成品文本件不得残留模板占位符（2026-12-10） ----------------
+@check("C83", "对外成品文本件不得残留模板占位符（@@TOKEN@@ / __NAME__）",
+       "2026-12-05 实测：模板占位符忘了在 build() 里替换，图区渲染成字面量 __SVG__，而几何探针全绿 —— 探针不查内容在不在，这类坑只有交付层能自动咬住")
+def c83():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_c83_impl", os.path.join(ROOT, "toolbox", "_c83_impl.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.check(ROOT)
+
+
+if __name__ == "__main__":
+    sys.exit(run("--json" in sys.argv))

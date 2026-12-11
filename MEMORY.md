@@ -342,16 +342,16 @@
 **规则**: R26-R33
 # MEMORY.md - 长期记忆
 
-## ★ 当前状态指针（as-of 2026-12-10）
+## ★ 当前状态指针（as-of 2026-12-12）
 
 > 下方历史段落里的**数字是当时的快照，不代表现在**。本指针是现状唯一入口，超过 30 天未更新则断言 C75 报错。
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **81** 条（toolbox/selfcheck.py 内 @check 计数） |
-| 技能 | **123** 个含 SKILL.md（技能目录共 130 个） |
+| 自检断言 | **82** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **85** 条（self-improving/rules.md） |
-| KB 文件 | **2416** 件（anyi-ops-kb） |
+| KB 文件 | **2424** 件（anyi-ops-kb） |
 | 个人事实 | memory/user-baseline-facts.md（as-of 2026-12-07） |
 
 ---

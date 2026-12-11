@@ -1,0 +1,94 @@
+:root{--bg:#F7F4EE;--card:#FFF;--line:#E2D9C6;--ink:#191612;--mut:#6B6252;
+--red:#A82A26;--red2:#B3272D;--gold:#B08A46;--green:#2E7D5B;--blue:#3A6B8A;--pad:48px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+.fit{width:1080px;position:relative;overflow:hidden}
+.page{width:1080px;padding:var(--pad) var(--pad) 24px;position:absolute;left:0;top:0;transform-origin:50% 0;background:transparent}
+.kicker{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;letter-spacing:.1em;color:var(--red);font-weight:700}
+.kicker .r{letter-spacing:.03em;font-weight:600;color:var(--mut);font-size:13px}
+.rule{height:4px;background:var(--red2);margin:11px 0 0;width:92px}
+h1{font-size:56px;line-height:1.38;letter-spacing:.01em;margin:16px 0 0;font-weight:900}
+h1 .b{color:var(--red2)}
+h1 .dim{color:var(--mut);font-weight:800}
+.lede{font-size:18.5px;line-height:1.66;color:var(--mut);margin:14px 0 0}
+.lede b{color:var(--ink)}
+h2{font-size:23px;line-height:1.36;font-weight:900;margin:0;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:7px;height:22px;background:var(--red2);display:inline-block;flex:none}
+h2 .note{margin-left:auto;font-size:12px;color:var(--mut);font-weight:500}
+.sec{margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:13px 15px 14px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--red2)}
+.card.plain::before{display:none}
+.card.g::before{background:var(--green)}
+.card.b::before{background:var(--blue)}
+.card.o::before{background:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:13px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:10px 11px}
+.kpi .n{font-size:33px;font-weight:900;line-height:1.1;color:var(--red2)}
+.kpi .n small{font-size:15px;font-weight:800}
+.kpi .t{font-size:13px;line-height:1.46;color:var(--mut);margin-top:6px}
+.kpi .s{font-size:11px;color:#9A907E;margin-top:3px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:11px}
+.old{background:#F2EDE2;border:1px dashed #C9BEA6;border-radius:3px;padding:10px 12px}
+.old .h{font-size:12px;font-weight:800;color:#8A7F6B;letter-spacing:.06em;margin-bottom:5px}
+.old .b{font-size:15px;line-height:1.6;color:#6B6252}
+.new{background:var(--card);border:1px solid var(--red2);border-radius:3px;padding:10px 12px}
+.new .h{font-size:12px;font-weight:800;color:var(--red2);letter-spacing:.06em;margin-bottom:5px}
+.new .b{font-size:15px;line-height:1.6;color:var(--ink)}
+.new .b b{color:var(--red2)}
+.tier{width:100%;border-collapse:collapse;margin-top:10px;background:var(--card);border:1px solid var(--line)}
+.tier th{background:#EFE9DB;font-size:12.5px;font-weight:800;color:#5C5344;text-align:left;padding:8px 9px;border-bottom:1px solid var(--line)}
+.tier td{font-size:13.5px;line-height:1.55;padding:9px 9px;border-bottom:1px solid #F0EADC;vertical-align:top}
+.tier tr:last-child td{border-bottom:none}
+.tier td.t{font-weight:800;color:var(--red2);white-space:nowrap}
+.tier td.g{font-weight:800;color:var(--green);white-space:nowrap}
+.tier td.o{font-weight:800;color:var(--blue);white-space:nowrap}
+.tier .mut{color:var(--mut)}
+.bars{display:flex;flex-direction:column;gap:7px;margin-top:10px}
+.bar{display:grid;grid-template-columns:96px 1fr 62px;align-items:center;gap:8px;font-size:12.5px}
+.bar .lb{font-weight:800;color:#5C5344}
+.bar .tr{height:19px;background:#EDE7D9;border-radius:2px;overflow:hidden}
+.bar .fl{height:100%;background:var(--red2)}
+.bar .fl.g{background:var(--green)}
+.bar .fl.b{background:var(--blue)}
+.bar .vl{font-weight:800;color:var(--ink);text-align:right;font-size:12px}
+.note{font-size:12px;line-height:1.6;color:#8A8071;margin-top:10px}
+.foot{margin-top:18px;padding-top:11px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end;font-size:11px;color:#8A8071;line-height:1.5}
+.foot b{color:var(--red2);font-weight:800}
+ul.li{list-style:none;margin-top:8px}
+ul.li li{font-size:14.5px;line-height:1.62;padding-left:16px;position:relative;margin-bottom:7px;color:#3A352C}
+ul.li li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--red2);border-radius:1px}
+ul.li li b{color:var(--red2)}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:2px;margin-right:5px;vertical-align:1px}
+.tag.new{background:var(--red2);color:#fff}
+.tag.old{background:#C9BEA6;color:#fff}
+.tag.g{background:var(--green);color:#fff}
+.tag.b{background:var(--blue);color:#fff}
+.page.p3{padding:32px var(--pad) 20px}
+.page.p3 h1{font-size:40px;line-height:1.34;margin:11px 0 0}
+.page.p3 .lede{font-size:14.5px;line-height:1.55;margin:9px 0 0}
+.page.p3 .kicker{font-size:12px}
+.page.p3 .kicker .r{font-size:11px}
+.page.p3 .rule{margin:8px 0 0;height:3px}
+.page.p3 .sec{margin-top:15px}
+.page.p3 h2{font-size:19px;line-height:1.3}
+.page.p3 h2::before{height:18px;width:6px}
+.page.p3 h2 .note{font-size:10.5px}
+.page.p3 .kpis{gap:7px;margin-top:9px}
+.page.p3 .kpi{padding:8px 9px}
+.page.p3 .kpi .n{font-size:25px}
+.page.p3 .kpi .t{font-size:11.5px;line-height:1.42;margin-top:4px}
+.page.p3 .kpi .s{font-size:10px}
+.page.p3 .row{gap:8px;margin-top:8px}
+.page.p3 .old,.page.p3 .new{padding:8px 10px}
+.page.p3 .old .b,.page.p3 .new .b{font-size:12.5px;line-height:1.5}
+.page.p3 .old .h,.page.p3 .new .h{font-size:11px;margin-bottom:4px}
+.page.p3 .card{padding:9px 11px 10px}
+.page.p3 .card .b{font-size:12.5px;line-height:1.55}
+.page.p3 ul.li li{font-size:12.5px;line-height:1.52;margin-bottom:5px}
+.page.p3 .tier th{font-size:11px;padding:6px 7px}
+.page.p3 .tier td{font-size:11.5px;line-height:1.45;padding:6px 7px}
+.page.p3 .note{font-size:10.5px;line-height:1.5;margin-top:7px}
+.page.p3 .foot{margin-top:12px;padding-top:9px;font-size:10px}
+.page.p3 .foot .it{text-align:right}
