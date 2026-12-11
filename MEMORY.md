@@ -348,7 +348,7 @@
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **82** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 自检断言 | **83** 条（toolbox/selfcheck.py 内 @check 计数） |
 | 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **85** 条（self-improving/rules.md） |
 | KB 文件 | **2424** 件（anyi-ops-kb） |

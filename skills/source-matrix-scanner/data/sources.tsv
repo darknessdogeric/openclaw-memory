@@ -1,93 +1,93 @@
-# 信源注册表 v2.0 | id|类|名称|检索式(分号分隔)|必含证据(正则,分号分隔)|
-# 检索式用于自动巡检；必含证据用于判定「取得原文」而非仅摘要。
+# 信源注册表 v2.1 | id|类|名称|检索式(分号分隔)|必含证据(分号分隔)|直连URL|备用URL(逗号分隔)
+# 纪律：字段分隔符是 | ，因此检索式与证据正则内部一律用 ; 分隔，绝不可用 |。
 ---
-A1|A|中国旅游饭店业协会 CHART|2026 酒店业经营走势分析 报告 CHART;2026年第四季度 中国酒店业经营走势|RevPAR|https://www.ctaweb.org.cn/gongzuodongtai/10451.html|ADR
-A2|A|中国饭店协会 CHIDA|2026中国酒店业发展报告 连锁化率;2026中国酒店集团及品牌发展报告|连锁化率|https://www.chinahotel.org.cn/|门店
-A3|A|中国旅游协会|2026 假期 旅游 消费 统计 旅游协会|出游|https://wwwcta.org.cn/|花费
-A4|A|中国演出行业协会|2026 全国演出市场简报|演出|https://www.capa.com.cn/|场次
-A5|A|中国饭店与餐饮协会|中国饭店与餐饮协会 2026 报告|酒店||报告
-A6|A|2026中国酒店集团及品牌发展报告|中国酒店集团及品牌发展报告 2026 前50 营业客房|前50|https://www.chinahotel.org.cn/articles/17734|连锁
-B1|B|STR Global CoStar|STR 中国 酒店 RevPAR 2026 Q4;CoStar STR 中国 酒店业绩 2026年11月|RevPAR||ADR
-B2|B|清华浩华 Horwath HTL|浩华 2026 景气调查 酒店;Horwath HTL 2026 Q4 景气指数|景气|https://www.horwathhtl.com/|调查
-B3|B|HVS|HVS China hotel market 2026 report|HVS||forecast
-B4|B|CBRE 世邦魏理仕|CBRE 中国 酒店 2026 三季度 RevPAR;CBRE China hotel investment 2026|RevPAR|https://www.cbre.com/|交易额
-B5|B|JLL 仲量联行|仲量联行 2026 三季度 中国 酒店 RevPAR;JLL China hotel Q3 2026|RevPAR|https://www.jll.com.cn/zh/trends-and-insights/research/china-real-estate-market-dynamics|ADR
-B6|B|戴德梁行|戴德梁行 2026 中国 酒店 交易 报告;Cushman 中国酒店市场 2026|交易额|https://www.cushmanwakefield.com.cn/zh-cn/insights|RevPAR
-C1|C|迈点研究院 MBI|迈点 2026年11月 酒店 新开业 拍卖;迈点数据 2026 酒店市场监测|新开业|https://www.meadin.com/report/304134.html|签约
-C2|C|环球旅讯 TravelDaily|环球旅讯 2026 酒店 入住率 数据;TravelDaily 中国酒店 2026 Q4|RevPAR|https://www.traveldaily.cn/|ADR
-C3|C|Fastdata 极数|Fastdata 中国酒店 2026 数据|酒店|https://www.fastdata.cn/|数据
-C4|C|思瀚 未来智库|未来智库 酒店 2026 行业研究|酒店|https://www.weizhi.info/|预测
-C5|C|酒店资产报告|酒店资产报告 2026 交易 资产|资产|https://www.hotelasset.cn/|单价
-C6|C|Booking.com Insights|Booking.com travel predictions 2026 China|travel predictions|https://partner.booking.com/|China
-D1|D|携程|携程 2026年第三季度 财报 住宿;携程 2026 入境游 酒店 订单|住宿|https://www.ctrip.com/|营收
-D2|D|美团|美团 2026 三季度 财报 酒店;美团 酒店 预订 2026 十一国庆|酒店|https://www.meituan.com/|订单
-D3|D|飞猪|飞猪 2026 暑期 酒店 预订 数据|酒店|https://www.fliggy.com/|同比
-D4|D|Booking.com|Booking Holdings 2026 China accommodation|accommodation|https://ir.bookingholdings.com/|China
-D5|D|Airbnb AirDNA|AirDNA 2026 中国 民宿 数据;Airbnb 2026 Q3 results China|AirDNA|https://www.airbnb.com/|ADR
-D6|D|Booking Insights|Booking.com Insights 2026 travel trends|travel trends|
-E1|E|文化和旅游部|2026年三季度 国内旅游 抽样调查 文化和旅游部;2026年国庆节假期 国内出游 人次 花费|出游|https://www.mct.gov.cn/|花费|亿元
-E2|E|国家统计局|2026年1-9月 住宿和餐饮业 利润 统计局;国家统计局 住宿业 2026 三季度|住宿|https://www.stats.gov.cn/|利润|增长
-E3|E|去哪儿|去哪儿 2026 十一 酒店 数据;去哪儿 春节 2027 酒店 预订|酒店|https://www.qunar.com/|预订
-E4|E|商务部|2026年1-9月 服务贸易 进出口 商务部;服务贸易 旅行服务 出口 2026|服务贸易|https://www.mofcom.gov.cn/|出口|亿元
-E5|E|税务总局|税务总局 2026 住宿业 增值税 税收收入|增值税|https://www.chinatax.gov.cn/chinatax/n810341/index.html|税收
-E6|E|交通运输部|交通运输部 2026 假期 客流 民航 铁路 客运量|客运量|https://www.mot.gov.cn/|万人次
-F1|F|淮景数据库|淮景 酒店 数据库 2026|淮景|https://www.hoteldatabank.com/|数据
-F2|F|浩华 DAST|浩华 DAST 中国 酒店 数据 2026|DAST|https://www.horwathhtl-cn.com/|数据
-F3|F|酒店之家 HotelBank|酒店之家 HotelBank 2026 酒店数据|酒店之家|https://www.hotelbank.cn/|数据
-G1|G|第一财经 一财有看投|第一财经 酒店 RevPAR 周度 2026 11月;一财有看投 酒店 业绩 周报|RevPAR|https://www.yicai.com/|周
-G2|G|DT 理财中心|第一财经 理财中心 酒店 行业 2026|酒店|https://www.yicai.com/news/
-G3|G|36氪 虎嗅|36氪 酒店 行业 2026 11月;虎嗅 酒店 RevPAR 2026|酒店|https://36kr.com/|报告
-G4|G|经济观察报 21世纪经济报道|2026年11月中国酒店业发展报告;经济观察报 酒店 2026 入住率 亏|新开业|https://www.eeo.com.cn/|RevPAR
-H1|H|中信建投|中信建投 酒店 STR 2026 月度 点评|STR|https://www.csc108.com/|月度
-H2|H|中金公司|中金公司 开元旅业 商业REITs 顾问 酒店|REITs|https://www.cicc.com/|顾问
-H3|H|国信证券|国信证券 酒店 行业 2026 研报|酒店||评级
-H4|H|华泰证券|华泰紫金华住安住 REIT 申报 酒店|REIT||申报
-H5|H|高盛|高盛 中国 酒店 行业 2026 研报|酒店||目标价
-H6|H|Wind 资讯|Wind 酒店 板块 指数 2026|酒店|
-H7|H|Bloomberg|Bloomberg China hotel sector 2026|hotel||China
-I1|I|锦江酒店|锦江酒店 2026年第三季度报告 营业收入 归母净利润|营业收入|https://static.cninfo.com.cn/finalpage/2026-10-31/1225648607.PDF|RevPAR
-I2|I|华住集团|华住集团 2026年第三季度业绩 RevPAR 境内|RevPAR|https://ir.hworld.com/|加盟
-I3|I|首旅酒店|首旅酒店 2026年第三季度报告 业绩|RevPAR|https://www.btghg.com/|新开店
-I4|I|亚朵集团|亚朵集团 2026年第三季度 RevPAR 业绩|RevPAR|https://ir.yaduo.com/|营收
-I5|I|万豪国际|Marriott 2026 third quarter results Greater China RevPAR|RevPAR|https://marriott.gcs-web.com/|rooms
-I6|I|希尔顿|Hilton 2026 third quarter results RevPAR guidance|RevPAR|https://ir.hilton.com/|pipeline
-I7|I|凯悦|Hyatt 2026 third quarter results RevPAR|RevPAR|https://investors.hyatt.com/|guidance
-I8|I|洲际 IHG|IHG 2026 third trading update China RevPAR|RevPAR|https://www.ihgplc.com/|hotels
-I9|I|雅高|Accor 2026 third quarter results RevPAR China|RevPAR|https://www.accor.com/|China
-I10|I|格林 东呈 君亭|君亭酒店 2026 三季度 签约 开业;格林酒店 2026 业绩|签约||RevPAR
-J1|J|普华永道 PwC|普华永道 中国 酒店业 洞察 2026|酒店||洞察
-J2|J|德勤 Deloitte|德勤 中国 酒店 行业 报告 2026|酒店||报告
-J3|J|毕马威 KPMG|毕马威 中国 酒店 行业 2026|酒店|
-J4|J|安永 EY|安永 酒店 行业 洞察 2026|酒店|
-J5|J|工商银行|工商银行 酒店 行业 贷款 2026 报告|酒店||授信
-J6|J|中国银行|中国银行 酒店 行业 研究 2026|酒店||信贷
-J7|J|招商银行|招商银行 酒店 行业 分析 2026|酒店|
-J8|J|交通银行|交通银行 酒店 行业 研究 2026|酒店||贷款
-K1|K|交易所披露|上交所 深交所 酒店类 商业不动产 REITs 2026 受理 问询|REITs|https://www.sse.com.cn/|问询|注册
-K2|K|上市公司定期报告|巨潮资讯 酒店 上市公司 2026 三季度报告|营业收入|https://www.cninfo.com.cn/|报告
-K3|K|资产评估机构|酒店 资产评估 报告 2026 收益法 评估值|评估||评估值
-K4|K|券商研究 交易数据库|券商 酒店 行业 2027 供给 释放 判断|供给||预测
-L1|L|中国产权交易所|产权交易所 酒店 资产 挂牌 成交 2026|挂牌|https://www.s产权.cn/|酒店
-L2|L|资产平台|酒店 资产 交易 大宗 2026 成交额|成交额||交易
-L3|L|酒店资产报告|酒店大宗交易 2026 单宗 均值|大宗||单宗
-L4|L|戴德梁行交易数据库|戴德梁行 中国 酒店 交易 2026 总额|交易||大宗
-L5|L|仲量联行投资市场|仲量联行 中国 酒店 投资 2026 交易额|交易|
-L6|L|世邦魏理仕投资市场|CBRE 亚太 酒店 投资 2026 交易额|交易||投资
-M1|M|PwC 私募信贷调查|PwC 私人信贷 调查 2026 全球 私募信贷 AUM|私募信贷||2万亿
-M2|M|中国证券投资基金业协会|中基协 私募信贷 流动性错配 风险 启示|流动性错配|https://www.amac.org.cn/|风险
-M3|M|Trepp 酒店 CMBS|Trepp hotel CMBS 2026 maturity wall labor|hotel CMBS||labor
-M4|M|Crittenden 贷款方展望|Crittenden 2026 lender outlook hotel loan LTV DSCR|LTC||loan
-M5|M|券商资产证券化研报|2026 酒店 ABS 存量 到期 规模 研报|ABS||存量
-M6|M|中国酒店抵押贷 信托实际口径|酒店 抵押贷款 信托 规模 利率 2026;酒店资产 信托 贷款 余额|信托||余额|规模
-N1|N|公共资源交易中心 酒店工程招标|公共资源交易中心 酒店 装修工程 招标 中标公告 2026;酒店 智能化系统 采购 中标 2026|中标|https://www.ccgp.gov.cn/|项目
-N2|N|政府采购网 酒店|政府采购网 酒店 采购 中标 2026 信息化|中标|https://www.ccgp.gov.cn/|金额
-N3|N|酒店供应链 造价|酒店 单房造价 装修 成本 每间 2026;酒店 弱电 智能化 系统 造价 每间|造价|https://www.meadin.com/|成本
-N4|N|品牌方技术标准公开|洲际 锦江 华住 品牌标准 装修 造价 手册 公开|标准|https://www.ihgplc.com/|手册
-O1|O|招聘薪资 酒店岗位|酒店 前厅经理 店长 招聘 薪资 2026;酒店 收益经理 招聘 薪酬 2026|薪资|https://www.meadin.com/mdgeoy/301146.html|薪酬
-O2|O|酒店用品上市公司|酒店用品 上市公司 2026 三季度 毛利率 客房布草|毛利率|https://data.eastmoney.com/bbsj/|客房
-O3|O|餐饮供应链上市公司|酒店 餐饮 供应链 上市 2026 业绩 团餐|团餐|https://www.meadin.com/|毛利率
-O4|O|OTA 酒店级 明细|携程 美团 酒店 单店 报价 房型 数据 2026|房型|https://www.ctrip.com/|单店
-P1|P|文旅部 标准与规范|文化和旅游部 旅行社 饭店 星級 划分 标准 2026;旅游饭店 等级 划分 GB/T 标准 2026|标准|https://std.samr.gov.cn/|等级
-P2|P|四川文旅 统计|四川省文化和旅游厅 2026 三季度 旅游 运行 情况|四川|https://wlt.sc.gov.cn/|花费|住宿
-P3|P|成都 文旅 酒店数据|成都市 文旅局 2026 酒店 客房 供给 统计|成都|https://cdct.gov.cn/|入住
-P4|P|国家统计局 住宿业 产能|国家统计局 住宿和餐饮业 固定资产投资 2026|住宿|https://www.stats.gov.cn/|亿元
+A1|A|中国旅游饭店业协会 CHART|2026 酒店业经营走势分析 报告 CHART;2026年第四季度 中国酒店业经营走势|RevPAR;入住率;ADR;出租率|https://www.ctaweb.org.cn/gongzuodongtai/10451.html|
+A2|A|中国饭店协会 CHIDA|2026中国酒店业发展报告 连锁化率;2026中国酒店集团及品牌发展报告|连锁化率;客房数;门店;连锁|https://www.chinahotel.org.cn/|https://www.chinahotel.org.cn/articles/17734
+A3|A|中国旅游协会|2026 假期 旅游 消费 统计 旅游协会|出游;人次;花费|https://www.cta.org.cn/|http://www.cta.org.cn/
+A4|A|中国演出行业协会|2026 全国演出市场简报|演出;票房;场次|https://www.capa.com.cn/|http://www.capa.com.cn/
+A5|A|中国饭店与餐饮协会|中国饭店与餐饮协会 2026 报告|酒店;餐饮;报告|https://www.chinahotel.org.cn/|https://www.chinahotel.org.cn/articles/17733
+A6|A|2026中国酒店集团及品牌发展报告|中国酒店集团及品牌发展报告 2026 前50 营业客房|前50;营业客房;连锁;万间|https://www.chinahotel.org.cn/articles/17734|https://www.chinahotel.org.cn/articles/17733
+B1|B|STR Global CoStar|STR 中国 酒店 RevPAR 2026 Q4;CoStar STR 中国 酒店业绩 2026年11月|RevPAR;OCC;ADR;入住率|https://www.str.com/|https://www.costar.com/
+B2|B|清华浩华 Horwath HTL|浩华 2026 景气调查 酒店;Horwath HTL 2026 Q4 景气指数|景气;指数;调查|https://www.horwathhtl.com/|https://horwathhtl-cn.com/
+B3|B|HVS|HVS China hotel market 2026 report|HVS;market;forecast;RevPAR|https://www.hvs.com/|https://hvi.hvs.com/market/asia/Beijing
+B4|B|CBRE 世邦魏理仕|CBRE 中国 酒店 2026 三季度 RevPAR;CBRE China hotel investment 2026|RevPAR;投资;交易额;酒店|https://www.cbre.com/insights/books|https://www.cbre.com/;http://www.cbre.com/;https://www.cbre.com.cn/
+B5|B|JLL 仲量联行|仲量联行 2026 三季度 中国 酒店 RevPAR;JLL China hotel Q3 2026|RevPAR;OCC;ADR|https://www.jll.com.cn/|https://www.jll.com/zh/trends-and-insights/research
+B6|B|戴德梁行|戴德梁行 2026 中国 酒店 交易 报告;Cushman 中国酒店市场 2026|交易额;成交;RevPAR|https://www.cushmanwakefield.com/zh-cn/insights|https://www.cushmanwakefield.com/en/insights
+C1|C|迈点研究院 MBI|迈点 2026年11月 酒店 新开业 拍卖;迈点数据 2026 酒店市场监测|新开业;拍卖;签约;RevPAR|https://www.meadin.com/report/304134.html|https://www.meadin.com/;https://www.meadin.com/mdgeoy/301146.html
+C2|C|环球旅讯 TravelDaily|环球旅讯 2026 酒店 入住率 数据;TravelDaily 中国酒店 2026 Q4|RevPAR;入住率;ADR;酒店|https://www.traveldaily.cn/|https://www.traveldaily.cn/news/
+C3|C|Fastdata 极数|Fastdata 中国酒店 2026 数据|酒店;旅游;数据|https://www.fastdata.cn/|http://www.fastdata.cn/;https://www.fastdata.cn/news
+C4|C|思瀚 未来智库|未来智库 酒店 2026 行业研究|酒店;旅游;预测|https://www.weizhi.info/index.html|https://www.weizhi.info/;http://www.weizhi.info/;https://www.weizhi.info/news
+C5|C|酒店资产报告|酒店资产报告 2026 交易 资产|资产;交易;单价;成交|https://www.hotelasset.cn/index.html|http://www.hotelasset.cn/;https://hotelasset.cn/;https://www.hotelassetreport.com/
+C6|C|Booking.com Insights|Booking.com travel predictions 2026 China|travel predictions;occupancy;China|https://partner.booking.com/|https://www.booking.com/articles.html
+D1|D|携程|携程 2026年第三季度 财报 住宿;携程 2026 入境游 酒店 订单|住宿;入境;营收;RevPAR|https://www.ctrip.com/|https://hotels.ctrip.com/domestic/index.aspx
+D2|D|美团|美团 2026 三季度 财报 酒店;美团 酒店 预订 2026 十一国庆|酒店;酒旅;订单;营收|https://www.meituan.com/|https://about.meituan.com/;https://ir.meituan.com/
+D3|D|飞猪|飞猪 2026 暑期 酒店 预订 数据|酒店;预订;同比|https://www.fliggy.com/|https://www.alibabagroup.com/
+D4|D|Booking.com|Booking Holdings 2026 China accommodation|accommodation;RevPAR;China|https://news.booking.com/|https://ir.bookingholdings.com/;http://ir.bookingholdings.com/;https://partner.booking.com/
+D5|D|Airbnb AirDNA|AirDNA 2026 中国 民宿 数据;Airbnb 2026 Q3 results China|AirDNA;民宿;ADR|https://news.airbnb.com/|https://www.airbnb.com/;https://www.airbnb.com/press
+D6|D|Booking Insights|Booking.com Insights 2026 travel trends|travel trends;occupancy|https://partner.booking.com/|https://news.booking.com/
+E1|E|文化和旅游部|2026年三季度 国内旅游 抽样调查 文化和旅游部;2026年国庆节假期 国内出游 人次 花费|出游;人次;花费;亿元|https://www.mct.gov.cn/|https://www.mct.gov.cn/whzx/whyw/
+E2|E|国家统计局|2026年1-9月 住宿和餐饮业 利润 统计局;国家统计局 住宿业 2026 三季度|住宿;餐饮;利润;增长|https://www.stats.gov.cn/|https://www.stats.gov.cn/sj/
+E3|E|去哪儿|去哪儿 2026 十一 酒店 数据;去哪儿 春节 2027 酒店 预订|酒店;同比;预订|https://www.qunar.com/|http://www.qunar.com/
+E4|E|商务部|2026年1-9月 服务贸易 进出口 商务部;服务贸易 旅行服务 出口 2026|服务贸易;旅行;出口;亿元|https://www.mofcom.gov.cn/|https://www.mofcom.gov.cn/sj/
+E5|E|税务总局|税务总局 2026 住宿业 增值税 税收收入|增值税;住宿;税收|https://www.chinatax.gov.cn/chinatax/n810214/index.html|https://www.chinatax.gov.cn/
+E6|E|交通运输部|交通运输部 2026 假期 客流 民航 铁路 客运量|客运量;旅客;万人次|https://www.mot.gov.cn/|https://www.mot.gov.cn/jiaotongyaowen/
+F1|F|淮景数据库|淮景 酒店 数据库 2026|淮景;酒店;数据|https://www.hoteldatabank.com/|http://www.hoteldatabank.com/
+F2|F|浩华 DAST|浩华 DAST 中国 酒店 数据 2026|DAST;酒店;数据|https://horwathhtl-cn.com/|https://www.horwathhtl.com/
+F3|F|酒店之家 HotelBank|酒店之家 HotelBank 2026 酒店数据|酒店之家;HotelBank;数据|https://www.hotelbank.cn/index.html|https://www.hotelbank.cn/;http://www.hotelbank.cn/;https://www.hotelhome.cn/
+G1|G|第一财经 一财有看投|第一财经 酒店 RevPAR 周度 2026 11月;一财有看投 酒店 业绩 周报|RevPAR;同比;周|https://www.yicai.com/|https://www.yicai.com/news/
+G2|G|DT 理财中心|第一财经 理财中心 酒店 行业 2026|酒店;行业|https://www.yicai.com/news/|https://www.yicai.com/
+G3|G|36氪 虎嗅|36氪 酒店 行业 2026 11月;虎嗅 酒店 RevPAR 2026|酒店;RevPAR;报告|https://36kr.com/|https://www.huxiu.com/;https://m.36kr.com/
+G4|G|经济观察报 21世纪经济报道|2026年11月中国酒店业发展报告;经济观察报 酒店 2026 入住率 亏|新开业;拍卖;RevPAR|https://www.eeo.com.cn/|https://www.21jingji.com/
+H1|H|中信建投|中信建投 酒店 STR 2026 月度 点评|STR;RevPAR;月度|https://www.csc108.com/|http://www.csc108.com/
+H2|H|中金公司|中金公司 开元旅业 商业REITs 顾问 酒店|REITs;酒店;顾问|https://www.cicc.com/|https://www.cicc.com/zh-cn/research
+H3|H|国信证券|国信证券 酒店 行业 2026 研报|酒店;研报;评级|https://www.guosen.com.cn/|http://www.guosen.com.cn/
+H4|H|华泰证券|华泰紫金华住安住 REIT 申报 酒店|REIT;酒店;申报|https://www.htsc.com.cn/|http://www.htsc.com.cn/
+H5|H|高盛|高盛 中国 酒店 行业 2026 研报|酒店;RevPAR;目标价|https://www.goldmansachs.com/|https://www.goldmansachs.com/insights
+H6|H|Wind 资讯|Wind 酒店 板块 指数 2026|酒店;指数|https://www.wind.com.cn/|http://www.wind.com.cn/
+H7|H|Bloomberg|Bloomberg China hotel sector 2026|hotel;RevPAR;China|https://www.bloomberg.com/|https://www.bloomberg.com/company
+I1|I|锦江酒店|锦江酒店 2026年第三季度报告 营业收入 归母净利润|营业收入;归母;RevPAR|https://static.cninfo.com.cn/finalpage/2026-10-31/1225648607.PDF|https://www.jinjianghotels.com.cn/
+I2|I|华住集团|华住集团 2026年第三季度业绩 RevPAR 境内|RevPAR;营收;加盟|https://ir.hworld.com/|https://www.hworld.com/
+I3|I|首旅酒店|首旅酒店 2026年第三季度报告 业绩|RevPAR;营收;新开店|https://www.btghg.com/ir/index.html|https://www.btghg.com/;http://www.btghg.com/
+I4|I|亚朵集团|亚朵集团 2026年第三季度 RevPAR 业绩|RevPAR;零售;营收|https://ir.yaduo.com/|https://ir.yaduo.com/news-releases;http://ir.yaduo.com/;https://www.yaduo.com/
+I5|I|万豪国际|Marriott 2026 third quarter results Greater China RevPAR|RevPAR;China;rooms|https://marriott.gcs-web.com/news-releases|https://marriott.gcs-web.com/;http://marriott.gcs-web.com/;https://www.marriott.com/
+I6|I|希尔顿|Hilton 2026 third quarter results RevPAR guidance|RevPAR;guidance;pipeline|https://ir.hilton.com/|https://www.hilton.com/en/news/
+I7|I|凯悦|Hyatt 2026 third quarter results RevPAR|RevPAR;net rooms;guidance|https://newsroom.hyatt.com/|https://investors.hyatt.com/;http://investors.hyatt.com/
+I8|I|洲际 IHG|IHG 2026 third trading update China RevPAR|RevPAR;China;hotels|https://www.ihgplc.com/|https://www.ihgplc.com/en/news-and-media/news-releases
+I9|I|雅高|Accor 2026 third quarter results RevPAR China|RevPAR;EBITDA;China|https://www.accor.com/|https://group.accor.com/;https://www.accor.com/en/finance
+I10|I|格林 东呈 君亭|君亭酒店 2026 三季度 签约 开业;格林酒店 2026 业绩|签约;开业;RevPAR|https://www.kosin.com/|https://www.greentreeinn.com/;https://www.wyndhamhotels.com/
+J1|J|普华永道 PwC|普华永道 中国 酒店业 洞察 2026|酒店;审计;洞察|https://www.pwc.com/|https://www.pwc.com/gx/en/services/deals/private-equity.html
+J2|J|德勤 Deloitte|德勤 中国 酒店 行业 报告 2026|酒店;行业;报告|https://www.deloitte.com/|https://www2.deloitte.com/cn/zh.html
+J3|J|毕马威 KPMG|毕马威 中国 酒店 行业 2026|酒店;行业|https://www.kpmg.com/cn/zh/home.html|https://kpmg.com/cn/zh
+J4|J|安永 EY|安永 酒店 行业 洞察 2026|酒店;行业|https://www.ey.com/zh_cn|https://www.ey.com/zh_cn/insights
+J5|J|工商银行|工商银行 酒店 行业 贷款 2026 报告|酒店;贷款;授信|https://www.icbc.com.cn/|https://www.icbc-ltd.com/
+J6|J|中国银行|中国银行 酒店 行业 研究 2026|酒店;研究;信贷|https://www.boc.cn/|https://www.boc.cn/investor/
+J7|J|招商银行|招商银行 酒店 行业 分析 2026|酒店;行业|https://www.cmbchina.com/|https://www.cmbchina.com/cmbir/
+J8|J|交通银行|交通银行 酒店 行业 研究 2026|酒店;行业;贷款|https://www.bankcomm.com/|https://www.bankcomm.com/BankCommSite/
+K1|K|交易所披露|上交所 深交所 酒店类 商业不动产 REITs 2026 受理 问询|REITs;受理;问询;注册|https://www.sse.com.cn/|https://www.szse.cn/
+K2|K|上市公司定期报告|巨潮资讯 酒店 上市公司 2026 三季度报告|营业收入;RevPAR;报告|https://www.cninfo.com.cn/|https://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice
+K3|K|资产评估机构|酒店 资产评估 报告 2026 收益法 评估值|评估;收益法;评估值|https://www.cas.org.cn/|http://www.cas.org.cn/
+K4|K|券商研究 交易数据库|券商 酒店 行业 2027 供给 释放 判断|供给;RevPAR;预测|https://www.cicc.com/|https://www.csc108.com/
+L1|L|中国产权交易所|产权交易所 酒店 资产 挂牌 成交 2026|挂牌;成交;酒店|https://www.s产权.cn/|http://www.s产权.cn/
+L2|L|资产平台|酒店 资产 交易 大宗 2026 成交额|成交额;大宗;交易|https://www.hotelasset.cn/|http://www.hotelasset.cn/
+L3|L|酒店资产报告|酒店大宗交易 2026 单宗 均值|大宗;成交;单宗|https://www.hotelassetreport.com/|http://www.hotelassetreport.com/
+L4|L|戴德梁行交易数据库|戴德梁行 中国 酒店 交易 2026 总额|交易;总额;大宗|https://www.cushmanwakefield.com/zh-cn/insights|https://www.cushmanwakefield.com/en/insights
+L5|L|仲量联行投资市场|仲量联行 中国 酒店 投资 2026 交易额|交易;投资|https://www.jll.com.cn/|https://www.jll.com/zh/trends-and-insights/research
+L6|L|世邦魏理仕投资市场|CBRE 亚太 酒店 投资 2026 交易额|交易;亚太;投资|https://www.cbre.com/|https://www.cbre.com.cn/
+M1|M|PwC 私募信贷调查|PwC 私人信贷 调查 2026 全球 私募信贷 AUM|私募信贷;AUM;2万亿|https://www.pwc.com/|https://www.pwc.com/gx/en/services/deals/private-equity.html
+M2|M|中国证券投资基金业协会|中基协 私募信贷 流动性错配 风险 启示|流动性错配;私募信贷;风险|https://www.amac.org.cn/|https://www.amac.org.cn/researchstatistics/
+M3|M|Trepp 酒店 CMBS|Trepp hotel CMBS 2026 maturity wall labor|hotel CMBS;maturity;labor|https://www.trepp.com/|https://www.trepp.com/en/blog
+M4|M|Crittenden 贷款方展望|Crittenden 2026 lender outlook hotel loan LTV DSCR|LTC;DSCR;loan|https://www.crittendencapital.com/|http://www.crittendencapital.com/
+M5|M|券商资产证券化研报|2026 酒店 ABS 存量 到期 规模 研报|ABS;到期;存量|https://www.cicc.com/|https://www.csc108.com/
+M6|M|中国酒店抵押贷 信托实际口径|酒店 抵押贷款 信托 规模 利率 2026;酒店资产 信托 贷款 余额|信托;抵押;余额;规模|https://www.amac.org.cn/|https://www.trustsz.com/
+N1|N|公共资源交易中心 酒店工程招标|公共资源交易中心 酒店 装修工程 招标 中标公告 2026;酒店 智能化系统 采购 中标 2026|中标;金额;项目;万元|http://www.ccgp.gov.cn/|https://ggzyfw.beijing.gov.cn/;https://ggzy.zj.gov.cn/
+N2|N|政府采购网 酒店|政府采购网 酒店 采购 中标 2026 信息化|中标;采购;金额|http://www.ccgp.gov.cn/|https://ggzyfw.beijing.gov.cn/;https://ggzy.zj.gov.cn/
+N3|N|酒店供应链 造价|酒店 单房造价 装修 成本 每间 2026;酒店 弱电 智能化 系统 造价 每间|造价;每间;成本;中标|https://www.bidcenter.com.cn/|https://www.chinabidding.cn/;https://zb.zhaobiao.cn/
+N4|N|品牌方技术标准公开|洲际 锦江 华住 品牌标准 装修 造价 手册 公开|标准;造价;手册|https://www.ihgplc.com/|https://www.crownplaza.com/;https://www.marriott.com/
+O1|O|招聘薪资 酒店岗位|酒店 前厅经理 店长 招聘 薪资 2026;酒店 收益经理 招聘 薪酬 2026|薪资;招聘;薪酬;万|https://www.meadin.com/mdgeoy/301146.html|https://www.meadin.com/;https://www.zhipin.com/
+O2|O|酒店用品上市公司|酒店布草 客房用品 上市公司 2026 三季度 毛利率|毛利率;营收;客房|https://data.eastmoney.com/bbsj/|https://data.eastmoney.com/report/zw_industry.jshtml
+O3|O|餐饮供应链上市公司|酒店 餐饮 供应链 上市 2026 业绩 团餐|团餐;营收;毛利率|https://data.eastmoney.com/bbsj/|https://www.szse.cn/
+O4|O|OTA 酒店级 明细|携程 美团 酒店 单店 报价 房型 数据 2026|房型;报价;单店|https://hotels.ctrip.com/|https://hotel.meituan.com/
+P1|P|文旅部 标准与规范|文化和旅游部 旅行社 饭店 星级 划分 标准 2026;旅游饭店 等级 划分 GB/T 标准 2026|标准;划分;等级|https://std.samr.gov.cn/|https://openstd.samr.gov.cn/
+P2|P|四川文旅 统计|四川省文化和旅游厅 2026 三季度 旅游 运行 情况|四川;人次;花费;住宿|https://wlt.sc.gov.cn/|https://wlt.sc.gov.cn/scwlt/wlyw/
+P3|P|成都 文旅 酒店数据|成都市 文旅局 2026 酒店 客房 供给 统计|成都;客房;入住|https://cdct.gov.cn/|http://cdct.gov.cn/;https://www.chengdu.gov.cn/;http://www.chengdu.gov.cn/
+P4|P|国家统计局 住宿业 产能|国家统计局 住宿和餐饮业 固定资产投资 2026|住宿;固定资产投资;亿元|https://www.stats.gov.cn/|https://www.stats.gov.cn/sj/

@@ -15,15 +15,23 @@ def load_sources(path):
         if len(parts) < 6:
             continue
         sid, cls, name, queries, evid = parts[0], parts[1], parts[2], parts[3], parts[4]
+        if len(parts) < 6:
+            continue
         pref = []
         direct = ''
+        fallback = ''
         if len(parts) > 5:
             raw = parts[5].strip()
             if raw.startswith('http'):
                 direct = raw
             else:
                 pref = [x.strip() for x in raw.split(';') if x.strip()]
-        out.append({'id': sid, 'cls': cls, 'name': name, 'prefer': pref, 'direct': direct,
+        if len(parts) > 6:
+            fallback = parts[6].strip()
+        fallback = ''
+        if len(parts) > 6:
+            fallback = parts[6].strip()
+        out.append({'id': sid, 'cls': cls, 'name': name, 'prefer': pref, 'direct': direct, 'fallback': fallback,
                     'queries': [q.strip() for q in queries.split(';') if q.strip()],
                     'evid': [e.strip() for e in evid.split(';') if e.strip()]})
     return out
@@ -62,13 +70,23 @@ def probe(src, max_fetch=2):
     allres = []
     direct_items = []
     if src.get('direct'):
-        try:
-            r = PC.get(src['direct'], timeout=18)
+        urls = [src['direct']]
+        for x in (src.get('fallback') or '').split(','):
+            x = x.strip()
+            if x and x not in urls:
+                urls.append(x)
+        urls = urls[:5]
+        for u in urls:
+            try:
+                r = PC.get(u, timeout=18)
+            except Exception:
+                r = {'ok': False, 'text': '', 'status': 0}
             txt = PC.strip_html(r.get('text', '')) if r.get('ok') else ''
-            direct_items.append({'url': src['direct'], 'title': src['name'], 'snippet': txt[:3000],
-                                 'ok': r.get('ok', False), 'fulltext': txt})
-        except Exception:
-            direct_items.append({'url': src['direct'], 'title': src['name'], 'snippet': '', 'ok': False, 'fulltext': ''})
+            direct_items.append({'url': u, 'title': src['name'], 'snippet': txt[:3000],
+                                 'ok': r.get('ok', False), 'fulltext': txt,
+                                 'status': r.get('status', 0)})
+            if r.get('ok') and len(txt) > 1200:
+                break
     for q in src['queries'][:2]:
         try:
             rs = PC.search(q, 6, src.get('prefer'))
@@ -108,8 +126,10 @@ def probe(src, max_fetch=2):
     tier, ev = grade(src, allres, fetched)
     return {'id': src['id'], 'cls': src['cls'], 'name': src['name'], 'tier': tier,
             'results': len(allres), 'fetched': sum(1 for f in fetched if f.get('ok')),
-            'direct_ok': bool(direct_items and direct_items[0].get('ok')),
+            'direct_ok': any(d.get('ok') and len(d.get('fulltext', '')) > 1200 for d in direct_items),
             'direct_url': src.get('direct', ''),
+            'direct_paths_tried': len(direct_items),
+            'direct_path_used': next((d['url'] for d in direct_items if d.get('ok') and len(d.get('fulltext', '')) > 1200), ''),
             'evidence': ev[:3]}
 def main():
     ap = argparse.ArgumentParser()

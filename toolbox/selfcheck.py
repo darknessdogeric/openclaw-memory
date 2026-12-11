@@ -3001,3 +3001,30 @@ def c83():
 
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
+# ---------------- C84 信源注册表分隔符纪律（2026-12-12） ----------------
+@check("C84", "信源注册表分隔符无冲突：证据与检索式内部用 ; 不用 |（管道分隔承载不了自身分隔符）",
+       "Eric 2026-12-12：注册表用 | 分列，检索式与证据正则内部必须用 ; ；混用会导致证据被当成 URL，13 个源误判失败")
+def c84():
+    tsv = os.path.join(ROOT, "skills", "source-matrix-scanner", "data", "sources.tsv")
+    if not os.path.exists(tsv):
+        return False, "信源注册表缺失: skills/source-matrix-scanner/data/sources.tsv", []
+    bad = []
+    n = 0
+    for line in open(tsv, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#") or line.startswith("---"):
+            continue
+        parts = line.split("|")
+        if len(parts) < 6:
+            continue
+        n += 1
+        evid = parts[4]
+        if "|" in evid or not evid.strip():
+            bad.append(parts[0] + ":证据字段异常")
+        if len(parts) > 5 and parts[5].strip() and not parts[5].strip().startswith("http"):
+            bad.append(parts[0] + ":直连字段非 URL")
+    if n < 60:
+        return False, "信源注册表源数 %d 过少（下限 60）" % n, []
+    if bad:
+        return False, "信源注册表分隔符冲突 %d 处: %s" % (len(bad), ", ".join(bad[:5])), bad
+    return True, "信源注册表 %d 源，字段分隔符无冲突" % n, []
