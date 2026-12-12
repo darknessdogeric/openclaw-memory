@@ -2864,6 +2864,62 @@ def c79():
     if ghost:
         return False, "受保护集合登记了已不存在的脚本 %d 个: %s" % (len(ghost), "、".join(ghost[:5])), ghost
     return True, "根目录下划线脚本 %d 个全部登记为受保护集合，无未归档残留" % len(actual), []
+@check("C85", "产业发展部旧版本清理只移动不删除，且清单与实际一致", "归档件必须进 _归档_旧版本_<日期> 且原路径已空；清单条数须等于归档文件数")
+def c73():
+    root = r"D:\\产业发展部"
+    if not os.path.isdir(root):
+        return True, "产业发展部目录不在本机（跳过）", []
+    manifests = glob.glob(os.path.join(root, "00_文件清理记录_*.md"))
+    if not manifests:
+        return True, "未发现清理清单（本次无需核对）", []
+    bad = []
+    total_rows = 0
+    for mf in manifests:
+        base = os.path.basename(mf)
+        m = re.match(r"00_文件清理记录_(\d{4}-\d{2}-\d{2})\.md$", base)
+        if not m:
+            continue
+        arch = os.path.join(root, "_归档_旧版本_" + m.group(1))
+        if not os.path.isdir(arch):
+            bad.append("%s：归档目录不存在" % base)
+            continue
+        cur_dir = ""
+        try:
+            text = io.open(mf, encoding="utf-8").read()
+        except Exception as e:
+            bad.append("%s：读不出（%s）" % (base, str(e)[:40]))
+            continue
+        for line in text.splitlines():
+            line = line.strip()
+            if line.startswith("## "):
+                cur_dir = line[3:].strip().replace("\\", "/")
+                continue
+            if not (line.startswith("| ") and line.count("|") >= 5):
+                continue
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if len(cells) < 4:
+                continue
+            name = cells[0].strip().strip("`")
+            kind = cells[3]
+            if kind not in ("旧版本", "内容重复"):
+                continue
+            total_rows += 1
+            ap = os.path.join(arch, cur_dir, name)
+            op = os.path.join(root, cur_dir, name)
+            if not os.path.isfile(ap):
+                bad.append("归档件缺失：%s/%s" % (cur_dir, name))
+            if os.path.isfile(op):
+                bad.append("原路径仍在（未移走）：%s/%s" % (cur_dir, name))
+        n_arch = 0
+        for dp, ds, fs2 in os.walk(arch):
+            n_arch += len([f for f in fs2 if not f.endswith(".md") or True])
+        if n_arch != total_rows and len(bad) == 0:
+            bad.append("归档文件数 %d ≠ 清单条数 %d" % (n_arch, total_rows))
+    if bad:
+        return False, "清理清单与实际不一致（%d 项）" % len(bad), bad[:6]
+    return True, "清理可回溯：归档件均在归档目录、原路径已清空（清单 %d 条）" % total_rows, []
+
+
 def run(as_json=False):
     res = []
     npass = 0
