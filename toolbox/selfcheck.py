@@ -1069,7 +1069,19 @@ def c40():
             t = open(p, encoding="utf-8").read()
         except Exception:
             continue
-        hit = [w for w in pats if w in t]
+        # 「虚高」只有在同句出现更正/口径语境时才算更正叙述；
+        # 「是否虚高」「判断…虚高的标尺」是分析用语，属误报（2026-12-12 修）。
+        CORR_CTX = ("此前", "原来", "原口径", "原为", "原方案", "更正", "修正", "已改",
+                     "改为", "调高", "调低", "算错", "错算", "不实", "高估了", "夸大了")
+        hit = []
+        for w in pats:
+            if w not in t:
+                continue
+            if w == "虚高":
+                if any(("虚高" in ln) and any(k in ln for k in CORR_CTX) for ln in t.splitlines()):
+                    hit.append(w)
+                continue
+            hit.append(w)
         if hit:
             bad.append("%s ← %s" % (os.path.basename(p), ",".join(hit)))
     if bad:
