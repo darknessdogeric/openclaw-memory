@@ -1,0 +1,289 @@
+[
+ {
+  "name": "迈点_酒店行业新动态",
+  "url": "https://www.meadin.com/",
+  "ok": true,
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "环球旅讯_首页",
+  "url": "https://www.traveldaily.cn/",
+  "ok": true,
+  "len": 3005,
+  "hit": [
+   "酒店",
+   "AI",
+   "开业"
+  ],
+  "nums": [
+   "谱 English 寻求报道 搜索 从四组“数据落差”看香港酒店业的发展趋势与机遇 暴增30%",
+   "超：旅游业下一道护城河，在AI背后 从四组“数据落差”看香港酒店业的发展趋势与机遇 暴增30%",
+   "全年活动日历，敬请期待！ 11-20 16:19 商旅&MICE 华住Q3净利润同比增长22.6%",
+   "，全年收入增速指引上调至9%-10% 第三季度收入为78亿元，同比增长11.3%",
+   "茫 转型困局 11-18 19:06 OTA 评论 飞猪双11：落在商家口袋里的钱，多了60%"
+  ]
+ },
+ {
+  "name": "中国饭店协会",
+  "url": "https://www.chinahotel.org.cn/",
+  "ok": true,
+  "len": 14638,
+  "hit": [
+   "客房",
+   "门店",
+   "报告",
+   "2026"
+  ],
+  "nums": [
+   "及7场平行会议和25场特色活动，汇聚全国餐饮及产业链上下游企业300余家，依托综合产值超800亿元",
+   "的南海食品康养产业集群链接全国餐饮市场，累计吸引市民游客超35万人次",
+   "党要管党，才能管好党；从严治党，才能治好党。对我们这样一个拥有8500多万党员、在一个13亿",
+   "及7场平行会议和25场特色活动，汇聚全国餐饮及产业链上下游企业300余家，依托综合产值超800亿元",
+   "的南海食品康养产业集群链接全国餐饮市场，累计吸引市民游客超35万人次",
+   "餐饮数据 | 10月餐饮收入5235亿元"
+  ]
+ },
+ {
+  "name": "四川文旅厅",
+  "url": "https://wlt.sc.gov.cn/scwlt/wlyw/",
+  "ok": false
+ },
+ {
+  "name": "商务部",
+  "url": "https://www.mofcom.gov.cn/sj/",
+  "ok": false
+ },
+ {
+  "name": "统计局",
+  "url": "https://www.stats.gov.cn/sj/",
+  "ok": true,
+  "len": 10942,
+  "hit": [
+   "住宿",
+   "餐饮",
+   "2026",
+   "增长"
+  ],
+  "nums": [
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3%",
+   "2026年1—10月份全国规模以上工业企业利润增长16.0%"
+  ]
+ },
+ {
+  "name": "文旅部",
+  "url": "https://www.mct.gov.cn/",
+  "ok": true,
+  "len": 7791,
+  "hit": [
+   "出游",
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "amc中基协",
+  "url": "https://www.amac.org.cn/researchstatistics/",
+  "ok": false
+ },
+ {
+  "name": "锦江Q3巨潮PDF",
+  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648607.PDF",
+  "ok": true,
+  "pdf_bytes": 274862
+ },
+ {
+  "name": "一财",
+  "url": "https://www.yicai.com/",
+  "ok": true,
+  "len": 10859,
+  "hit": [
+   "AI",
+   "2026"
+  ],
+  "nums": [
+   "个账资金有了新用途，国家医保局明确支持医保个账买商保 商业秘密｜百亿车厘子江湖：价格跌超20%",
+   "双汇通过漯河市慈善总会向西藏吉隆捐赠人民币200万元",
+   "“汾酒抖音挑战赛播放量突破6.3亿",
+   "鸿蒙聚光成焰，共赴下一个时代 上证指数 3629.10 -23.61 -0.65%",
+   "深证成指 10684.36 -110.74 -1.03%",
+   "科创综指 1532.21 -38.86 -2.47%"
+  ]
+ },
+ {
+  "name": "36氪",
+  "url": "https://36kr.com/",
+  "ok": true,
+  "len": 56,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "虎嗅",
+  "url": "https://www.huxiu.com/",
+  "ok": true,
+  "len": 364,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "美团投资者",
+  "url": "https://about.meituan.com/",
+  "ok": true,
+  "len": 1744,
+  "hit": [
+   "2026",
+   "营收"
+  ],
+  "nums": [
+   "会价值。 了解更多 下载美团App 最新动态 查看全部 美团2026年三季报：营收增长至1156亿元",
+   "，季度研发投入同比增长11.3%",
+   "全国职工技能大赛斩获佳绩 四名美团骑手在第九届全国职工职业技能获佳绩，美团已分别发放3-6万元"
+  ]
+ },
+ {
+  "name": "携程酒店",
+  "url": "https://hotels.ctrip.com/",
+  "ok": true,
+  "len": 1196,
+  "hit": [
+   "酒店",
+   "预订",
+   "入住"
+  ],
+  "nums": [
+   "注册 我的订单 联系客服 酒店 12月13日(周日) - 12月14日(周一) 1晚 1间"
+  ]
+ },
+ {
+  "name": "石基信息",
+  "url": "https://www.shiji.com/",
+  "ok": false
+ },
+ {
+  "name": "东呈国际",
+  "url": "https://www.dossen.com/",
+  "ok": true,
+  "len": 579,
+  "hit": [
+   "酒店",
+   "2026"
+  ],
+  "nums": [
+   "东呈快讯 东呈大事记 东呈招采信息 联系我们 东呈商城 商旅合作 企业差旅 下载APP领1000元"
+  ]
+ },
+ {
+  "name": "华住IR",
+  "url": "https://ir.hworld.com/",
+  "ok": false
+ },
+ {
+  "name": "亚朵IR",
+  "url": "https://ir.yaduo.com/",
+  "ok": false
+ },
+ {
+  "name": "洲际IR",
+  "url": "https://www.ihgplc.com/en/news-and-media/news-releases",
+  "ok": true,
+  "len": 12053,
+  "hit": [
+   "2026",
+   "China"
+  ],
+  "nums": [
+   "s & Resorts' Cyber Sale Returns: Save Up to 30%"
+  ]
+ },
+ {
+  "name": "雅高",
+  "url": "https://group.accor.com/",
+  "ok": true,
+  "len": 5403,
+  "hit": [
+   "2026",
+   "AI"
+  ],
+  "nums": [
+   "D A JOB Open in a new tab Search AC 00.000€ 0.00%"
+  ]
+ },
+ {
+  "name": "希尔顿IR",
+  "url": "https://ir.hilton.com/",
+  "ok": true,
+  "len": 4521,
+  "hit": [
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "凯悦",
+  "url": "https://newsroom.hyatt.com/",
+  "ok": true,
+  "len": 3444,
+  "hit": [
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "锦江官网",
+  "url": "https://www.jinjianghotels.com.cn/",
+  "ok": true,
+  "len": 6295,
+  "hit": [
+   "酒店",
+   "2026"
+  ],
+  "nums": [
+   "超2.3 亿"
+  ]
+ },
+ {
+  "name": "北京市交易平台",
+  "url": "https://ggzyfw.beijing.gov.cn/",
+  "ok": true,
+  "len": 28265,
+  "hit": [
+   "中标",
+   "改造"
+  ],
+  "nums": [
+   "南京北控工程检测咨询有限公司51%",
+   "华能资本服务有限公司5.1020%",
+   "广东瀚海吉淅祥新能源有限公司34%",
+   "中证丽泽置业（北京）有限责任公司100%",
+   "内蒙古青杉汽车有限公司2.09%",
+   "南阳希望饲料有限责任公司20%"
+  ]
+ },
+ {
+  "name": "中国政府采购网",
+  "url": "http://www.ccgp.gov.cn/",
+  "ok": true,
+  "len": 5805,
+  "hit": [
+   "中标",
+   "采购"
+  ],
+  "nums": [
+   "安徽去年政府购买服务项目资金超80亿元",
+   "2025年全国政府采购规模为33212.96亿元"
+  ]
+ },
+ {
+  "name": "mct标准化",
+  "url": "https://std.samr.gov.cn/",
+  "ok": true,
+  "len": 5659,
+  "hit": [
+   "标准"
+  ],
+  "nums": []
+ }
+]

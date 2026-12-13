@@ -1,0 +1,323 @@
+[
+ {
+  "name": "云掌柜",
+  "url": "https://www.yunzhuguan.com/",
+  "ok": false
+ },
+ {
+  "name": "别样红",
+  "url": "https://www.bieyanghong.com/",
+  "ok": false
+ },
+ {
+  "name": "绿云科技",
+  "url": "https://www.greentownhotel.com/",
+  "ok": false
+ },
+ {
+  "name": "去哪儿商家",
+  "url": "https://hotel.qunar.com/",
+  "ok": true,
+  "len": 2,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "华住官网",
+  "url": "https://www.hworld.com/",
+  "ok": true,
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "美团酒店商家",
+  "url": "https://hotel.meituan.com/",
+  "ok": false
+ },
+ {
+  "name": "钉钉",
+  "url": "https://www.dingtalk.com/",
+  "ok": true,
+  "len": 155,
+  "hit": [
+   "AI"
+  ],
+  "nums": [
+   "AI 时代的新 工作 方式 从这里 开始 2700万+企业组织的选择 · 7亿"
+  ]
+ },
+ {
+  "name": "飞书",
+  "url": "https://www.feishu.cn/",
+  "ok": true,
+  "len": 22,
+  "hit": [
+   "AI"
+  ],
+  "nums": []
+ },
+ {
+  "name": "智谱",
+  "url": "https://www.zhipuai.cn/",
+  "ok": true,
+  "len": 2471,
+  "hit": [
+   "Agent",
+   "模型",
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "MiniMax",
+  "url": "https://www.minimaxi.com/",
+  "ok": true,
+  "len": 1783,
+  "hit": [
+   "Agent",
+   "2026"
+  ],
+  "nums": [
+   "ax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%"
+  ]
+ },
+ {
+  "name": "硅基流动",
+  "url": "https://www.siliconflow.cn/",
+  "ok": true,
+  "len": 2637,
+  "hit": [
+   "模型",
+   "Agent",
+   "2026"
+  ],
+  "nums": [
+   "高速推理 自研全栈推理引擎 具备跨芯片、 多模型适配能力 推理延迟最高可降低 70%"
+  ]
+ },
+ {
+  "name": "魔搭社区",
+  "url": "https://www.modelscope.cn/",
+  "ok": true,
+  "len": 2270,
+  "hit": [
+   "Agent",
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "成都文旅局",
+  "url": "https://cdct.gov.cn/",
+  "ok": false
+ },
+ {
+  "name": "四川省文旅厅",
+  "url": "https://wlt.sc.gov.cn/",
+  "ok": true,
+  "len": 5804,
+  "hit": [
+   "2026",
+   "旅游",
+   "季度"
+  ],
+  "nums": []
+ },
+ {
+  "name": "四川经济日报",
+  "url": "https://www.scjjrb.com/",
+  "ok": true,
+  "len": 10703,
+  "hit": [
+   "2026",
+   "旅游"
+  ],
+  "nums": [
+   "前11个月我国货物贸易进出口增长20.8%",
+   "中国关税总水平降至7.3%",
+   "日本三季度GDP按年率计算萎缩0.8%",
+   "捷达M6正式上市 售价7.98万元至9.98万元"
+  ]
+ },
+ {
+  "name": "锦观新闻",
+  "url": "https://www.cditv.cn/",
+  "ok": true,
+  "len": 3152,
+  "hit": [
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "统计局最新发布",
+  "url": "https://www.stats.gov.cn/sj/zxfb/",
+  "ok": true,
+  "len": 7969,
+  "hit": [
+   "2026"
+  ],
+  "nums": [
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份居民消费价格同比上涨0.6%",
+   "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%"
+  ]
+ },
+ {
+  "name": "迈点_酒店新闻",
+  "url": "https://www.meadin.com/news/1.html",
+  "ok": true,
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "环球旅讯_酒店频道",
+  "url": "https://www.traveldaily.cn/c-4/",
+  "ok": true,
+  "len": 647,
+  "hit": [
+   "AI",
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "迈点_http",
+  "url": "http://www.meadin.com/",
+  "ok": true,
+  "len": 0,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "首旅如家_http",
+  "url": "http://www.btghg.com/",
+  "ok": false
+ },
+ {
+  "name": "亚朵IR_http",
+  "url": "http://ir.yaduo.com/",
+  "ok": false
+ },
+ {
+  "name": "万豪IR_http",
+  "url": "http://marriott.gcs-web.com/",
+  "ok": false
+ },
+ {
+  "name": "洲际新闻室",
+  "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026",
+  "ok": true,
+  "len": 15149,
+  "hit": [
+   "2026",
+   "China"
+  ],
+  "nums": []
+ },
+ {
+  "name": "Airbnb news",
+  "url": "https://news.airbnb.com/",
+  "ok": true,
+  "len": 4131,
+  "hit": [
+   "2026",
+   "Q3"
+  ],
+  "nums": [
+   "aign October 7, 2026 Gen Z is driving a 45%"
+  ]
+ },
+ {
+  "name": "Booking news",
+  "url": "https://news.booking.com/",
+  "ok": true,
+  "len": 7955,
+  "hit": [
+   "2026"
+  ],
+  "nums": [
+   "g.com research finds that over 1 in 10 (15%",
+   "lter feature globally, with searches up 18%"
+  ]
+ },
+ {
+  "name": "Trepp",
+  "url": "https://www.trepp.com/en/blog",
+  "ok": false
+ },
+ {
+  "name": "Crittenden_http",
+  "url": "http://www.crittendencapital.com/",
+  "ok": false
+ },
+ {
+  "name": "仲量联行中国_http",
+  "url": "http://www.jll.com.cn/",
+  "ok": true,
+  "len": 1167,
+  "hit": [
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "戴德梁行中文",
+  "url": "https://www.cushmanwakefield.com/zh-cn/insights",
+  "ok": true,
+  "len": 23370,
+  "hit": [
+   "2026"
+  ],
+  "nums": [
+   "rea economy is expected to improve from 1.0%",
+   "to 1.4%",
+   "ata centre capacity has grown more than 36%"
+  ]
+ },
+ {
+  "name": "高力国际",
+  "url": "https://www.colliers.com/zh-cn/research",
+  "ok": false
+ },
+ {
+  "name": "美团IR",
+  "url": "https://ir.meituan.com/",
+  "ok": false
+ },
+ {
+  "name": "携程IR",
+  "url": "https://ir.trip.com/",
+  "ok": false
+ },
+ {
+  "name": "腾讯新闻_酒店AI",
+  "url": "https://news.qq.com/",
+  "ok": true,
+  "len": 6,
+  "hit": [],
+  "nums": []
+ },
+ {
+  "name": "新华_AI应用",
+  "url": "http://www.news.cn/tech/",
+  "ok": true,
+  "len": 1071,
+  "hit": [
+   "AI",
+   "2026"
+  ],
+  "nums": []
+ },
+ {
+  "name": "人民网_科技",
+  "url": "http://it.people.com.cn/",
+  "ok": true,
+  "len": 0,
+  "hit": [],
+  "nums": []
+ }
+]
