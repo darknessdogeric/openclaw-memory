@@ -3161,20 +3161,26 @@ def c87():
     cur = open(mp, encoding="utf-8", errors="replace").read()
     size = os.path.getsize(mp)
     heads = set(re.findall(r"^## (.+)$", cur, re.M))
+    # ★ 2026-12-15 修：章节标题里含「（as-of YYYY-MM-DD）」的会被日常刷新改掉，
+    #   用标题文字当基线键会每天误报「缺失章节」→ 比对时去掉 as-of 日期再比。
+    def _n(x):
+        return re.sub(r"（as-of\s*\d{4}-\d{2}-\d{2}）", "", x).strip()
+    _heads_n = set(_n(h) for h in heads)
     if not os.path.exists(bl):
-        _j.dump({"size": size, "heads": sorted(heads)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        _j.dump({"size": size, "heads": sorted(heads), "heads_norm": sorted(_heads_n)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return True, "已建立 MEMORY.md 完整性基线（%d 字节 / %d 个二级章节），此后缺失即报" % (size, len(heads)), []
     try:
         base = _j.load(open(bl, encoding="utf-8"))
     except Exception as e:
         return False, "记忆完整性基线不可读 %s" % str(e)[:60], []
-    miss = [h for h in base.get("heads", []) if h not in heads]
+    _base_n = base.get("heads_norm") or [_n(h) for h in base.get("heads", [])]
+    miss = [h for h in _base_n if h not in _heads_n]
     floor = int(base.get("size", 0) * 0.9)
     if miss:
         return False, "MEMORY.md 缺失 %d 个基线章节（疑似截断/覆盖）: %s" % (len(miss), " | ".join(miss[:3])), miss
     if size < floor:
         return False, "MEMORY.md 字节 %d 低于基线 %d 的 90%%（疑似截断/覆盖）" % (size, floor), []
-    return True, "MEMORY.md 完整：%d 字节（下限 %d）/ 基线章节 %d 个全在" % (size, floor, len(base.get("heads", []))), []
+    return True, "MEMORY.md 完整：%d 字节（下限 %d）/ 基线章节 %d 个全在" % (size, floor, len(_base_n)), []
 
 
 # ---------------- C88 关键技能主路径可执行 + 双通道登记（2026-12-15） ----------------
