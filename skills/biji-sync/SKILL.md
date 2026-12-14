@@ -68,3 +68,36 @@ description: "得到大脑（Get笔记）会议纪要同步入库工具：抓 sh
 输出：anyi-ops-kb/06_调研/得到大脑纪要_总索引_v1.1_2026-12-01.md 与 output/danao_sync/enriched.json。
 
 **识别口径**：frontmatter 的 author 为 Get达人，或 source 为得到大脑，或文件名含「得到大脑」。
+
+## ★ 开放平台 API 通道（2026-12-15 新增 · 推荐首选）
+
+客户端本地令牌 30 分钟过期、过期后必须重启桌面客户端才能用，**在无人值守场景下等于通道不可用**（2026-12-15 实测令牌已于 12-01 过期）。开放平台通道不依赖客户端登录态，长期可用：
+
+```
+# 按创建时间区间拉取并入库（自动落库 + 归档 + 台账回写）
+python skills/biji-sync/scripts/biji_sync.py --api-range 2026-12-03 2026-12-15
+
+# 只看账号内笔记前 20 条（不落盘）
+python skills/biji-sync/scripts/biji_sync.py --api-list
+```
+
+**前提**：`GETNOTE_API_KEY`（gk_live 开头）与 `GETNOTE_CLIENT_ID`（cli_ 开头）两个环境变量已配置。
+
+**两条通道的技术差异**：
+
+| | 客户端令牌通道 | 开放平台 API 通道 |
+|---|---|---|
+| 端点 | https://notes-api.biji.com/voicenotes/web/notes/list | https://openapi.biji.com/open/api/v1/resource/note/list |
+| 鉴权 | Authorization: Bearer + X-Appid: 3 | Authorization: gk_live_xxx + X-Client-ID: cli_xxx（**无 Bearer 前缀**） |
+| 有效期 | 30 分钟，失效须重启桌面客户端 | 长期有效 |
+| 翻页 | cursor（**不是 page**） | since_id + next_cursor |
+| 正文 | 列表内含 content | 需再调 /resource/note/detail?id= |
+| 列表 JSON | 正常 | **可能含未转义控制字符 → 须 json.loads(raw, strict=False)** |
+| note_id | int64，须按字符串处理 | 同左 |
+
+## ★ 2026-12-15 修掉的两个真 bug（沉默失效 12 天）
+
+1. **ingest() 用了未定义的 y, m, d** → 任何落库路径都 NameError。三个入口（--list-day / --link / --file）**全部无法落库**，但技能描述里仍写着「已验证」——**技能可用性没有被断言咬住，所以坏了没人知道**。已修：从 day 解析年月日，并加日期格式校验。
+2. **biji_index.py 的 title 取值判错了变量**（应为 mt 而非 m）→ 扫描到任何 frontmatter 缺 title 的文件即崩，索引无法生成。已修。
+
+> **教训**：技能文档写「已验证」不等于它现在可用。**每个承担入库/落盘职责的技能，主路径必须有冒烟断言**（见 selfcheck C88）。

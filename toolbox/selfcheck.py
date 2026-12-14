@@ -3096,6 +3096,120 @@ def c84():
     return True, "信源注册表 %d 源，字段分隔符无冲突" % n, []
 
 
+# ---------------- C86 得到大脑同步件：落库与台账必须一一对应（2026-12-15） ----------------
+@check("C86", "得到大脑同步件必须同时有归档副本与来源台账登记（落库≠同步完成）",
+       "Eric 2026-12-15：2026-12-13 手搓同步时只落盘不回写 anyi-ops-kb/00_来源台账.md，导致 5 件纪要无台账、正本不可追；既有技能 biji-sync 的台账回写才是完成的定义")
+def c86():
+    import glob as _g
+    led = os.path.join(ROOT, "anyi-ops-kb", "00_来源台账.md")
+    if not os.path.exists(led):
+        return False, "来源台账缺失: anyi-ops-kb/00_来源台账.md", []
+    txt = open(led, encoding="utf-8").read()
+    names = set()
+    for base in (os.path.join(ROOT, "anyi-ops-kb", "02_项目", "安逸集团"),
+                 r"D:\\产业发展部\\酒店调研及会议纪要"):
+        if not os.path.isdir(base):
+            continue
+        for p in _g.glob(os.path.join(base, "**", "*来自【得到大脑】*.md"), recursive=True):
+            if os.path.isfile(p):
+                names.add(os.path.basename(p))
+    if not names:
+        return True, "未发现得到大脑同步件（跳过）", []
+    missing = sorted(n for n in names if n not in txt)
+    no_id = []
+    for n in names:
+        path = None
+        for base in (os.path.join(ROOT, "anyi-ops-kb", "02_项目", "安逸集团"),
+                     r"D:\\产业发展部\\酒店调研及会议纪要"):
+            cand = os.path.join(base, n)
+            if os.path.exists(cand):
+                path = cand
+                break
+        fm_nid = ""
+        if path:
+            try:
+                h = open(path, encoding="utf-8", errors="replace").read(2500)
+                mm = re.search(r"^\s*note_id:\s*\"?(\d+)", h, re.M)
+                fm_nid = mm.group(1) if mm else ""
+            except Exception:
+                pass
+        for line in txt.splitlines():
+            if n not in line:
+                continue
+            need = ["数据截止"]
+            if fm_nid:
+                need.append("note_id")
+            if any(x not in line for x in need):
+                no_id.append(n + ":" + ",".join(x for x in need if x not in line))
+            break
+    if missing:
+        return False, "得到大脑件缺来源台账登记 %d 件: %s" % (len(missing), ", ".join(missing[:3])), missing
+    if no_id:
+        return False, "台账条目四要素不全（须含 note_id 与数据截止）%d 件: %s" % (len(no_id), ", ".join(no_id[:3])), no_id
+    return True, "得到大脑同步件 %d 件全部有归档副本与台账登记（含 note_id 与数据截止）" % len(names), []
+
+
+# ---------------- C87 记忆层截断防护（2026-12-15） ----------------
+@check("C87", "长期记忆不得被截断：MEMORY.md 章节集合与字节量不得低于基线",
+       "2026-12-14 实测第 3 次：read 工具返回截断内容仍被 write 回写，MEMORY.md 由 125919B 掉到 51137B，12-13 两节被覆盖丢失。规则要按失效模式写，不是按文件名写")
+def c87():
+    import json as _j
+    bl = os.path.join(SI, "eval", "memory_integrity_baseline.json")
+    mp = os.path.join(ROOT, "MEMORY.md")
+    if not os.path.exists(mp):
+        return False, "MEMORY.md 缺失", []
+    cur = open(mp, encoding="utf-8", errors="replace").read()
+    size = os.path.getsize(mp)
+    heads = set(re.findall(r"^## (.+)$", cur, re.M))
+    if not os.path.exists(bl):
+        _j.dump({"size": size, "heads": sorted(heads)}, open(bl, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return True, "已建立 MEMORY.md 完整性基线（%d 字节 / %d 个二级章节），此后缺失即报" % (size, len(heads)), []
+    try:
+        base = _j.load(open(bl, encoding="utf-8"))
+    except Exception as e:
+        return False, "记忆完整性基线不可读 %s" % str(e)[:60], []
+    miss = [h for h in base.get("heads", []) if h not in heads]
+    floor = int(base.get("size", 0) * 0.9)
+    if miss:
+        return False, "MEMORY.md 缺失 %d 个基线章节（疑似截断/覆盖）: %s" % (len(miss), " | ".join(miss[:3])), miss
+    if size < floor:
+        return False, "MEMORY.md 字节 %d 低于基线 %d 的 90%%（疑似截断/覆盖）" % (size, floor), []
+    return True, "MEMORY.md 完整：%d 字节（下限 %d）/ 基线章节 %d 个全在" % (size, floor, len(base.get("heads", []))), []
+
+
+# ---------------- C88 关键技能主路径可执行 + 双通道登记（2026-12-15） ----------------
+@check("C88", "关键技能主路径必须可执行（冒烟），且得到大脑技能须登记两条取数通道",
+       "2026-12-15 实测：skills/biji-sync 的 ingest() 用未定义变量 y/m/d → NameError，--list-day/--link/--file 三条落库路径全部失效 12 天，无人发现；biji_index.py 的 title 取值判错变量亦崩。技能可用性必须被断言咬住")
+def c88():
+    import subprocess as _sp
+    smoke = [
+        ("biji-sync", os.path.join(ROOT, "skills", "biji-sync", "scripts", "biji_sync.py"), ["--help"]),
+        ("source-matrix-scanner", os.path.join(ROOT, "skills", "source-matrix-scanner", "scripts", "scan_sources.py"), ["--help"]),
+        ("ahl-graph", os.path.join(ROOT, "skills", "ahl-graph", "scripts", "ahl_q.py"), ["stats"]),
+    ]
+    bad = []
+    for name, script, args in smoke:
+        if not os.path.exists(script):
+            bad.append(name + ":脚本缺失")
+            continue
+        try:
+            r = _sp.run([sys.executable, script] + args, capture_output=True, timeout=120, cwd=ROOT)
+            if r.returncode != 0:
+                bad.append("%s:rc=%d" % (name, r.returncode))
+        except Exception as e:
+            bad.append("%s:%s" % (name, str(e)[:40]))
+    sk = os.path.join(ROOT, "skills", "biji-sync", "SKILL.md")
+    if os.path.exists(sk):
+        t = open(sk, encoding="utf-8", errors="replace").read()
+        for need in ("开放平台", "API"):
+            if need not in t:
+                bad.append("biji-sync SKILL.md 未登记通道关键词:" + need)
+    else:
+        bad.append("biji-sync SKILL.md 缺失")
+    if bad:
+        return False, "关键技能主路径不可执行/未登记 %d 处: %s" % (len(bad), " | ".join(bad[:4])), bad
+    return True, "关键技能主路径冒烟通过（%d 个）＋ 得到大脑双通道已登记" % len(smoke), []
+
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
 

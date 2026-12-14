@@ -93,7 +93,7 @@ def scan(roots):
                 rows.append(dict(
                     path=p, name=f, size=os.path.getsize(p),
                     date=(m.group(1) if m else ""),
-                    title=(mt.group(1) if m else f).strip(),
+                    title=(mt.group(1) if mt else f).strip(),
                     note_id=(mn.group(1) if mn else ""),
                     md5=md5(p),
                     in_kb=("anyi-ops-kb" in p or "obsidian-vault" in p or "Hotel-Industry-KB" in p),
@@ -158,7 +158,7 @@ def build_index(rows, g):
     L = []
     A = L.append
     nuniq, ndup = len(g), len(rows) - len(g)
-    A("# 得到大脑（Get笔记）产出 · 总索引 v1.1")
+    A("# 得到大脑（Get笔记）产出 · 总索引 " + TITLE)
     A("")
     A("> 编制：B166ER ｜ 2026-12-01 ｜ 扫描范围：工作区 + 桌面")
     A("> 来源标识：frontmatter 中 author 为 Get达人 或 source 为得到大脑，或文件名含「得到大脑」")
@@ -249,9 +249,13 @@ def build_index(rows, g):
     return "\n".join(L) + "\n"
 
 
+TITLE = "v1.1"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--roots", nargs="*", default=[WS, DESK])
+    ap.add_argument("--title", default="v1.1")
     ap.add_argument("--out", default=os.path.join(KB, "06_调研", "得到大脑纪要_总索引_v1.1_2026-12-01.md"))
     ap.add_argument("--json", default=os.path.join(OUT, "enriched.json"))
     a = ap.parse_args()

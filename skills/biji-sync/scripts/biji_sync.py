@@ -170,7 +170,13 @@ def clean_replacement_chars(text):
     return out, n
 
 
-def ingest(text, day, title, note_id="", dry=False):
+def ingest(text, day, title, note_id="", dry=False, note_type="", created_at=""):
+    # ★ 2026-12-15 修复：y/m/d 从未定义 → 任何落库路径都会 NameError（技能静默失效 12 天）
+    dm = re.match(r"(\d{4})-(\d{2})-(\d{2})", day or "")
+    if not dm:
+        print("[ERR] 日期格式非法：%r（须 YYYY-MM-DD）" % day, file=sys.stderr)
+        return "err"
+    y, m, d = int(dm.group(1)), int(dm.group(2)), int(dm.group(3))
     text, _nclean = clean_replacement_chars(text)
     if _nclean and not dry:
         print("[清洗] 删除解码失败字符 %d 处" % _nclean)
@@ -203,6 +209,73 @@ def ingest(text, day, title, note_id="", dry=False):
     return "ok"
 
 
+OPEN_BASE = "https://openapi.biji.com"
+OPEN_LIST = "/open/api/v1/resource/note/list"
+OPEN_DETAIL = "/open/api/v1/resource/note/detail"
+
+
+def _open_headers():
+    key = os.environ.get("GETNOTE_API_KEY", "")
+    cid = os.environ.get("GETNOTE_CLIENT_ID", "")
+    if not key or not cid:
+        raise SystemExit("[ERR] 缺 GETNOTE_API_KEY / GETNOTE_CLIENT_ID（开放平台通道需 gk_live 密钥与 cli_ id）")
+    return {"Authorization": key, "X-Client-ID": cid, "Accept": "application/json"}
+
+
+def open_api_get(path):
+    req = urllib.request.Request(OPEN_BASE + path, headers=_open_headers())
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode("utf-8", "replace"), strict=False)
+
+
+def fetch_openapi_range(d_from, d_to, max_pages=60):
+    """开放平台通道（不依赖客户端登录态）：拉全量列表 → 按创建时间筛区间 → 逐条取详情。
+
+    与客户端令牌通道并存：令牌 30 分钟过期、需重启桌面客户端；本通道只要 gk_live 密钥就长期可用。
+    """
+    items, cursor, seen = [], "", set()
+    for _ in range(max_pages):
+        d = open_api_get(OPEN_LIST + "?since_id=" + (cursor or "0"))
+        data = d.get("data") or {}
+        for it in (data.get("notes") or []):
+            i = str(it.get("id") or it.get("note_id") or "")
+            if i and i not in seen:
+                seen.add(i)
+                items.append(it)
+        cursor = str(data.get("next_cursor") or "")
+        if not data.get("has_more") or not cursor:
+            break
+    print("[拉取] 开放平台唯一笔记 %d 条" % len(items))
+    hit = []
+    for it in items:
+        s = str(it.get("created_at") or "")[:10]
+        if d_from <= s <= d_to:
+            hit.append(it)
+    hit.sort(key=lambda it: str(it.get("created_at") or ""))
+    return hit
+
+
+def open_api_detail(nid):
+    d = open_api_get(OPEN_DETAIL + "?id=" + str(nid))
+    return ((d.get("data") or {}).get("note") or {})
+
+
+def build_head(title, day, note_id, created_at="", note_type=""):
+    head = ("---\
+"
+            "title: \"%s\"\n"
+            "date: %s\n"
+            "source: 得到大脑\n"
+            "note_id: %s\n"
+            "created_at: \"%s\"\n" % (title.replace(chr(34), ""), day, note_id, created_at or ""))
+    if note_type:
+        head += "note_type: %s\n" % note_type
+    head += ("author: Get达人\n"
+             "synced_at: \"%s\"\n"
+             "---\n\n" % datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+    return head
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--link")
@@ -212,7 +285,37 @@ def main():
     ap.add_argument("--title", default="")
     ap.add_argument("--note-id", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--api-range", nargs=2, metavar=("FROM", "TO"), help="开放平台通道：按创建时间区间拉取并入库（YYYY-MM-DD YYYY-MM-DD）")
+    ap.add_argument("--api-list", action="store_true", help="开放平台通道：只列账号内笔记前 20 条")
     a = ap.parse_args()
+
+    if a.api_range:
+        d_from, d_to = a.api_range[0], a.api_range[1]
+        notes = fetch_openapi_range(d_from, d_to)
+        if not notes:
+            print("[DONE] 区间 %s → %s 无笔记" % (d_from, d_to))
+            return 0
+        print("[命中] %d 条" % len(notes))
+        for it in notes:
+            nid = str(it.get("id") or it.get("note_id") or "")
+            title = (it.get("title") or "未命名").strip()
+            created = str(it.get("created_at") or "")
+            day = created[:10]
+            print()
+            print("=== %s（%s）" % (title[:60], created[:16]))
+            note = open_api_detail(nid) if not a.dry_run else {}
+            body = note.get("content") or it.get("content") or ""
+            head = build_head(title, day, nid, created, it.get("note_type") or note.get("note_type") or "")
+            ingest(head + body, day, title, nid, a.dry_run, it.get("note_type") or "", created)
+        return 0
+
+    if a.api_list:
+        d = open_api_get(OPEN_LIST + "?since_id=0")
+        data = d.get("data") or {}
+        print("total=%s has_more=%s" % (data.get("total"), data.get("has_more")))
+        for it in (data.get("notes") or []):
+            print("  %s | %-14s | %s | %s" % (str(it.get("created_at"))[:19], str(it.get("note_type") or ""), str(it.get("title") or "")[:56], it.get("id")))
+        return 0
 
     if a.list_day:
         notes = fetch_day(a.list_day)
