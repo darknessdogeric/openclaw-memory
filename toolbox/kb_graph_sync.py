@@ -31,6 +31,7 @@ Eric 2026-12-15 13:23：「你要确保我们新纳入和新加入的内容能�
     反斜杠在「工具调用 → 源码落盘」的多层传递中极易被吃掉（2026-12-15 实测踩过两次）
 """
 import io
+import atexit
 import os
 import sys
 import json
@@ -396,13 +397,17 @@ def main():
         except Exception:
             pass
         # ★ 2026-12-16：崩溃/未捕获异常也必须释放锁（atexit 在解释器退出时执行）
+        # ★★ 用**局部 import**：上一版头部 import 没加上 atexit，导致这里 NameError
+        #    → 每轮写锁后立刻崩溃 → 锁残留 → cron 全程跳过 → 链路静默停摆。
+        import atexit as _atexit   # 局部导入，不依赖文件头，任何情况下都不会 NameError
+
         def _release_lock():
             try:
                 if os.path.exists(lock):
                     os.remove(lock)
             except Exception:
                 pass
-        atexit.register(_release_lock)
+        _atexit.register(_release_lock)
         print("=== 检测到 %d 个目录需重建 ===" % len(changed))
         for d in detail:
             print("   %-52s 增 %d 改 %d 删 %d" % (os.path.basename(d["dir"]),
