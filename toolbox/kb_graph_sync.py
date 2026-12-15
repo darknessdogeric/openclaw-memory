@@ -172,6 +172,37 @@ def detect(state):
             detail.append({"dir": d, "added": len(added), "removed": len(removed),
                            "modified": len(modified), "total": len(cur),
                            "samples": (added + modified)[:3], "sigs": sigs})
+    # ★★ 2026-12-16 修（缺陷一）：**分图为空或缺失 → 强制重建，不管指纹怎么说**。
+    #   教训：align 时把目录标成 merged-from-v2.2 并写全 files/sigs（nodes=0），
+    #   于是「文件没变」→ 不进 changed → 分图永远空 → 内容永远不在合并图里。
+    #   这条规则是「空图绝不覆盖好图」的另一半：**好图不许被空图覆盖，空图必须被重建。**
+    for d in dirs:
+        if d in changed:
+            continue
+        gj = os.path.join(GRAPHS, tag(d), "graph.json")
+        nn = 0
+        if os.path.exists(gj):
+            try:
+                g = json.load(open(gj, encoding="utf-8"))
+                nn = len(g.get("nodes", []))
+            except Exception:
+                nn = 0
+        if nn <= 0:
+            cur2, sigs2 = scan_dir(d, cache)
+            changed.append(d)
+            detail.append({"dir": d, "added": 0, "removed": 0, "modified": 0,
+                           "total": len(cur2), "samples": ["<分图为空 → 强制重建>"],
+                           "sigs": sigs2})
+
+    # ★★ 2026-12-16 修（缺陷二）：--mark 写入的 dirty 列表此前从未被读取，标脏形同虚设。
+    for d in state.get("dirty", []):
+        if d in dirs and d not in changed:
+            cur3, sigs3 = scan_dir(d, cache)
+            changed.append(d)
+            detail.append({"dir": d, "added": 0, "removed": 0, "modified": 0,
+                           "total": len(cur3), "samples": ["<--mark 强制标脏>"],
+                           "sigs": sigs3})
+
     gone = [d for d in known if d not in dirs]
     for d in gone:
         changed.append(d)
