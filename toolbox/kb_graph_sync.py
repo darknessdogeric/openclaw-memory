@@ -294,6 +294,17 @@ def finalize():
     return r.returncode, out
 
 
+
+def _pid_alive(pid):
+    """进程是否存活（Windows/Linux 通用）。用于识别崩溃后残留的锁。"""
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+    except Exception:
+        return True
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "--status"
     state = load_state()
@@ -364,6 +375,16 @@ def main():
         if os.path.exists(lock):
             try:
                 age = time.time() - os.path.getmtime(lock)
+                # ★ 2026-12-16：持锁进程可能已死（崩溃/被杀）→ 立即释放，不必等 TTL 到期。
+                #   教训：一次 NameError 让整条自动入库链路停摆 4 小时（cron 全部秒退）。
+                try:
+                    _pid = int(open(lock, encoding="utf-8").read().split()[0])
+                    _alive = _pid_alive(_pid)
+                except Exception:
+                    _alive = True
+                if not _alive:
+                    os.remove(lock)
+                    print("★ 发现残留锁（持锁进程 PID %s 已死）→ 已释放" % _pid)
             except Exception:
                 age = 9999
             if age < 4 * 3600:
@@ -374,6 +395,14 @@ def main():
                 f.write(str(os.getpid()) + " " + time.strftime("%Y-%m-%d %H:%M:%S"))
         except Exception:
             pass
+        # ★ 2026-12-16：崩溃/未捕获异常也必须释放锁（atexit 在解释器退出时执行）
+        def _release_lock():
+            try:
+                if os.path.exists(lock):
+                    os.remove(lock)
+            except Exception:
+                pass
+        atexit.register(_release_lock)
         print("=== 检测到 %d 个目录需重建 ===" % len(changed))
         for d in detail:
             print("   %-52s 增 %d 改 %d 删 %d" % (os.path.basename(d["dir"]),
