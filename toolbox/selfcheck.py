@@ -2307,7 +2307,9 @@ def c64():
         if not os.path.isdir(root):
             continue
         for b, ds, fs in os.walk(root, onerror=lambda e: None):
-            ds[:] = [d for d in ds if d not in ("_archive", "已废弃", "__pycache__", ".git")]
+            # ★ 2026-12-15 修：原先只排除 "_archive"，漏了中文归档目录 "_归档_"（版本族治理新建）。
+            #   归档件是历史版本，按定义不需要定版状态标记 → 不该被本断言要求。
+            ds[:] = [d for d in ds if d not in ("_archive", "_归档_", "归档", "已废弃", "__pycache__", ".git")]
             for f in fs:
                 if not NAME.search(f):
                     continue
