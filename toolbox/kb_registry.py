@@ -26,8 +26,19 @@
     G4 酒店行业知识按「地图坐标系（Hotel-Industry-KB）→ 安逸口径与数据（anyi-ops-kb/01_酒店行业）
        → 通用标准（knowledge/hotel-standards）→ 外部研判归档（universal-kb/02_酒店行业）」分层，
        跨层不做同题材复制，只做链接
+    G8 每个正本载体必须在知识图谱里有对应分图（断言 C89 盯注册表↔磁盘，C90 盯图谱覆盖）
+       —— 图谱是 agent 遍历用的基础设施，缺覆盖＝我的检索能力有盲区
+    G9 新增/变更内容必须自动进图：kb_graph_sync.py 按内容哈希检测 → 只重建变更目录 → 增量收口；
+       cron 作业「知识图谱增量同步」每半小时跑一次；断言 C91 盯「待入库超 2 小时」
 """
+
 import io, os, sys, re, json, hashlib, time
+
+# 知识图谱正本（2026-12-15 起）：agent 遍历用的基础设施
+GRAPH_PACKAGE = r"D:\产业发展部\项目\安逸知识图谱_2026-12-15"
+GRAPH_GRAPH = os.path.join(GRAPH_PACKAGE, "安逸知识图谱_graph_v2.3.json")
+GRAPH_REPORT = os.path.join(GRAPH_PACKAGE, "安逸知识图谱_图谱报告_v2.3.md")
+GRAPH_SKILL = "skills/graphify"
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -35,6 +46,11 @@ except Exception:
     pass
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# 自动入库链路（2026-12-15 立规 G9）
+GRAPH_SYNC_TOOL = os.path.join(ROOT, "toolbox", "kb_graph_sync.py")
+GRAPH_SYNC_STATE = os.path.join(ROOT, "output", "graphify_anyi", "kb_graph_state.json")
+GRAPH_SYNC_JOB = "eda708ea-5a23-451d-84e7-28fa064a7468"  # cron「知识图谱增量同步」
 
 # ---------------------------------------------------------------------------
 # 唯一权威清单：每个知识载体的角色与定位
@@ -150,6 +166,15 @@ REGISTRY = [
         "note": "容器本身不再单独承载内容，登记它是为了让「knowledge」这个顶层名字不再被误判为未注册目录。子库角色见各自条目。",
     },
     {
+        "id": "memory-topic-kb",
+        "path": "memory",
+        "role": "legacy",
+        "layer": "记忆",
+        "title": "memory 顶层主题知识库（单文件）与 memory/hotel/ 子库",
+        "scope": "memory/ 顶层 100+ 个主题单文件（酒店行业 V9.0、收益管理 v5、新媒体 v2、酒店 AI 应用、集团品牌模型…）＋ memory/hotel/（38 件，含 hotel-industry-knowledge-base-v7）",
+        "note": "2026-12-15 补登记（此前注册表只管目录，漏了单文件）。**只把酒店主场的 5 个单文件 ＋ memory/hotel/ 建图** —— 其余多为 2026-03～07 的主题快照与日志，成本高、噪声大、时效低。引用前先看文件日期。",
+    },
+    {
         "id": "openclaw-knowledge",
         "path": ".openclaw/knowledge",
         "role": "working",
@@ -245,6 +270,47 @@ def fork_diff():
 def _norm_path(p):
     """路径归一化为正斜杠（Windows 下 normpath 会产生反斜杠，导致注册表与磁盘比对错位）。"""
     return str(p).replace("\\", "/").rstrip("/")
+
+
+def graph_freshness():
+    """图谱新鲜度：哪些建图目录有待入库变更（治理规则 G9）。返回 (待入库目录数, 指纹表更新时间)"""
+    import importlib.util as _ilu
+    if not os.path.exists(GRAPH_SYNC_TOOL):
+        return None, ""
+    try:
+        _sp = _ilu.spec_from_file_location("kbgs_reg", GRAPH_SYNC_TOOL)
+        _m = _ilu.module_from_spec(_sp)
+        _sp.loader.exec_module(_m)
+        _st = _m.load_state()
+        _ch, _det = _m.detect(_st)
+        return len(_ch), _st.get("updated_at", "")
+    except Exception:
+        return None, ""
+
+
+def graph_coverage():
+    """图谱覆盖：每个正本载体是否在 graphs/ 下有分图（治理规则 G8）。"""
+    graphs = os.path.join(ROOT, "output", "graphify_anyi", "graphs")
+    have = set(os.listdir(graphs)) if os.path.isdir(graphs) else set()
+
+    def _tag(p):
+        return (str(p).replace(":", "").replace("\\", "__").replace("/", "__")
+                .replace(" ", "_").replace("(", "").replace(")", "")
+                .replace(".", "_"))[-90:]
+
+    out = {}
+    for e in REGISTRY:
+        if e.get("role") != "canonical":
+            continue
+        abs_p = os.path.join(ROOT, e["path"])
+        cands = [_tag(abs_p)]
+        if os.path.isdir(abs_p):
+            for d in os.listdir(abs_p):
+                dp = os.path.join(abs_p, d)
+                if os.path.isdir(dp):
+                    cands.append(_tag(dp))
+        out[e["id"]] = any(c in have for c in cands)
+    return out
 
 
 def build(scan=False):

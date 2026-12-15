@@ -1059,11 +1059,18 @@ def c40():
     # 口径收窄：只查「正式交付件」类（请示/公文稿/报告/方案书/意向方案/定稿/可研），
     # 过程记录类（纪要/台账/过程稿/底稿）与归档区由基线豁免 —— 它们的更正叙述是内容本身。
     FORMAL = ("请示", "公文稿", "报告", "方案书", "意向方案", "定稿", "可研")
+    # ★ 2026-12-15 豁免：机器生成的图谱报告（GRAPH_REPORT / 图谱报告）。
+    #   它的正文是**从语料里摘录的原文片段**，不是人工撰写的叙述；
+    #   语料里出现「更正」「虚高」「口径修正」等词，会被逐文件全文搜误判为「更正叙述」。
+    #   2026-12-15 实测：安逸知识图谱_图谱报告_v2.3.md ← 更正,虚高,口径修正 全部来自被索引的原文。
+    MACHINE = ("图谱报告", "GRAPH_REPORT", "自动产物", "全量抽取")
     for p in _formal_files():
         if p in base:
             continue
         n = os.path.basename(p)
         if not any(k in n for k in FORMAL):
+            continue
+        if any(k in n for k in MACHINE):
             continue
         try:
             t = open(p, encoding="utf-8").read()
@@ -3270,6 +3277,102 @@ def c89():
     if drift:
         return False, "磁盘上有 %d 个未注册的知识目录（须裁决归属后登记）: %s" % (len(set(drift)), ", ".join(sorted(set(drift))[:4])), sorted(set(drift))
     return True, "KB 注册表 %d 个载体全部存在且角色齐备（正本 %d）；磁盘无未注册知识目录" % (len(rows), len([r for r in rows if r["role"] == "canonical"])), []
+
+# ---------------- C90 知识图谱覆盖：每个正本载体必须有对应分图（2026-12-15） ----------------
+@check("C90", "知识图谱必须覆盖全部正本知识载体（新增载体未建图即报）",
+       "2026-12-15 Eric 指出「图不是给我看的，是给你自己看的」→ 图谱是 agent 遍历用的基础设施。实测发现：2026-12-09 的图谱只覆盖 anyi-ops-kb 16 个子目录 ＋ 产业发展部 40 个目录，而 kb_registry 登记的 13 个载体里有 7 个完全在图外（Hotel-Industry-KB / memory-hotel-industry / knowledge/* / AnYi-KB / universal-kb / memory-酒店行业）→ 我能查到的只是旧快照，甚至会命中已归档的旧版本文件（如酒店分级分类基准参数体系_v2.0 已归档，query 仍指向它）")
+def c90():
+    import importlib.util as _ilu3
+    reg_path = os.path.join(ROOT, "toolbox", "kb_registry.py")
+    if not os.path.exists(reg_path):
+        return False, "KB 注册表缺失，无法校验图谱覆盖", []
+    try:
+        _spec = _ilu3.spec_from_file_location("kbreg_c90", reg_path)
+        _mod = _ilu3.module_from_spec(_spec)
+        _spec.loader.exec_module(_mod)
+        rows = _mod.build(scan=False)
+    except Exception as e:
+        return False, "KB 注册表不可执行 %s" % str(e)[:60], []
+    graphs = os.path.join(ROOT, "output", "graphify_anyi", "graphs")
+    if not os.path.isdir(graphs):
+        return False, "分图库不存在: output/graphify_anyi/graphs（未建图）", []
+    have = set(os.listdir(graphs))
+    def _tag(p):
+        # ★ 注册表路径用正斜杠（memory/hotel-industry），Windows 的 os.path.join 会保留它；
+        #   只替换反斜杠会漏掉正斜杠 → tag 永远匹配不上分图目录名。两种分隔符都要转。
+        return (str(p).replace(":", "").replace("\\", "__").replace("/", "__").replace(" ", "_")
+                .replace("(", "").replace(")", "").replace(".", "_"))[-90:]
+    # 每个正本载体必须至少有一个对应分图
+    canon = [r for r in rows if r.get("role") == "canonical" and r.get("exists")]
+    miss = []
+    for r in canon:
+        p = r["path"]
+        # ★ tag 必须用绝对路径算（分图库里的名字带根前缀，如 D__…__workspace__Hotel-Industry-KB），
+        #   用注册表里的相对路径算会永远匹配不上 —— 2026-12-15 首版 C90 就栽在这。
+        abs_p = os.path.join(ROOT, p)
+        cands = [_tag(abs_p)]
+        # 载体是父目录时，其下每个一级子目录各自建图
+        if os.path.isdir(abs_p):
+            for d in os.listdir(abs_p):
+                dp = os.path.join(abs_p, d)
+                if os.path.isdir(dp):
+                    cands.append(_tag(dp))
+        if not any(c in have for c in cands):
+            miss.append(p)
+    if miss:
+        return False, "%d 个正本载体在图谱中无分图（须跑 build_kb_graph.py）: %s" % (len(miss), ", ".join(miss[:4])), miss
+    # 合并后的图谱正本必须存在
+    pkg = r"D:\产业发展部\项目\安逸知识图谱_2026-12-15"
+    gj = os.path.join(pkg, "安逸知识图谱_graph_v2.3.json")
+    if not os.path.exists(gj):
+        return False, "合并图谱正本缺失: %s（须跑 finalize_kb_graph.py）" % gj, []
+    try:
+        import json as _j6
+        g = _j6.load(open(gj, encoding="utf-8"))
+        nn = len(g.get("nodes", []))
+        ee = len(g.get("links", []))
+    except Exception as e:
+        return False, "合并图谱正本不可读 %s" % str(e)[:50], []
+    if nn < 15000 or ee < 20000:
+        return False, "合并图谱规模异常（节点 %d / 边 %d，低于基线）" % (nn, ee), []
+    return True, "图谱覆盖 %d 个正本载体全部有分图；合并正本 %s 节点 %d / 边 %d" % (len(canon), gj[-28:], nn, ee), []
+
+# ---------------- C91 知识图谱新鲜度：新增内容必须自动进图（2026-12-15） ----------------
+@check("C91", "知识图谱新鲜度：新增/变更内容必须在 2 小时内自动进入图谱（自动化是否还活着）",
+       "Eric 2026-12-15 13:23：「你要确保我们新纳入和新加入的内容能够持续无缝自动的进入你搞的这个体系。」",
+       "两层机制：① kb_graph_sync.py --sync 按内容哈希检测变更 → 只重建变更目录 → 增量收口；② cron 作业「知识图谱增量同步」每半小时跑一次（无变更时秒退）。",
+       "本断言的判据不是「有没有变更」（有变更很正常），而是「变更待入库超过 2 小时」—— 那说明自动化链路断了（cron 没跑 / 重建失败 / 指纹表没更新）。")
+def c91():
+    import importlib.util as _ilu7
+    sync_path = os.path.join(ROOT, "toolbox", "kb_graph_sync.py")
+    if not os.path.exists(sync_path):
+        return False, "增量同步器缺失: toolbox/kb_graph_sync.py", []
+    try:
+        _sp = _ilu7.spec_from_file_location("kbgs_c91", sync_path)
+        _mod = _ilu7.module_from_spec(_sp)
+        _sp.loader.exec_module(_mod)
+        _st = _mod.load_state()
+        _changed, _detail = _mod.detect(_st)
+    except Exception as e:
+        return False, "增量同步器不可执行 %s" % str(e)[:60], []
+    _upd = _st.get("updated_at", "")
+    if not _changed:
+        return True, "图谱新鲜：无待入库变更（指纹表 %s）" % (_upd or "未初始化"), []
+    # 有待入库变更：看指纹表多久没更新 —— 超过 2 小时说明自动化链路断了
+    import datetime as _dt7
+    age = None
+    if _upd:
+        try:
+            age = (_dt7.datetime.now() - _dt7.datetime.strptime(_upd, "%Y-%m-%d %H:%M:%S")).total_seconds() / 3600.0
+        except Exception:
+            age = None
+    _names = [os.path.basename(d["dir"]) for d in _detail[:8]]
+    _cnt = len(_changed)
+    if age is None:
+        return False, "%d 个目录有待入库变更，但指纹表从未初始化（先跑 kb_graph_sync.py --init）" % _cnt, _names
+    if age > 2.0:
+        return False, "%d 个目录待入库已超 %.1f 小时（上次同步 %s）—— 自动入库链路断了，须查 cron 作业与重建日志" % (_cnt, age, _upd), _names
+    return True, "%d 个目录待入库（上次同步 %.1f 小时前，在飞行中）" % (_cnt, age), []
 
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))

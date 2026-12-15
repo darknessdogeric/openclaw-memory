@@ -1,0 +1,356 @@
+# -*- coding: utf-8 -*-
+"""kb_graph_sync.py — 知识图谱增量同步器（让新内容自动进入图谱）
+
+Eric 2026-12-15 13:23：「你要确保我们新纳入和新加入的内容能够持续无缝自动的进入你搞的这个体系。」
+
+三层保障：
+  ① 检测   —— 用**内容哈希**比对磁盘与上次建图状态，算出每个建图目录的增/改/删
+  ② 重建   —— 只重建**变了**的目录（不是全库重建）
+  ③ 收口   —— 合并 → 实体归一 → 聚类 → **只补命名缺失的社区** → 导出 → 同步交付包
+
+状态文件：output/graphify_anyi/kb_graph_state.json
+  { "version": 2, "updated_at": "...",
+    "dirs": { "<abs dir>": { "files": { "<rel>": "<md5>" },
+                            "sigs":  { "<rel>": "<size>:<mtime_ns>" },
+                            "built_at": "...", "nodes": N, "edges": M } } }
+
+用法：
+    python toolbox/kb_graph_sync.py --status          # 只报新鲜度（供断言与人工查）
+    python toolbox/kb_graph_sync.py --sync             # 检测 → 重建变了的 → 增量收口
+    python toolbox/kb_graph_sync.py --mark <dir>       # 写入工具落库后标脏（可选）
+    python toolbox/kb_graph_sync.py --init             # 用当前磁盘状态初始化指纹表（首次用）
+
+设计要点：
+  - **无变更就秒退** —— 这是「无缝」的前提：不能每次都烧 API
+  - **指纹用内容 md5，不用 (size, mtime)**：文件被移动/复制时 mtime 会变而内容没变，
+    用 mtime 会把「没改内容的文件」误报成待重建（2026-12-15 实测：mtime 口径下报 6,221 件，
+    逐件核对后大量是移动造成的假信号）。内容哈希 1,894 件 / 160MB ≈ 32 秒，可接受；
+    未变文件走 sigs 缓存不重复读盘。
+  - **建图目录清单来自 kb_registry**（治理规则 G2），不手写
+  - **本文件刻意不使用任何反斜杠转义**（换行用 chr(10)、路径分隔用 os.sep）：
+    反斜杠在「工具调用 → 源码落盘」的多层传递中极易被吃掉（2026-12-15 实测踩过两次）
+"""
+import io
+import os
+import sys
+import json
+import time
+import shutil
+import hashlib
+import subprocess
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WORK = os.path.join(ROOT, "output", "graphify_anyi")
+GRAPHS = os.path.join(WORK, "graphs")
+LOGS = os.path.join(WORK, "logs")
+STATE = os.path.join(WORK, "kb_graph_state.json")
+EXE = os.path.join(os.path.expanduser("~"), ".local", "bin", "graphify.exe")
+for d in (WORK, GRAPHS, LOGS):
+    os.makedirs(d, exist_ok=True)
+
+EXT = (".md", ".txt", ".pdf", ".docx", ".xlsx", ".csv", ".json")
+SKIP_DIR = {"graphify-out", ".git", "node_modules", "__pycache__", "_archive", "cache"}
+
+
+def tag(p):
+    s = str(p).replace(":", "").replace(os.sep, "__").replace("/", "__").replace(" ", "_")
+    return s.replace("(", "").replace(")", "").replace(".", "_")[-90:]
+
+
+def graphable_dirs():
+    """建图目录清单 —— 来自 kb_registry ＋ 主库一级子目录。"""
+    import importlib.util
+    reg = os.path.join(ROOT, "toolbox", "kb_registry.py")
+    spec = importlib.util.spec_from_file_location("kbreg_sync", reg)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    dirs = []
+    KB = os.path.join(ROOT, "anyi-ops-kb")
+    if os.path.isdir(KB):
+        for d in sorted(os.listdir(KB)):
+            p = os.path.join(KB, d)
+            if os.path.isdir(p) and not d.startswith((".", "_")) and d not in SKIP_DIR:
+                dirs.append(p)
+    for e in m.REGISTRY:
+        if e.get("role") in ("working", "容器") or e.get("id") == "anyi/anyi-ops-kb":
+            continue
+        p = os.path.join(ROOT, e["path"])
+        if os.path.isdir(p):
+            dirs.append(p)
+    h = os.path.join(ROOT, "memory", "hotel")
+    if os.path.isdir(h):
+        dirs.append(h)
+    seen, out = set(), []
+    for d in dirs:
+        k = os.path.normcase(os.path.abspath(d))
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(os.path.abspath(d))
+    return out
+
+
+def scan_dir(d, cache):
+    """扫描目录 → (files: rel->md5, sigs: rel->"size:mtime_ns")"""
+    files, sigs = {}, {}
+    if not os.path.isdir(d):
+        return files, sigs
+    for b, ds, fs in os.walk(d):
+        ds[:] = [x for x in ds if x not in SKIP_DIR and not x.startswith(".")]
+        for f in fs:
+            if not f.lower().endswith(EXT):
+                continue
+            p = os.path.join(b, f)
+            try:
+                st = os.stat(p)
+            except Exception:
+                continue
+            rel = os.path.relpath(p, d).replace(os.sep, "/")
+            sig = "%d:%d" % (st.st_size, st.st_mtime_ns)
+            h = cache.get(sig + "|" + rel)
+            if h is None:
+                try:
+                    h = hashlib.md5(open(p, "rb").read()).hexdigest()
+                except Exception:
+                    continue
+            files[rel] = h
+            sigs[rel] = sig
+    return files, sigs
+
+
+def build_cache(state):
+    """从状态里构建 (sig|rel) -> md5 缓存，避免重复读盘。"""
+    c = {}
+    for d, info in (state.get("dirs") or {}).items():
+        files = info.get("files") or {}
+        sigs = info.get("sigs") or {}
+        for rel, h in files.items():
+            sig = sigs.get(rel)
+            if sig:
+                c[sig + "|" + rel] = h
+    return c
+
+
+def load_state():
+    if os.path.exists(STATE):
+        try:
+            return json.load(open(STATE, encoding="utf-8"))
+        except Exception:
+            pass
+    return {"version": 2, "updated_at": "", "dirs": {}}
+
+
+def save_state(st):
+    tmp = STATE + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline=chr(10)) as f:
+        json.dump(st, f, ensure_ascii=False, indent=1)
+    shutil.move(tmp, STATE)
+
+
+def detect(state):
+    dirs = graphable_dirs()
+    known = state.get("dirs", {})
+    cache = build_cache(state)
+    changed, detail = [], []
+    for d in dirs:
+        cur, sigs = scan_dir(d, cache)
+        old = known.get(d, {}).get("files", {})
+        added = [k for k in cur if k not in old]
+        removed = [k for k in old if k not in cur]
+        modified = [k for k in cur if k in old and cur[k] != old[k]]
+        if added or removed or modified:
+            changed.append(d)
+            detail.append({"dir": d, "added": len(added), "removed": len(removed),
+                           "modified": len(modified), "total": len(cur),
+                           "samples": (added + modified)[:3], "sigs": sigs})
+    gone = [d for d in known if d not in dirs]
+    for d in gone:
+        changed.append(d)
+        detail.append({"dir": d, "added": 0, "removed": len(known[d].get("files", {})),
+                       "modified": 0, "total": 0, "samples": ["<目录已删除>"], "sigs": {}})
+    return changed, detail
+
+
+def rebuild(dirs):
+    from concurrent.futures import ThreadPoolExecutor
+    env = dict(os.environ)
+    env["GRAPHIFY_BACKEND"] = "deepseek"
+    env["PYTHONIOENCODING"] = "utf-8:replace"
+
+    def one(d):
+        name = tag(d)
+        out = os.path.join(GRAPHS, name)
+        log = os.path.join(LOGS, name + ".sync.log")
+        if not os.path.isdir(d):
+            if os.path.isdir(out):
+                shutil.rmtree(out, ignore_errors=True)
+            return {"dir": d, "status": "removed", "name": name}
+        t0 = time.time()
+        try:
+            r = subprocess.run([EXE, d, "--model", "deepseek-chat", "--no-viz"],
+                               capture_output=True, timeout=5400, env=env)
+            txt = (r.stdout + r.stderr).decode("utf-8", "replace")
+            with open(log, "w", encoding="utf-8") as f:
+                f.write(txt)
+            src_out = os.path.join(d, "graphify-out")
+            if os.path.isdir(src_out):
+                if os.path.isdir(out):
+                    shutil.rmtree(out, ignore_errors=True)
+                shutil.move(src_out, out)
+            nn = ee = 0
+            gj = os.path.join(out, "graph.json")
+            if os.path.exists(gj):
+                g = json.load(open(gj, encoding="utf-8"))
+                nn = len(g.get("nodes", []))
+                ee = len(g.get("links", []))
+            return {"dir": d, "status": "ok" if r.returncode == 0 else "rc%d" % r.returncode,
+                    "name": name, "sec": round(time.time() - t0, 1), "nodes": nn, "edges": ee}
+        except Exception as e:
+            return {"dir": d, "status": "err", "name": name, "err": str(e)[:140]}
+
+    done = []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for res in ex.map(one, dirs):
+            done.append(res)
+            print("[%s] %-46s %6.1fs n=%s e=%s" % (res.get("status"), res.get("name", "")[-44:],
+                                                     res.get("sec", 0), res.get("nodes", 0), res.get("edges", 0)), flush=True)
+    return done
+
+
+def finalize():
+    """增量收口：合并 → 归一 → 聚类 → 只补命名缺失社区 → 导出 → 同步交付包"""
+    fin = os.path.join(WORK, "finalize_kb_graph.py")
+    cmd = [sys.executable, fin, "--missing-only"]
+    print("→ 增量收口 ...", flush=True)
+    r = subprocess.run(cmd, capture_output=True, timeout=5400, cwd=ROOT)
+    out = (r.stdout + r.stderr).decode("utf-8", "replace")
+    for l in out.strip().split(chr(10)):
+        print("   " + l[:170])
+    return r.returncode, out
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "--status"
+    state = load_state()
+
+    if mode == "--init":
+        # ★ 播种必须按「分图构建时间」而不是「当前磁盘状态」：
+        #   分图是 12-09 建的、文件是 12-15 改的 —— 若直接用当前状态播种，
+        #   这些「改了但没进图」的文件会被误标为新鲜，图谱就永远停在旧快照。
+        # ★ 播种全量文件，不按 mtime 过滤：图谱是否新鲜取决于**内容是否一致**，
+        #   与 mtime 无关 —— 文件被移动/复制时 mtime 变而内容没变，按 mtime 过滤会
+        #   把「内容没变」的文件判成待重建（2026-12-15 实测：那样会多报几千件假信号）。
+        #   分图的构建时间另存于 built_at，供追溯用。
+        # ★★ 播种必须用**分图 manifest 的 semantic_hash**（＝文件 md5，已实测 46/46 吻合），
+        #   而不是「当前磁盘状态」：
+        #   manifest 记录的正是「图里到底有哪些文件、内容是什么」—— 这才是新鲜度的准基线。
+        #   用磁盘状态播种会把「改了但没进图」的文件误标为新鲜，图谱就永远停在旧快照。
+        dirs = graphable_dirs()
+        seeded = pending = 0
+        for d in dirs:
+            mf = os.path.join(GRAPHS, tag(d), "manifest.json")
+            files = {}
+            if os.path.exists(mf):
+                try:
+                    man = json.load(open(mf, encoding="utf-8"))
+                    for rel, info in man.items():
+                        h = (info or {}).get("semantic_hash")
+                        if h:
+                            files[rel] = h
+                except Exception:
+                    files = {}
+            if not files:
+                pending += 1
+            state["dirs"][d] = {"files": files, "sigs": {},
+                                "built_at": time.strftime("%Y-%m-%d %H:%M:%S")}
+            seeded += 1
+        state["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+        save_state(state)
+        print("已初始化指纹表：%d 个建图目录（按分图 manifest 内容哈希播种）｜无分图待建 %d 个" % (seeded, pending))
+        return 0
+
+    if mode == "--mark":
+        d = os.path.abspath(sys.argv[2])
+        state.setdefault("dirty", []).append(d)
+        save_state(state)
+        print("已标脏:", d)
+        return 0
+
+    changed, detail = detect(state)
+    if mode == "--status":
+        print("=== 图谱新鲜度（建图目录 %d 个）===" % len(graphable_dirs()))
+        if not detail:
+            print("   ✓ 全部新鲜（图谱与磁盘内容一致）")
+        else:
+            for d in detail:
+                print("   ★ 需重建 %-46s 增 %d 改 %d 删 %d（共 %d 件）" % (
+                    os.path.basename(d["dir"]), d["added"], d["modified"], d["removed"], d["total"]))
+                for s in d["samples"][:2]:
+                    print("        · " + s[:90])
+        return 0
+
+    if mode == "--sync":
+        if not changed:
+            print("无变更，图谱已是最新（秒退）")
+            return 0
+        # ★ 并发锁：cron 作业与手动同步可能同时触发，两个进程同时重建同一目录会互相覆盖
+        #   （shutil.rmtree + shutil.move 撞车）。锁文件 4 小时后自动失效，防死锁。
+        lock = os.path.join(WORK, ".sync.lock")
+        if os.path.exists(lock):
+            try:
+                age = time.time() - os.path.getmtime(lock)
+            except Exception:
+                age = 9999
+            if age < 4 * 3600:
+                print("已有同步进程在跑（锁 %.0f 分钟前），本次跳过" % (age / 60.0))
+                return 0
+        try:
+            with open(lock, "w", encoding="utf-8") as f:
+                f.write(str(os.getpid()) + " " + time.strftime("%Y-%m-%d %H:%M:%S"))
+        except Exception:
+            pass
+        print("=== 检测到 %d 个目录需重建 ===" % len(changed))
+        for d in detail:
+            print("   %-52s 增 %d 改 %d 删 %d" % (os.path.basename(d["dir"]),
+                                                d["added"], d["modified"], d["removed"]))
+        print()
+        rebuild(changed)
+        print()
+        rc, out = finalize()
+        print()
+        if rc == 0:
+            live = graphable_dirs()
+            cache = build_cache(state)
+            for d in changed:
+                nm = tag(d)
+                gj = os.path.join(GRAPHS, nm, "graph.json")
+                nn = ee = 0
+                if os.path.exists(gj):
+                    g = json.load(open(gj, encoding="utf-8"))
+                    nn = len(g.get("nodes", []))
+                    ee = len(g.get("links", []))
+                cur, sigs = scan_dir(d, cache)
+                state["dirs"][d] = {"files": cur, "sigs": sigs,
+                                    "built_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                                    "nodes": nn, "edges": ee, "tag": nm}
+            for d in [x for x in list(state["dirs"]) if x not in live]:
+                state["dirs"].pop(d, None)
+            state["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+            state.pop("dirty", None)
+            save_state(state)
+            print("指纹表已更新：%d 个目录" % len(state["dirs"]))
+        else:
+            print("★ 收口失败（rc=%d），指纹表未更新 —— 下次会自动重试" % rc)
+        return rc
+
+    print("用法: --status | --sync | --init | --mark <dir>")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -123,6 +123,85 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 **待 Eric 裁决**：① 分叉副本归档方式（A 归档／B 先入 git 再归档／C 保留原地）② 酒店行业历史层三库是否合并进正本 ③ obsidian-vault 是否收紧为发布白名单
 
+## ★ 知识图谱检索纪律（2026-12-15 立规 · 长期生效 · 我的遍历基础设施）
+
+> Eric 2026-12-15 12:24：「我说的图不是给我看的。是给你自己看的。之前不是搞了个SKILL么。是可以让你迅速遍历的。」
+> **图谱是 agent 遍历用的基础设施，不是我给人看的图。**
+
+### 正本
+
+- **图谱数据**：`D:\产业发展部\项目\安逸知识图谱_2026-12-15\安逸知识图谱_graph_v2.3.json`（59 MB ｜ 26,291 节点 / 41,360 边 / 1,871 社区，已命名 1,797）
+- **旧版（对照，勿引用）**：`D:\产业发展部\项目\安逸知识图谱_2026-12-09\`（v2.2，22,761 节点）
+- **覆盖**：kb_registry 登记的 **13 个知识载体全覆盖** ＋ memory 酒店主场单文件
+- **图谱报告 / 交互视图 / 统计**：同目录 `安逸知识图谱_图谱报告_v2.3.md`、`_交互视图_v2.3.html`、`分析数据_枢纽与社区_v2.3.json`
+
+### 怎么查（这是我的检索第一入口）
+
+    graphify query "<问题>" --graph "<正本路径>" --depth 2 --budget 900
+    graphify path "A" "B" --graph "<正本路径>"
+    graphify explain "X" --graph "<正本路径>"
+    graphify god-nodes --top 20 --graph "<正本路径>"
+
+- **query 返回每条带 `src`（源文件路径）＋ `loc`（章节）＋ `community`（社区名）** —— 这三项就是可溯源性
+- 全库 query 约 **19 秒**；单个载体分图约 4–5 秒；**查询要收窄**（`--seed` 指定起点或降 depth/budget，query 会返回上百节点）
+- **图谱只用于定位，不用于定案** —— 任何结论仍须回原文核对（节点里的 `src` 给出原文路径）
+- **纯找一句话用 grep / sc**：图谱查询慢且返回宽
+
+### 纪律
+
+1. **图谱是快照** —— 改了目录不重建，就会查到过期件。2026-12-15 实测：v2.2 仍指向当天已归档的 `分级分类基准参数体系_v2.0`
+2. **新增知识载体必须同步建图**（规则 G8）—— **断言 C90 会红**：正本载体必须有分图 ＋ 合并正本规模不得低于基线（节点 ≥15000、边 ≥20000）
+3. **建图清单只能来自 `toolbox/kb_registry.py`**，不得手写目录列表 —— 手写清单就是下一个「硬编码口径」
+4. **合并必带 `--previous`** —— 否则社区 ID 全变，我记忆里的社区编号失效
+5. **不建图的载体要写理由**（当前：分叉副本／obsidian-vault 发布层含内部信息／系统目录／容器）
+6. **图谱不区分信息定版状态** —— 节点是抽取的语义关系，不是事实核验；引用仍须回原文
+
+### 管线（沉淀在 skills/graphify/references/multi-kb.md）
+
+    python output/graphify_anyi/build_kb_graph.py --plan                      # 建图前先看计划
+    python output/graphify_anyi/build_kb_graph.py --build --workers 4         # 建图
+    python output/graphify_anyi/build_kb_graph_refresh.py                    # 补建已变更范围
+    python output/graphify_anyi/build_memory_kb_graph.py                    # memory 酒店单文件
+    python output/graphify_anyi/finalize_kb_graph.py                        # 合并→归一→聚类→命名→导出
+
+成本实测：18 文件 → 314 秒 / $0.14；341 文件 → 约 30 分钟 / $2–5（deepseek 后端，社区命名走 MiniMax-M2.5）。
+
+### ★ 自动入库链路（2026-12-15 13:23 Eric 定规）
+
+> 「你要确保我们新纳入和新加入的内容能够持续无缝自动的进入你搞的这个体系。」
+
+**三层机制**
+
+| 层 | 组件 | 作用 |
+|---|---|---|
+| ① 检测 | `toolbox/kb_graph_sync.py` | 用**内容 md5**（非 size+mtime）比对磁盘与「分图 manifest 的 semantic_hash」＝**图里到底有什么**，算出每个建图目录的增/改/删 |
+| ② 重建 | 同上 `--sync` | **只重建变更了的目录**（不重建全库）；`graphify.exe` 逐目录建分图 |
+| ③ 收口 | `finalize_kb_graph.py --missing-only` | 合并 → 实体归一 → 聚类 → **只补命名缺失的社区** → 导出 → 同步交付包 |
+| **调度** | cron 作业「**知识图谱增量同步**」（id `eda708ea-5a23-451d-84e7-28fa064a7468`） | 每小时 :07 与 :37 各跑一次 `--sync`；**无变更时秒退**（检测 ~15 秒）；有变更才重建 |
+| **守门** | 断言 **C91** | 「待入库变更超过 2 小时」即红 —— 那说明自动化链路断了，不是「有变更」就红 |
+
+**关键设计（都是踩过的坑）**
+
+1. **基线用 manifest 的 `semantic_hash`（＝文件 md5，已实测 46/46 吻合），不用磁盘当前状态** —— 用磁盘播种会把「改了但没进图」的文件误标为新鲜，图谱永远停在旧快照
+2. **指纹用内容 md5，不用 (size, mtime)** —— 文件被移动/复制时 mtime 会变而内容没变，用 mtime 会把大量「没改内容的文件」误报成待重建（实测多报几千件假信号）。哈希成本：1,894 件/160MB ≈ 32 秒，未变文件走 sigs 缓存不重复读盘
+3. **无变更必须秒退** —— 否则每半小时烧一次 API，「无缝」就变成「烧钱」
+4. **并发锁**（`output/graphify_anyi/.sync.lock`，4 小时自动失效）—— cron 与手动同步撞车会互相覆盖分图
+5. **cron 的 command payload 继承 Gateway 进程环境** —— DEEPSEEK_API_KEY 只在进程内（不在用户环境变量），但 cmd.exe 派生时能继承到（实测 35 字符）；MINIMAX_API_KEY 在用户环境变量里，社区命名走它
+6. **cron 必须 `--no-deliver` ＋ `--no-output-timeout-seconds 14400`** —— 前者避免无频道投递被拦，后者避免 2 小时的重建被默认输出超时杀掉
+
+**手动触发**
+
+    python toolbox/kb_graph_sync.py --status    # 报新鲜度（谁待入库）
+    python toolbox/kb_graph_sync.py --sync       # 立即增量入库
+    python toolbox/kb_graph_sync.py --init       # 重建指纹表基线（按分图 manifest）
+
+---
+
+
+
+---
+
+
 ---
 
 
@@ -402,19 +481,19 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **88** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 自检断言 | **89** 条（toolbox/selfcheck.py 内 @check 计数） |
 | 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **87** 条（self-improving/rules.md） |
-| 知识库（13 个载体 / 共 **6918** 件） | 见下方 KB 注册表 |
+| 知识库（13 个载体 / 共 **6920** 件） | 见下方 KB 注册表 |
 | KB · 安逸集团知识库主库 | **2455** 件（正本，`anyi-ops-kb`） |
-| KB · 酒店行业专业知识库（地图坐标系） | **47** 件（正本，`Hotel-Industry-KB`） |
+| KB · 酒店行业专业知识库（地图坐标系） | **48** 件（正本，`Hotel-Industry-KB`） |
 | KB · 酒店行业职能知识（九大职能） | **28** 件（历史，`knowledge/hotel-industry`） |
 | KB · 酒店运营标准（SOP 骨架） | **26** 件（历史，`knowledge/hotel-standards`） |
 | KB · 巴蜀文化知识（纹样/民俗） | **18** 件（历史，`knowledge/bashu-culture`） |
 | KB · 通用行业知识库（第三方洞察归档） | **108** 件（归档，`universal-kb`） |
 | KB · 安逸集团旧版结构化 KB | **50** 件（归档，`AnYi-KB`） |
 | KB · anyi-ops-kb 历史分叉副本 | **1188** 件（重复副本，`anyi/anyi-ops-kb`） |
-| KB · 酒店行业专题研究（案例库 ＋ 存量改造方法论） | **56** 件（正本，`memory/hotel-industry`） |
+| KB · 酒店行业专题研究（案例库 ＋ 存量改造方法论） | **57** 件（正本，`memory/hotel-industry`） |
 | KB · 酒店行业中文早期笔记（2 件） | **2** 件（历史，`memory/酒店行业`） |
 | KB · Obsidian 发布库（对外可见层） | **2866** 件（归档，`obsidian-vault`） |
 | KB · knowledge 容器（三个历史子库的父目录） | **72** 件（工作区，`knowledge`） |
