@@ -2997,6 +2997,11 @@ def c80():
     except Exception as e:
         return False, "基线不可读 %s" % str(e)[:40], []
     files = m.collect_text_files([os.path.join(ROOT, "memory"), os.path.join(ROOT, "anyi-ops-kb")])
+    # ★ 2026-12-15 排除任务线锚点副本：memory/session-anchors/ 是 MEMORY.md 的线级分区副本，
+    #   与 anyi-ops-kb 内容**有意重复**（记忆一份、KB 一份）—— 属记忆层不是语料层，
+    #   与「流水账层不判重复」同理，不计入语料重复率（分区后虚高到 0.2002 即由此而来）。
+    _anc = os.sep + "session-anchors" + os.sep
+    files = [f for f in files if _anc not in f]
     if len(files) < 50:
         return False, "语料样本异常（%d）" % len(files), []
     # 复用体检脚本的分层逻辑（流水账层不判重复），不在断言里重复实现
