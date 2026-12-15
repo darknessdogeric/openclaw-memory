@@ -36,13 +36,16 @@ def jaccard(a, b):
     return sum(1 for x, y in zip(a, b) if x == y) / float(K)
 
 def collect_text_files(roots, exts=(".md", ".txt", ".json"), limit_bytes=1_200_000, max_files=9000):
+    # ★ 2026-12-15 排除 graphify-out：图谱构建缓存（cache/ast、cache/semantic 下 299+ 件
+    #   哈希命名 JSON）内容高度相似，但它是工具中间产物、不是语料。
+    #   不排除会把 C80 语料重复率从 0.152 虚抬到 0.200（2026-12-15 实测）。
     files = []
     for root in roots:
         if not os.path.isdir(root):
             continue
         for b, ds, fs in os.walk(root):
             ds[:] = [x for x in ds if x not in (".git", "node_modules", "output", "_archive",
-                                               "site-packages", "__pycache__", ".openclaw", "skills")]
+                                               "site-packages", "__pycache__", ".openclaw", "skills", "graphify-out")]
             for f in fs:
                 if os.path.splitext(f)[1].lower() not in exts:
                     continue
