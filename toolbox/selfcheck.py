@@ -3395,10 +3395,14 @@ def c92():
         reg = _j8.load(open(reg_p, encoding="utf-8"))
     except Exception as e:
         return False, "注册表不可读 %s" % str(e)[:50], []
-    if len(reg) < 5:
-        return False, "注册表只登记了 %d 条任务线（少于实际的 9 条）" % len(reg), []
+    # ★ 2026-12-15：以下划线开头的键是注册表元数据（如 _updated_at / _bound_note），不是任务线，跳过
+    lines_reg = {k: v for k, v in reg.items() if not str(k).startswith("_")}
+    if len(lines_reg) < 5:
+        return False, "注册表只登记了 %d 条任务线（少于实际的 9 条）" % len(lines_reg), []
     missing = []
-    for k, v in reg.items():
+    for k, v in lines_reg.items():
+        if not isinstance(v, dict):
+            continue
         p = os.path.join(ROOT, v["anchor_file"])
         if not os.path.exists(p):
             missing.append(v["anchor_file"])
@@ -3416,7 +3420,7 @@ def c92():
     leak = [x for x in LEAK if x in t]
     if leak:
         return False, "%d 条任务线锚点回流进 MEMORY.md（串台源头）: %s" % (len(leak), "; ".join(leak[:2])), leak
-    return True, "会话分区完好：%d 条线锚点均在独立文件，MEMORY.md 无回流（%d 字节），路由表在位" % (len(reg), len(t.encode())), []
+    return True, "会话分区完好：%d 条线锚点均在独立文件，MEMORY.md 无回流（%d 字节），路由表在位" % (len(lines_reg), len(t.encode())), []
 
 
 # ---------------- C93 定时作业不得投到「当前会话」（2026-12-15） ----------------
