@@ -3216,6 +3216,59 @@ def c88():
         return False, "关键技能主路径不可执行/未登记 %d 处: %s" % (len(bad), " | ".join(bad[:4])), bad
     return True, "关键技能主路径冒烟通过（%d 个）＋ 得到大脑双通道已登记" % len(smoke), []
 
+# ---------------- C89 多知识库治理：注册表必须覆盖全部知识载体且无未注册目录（2026-12-15） ----------------
+@check("C89", "KB 注册表必须覆盖磁盘上全部知识载体，且不得有未注册的知识目录",
+       "2026-12-15 Eric 指出「你的状态是只有 anyi 一个 KB，但我让你建过酒店行业专业 KB」。根因不是忘记报，而是治理结构缺陷：现状指针硬编码只数 anyi-ops-kb；磁盘上并存 9 个知识载体（Hotel-Industry-KB / knowledge/hotel-industry / hotel-standards / bashu-culture / universal-kb / AnYi-KB / 分叉副本）而无人定义角色。规则要按失效模式写：注册表与磁盘必须双向一致")
+def c89():
+    import importlib.util as _ilu
+    reg_path = os.path.join(ROOT, "toolbox", "kb_registry.py")
+    if not os.path.exists(reg_path):
+        return False, "KB 注册表缺失: toolbox/kb_registry.py（多知识库治理的唯一权威清单）", []
+    try:
+        _spec = _ilu.spec_from_file_location("kb_registry_c89", reg_path)
+        _mod = _ilu.module_from_spec(_spec)
+        _spec.loader.exec_module(_mod)
+        rows = _mod.build(scan=False)
+    except Exception as e:
+        return False, "KB 注册表不可执行 %s" % str(e)[:60], []
+    if len(rows) < 5:
+        return False, "KB 注册表只登记了 %d 个载体（少于实际的多个知识库）" % len(rows), []
+    missing = [r["id"] for r in rows if not r.get("exists")]
+    if missing:
+        return False, "注册表登记了 %d 个不存在的载体: %s" % (len(missing), ", ".join(missing[:4])), missing
+    roles = set(r["role"] for r in rows)
+    if "canonical" not in roles:
+        return False, "注册表缺少 canonical（正本）角色标注", []
+    ids = [r["id"] for r in rows]
+    if len(ids) != len(set(ids)):
+        return False, "注册表存在重复 id", []
+    # 反向：磁盘上存在但未注册的 KB 目录
+    import re as _re2
+    def _np(p):
+        return str(p).replace("\\", "/").rstrip("/")
+    known = set(_np(r["path"]) for r in rows)
+    allow = set(_np(x) for x in (getattr(_mod, "NON_KB_ALLOW", ()) or ()))
+    drift = []
+    for b, ds, fs in os.walk(ROOT):
+        ds[:] = [d for d in ds if d not in (".git", "node_modules", "__pycache__", ".venv", ".backups", "_archive") and not d.startswith(".")]
+        rel = os.path.relpath(b, ROOT)
+        if rel == ".":
+            continue
+        if rel.count(os.sep) > 2:
+            ds[:] = []
+            continue
+        low = b.lower()
+        if (_re2.search(r"(^kb$|knowledge|hotel-industry|酒店行业|行业kb|知识库)", low)
+                or low.endswith("-kb") or low.endswith("_kb")):
+            nr = _np(rel)
+            if nr in allow:
+                continue
+            if nr not in known and not any(nr.startswith(k + "/") for k in known):
+                drift.append(rel)
+    if drift:
+        return False, "磁盘上有 %d 个未注册的知识目录（须裁决归属后登记）: %s" % (len(set(drift)), ", ".join(sorted(set(drift))[:4])), sorted(set(drift))
+    return True, "KB 注册表 %d 个载体全部存在且角色齐备（正本 %d）；磁盘无未注册知识目录" % (len(rows), len([r for r in rows if r["role"] == "canonical"])), []
+
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
 
