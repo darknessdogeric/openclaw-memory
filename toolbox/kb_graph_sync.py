@@ -348,7 +348,9 @@ def main():
             print("   %-52s 增 %d 改 %d 删 %d" % (os.path.basename(d["dir"]),
                                                 d["added"], d["modified"], d["removed"]))
         print()
-        rebuild(changed)
+        # ★ 2026-12-16 修：rebuild() 返回 done（每个目录的构建结果），必须接住 ——
+        #   否则下面的 `for x in done` 抛 NameError，指纹表不更新 → C91 永远报红。
+        done = rebuild(changed)
         print()
         rc, out = finalize()
         print()
