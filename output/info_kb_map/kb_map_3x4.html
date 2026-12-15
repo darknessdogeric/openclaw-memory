@@ -1,0 +1,90 @@
+<!doctype html><html lang='zh-CN'><head><meta charset='utf-8'><style>
+:root{--bg:#F8F3E8;--card:#FFF;--line:#E3D9C4;--ink:#1A1714;--mut:#6E6555;
+--red:#A82A26;--red2:#B3272D;--gold:#B08A46;--green:#2E7D5B;--blue:#3A6B8A;--pad:52px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+.fit{width:1080px;position:relative;overflow:hidden}
+.page{width:1080px;padding:var(--pad) var(--pad) 26px;position:absolute;left:0;top:0;transform-origin:top left}
+.kicker{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;letter-spacing:.12em;color:var(--red);font-weight:700}
+.kicker .r{letter-spacing:.03em;font-weight:600;color:var(--mut);font-size:12.5px}
+.rule{height:3px;background:var(--red2);margin:11px 0 0;width:86px}
+h1{font-size:44px;line-height:1.32;letter-spacing:.02em;margin:14px 0 0;font-weight:900}
+h1 .dim{color:var(--mut);font-weight:800}
+.lede{font-size:15.5px;line-height:1.58;color:var(--mut);margin:10px 0 0}
+.lede b{color:var(--ink)}
+h2{font-size:20px;line-height:1.35;font-weight:900;margin:0;display:flex;align-items:center;gap:9px}
+h2::before{content:"";width:6px;height:20px;background:var(--red2);display:inline-block}
+h2 .note{margin-left:auto;font-size:11.5px;color:var(--mut);font-weight:500}
+.sec{margin-top:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:9px 11px 10px;position:relative;overflow:hidden}
+.card.plain::before{display:none}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red2)}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:7px 9px}
+.kpi b{display:block;font-size:20px;font-weight:900;color:var(--red2);line-height:1.2}
+.kpi span{display:block;font-size:10.5px;color:var(--mut);margin-top:2px;line-height:1.35}
+/* 载体清单 */
+.carr{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+.citem{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:7px 9px;border-left:4px solid #999;position:relative}
+.citem .r{display:inline-block;font-size:9.5px;font-weight:900;padding:1px 5px;border-radius:2px;color:#fff;margin-right:5px;vertical-align:1px}
+.citem .nm{font-size:12px;font-weight:900;line-height:1.35}
+.citem .ds{font-size:10px;color:var(--mut);line-height:1.4;margin-top:2px}
+.citem .n{font-size:10px;color:var(--red2);font-weight:900;margin-top:2px}
+/* 规模条 */
+.bars{margin-top:9px;display:grid;gap:5px}
+.bar{display:grid;grid-template-columns:150px 1fr 74px;align-items:center;gap:7px;font-size:10.5px}
+.bar .lb{color:var(--mut);font-weight:700;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .tr{height:15px;background:#EFE7D6;border-radius:2px;overflow:hidden}
+.bar .fl{height:100%}
+.bar .vv{font-weight:900;color:var(--ink);text-align:right}
+/* 四层流程 */
+.layers{margin-top:10px;display:grid;gap:0}
+.lay{display:grid;grid-template-columns:34px 1fr;gap:9px;align-items:stretch}
+.lay .no{background:var(--red2);color:#fff;font-size:19px;font-weight:900;display:flex;align-items:center;justify-content:center;border-radius:3px 0 0 3px}
+.lay .bd{background:var(--card);border:1px solid var(--line);border-left:none;border-radius:0 3px 3px 0;padding:8px 10px}
+.lay .tt{font-size:14.5px;font-weight:900;line-height:1.35;display:flex;align-items:baseline;gap:7px}
+.lay .tt .pth{font-size:10.5px;color:var(--mut);font-weight:600;font-family:Consolas,monospace}
+.lay .tt .cnt{margin-left:auto;font-size:11px;font-weight:900;color:#fff;padding:1px 6px;border-radius:2px}
+.lay .qs{font-size:11.5px;color:var(--ink);line-height:1.45;margin-top:3px;font-weight:700}
+.lay .ds{font-size:10.5px;color:var(--mut);line-height:1.42;margin-top:2px}
+.lay .ar{height:11px;margin-left:16px;width:2px;background:#D8CDB6;position:relative}
+.lay .ar::after{content:"";position:absolute;bottom:0;left:-4px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #D8CDB6}
+/* 规则 */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+.rule-i{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:6px 8px;border-left:3px solid var(--gold)}
+.rule-i b{font-size:11.5px;font-weight:900;color:var(--gold)}
+.rule-i .t{font-size:11.5px;font-weight:900;line-height:1.35;margin-left:4px}
+.rule-i .d{font-size:9.8px;color:var(--mut);line-height:1.4;margin-top:2px}
+/* 待裁决 */
+.pend{display:grid;gap:6px;margin-top:9px}
+.pend-i{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:7px 9px;border-left:3px solid var(--blue)}
+.pend-i .h{font-size:12px;font-weight:900;line-height:1.35}
+.pend-i .p{font-size:10px;color:var(--mut);line-height:1.4;margin-top:2px}
+.pend-i .o{font-size:10.5px;color:var(--ink);line-height:1.42;margin-top:3px;font-weight:700}
+.note-box{background:#FBF6EA;border:1px solid var(--line);border-left:3px solid var(--red2);border-radius:3px;padding:8px 10px;margin-top:9px}
+.note-box .nt{font-size:12.5px;font-weight:900;line-height:1.4}
+.note-box .nd{font-size:10.8px;color:#3B352C;line-height:1.5;margin-top:3px}
+.foot{margin-top:12px;padding-top:9px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;font-size:9.5px;color:var(--mut);line-height:1.4}
+.foot .it{text-align:right;max-width:560px}
+.p3 h1{font-size:36px}
+.p3 .lay .tt{font-size:12.5px}
+.p3 .lay .bd{padding:6px 9px}
+.p3 .lay .ds{display:none}
+.p3 .carr .ds{display:none}
+.p3 .sec{margin-top:11px}
+.p3 .rule-i .d{font-size:9.2px}
+.p3 .lede{font-size:14px;margin-top:8px}
+.p3 .note-box .nd{font-size:10px}
+.p3 .foot .it{max-width:420px;font-size:9px}
+</style></head><body><div class='fit' data-h='1440'><div class='page p3'><div class='kicker'><span>B166ER · 知识库治理图谱</span><span class='r'>2026-12-15 · v1.0</span></div><div class='rule'></div><h1>不是 1 个 KB，<br><span class='dim'>是 13 个知识载体</span></h1><p class='lede'>上一版状态只报了 <b>anyi-ops-kb</b> 一个目录 —— 根因是指针脚本<b>硬编码了统计口径</b>。现在有唯一权威清单、可复算计数、以及会红的双向校验。</p><div class='kpi'><div><b>13</b><span>知识载体</span></div><div><b>6,920</b><span>文件总计</span></div><div><b>3</b><span>正本库</span></div><div><b>5</b><span>酒店行业层</span></div></div><div class='sec'><h2>一、13 个载体全景<span class='note'>按角色标注 · 正本才是可引用件</span></h2><div class='carr'><div class='citem' style='border-left-color:#A82A26'><span class='r' style='background:#A82A26'>正本</span><span class='nm'>安逸集团知识库主库</span><div class='ds'>安逸集团制度 / 项目 / 战略 / 全域商业市场认知（含 01_酒店行业 口径与数据层）</div><div class='n'>2,455 件 · anyi-ops-kb</div></div><div class='citem' style='border-left-color:#A82A26'><span class='r' style='background:#A82A26'>正本</span><span class='nm'>酒店行业专业知识库（地图坐标系）</span><div class='ds'>按所有制 × 业务模式 × 服务等级 × 地理文化四轴建立的全行业地图坐标系：玩家图谱、行业史、中国特色变量</div><div class='n'>48 件 · Hotel-Industry-KB</div></div><div class='citem' style='border-left-color:#B08A46'><span class='r' style='background:#B08A46'>历史(停更)</span><span class='nm'>酒店行业职能知识（九大职能）</span><div class='ds'>industry-overview / hotel-groups / development / opera</div><div class='n'>28 件 · knowledge/hotel-industry</div></div><div class='citem' style='border-left-color:#B08A46'><span class='r' style='background:#B08A46'>历史(停更)</span><span class='nm'>酒店运营标准（SOP 骨架）</span><div class='ds'>general / front-office / housekeeping / fb / sales-mar</div><div class='n'>26 件 · knowledge/hotel-standards</div></div><div class='citem' style='border-left-color:#B08A46'><span class='r' style='background:#B08A46'>历史(停更)</span><span class='nm'>巴蜀文化知识（纹样/民俗）</span><div class='ds'>国堰文创与文化主题酒店的纹样、民俗、地方叙事素材</div><div class='n'>18 件 · knowledge/bashu-culture</div></div><div class='citem' style='border-left-color:#8A8272'><span class='r' style='background:#8A8272'>归档</span><span class='nm'>通用行业知识库（第三方洞察归档）</span><div class='ds'>中国历史 / 酒店行业 / 文旅景区综合 / 信源体系；其中 02_酒店行业 收外部研判原文与 MICE/T</div><div class='n'>108 件 · universal-kb</div></div><div class='citem' style='border-left-color:#8A8272'><span class='r' style='background:#8A8272'>归档</span><span class='nm'>安逸集团旧版结构化 KB</span><div class='ds'>00_总览 / 01_集团基础 / 02_战略框架 / 03_行业地图 / 06_会议专题 / 07_Eri</div><div class='n'>50 件 · AnYi-KB</div></div><div class='citem' style='border-left-color:#B3272D'><span class='r' style='background:#B3272D'>重复副本</span><span class='nm'>anyi-ops-kb 历史分叉副本</span><div class='ds'>anyi-ops-kb 的旧快照（1,188 件）</div><div class='n'>1,188 件 · anyi/anyi-ops-kb</div></div><div class='citem' style='border-left-color:#A82A26'><span class='r' style='background:#A82A26'>正本</span><span class='nm'>酒店行业专题研究（案例库 ＋ 存量改造方法论）</span><div class='ds'>cases（中外改造案例 14 件）／sub-topics（存量改造 26 件，含 checklists 与</div><div class='n'>57 件 · memory/hotel-industry</div></div><div class='citem' style='border-left-color:#B08A46'><span class='r' style='background:#B08A46'>历史(停更)</span><span class='nm'>酒店行业中文早期笔记（2 件）</span><div class='ds'>2026-08-01 的中文酒店行业笔记</div><div class='n'>2 件 · memory/酒店行业</div></div><div class='citem' style='border-left-color:#8A8272'><span class='r' style='background:#8A8272'>归档</span><span class='nm'>Obsidian 发布库（对外可见层）</span><div class='ds'>10-我为你生成的/知识库（111 件）／20-我们共同维护的/知识库索引（12 件）／50-外部接入/02</div><div class='n'>2,866 件 · obsidian-vault</div></div><div class='citem' style='border-left-color:#3A6B8A'><span class='r' style='background:#3A6B8A'>工作区</span><span class='nm'>knowledge 容器（三个历史子库的父目录）</span><div class='ds'>下辖 knowledge/hotel-industry、knowledge/hotel-standards、</div><div class='n'>72 件 · knowledge</div></div><div class='citem' style='border-left-color:#3A6B8A'><span class='r' style='background:#3A6B8A'>工作区</span><span class='nm'>OpenClaw 运行时知识目录</span><div class='ds'>skills_index.md 与运行时生成的技能副本</div><div class='n'>2 件 · .openclaw/knowledge</div></div></div></div><div class='sec'><h2>二、酒店行业知识：四层分工<span class='note'>互补不重叠 · 跨层只链接</span></h2><div class='layers'><div class='lay'><div class='no' style='background:#A82A26'>①</div><div class='bd'><div class='tt'>地图坐标系<span class='pth'>Hotel-Industry-KB</span><span class='cnt' style='background:#A82A26'>47 件</span></div><div class='qs'>这个行业由谁构成、怎么分</div><div class='ds'>四轴分类 · 玩家图谱 · 行业史 · 趋势与 AI 重构</div></div></div><div class='ar'></div><div class='lay'><div class='no' style='background:#B3272D'>②</div><div class='bd'><div class='tt'>案例与方法论<span class='pth'>memory/hotel-industry</span><span class='cnt' style='background:#B3272D'>56 件</span></div><div class='qs'>具体怎么做、有哪些先例</div><div class='ds'>改造案例 · 存量改造决策树 · 清单模板</div></div></div><div class='ar'></div><div class='lay'><div class='no' style='background:#B08A46'>③</div><div class='bd'><div class='tt'>口径与数据<span class='pth'>anyi-ops-kb/01_酒店行业</span><span class='cnt' style='background:#B08A46'>47 件</span></div><div class='qs'>安逸口径下哪些数据能取、怎么算</div><div class='ds'>92 源矩阵 · T0–T4 取数分层 · 基准卡</div></div></div><div class='ar'></div><div class='lay'><div class='no' style='background:#6E6555'>④</div><div class='bd'><div class='tt'>外部原文归档<span class='pth'>universal-kb/02_酒店行业</span><span class='cnt' style='background:#6E6555'>53 件</span></div><div class='qs'>外部怎么说、可信度如何</div><div class='ds'>第三方研判原文 · 数据核对报告（只读）</div></div></div></div><div class='note-box'><div class='nt'>为什么以前说不清</div><div class='nd'>酒店行业知识散在 7 个载体里（3 正本 ＋ 3 历史停更 ＋ 1 外部归档），没有角色定义时，人和机器都判不出「哪个能引」。现在每个载体只有一个角色，引前先看 role 栏。</div></div></div><div class='sec'><h2>三、治理规则 G1–G7<span class='note'>让错报不出来</span></h2><div class='rules'><div class='rule-i'><b>G1</b><span class='t'>一个载体一个角色</span><div class='d'>正本／归档／历史／重复副本／工作区；引用前先看注册表 role 栏</div></div><div class='rule-i'><b>G2</b><span class='t'>状态必须可复算</span><div class='d'>由 kb_registry.py --scan 复算，不得手写计数</div></div><div class='rule-i'><b>G3</b><span class='t'>副本归档不删除</span><div class='d'>但独有内容必须先回迁主库</div></div><div class='rule-i'><b>G4</b><span class='t'>四层分工跨层只链接</span><div class='d'>不复制同题材内容</div></div><div class='rule-i'><b>G5</b><span class='t'>同题材只一个现行版</span><div class='d'>旧版进归档区，现行版标 current_version</div></div><div class='rule-i'><b>G6</b><span class='t'>索引由工具生成</span><div class='d'>禁止手搓索引（kb_index_builder.py）</div></div><div class='rule-i'><b>G7</b><span class='t'>现状指针报全部载体</span><div class='d'>不得只数一个目录</div></div></div></div><div class='sec'><h2>四、待裁决 3 项</h2><div class='pend'><div class='pend-i'><div class='h'>分叉副本怎么处置</div><div class='p'>anyi/anyi-ops-kb（1,188 件 / 232.7MB，未入 git）</div><div class='o'>A 归档（推荐）／B 先入 git 再归档／C 保留原地</div></div><div class='pend-i'><div class='h'>历史层三库是否合并</div><div class='p'>knowledge/hotel-industry 28 · hotel-standards 26 · memory/酒店行业 2</div><div class='o'>内容已被正本覆盖，合并前须逐件核验</div></div><div class='pend-i'><div class='h'>obsidian-vault 角色</div><div class='p'>2,866 件，含安逸内部信息</div><div class='o'>是否收紧为「仅发布白名单目录」</div></div></div></div><div class='foot'><span>B166ER · 知识库治理图谱 v1.0</span><span class='it'>数据源：toolbox/kb_registry.py 实时读取（治理规则 G2：状态必须可复算，不得手写计数）｜断言 C89 注册表与磁盘双向一致｜2026-12-15 盘点</span></div></div><script>
+(function(){
+  var fit=document.querySelector('.fit'), pg=document.querySelector('.page');
+  var target=parseInt(fit.getAttribute('data-h'),10)||1920;
+  var natural=pg.getBoundingClientRect().height;
+  var s=Math.min(1, target/natural);
+  pg.style.transform='scale('+s+')';
+  fit.style.height=target+'px';
+  window.__scale=s; window.__natural=Math.round(natural); window.__target=target;
+})();
+</script></body></html>
