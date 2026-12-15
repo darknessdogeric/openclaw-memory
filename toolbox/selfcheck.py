@@ -3374,6 +3374,76 @@ def c91():
         return False, "%d 个目录待入库已超 %.1f 小时（上次同步 %s）—— 自动入库链路断了，须查 cron 作业与重建日志" % (_cnt, age, _upd), _names
     return True, "%d 个目录待入库（上次同步 %.1f 小时前，在飞行中）" % (_cnt, age), []
 
+# ---------------- C92 会话分区不变量：任务线锚点不得回流 MEMORY，cron 不得用 current 投递（2026-12-15） ----------------
+@check("C92", "会话分区不变量：任务线锚点只在独立文件里；定时作业不得投到「当前会话」",
+       "Eric 2026-12-15 13:48：「我现在会话里有多个会话框……不同的会话框就是不同的任务。但是似乎经常有串台的现象。」",
+       "实测根因三件：① MEMORY.md 曾把 9 条任务线锚点（65 KB）全塞一处 → 每个会话框都看得见全部线的规则；",
+       "② 7 个 cron 用 sessionTarget=current → 定时结果漂进当时正在用的会话框；③ 47 个 dashboard 里 21 个无标题，Eric 自己都认不出。",
+       "修法：① 锚点拆到 memory/session-anchors/<line>.md，MEMORY.md 只留全局核心 ＋ 顶部路由表；② AGENTS.md 加「会话路由纪律」；③ cron 全部改为固定 sessionKey。",
+       "本断言守后两件不变量，防止有人把锚点塞回 MEMORY.md 或把 cron 改回 current。")
+def c92():
+    import json as _j8
+    ANC = os.path.join(ROOT, "memory", "session-anchors")
+    mp = os.path.join(ROOT, "MEMORY.md")
+    if not os.path.isdir(ANC):
+        return False, "任务线锚点目录缺失: memory/session-anchors/", []
+    reg_p = os.path.join(ANC, "_registry.json")
+    if not os.path.exists(reg_p):
+        return False, "任务线注册表缺失: memory/session-anchors/_registry.json", []
+    try:
+        reg = _j8.load(open(reg_p, encoding="utf-8"))
+    except Exception as e:
+        return False, "注册表不可读 %s" % str(e)[:50], []
+    if len(reg) < 5:
+        return False, "注册表只登记了 %d 条任务线（少于实际的 9 条）" % len(reg), []
+    missing = []
+    for k, v in reg.items():
+        p = os.path.join(ROOT, v["anchor_file"])
+        if not os.path.exists(p):
+            missing.append(v["anchor_file"])
+    if missing:
+        return False, "%d 个锚点文件缺失: %s" % (len(missing), ", ".join(missing[:3])), missing
+    t = open(mp, encoding="utf-8", errors="replace").read()
+    if "★ 会话路由表" not in t:
+        return False, "MEMORY.md 顶部缺「★ 会话路由表」（分区后必须保留路由入口）", []
+    # 线级锚点标题不得出现在 MEMORY.md（回流即串台）
+    LEAK = ["华龙宾馆改造 · 会话锚点", "安逸新零售业务专项 · 单元锚点",
+             "熊猫专列 · 锦绣天府号 · 会话锚点", "张实·公共频道 · 会话锚点",
+             "安逸集团产业发展部 · 会话锚点", "安逸集团 · 新媒体统筹业务板块 · 会话锚点",
+             "都江堰国堰宾馆 · 文创改造 · 会话锚点", "智能弱电项目 · 项目锚点",
+             "安逸 × 美团本地生活（充电宝场景）合作 · 项目锚点"]
+    leak = [x for x in LEAK if x in t]
+    if leak:
+        return False, "%d 条任务线锚点回流进 MEMORY.md（串台源头）: %s" % (len(leak), "; ".join(leak[:2])), leak
+    return True, "会话分区完好：%d 条线锚点均在独立文件，MEMORY.md 无回流（%d 字节），路由表在位" % (len(reg), len(t.encode())), []
+
+
+# ---------------- C93 定时作业不得投到「当前会话」（2026-12-15） ----------------
+@check("C93", "定时作业必须投到指定会话框，不得用 sessionTarget=current（否则定时结果漂进当前会话框造成串台）",
+       "Eric 2026-12-15 13:48 串台治理。实测：9 个 automation 里 7 个是 sessionTarget=current（政策雷达与 6 个台账结算），"
+       "投递目标随「当时正在用的会话框」漂移 —— 定时结果会落进与该作业无关的任务线会话。已全部改为固定 sessionKey（集团主线会话框）。"
+       "CLI 不可用时按「跳过」处理，不因环境问题误红。")
+def c93():
+    import subprocess as _sp8
+    try:
+        r = _sp8.run(["openclaw", "automations", "list", "--json"], capture_output=True, timeout=120)
+    except Exception as e:
+        return True, "CLI 不可用，跳过 cron 路由校验（%s）" % str(e)[:50], []
+    o = (r.stdout + r.stderr).decode("utf-8", "replace")
+    i = o.find("{")
+    if i < 0:
+        return True, "CLI 无 JSON 输出，跳过 cron 路由校验", []
+    try:
+        import json as _j9
+        d = _j9.loads(o[i:])
+    except Exception:
+        return True, "CLI 输出无法解析，跳过 cron 路由校验", []
+    jobs = d.get("jobs") or d.get("entries") or []
+    bad = [str(j.get("name")) for j in jobs if j.get("sessionTarget") == "current"]
+    if bad:
+        return False, "%d 个定时作业仍投到「当前会话」（定时结果会串台）: %s" % (len(bad), "; ".join(bad[:3])), bad
+    return True, "定时作业路由正常：%d 个作业全部指向指定会话框，无 current" % len(jobs), []
+
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
 

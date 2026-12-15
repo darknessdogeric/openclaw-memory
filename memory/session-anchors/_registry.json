@@ -1,0 +1,74 @@
+{
+ "hualong": {
+  "line_name": "华龙宾馆改造",
+  "scope": "华龙改造建议书/投资测算/人工成本率/合规边界",
+  "session_key": "agent:main:dashboard:67f3b978-55ad-47b0-87ca-68aa0af4723d",
+  "anchor_file": "memory/session-anchors/hualong.md",
+  "sections": 1,
+  "bytes": 13466
+ },
+ "xiaoshou": {
+  "line_name": "安逸新零售（二销）业务",
+  "scope": "二销/甄选/集市/红旗合作/礼盒298元/扶贫模块",
+  "session_key": "agent:main:dashboard:1fe03be1-8d18-406a-9ff3-2c10bc789f12",
+  "anchor_file": "memory/session-anchors/xiaoshou.md",
+  "sections": 1,
+  "bytes": 4713
+ },
+ "panda": {
+  "line_name": "熊猫专列·锦绣天府号",
+  "scope": "合同/结算/运营协调/艺人",
+  "session_key": null,
+  "anchor_file": "memory/session-anchors/panda.md",
+  "sections": 1,
+  "bytes": 2539
+ },
+ "gongyong": {
+  "line_name": "张实·公共频道",
+  "scope": "个人事务/金融/量化/审美/工具",
+  "session_key": null,
+  "anchor_file": "memory/session-anchors/gongyong.md",
+  "sections": 1,
+  "bytes": 2409
+ },
+ "fazhan": {
+  "line_name": "安逸集团事务·产业发展部主线",
+  "scope": "集团制度/项目/汇报/预算/科创/会议纪要",
+  "session_key": "agent:main:dashboard:23223f5e-a956-425e-907a-a25a2095bb07",
+  "anchor_file": "memory/session-anchors/fazhan.md",
+  "sections": 1,
+  "bytes": 3748
+ },
+ "newmedia": {
+  "line_name": "安逸集团新媒体统筹",
+  "scope": "抖音/小红书/视频号/私域转化/服务商",
+  "session_key": "agent:main:dashboard:e488893e-cb6e-4732-86c3-40fbcd2789af",
+  "anchor_file": "memory/session-anchors/newmedia.md",
+  "sections": 1,
+  "bytes": 2850
+ },
+ "guoyan": {
+  "line_name": "都江堰国堰宾馆文创改造（含文化主题策展）",
+  "scope": "文创改造/品牌重塑/测算口径/文化策展",
+  "session_key": "agent:main:dashboard:909c4ee7-9e8a-42b7-b119-07be4915847b",
+  "anchor_file": "memory/session-anchors/guoyan.md",
+  "sections": 15,
+  "bytes": 21468
+ },
+ "ruodian": {
+  "line_name": "智能弱电项目",
+  "scope": "弱电/网络/客房系统/招标",
+  "session_key": null,
+  "anchor_file": "memory/session-anchors/ruodian.md",
+  "sections": 1,
+  "bytes": 3472
+ },
+ "meituan": {
+  "line_name": "安逸×美团本地生活（充电宝场景）合作",
+  "scope": "框架协议/充电宝/本地生活/乙方材料",
+  "session_key": null,
+  "anchor_file": "memory/session-anchors/meituan.md",
+  "sections": 2,
+  "bytes": 10593
+ }
+}
