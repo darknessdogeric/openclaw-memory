@@ -59,6 +59,7 @@ GRAPH_SYNC_JOB = "eda708ea-5a23-451d-84e7-28fa064a7468"  # cron「知识图谱�
 REGISTRY = [
     {
         "id": "anyi-ops-kb",
+                "graph_policy": "subdirs",   # 按一级子目录各建一个分图
         "path": "anyi-ops-kb",
         "role": "canonical",
         "layer": "集团",
@@ -68,6 +69,7 @@ REGISTRY = [
     },
     {
         "id": "Hotel-Industry-KB",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "Hotel-Industry-KB",
         "role": "canonical",
         "layer": "行业",
@@ -77,6 +79,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-hotel-industry",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/hotel-industry",
         "role": "legacy",
         "layer": "行业",
@@ -86,6 +89,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-hotel-standards",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/hotel-standards",
         "role": "legacy",
         "layer": "行业",
@@ -95,6 +99,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-bashu-culture",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/bashu-culture",
         "role": "legacy",
         "layer": "文化",
@@ -104,6 +109,7 @@ REGISTRY = [
     },
     {
         "id": "universal-kb",
+                "graph_policy": "subdirs",   # 按一级子目录各建一个分图
         "path": "universal-kb",
         "role": "archive",
         "layer": "外部",
@@ -113,6 +119,7 @@ REGISTRY = [
     },
     {
         "id": "AnYi-KB",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "AnYi-KB",
         "role": "archive",
         "layer": "集团",
@@ -122,6 +129,7 @@ REGISTRY = [
     },
     {
         "id": "anyi-ops-kb-fork",
+                "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "anyi/anyi-ops-kb",
         "role": "duplicate",
         "layer": "集团",
@@ -131,6 +139,7 @@ REGISTRY = [
     },
     {
         "id": "memory-hotel-industry",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "memory/hotel-industry",
         "role": "canonical",
         "layer": "行业",
@@ -140,6 +149,7 @@ REGISTRY = [
     },
     {
         "id": "memory-hotel-industry-cn",
+                "graph_policy": "whole",   # 整个目录建一个分图
         "path": "memory/酒店行业",
         "role": "legacy",
         "layer": "行业",
@@ -149,6 +159,7 @@ REGISTRY = [
     },
     {
         "id": "obsidian-vault-knowledge",
+                "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "obsidian-vault",
         "role": "archive",
         "layer": "发布",
@@ -158,6 +169,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-container",
+                "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "knowledge",
         "role": "working",
         "layer": "容器",
@@ -167,6 +179,7 @@ REGISTRY = [
     },
     {
         "id": "memory-topic-kb",
+                "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "memory",
         "role": "legacy",
         "layer": "记忆",
@@ -175,7 +188,18 @@ REGISTRY = [
         "note": "2026-12-15 补登记（此前注册表只管目录，漏了单文件）。**只把酒店主场的 5 个单文件 ＋ memory/hotel/ 建图** —— 其余多为 2026-03～07 的主题快照与日志，成本高、噪声大、时效低。引用前先看文件日期。",
     },
     {
+        "id": "memory-hotel",
+        "path": "memory/hotel",
+        "role": "legacy",
+        "layer": "行业",
+        "title": "memory/hotel/ 子库（酒店行业 v7 专题库）",
+        "scope": "hotel-industry-knowledge-base-v7.md 等酒店行业专题单文件（97.6 KB，2026-12-01）",
+        "graph_policy": "whole",   # 整个目录建一个分图
+        "note": "memory 顶层 1,818 件不整体建图（成本高、噪声大、含大量日志）；只建本目录与 memory/hotel-industry。",
+    },
+    {
         "id": "openclaw-knowledge",
+                "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": ".openclaw/knowledge",
         "role": "working",
         "layer": "系统",

@@ -63,28 +63,32 @@ def tag(p):
 
 
 def graphable_dirs():
-    """建图目录清单 —— 来自 kb_registry ＋ 主库一级子目录。"""
+    """建图目录清单 —— **完全由 kb_registry 的 graph_policy 决定**。
+
+    ★ 2026-12-15 修：原先本函数自己推断粒度，把 memory（1,818 件）、
+      obsidian-vault（2,866 件，含内部信息、本就不该建图）、anyi-ops-kb 根
+      都当成建图目标 —— 既烧钱又越界。**粒度是注册表的事，不是同步器的事**（治理规则 G2）。
+    """
     import importlib.util
     reg = os.path.join(ROOT, "toolbox", "kb_registry.py")
     spec = importlib.util.spec_from_file_location("kbreg_sync", reg)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     dirs = []
-    KB = os.path.join(ROOT, "anyi-ops-kb")
-    if os.path.isdir(KB):
-        for d in sorted(os.listdir(KB)):
-            p = os.path.join(KB, d)
-            if os.path.isdir(p) and not d.startswith((".", "_")) and d not in SKIP_DIR:
-                dirs.append(p)
     for e in m.REGISTRY:
-        if e.get("role") in ("working", "容器") or e.get("id") == "anyi/anyi-ops-kb":
-            continue
+        pol = e.get("graph_policy", "none")
         p = os.path.join(ROOT, e["path"])
-        if os.path.isdir(p):
+        if not os.path.isdir(p):
+            continue
+        if pol == "whole":
             dirs.append(p)
-    h = os.path.join(ROOT, "memory", "hotel")
-    if os.path.isdir(h):
-        dirs.append(h)
+        elif pol == "subdirs":
+            for d in sorted(os.listdir(p)):
+                dp = os.path.join(p, d)
+                if os.path.isdir(dp) and not d.startswith((".", "_")) and d not in SKIP_DIR:
+                    dirs.append(dp)
+        else:
+            continue
     seen, out = set(), []
     for d in dirs:
         k = os.path.normcase(os.path.abspath(d))
