@@ -18,7 +18,7 @@
  "panda": {
   "line_name": "熊猫专列·锦绣天府号",
   "scope": "合同/结算/运营协调/艺人",
-  "session_key": null,
+  "session_key": "agent:main:dashboard:0ca30773-6a56-4000-92fb-d8dac492ad02",
   "anchor_file": "memory/session-anchors/panda.md",
   "sections": 1,
   "bytes": 2539
@@ -26,7 +26,7 @@
  "gongyong": {
   "line_name": "张实·公共频道",
   "scope": "个人事务/金融/量化/审美/工具",
-  "session_key": null,
+  "session_key": "agent:main:dashboard:e31509e9-517d-40ea-8ccb-38e21c99b71d",
   "anchor_file": "memory/session-anchors/gongyong.md",
   "sections": 1,
   "bytes": 2409
@@ -58,7 +58,7 @@
  "ruodian": {
   "line_name": "智能弱电项目",
   "scope": "弱电/网络/客房系统/招标",
-  "session_key": null,
+  "session_key": "agent:main:dashboard:bec0c3b6-1b0a-46d5-be55-4111d6a5f06f",
   "anchor_file": "memory/session-anchors/ruodian.md",
   "sections": 1,
   "bytes": 3472
@@ -66,9 +66,11 @@
  "meituan": {
   "line_name": "安逸×美团本地生活（充电宝场景）合作",
   "scope": "框架协议/充电宝/本地生活/乙方材料",
-  "session_key": null,
+  "session_key": "agent:main:dashboard:eaee02dd-5f9c-404e-b4eb-04913cb26aa5",
   "anchor_file": "memory/session-anchors/meituan.md",
   "sections": 2,
   "bytes": 10593
- }
+ },
+ "_updated_at": "2026-12-15 16:16:36",
+ "_bound_note": "2026-12-15 16:15 实测绑定：Eric 已在 UI 建好全部带标题会话框，无标题框 = 0。meituan 框已被归档（需取消归档或另建）。"
 }
