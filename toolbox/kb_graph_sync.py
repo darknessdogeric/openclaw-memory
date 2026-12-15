@@ -179,7 +179,18 @@ def detect(state):
 def rebuild(dirs):
     from concurrent.futures import ThreadPoolExecutor
     env = dict(os.environ)
-    env["GRAPHIFY_BACKEND"] = "deepseek"
+    # ★ 后端可切换（2026-12-15）：deepseek 余额曾透支（402 Insufficient Balance），
+    #   默认优先用 MiniMax（用户环境变量里，cron 也能拿到），deepseek 作备选。
+    _mm = os.environ.get("MINIMAX_API_KEY", "")
+    if _mm and os.environ.get("GRAPHIFY_BUILD_BACKEND", "minimax") != "deepseek":
+        env["GRAPHIFY_BACKEND"] = "openai"
+        env["OPENAI_API_KEY"] = _mm
+        env["OPENAI_BASE_URL"] = "https://api.minimax.chat/v1"
+        env["GRAPHIFY_BUILD_MODEL"] = "MiniMax-M2.5"
+        MODEL = os.environ.get("GRAPHIFY_BUILD_MODEL", "MiniMax-M2.5")
+    else:
+        env["GRAPHIFY_BACKEND"] = "deepseek"
+        MODEL = "deepseek-chat"
     env["PYTHONIOENCODING"] = "utf-8:replace"
 
     def one(d):
@@ -189,29 +200,43 @@ def rebuild(dirs):
         if not os.path.isdir(d):
             if os.path.isdir(out):
                 shutil.rmtree(out, ignore_errors=True)
-            return {"dir": d, "status": "removed", "name": name}
+            return {"dir": d, "status": "removed", "name": name, "ok": True}
         t0 = time.time()
         try:
-            r = subprocess.run([EXE, d, "--model", "deepseek-chat", "--no-viz"],
+            r = subprocess.run([EXE, d, "--model", MODEL, "--no-viz"],
                                capture_output=True, timeout=5400, env=env)
             txt = (r.stdout + r.stderr).decode("utf-8", "replace")
             with open(log, "w", encoding="utf-8") as f:
                 f.write(txt)
             src_out = os.path.join(d, "graphify-out")
-            if os.path.isdir(src_out):
+            new_gj = os.path.join(src_out, "graph.json")
+            nn = ee = 0
+            good = False
+            if os.path.isdir(src_out) and os.path.exists(new_gj):
+                try:
+                    g = json.load(open(new_gj, encoding="utf-8"))
+                    nn = len(g.get("nodes", []))
+                    ee = len(g.get("links", []))
+                    good = (nn > 0 and r.returncode == 0)
+                except Exception:
+                    good = False
+            if good:
                 if os.path.isdir(out):
                     shutil.rmtree(out, ignore_errors=True)
                 shutil.move(src_out, out)
-            nn = ee = 0
-            gj = os.path.join(out, "graph.json")
-            if os.path.exists(gj):
-                g = json.load(open(gj, encoding="utf-8"))
-                nn = len(g.get("nodes", []))
-                ee = len(g.get("links", []))
-            return {"dir": d, "status": "ok" if r.returncode == 0 else "rc%d" % r.returncode,
-                    "name": name, "sec": round(time.time() - t0, 1), "nodes": nn, "edges": ee}
+                return {"dir": d, "status": "ok", "name": name, "sec": round(time.time() - t0, 1),
+                        "nodes": nn, "edges": ee, "ok": True}
+            # ★★ 关键护栏（2026-12-15 加）：新图为空或构建失败时 **绝不覆盖旧图**。
+            #   教训：deepseek 余额耗尽（402）时本脚本把 31 个正常分图换成了空图，
+            #   合并图从 27,063 节点缩到 18,953 —— 空图覆盖好图比不更新更糟。
+            #   失败时清掉空产物、保留旧分图、且不更新指纹表 → 下次自动重试。
+            if os.path.isdir(src_out):
+                shutil.rmtree(src_out, ignore_errors=True)
+            return {"dir": d, "status": "empty_or_failed(rc%s,n%s)" % (r.returncode, nn),
+                    "name": name, "sec": round(time.time() - t0, 1), "nodes": 0, "edges": 0,
+                    "ok": False, "hint": "看同目录 .sync.log 里的 API 错误码"}
         except Exception as e:
-            return {"dir": d, "status": "err", "name": name, "err": str(e)[:140]}
+            return {"dir": d, "status": "err", "name": name, "err": str(e)[:140], "ok": False}
 
     done = []
     with ThreadPoolExecutor(max_workers=3) as ex:
@@ -326,7 +351,12 @@ def main():
         if rc == 0:
             live = graphable_dirs()
             cache = build_cache(state)
+            okset = set(x.get("dir") for x in done if x.get("ok"))
+            failed = [x for x in done if not x.get("ok")]
             for d in changed:
+                if d not in okset:
+                    # ★ 重建失败 → **不更新指纹表** → 下次 cron 自动重试（而不是当成已完成）
+                    continue
                 nm = tag(d)
                 gj = os.path.join(GRAPHS, nm, "graph.json")
                 nn = ee = 0
@@ -338,6 +368,10 @@ def main():
                 state["dirs"][d] = {"files": cur, "sigs": sigs,
                                     "built_at": time.strftime("%Y-%m-%d %H:%M:%S"),
                                     "nodes": nn, "edges": ee, "tag": nm}
+            if failed:
+                print("★ %d 个目录重建失败（保留旧分图，指纹表未更新 → 下次自动重试）:" % len(failed))
+                for x in failed[:8]:
+                    print("     ", os.path.basename(x.get("dir", ""))[:56], x.get("status"), x.get("hint", ""))
             for d in [x for x in list(state["dirs"]) if x not in live]:
                 state["dirs"].pop(d, None)
             state["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
