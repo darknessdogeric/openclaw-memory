@@ -238,25 +238,26 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **92** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 自检断言 | **94** 条（toolbox/selfcheck.py 内 @check 计数；C94 资本·资产·金融·财务知识库册齐备／C95 暗规则层边界守护） |
 | 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **87** 条（self-improving/rules.md） |
-| 知识库（14 个载体 / 共 **8738** 件） | 见下方 KB 注册表 |
-| KB · 安逸集团知识库主库 | **2455** 件（正本，`anyi-ops-kb`） |
+| 知识库（15 个载体 / 共 **9643** 件） | 见下方 KB 注册表 |
+| KB · 安逸集团知识库主库 | **2928** 件（正本，`anyi-ops-kb`） |
 | KB · 酒店行业专业知识库（地图坐标系） | **48** 件（正本，`Hotel-Industry-KB`） |
 | KB · 酒店行业职能知识（九大职能） | **28** 件（历史，`knowledge/hotel-industry`） |
 | KB · 酒店运营标准（SOP 骨架） | **26** 件（历史，`knowledge/hotel-standards`） |
 | KB · 巴蜀文化知识（纹样/民俗） | **18** 件（历史，`knowledge/bashu-culture`） |
 | KB · 通用行业知识库（第三方洞察归档） | **108** 件（归档，`universal-kb`） |
 | KB · 安逸集团旧版结构化 KB | **50** 件（归档，`AnYi-KB`） |
-| KB · anyi-ops-kb 历史分叉副本 | **1188** 件（重复副本，`anyi/anyi-ops-kb`） |
+| KB · anyi-ops-kb 历史分叉副本 | **1426** 件（重复副本，`anyi/anyi-ops-kb`） |
 | KB · 酒店行业专题研究（案例库 ＋ 存量改造方法论） | **57** 件（正本，`memory/hotel-industry`） |
 | KB · 酒店行业中文早期笔记（2 件） | **2** 件（历史，`memory/酒店行业`） |
-| KB · Obsidian 发布库（对外可见层） | **2866** 件（归档，`obsidian-vault`） |
+| KB · Obsidian 发布库（对外可见层） | **3022** 件（归档，`obsidian-vault`） |
 | KB · knowledge 容器（三个历史子库的父目录） | **72** 件（工作区，`knowledge`） |
 | KB · memory 顶层主题知识库（单文件）与 memory/hotel/ 子库 | **1818** 件（历史，`memory`） |
 | KB · OpenClaw 运行时知识目录 | **2** 件（工作区，`.openclaw/knowledge`） |
 | KB 注册表 | `toolbox/kb_registry.py`（唯一权威清单；`--scan` 可查漂移与副本差异） |
+| KB · 资本·资产·金融·财务知识库 | **22 件 / 377 KB**（正本，`anyi-ops-kb/00_全域商业市场认知/02_资本资产金融/`）｜v2.0 五层十三册：L0 地图（v1.0 201 项三维骨架）→ L1 作业层（资产管理/投资管理）→ L2 财务层（集团财务/酒店财务/会计/税务/审计内控/预算成本/资金司库）→ L3 暗规则层（潜规则/舞弊红旗，**带强制合规边界声明**）→ L4 字典层（口径统一）｜断言 C94 守册齐备、C95 守边界 |
 | 个人事实 | memory/user-baseline-facts.md（as-of 2026-12-07） |
 
 ---

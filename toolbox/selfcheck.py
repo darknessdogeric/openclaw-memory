@@ -3449,6 +3449,87 @@ def c93():
         return False, "%d 个定时作业仍投到「当前会话」（定时结果会串台）: %s" % (len(bad), "; ".join(bad[:3])), bad
     return True, "定时作业路由正常：%d 个作业全部指向指定会话框，无 current" % len(jobs), []
 
+# ---------------- C94 财务与资本知识库 v2.0 册齐备（2026-12-16） ----------------
+CA_REL = "anyi-ops-kb/00_全域商业市场认知/02_资本资产金融"
+CA_REQ = [
+    "00_MOC_资本资产金融知识库_v2.0_2026-12-16.md",
+    "10_集团财务全景_v1.0_2026-12-16.md",
+    "11_酒店财务全景_v1.0_2026-12-16.md",
+    "12_会计与合并报表_v1.0_2026-12-16.md",
+    "13_税务体系_v1.0_2026-12-16.md",
+    "14_审计与内控_v1.0_2026-12-16.md",
+    "15_预算成本与业财一体_v1.0_2026-12-16.md",
+    "16_资金与司库_v1.0_2026-12-16.md",
+    "17_潜规则手册_v1.0_2026-12-16.md",
+    "18_财务舞弊与红旗信号_v1.0_2026-12-16.md",
+    "19_资产管理作业体系_v1.0_2026-12-16.md",
+    "20_投资管理作业体系_v1.0_2026-12-16.md",
+    "21_财务术语与指标字典_v1.0_2026-12-16.md",
+]
+
+
+@check("C94", "资本·资产·金融·财务知识库 v2.0 的 13 册必须齐备且非空壳（Eric 2026-12-16：资产管理/投资管理/集团财务/酒店财务/财务职能/潜规则）",
+       "知识库深化若只写目录不写内容，三个月后就退化成空壳。每册须存在、字节达标、含 frontmatter 的 version 与 status，且 MOC v2.0 在位、v1.0 已归档（治理规则 G5 同题材只一个现行版）。")
+def c94():
+    ca = os.path.join(ROOT, CA_REL)
+    if not os.path.isdir(ca):
+        return False, "资本资产金融目录缺失: %s" % CA_REL, []
+    miss, thin, nofmt = [], [], []
+    for f in CA_REQ:
+        p = os.path.join(ca, f)
+        if not os.path.exists(p):
+            miss.append(f)
+            continue
+        sz = os.path.getsize(p)
+        if sz < 8000:
+            thin.append("%s(%dB)" % (f, sz))
+        try:
+            head = open(p, encoding="utf-8", errors="replace").read(1200)
+        except Exception:
+            head = ""
+        if "version:" not in head or "status:" not in head:
+            nofmt.append(f)
+    if miss:
+        return False, "%d 册缺失: %s" % (len(miss), "; ".join(miss[:4])), miss
+    if thin:
+        return False, "%d 册字节不足 8KB（空壳）: %s" % (len(thin), "; ".join(thin[:4])), thin
+    if nofmt:
+        return False, "%d 册缺 frontmatter（version/status）: %s" % (len(nofmt), "; ".join(nofmt[:4])), nofmt
+    old = os.path.join(ca, "00_MOC_资本资产金融知识库_v1.0_2026-10-25.md")
+    if os.path.exists(old):
+        return False, "v1.0 MOC 仍在原位（应归档，现行版唯一）: %s" % os.path.basename(old), [old]
+    return True, "13 册齐备（含 MOC v2.0），无空壳，v1.0 已归档", []
+
+
+# ---------------- C95 暗规则层必须带合规边界声明（2026-12-16） ----------------
+@check("C95", "潜规则与舞弊两册必须保留合规边界声明与红线（暗规则层不得沦为违规操作指南）",
+       "Eric 2026-12-16 明确要「明规则潜规则都需要有」。潜规则层只解释「实际怎么跑」，不得提供规避监管与审计的方法；"
+       "边界声明、红线清单、不可用清单三件必须同时在位，且不得记录具体对象。")
+def c95():
+    ca = os.path.join(ROOT, CA_REL)
+    p17 = os.path.join(ca, "17_潜规则手册_v1.0_2026-12-16.md")
+    p18 = os.path.join(ca, "18_财务舞弊与红旗信号_v1.0_2026-12-16.md")
+    for p in (p17, p18):
+        if not os.path.exists(p):
+            return False, "缺失: %s" % os.path.basename(p), []
+    t17 = open(p17, encoding="utf-8", errors="replace").read()
+    t18 = open(p18, encoding="utf-8", errors="replace").read()
+    need17 = ["边界声明", "合规红线", "不可碰清单", "不记录任何具体人员"]
+    miss17 = [x for x in need17 if x not in t17]
+    if miss17:
+        return False, "潜规则册缺边界要素: %s" % "; ".join(miss17), miss17
+    if "不提供" not in t17 or "规避" not in t17:
+        return False, "潜规则册缺「不提供规避方法」的明示声明", []
+    need18 = ["不在知识库中记录具体对象", "红旗信号不等于舞弊事实"]
+    miss18 = [x for x in need18 if x not in t18]
+    if miss18:
+        return False, "舞弊册缺边界要素: %s" % "; ".join(miss18), miss18
+    if "证据" not in t18:
+        return False, "舞弊册缺「证据先于结论」的处置原则", []
+    return True, "暗规则层边界完整：边界声明 ＋ 红线清单 ＋ 不可用清单均在位", []
+
+
+
 if __name__ == "__main__":
     sys.exit(run("--json" in sys.argv))
 
