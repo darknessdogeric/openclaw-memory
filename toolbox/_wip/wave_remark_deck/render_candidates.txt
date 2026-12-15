@@ -1,0 +1,105 @@
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\build_infographic_docx.py :: 1408
+   # -*- coding: utf-8 -*-
+   import sys, os, struct, json
+   sys.stdout.reconfigure(encoding="utf-8")
+   D = r"C:\Users\ericz\Desktop\RemarkAI_波浪新文化_合资商业计划"
+   PNG = os.path.join(D, "03_文化内容输出平台_信息图_9x16.png")
+   d = open(PNG, "rb").read(33); w, h = struct.unpack(">II", d[16:24])
+   print("PNG", w, "x", h, round(os.path.getsize(PNG)/1024), "KB")
+   rep = json.load(open(os.path.join(D, "infographic_check.json"), encoding="utf-8"))
+   print("scroll", rep["overflowY"], "clipped", len(rep["clipped"]), "svgOut", len(rep["svgOut"]))
+   import docx
+   from docx.shared import Cm, Pt
+   from docx.enum.text import WD_ALIGN_PARAGRAPH
+   doc = docx.Document()
+   sec = doc.sections[0]
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\check_overlap.py :: 1214
+   # -*- coding: utf-8 -*-
+   import sys, os, json
+   sys.stdout.reconfigure(encoding="utf-8")
+   D = r"C:\Users\ericz\Desktop\RemarkAI_波浪新文化_合资商业计划"
+   HTML = os.path.join(D, "03_文化内容输出平台_信息图_9x16.html")
+   from playwright.sync_api import sync_playwright
+   with sync_playwright() as pw:
+   b = pw.chromium.launch(args=["--disable-gpu"])
+   pg = b.new_context(viewport={"width":1080,"height":1920}).new_page()
+   pg.goto("file:///" + HTML.replace("\\","/"), wait_until="networkidle")
+   pg.wait_for_timeout(800)
+   res = pg.evaluate(open(r"D:\B166ER-openclaw\workspace\toolbox\_wip\wave_remark_deck\make_infographic.py", encoding="utf-
+   b.close()
+   lines = []
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\check_svg_overlap.py :: 2267
+   # -*- coding: utf-8 -*-
+   """SVG 内部文字/图形重叠检查（HTML 叶子节点检测覆盖不到 SVG 内部）"""
+   import sys, os, json
+   sys.stdout.reconfigure(encoding="utf-8")
+   D = r"C:\Users\ericz\Desktop\RemarkAI_波浪新文化_合资商业计划"
+   HTML = os.path.join(D, "03_文化内容输出平台_信息图_9x16.html")
+   JS = r"""
+   () => {
+   const res = [];
+   document.querySelectorAll('svg').forEach((svg, si) => {
+   const items = [];
+   svg.querySelectorAll('text, rect, line, circle, polyline, path').forEach(el => {
+   let b;
+   try { b = el.getBBox(); } catch (e) { return; }
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\find_render.py :: 635
+   # -*- coding: utf-8 -*-
+   import sys, io, os, glob
+   sys.stdout.reconfigure(encoding='utf-8')
+   T = r'D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck'
+   out = []
+   for f in sorted(glob.glob(os.path.join(T, '*.py'))):
+   t = io.open(f, encoding='utf-8', errors='replace').read()
+   if 'playwright' in t or 'screenshot' in t or '9x16' in t or 'make_infographic' in f:
+   out.append(f + ' :: ' + str(len(t)))
+   for ln in t.split(chr(10))[:14]:
+   out.append('   ' + ln.strip()[:120])
+   io.open(os.path.join(T, 'render_candidates.txt'), 'w', encoding='utf-8').write(chr(10).join(out))
+   print('candidates written')
+   
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\make_infographic.py :: 6252
+   # -*- coding: utf-8 -*-
+   """信息图渲染 + 版式体检（Playwright/Chromium）
+   用法: python make_infographic.py <html> [out.png] [--w 1080] [--h 1920] [--scale 2]
+   体检项: ① 页面是否超出画布 ② 文字是否被容器裁切 ③ 文本块是否互相重叠 ④ SVG 文字是否越界
+   """
+   import sys, os, json, argparse
+   sys.stdout.reconfigure(encoding="utf-8")
+   from playwright.sync_api import sync_playwright
+   
+   CHECK_JS = r"""
+   () => {
+   const out = {overflowY: document.documentElement.scrollHeight, overflowX: document.documentElement.scrollWidth,
+   clipped: [], overlaps: [], svgOut: [], empty: [], orphan: [], gaps: [], sections: []};
+   const vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight;
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\regen_all.py :: 1956
+   # -*- coding: utf-8 -*-
+   """① 信息图 HTML 改口径；② 全部受影响 md 重新生成 docx"""
+   import sys, io, os, glob, subprocess
+   sys.stdout.reconfigure(encoding='utf-8')
+   NL = chr(10)
+   D = r'C:\\Users\\ericz\\Desktop\\RemarkAI_波浪新文化_合资商业计划'
+   PY = r'C:\\Users\\ericz\\python-sdk\\python3.13.2\\python.exe'
+   MD2DOCX = r'D:\\B166ER-openclaw\\workspace\\toolbox\\md2docx.py'
+   
+   # 1. HTML
+   hp = os.path.join(D, '03_文化内容输出平台_信息图_9x16.html')
+   h = io.open(hp, encoding='utf-8').read()
+   h = h.replace('<div class="row"><span>里程碑股权</span><b class="num g">≤40%</b></div>',
+   '<div class="row"><span>里程碑验收</span><b class="num g">M1–M5</b></div>')
+D:\\B166ER-openclaw\\workspace\\toolbox\\_wip\\wave_remark_deck\verify_infographic.py :: 951
+   # -*- coding: utf-8 -*-
+   import sys, os, struct
+   sys.stdout.reconfigure(encoding="utf-8")
+   D = r"C:\Users\ericz\Desktop\RemarkAI_波浪新文化_合资商业计划"
+   PNG = os.path.join(D, "03_文化内容输出平台_信息图_9x16.png")
+   b = open(PNG, "rb").read(33); print("PNG", struct.unpack(">II", b[16:24]), round(os.path.getsize(PNG)/1024), "KB")
+   from playwright.sync_api import sync_playwright
+   with sync_playwright() as pw:
+   br = pw.chromium.launch(args=["--disable-gpu"])
+   pg = br.new_context(viewport={"width": 1080, "height": 1920}).new_page()
+   pg.goto("file:///" + os.path.join(D, "03_文化内容输出平台_信息图_9x16.html").replace("\\", "/"), wait_until="networkidle")
+   txt = pg.inner_text("body")
+   # 统计图形元素数量
+   n_svg = pg.evaluate("document.querySelectorAll('svg').length")

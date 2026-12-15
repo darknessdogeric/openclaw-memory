@@ -1,0 +1,31 @@
+=== 01_供给侧接入规则与标准合同条款框架_v1.0_2026-12-13.md
+L1   # 供给侧接入规则与标准合同条款框架（v1.0 · 讨论稿）
+L2   
+L3   **版本** v1.0（讨论稿 · 未定版）｜**成文** 2026-12-13｜**编制** ERIC & B166ER
+L4   **适用项目**：Remark AI 与 波浪新文化 文化内容输出平台（商业计划书 v2.2 第十七章 17.5）
+L5   **文件性质** 规则框架与条款清单，**不是可直接签署的法律文本**；定稿前须由法务与各方法务审阅，并按属地（中美）与主体性质调整。
+L6   
+L7   > **v2.3 口径（2026-12-14）**：本规则文件现阶段仅用于**试点的服务与结算安排**，平台化开放尚未启动（见商业计划书 v2.3 第十八章）；对外只讲服务层能力，不讲「平台开放」。
+L8   >
+L9   > **这份文件的作用**：平台化开放前（服务层跑通、证据门通过后），先把"谁进来、带什么进来、产出归谁、账号在谁手上、数据怎么算、钱怎么分、怎么退出"写成规则。**没有规则就没有平台**——只有一堆各自为战的代工合同。
+L10  > **适用对象**：所有以供给侧身份接入的文化内容创作团队（文创与国风工作室、科幻与文学改编、亲子与科普、潮玩与谷子设计、MCN 与短视频团队、美术与动画工作室），以及平台自建内容线。
+L11  
+L12  ---
+L13  
+L14  ## 一、准入：不是谁都能进
+ML L62  | 由平台流水线生成的成片、剪辑版、翻译版、多语言版 | 平台制作方（Remark AI／合资体）持有制作权，**内容著作权归接入方**，平台享有平台内使用与商业化授 权 |
+=== 01b_Supply-Side_Access_Rules_English_v1.0_2026-12-13.md
+L1   # Supply-Side Access Rules & Standard Agreement Framework (v1.0 · Draft)
+L2   
+L3   **Version** v1.0 (Draft · Not Finalized) | **Date** 2026-12-13 | **Prepared by** ERIC & B166ER
+L4   **Applies to** WAVE MOON (working name) — the cultural-content output platform built by Remark AI, Wave New Culture, and ERIC & B166ER (see Business Plan v2.2, Ch. 17)
+L5   **Status** Framework and clause checklist. **Not a signable legal instrument.** Final wording requires counsel review in both jurisdictions (PRC / US) and adjustment to entity type, tax structure and governing law.
+L6   
+L7   > **Why this document exists.** Before the platform opens, three things must be settled in writing for every supply-side participant: **who joins, what they bring, who owns the output, who holds the accounts, how data is
+L8   
+L9   ---
+L10  
+L11  ## 1. Onboarding: not an open door
+L12  
+L13  ### 1.1 Three entry tracks
+L14  
