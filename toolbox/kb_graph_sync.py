@@ -239,6 +239,14 @@ def rebuild(dirs):
             return {"dir": d, "status": "removed", "name": name, "ok": True}
         t0 = time.time()
         try:
+            # ★ 2026-12-19 修：先写「开始」日志再跑 —— 原来日志在 subprocess.run **之后**才写，
+            #   一旦 graphify 跑到一半被外部终止（会话回收/平台超时），日志就是 0 痕迹，
+            #   事后无法区分「没跑」与「跑了一半被杀」（本次 02_项目 就是这样丢了 17 分钟）。
+            try:
+                with open(log, "w", encoding="utf-8") as f:
+                    f.write("[start] %s pid=%s dir=%s\n" % (time.strftime("%Y-%m-%d %H:%M:%S"), os.getpid(), d))
+            except Exception:
+                pass
             r = subprocess.run([EXE, d, "--model", MODEL, "--no-viz"],
                                capture_output=True, timeout=5400, env=env)
             txt = (r.stdout + r.stderr).decode("utf-8", "replace")
@@ -301,8 +309,54 @@ def finalize():
 
 
 def _pid_alive(pid):
-    """进程是否存活（Windows/Linux 通用）。用于识别崩溃后残留的锁。"""
+    """进程是否存活（Windows/Linux 通用）。用于识别崩溃后残留的锁。
+
+    ★★★ 2026-12-19 修（关键缺陷，此前 22.6 小时 C91 连红的真实根因）：
+      旧实现用 `os.kill(pid, 0)` 探活。**在 POSIX 上 signal 0 是「只检查、不发信号」；
+      但在 Windows 上 os.kill 只有两种语义**：CTRL_C_EVENT / CTRL_BREAK_EVENT 走
+      GenerateConsoleCtrlEvent，**其余任何值（含 0）一律走 TerminateProcess →
+      直接把被检查的进程杀掉**。
+      后果（两个致命点）：
+        ① 能杀掉 → 脚本每次判断「锁持有者是否还活着」都会**杀掉正在干活的重建进程**
+           → 重建半途被杀 → 指纹表不更新 → 图谱停在旧快照 → C91 连红；
+        ② 权限不足时抛 PermissionError（OSError 子类）→ 被当成「已死」→ **活着的锁被判死**
+           → 强行释放锁 → 两个重建进程并发跑同一目录 → shutil.rmtree + shutil.move 撞车。
+      修法：Windows 走 ctypes OpenProcess + WaitForSingleObject(0)（**纯查询，绝不动进程**）；
+      POSIX 保持 os.kill(pid, 0)（那里语义安全）。
+    """
     try:
+        pid = int(pid)
+    except Exception:
+        return False
+    if pid <= 0:
+        return False
+    try:
+        if os.name == "nt":
+            import ctypes
+            from ctypes import wintypes
+            SYNCHRONIZE = 0x00100000
+            PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
+            k32 = ctypes.windll.kernel32
+            h = k32.OpenProcess(SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION,
+                                False, pid)
+            if not h:
+                # 打不开：可能已退出，或权限不足 → 用任务列表兜底再判一次
+                try:
+                    import subprocess as _sp
+                    r = _sp.run(["tasklist", "/FI", "PID eq %d" % pid, "/NH"],
+                                capture_output=True, text=True, timeout=15)
+                    return str(pid) in (r.stdout or "")
+                except Exception:
+                    return False
+            try:
+                WAIT_TIMEOUT = 0x00000102
+                res = k32.WaitForSingleObject(h, 0)
+                return res == WAIT_TIMEOUT
+            finally:
+                try:
+                    k32.CloseHandle(h)
+                except Exception:
+                    pass
         os.kill(pid, 0)
         return True
     except OSError:
@@ -370,6 +424,55 @@ def main():
                     print("        · " + s[:90])
         return 0
 
+    if mode == "--sync-bg":
+        # ★ 2026-12-19 修（第七个机制性缺陷）：cron 的 **命令型 payload 有 600 秒总时长硬上限**。
+        #   实测 12-19 00:07 那轮在 601622 ms 被杀（"command timed out"）→ 重建跑一半、
+        #   指纹表不更新 → 图谱停在旧快照。noOutputTimeoutSeconds:14400 只管「无输出超时」，
+        #   **管不了总时长**（写大也无效）。教训与「timeoutSeconds 被钳到 900 秒」同源。
+        #   修法（对应 MEMORY.md 运维铁律「大批量重建不能靠 cron payload 跑，必须走长时后台进程」）：
+        #   cron 只做「检测 + 拉起后台重建」并**立刻返回**；重活交给 DETACHED_PROCESS 子进程，
+        #   子进程 stdout/stderr **落盘**（不接管道 → 父进程被杀不会 BrokenPipe 打断重建）。
+        #   锁仍由子进程持有 → 下一个 cron 轮次打印「已有同步进程在跑，本次跳过」。
+        if not changed:
+            print("无变更，图谱已是最新（秒退）")
+            return 0
+        # ★ 已有后台重建在跑 → 不再拉起第二个（否则每半小时白拉一个子进程）
+        _lock0 = os.path.join(WORK, ".sync.lock")
+        if os.path.exists(_lock0):
+            try:
+                _pid0 = int(open(_lock0, encoding="utf-8").read().split()[0])
+            except Exception:
+                _pid0 = -1
+            if _pid0 > 0 and _pid_alive(_pid0):
+                print("已有同步进程在跑（pid %d），本次不拉起后台进程" % _pid0)
+                return 0
+        for d in detail:
+            print("   %-52s 增 %d 改 %d 删 %d" % (os.path.basename(d["dir"]),
+                                                d["added"], d["modified"], d["removed"]))
+        os.makedirs(LOGS, exist_ok=True)
+        logf = os.path.join(LOGS, "cron_bg_sync.log")
+        cmd = [sys.executable, os.path.abspath(__file__), "--sync"]
+        flags = (getattr(subprocess, "DETACHED_PROCESS", 0)
+                 | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+                 | getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        with open(logf, "a", encoding="utf-8") as fh:
+            fh.write("\n=== bg spawn %s ===\n" % time.strftime("%Y-%m-%d %H:%M:%S"))
+            fh.flush()
+            p = subprocess.Popen(cmd, cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT,
+                                 stdin=subprocess.DEVNULL, creationflags=flags, close_fds=True)
+        print("→ 已拉起后台重建 pid=%d ｜日志 %s" % (p.pid, logf))
+        # ★ 有界等待：wrapper 最多留 420 秒，让子进程**在父进程还活着的时候**扎实跑一段
+        #   （实测 cron 杀掉 wrapper 后，子孙 python 进程仍能存活；让 wrapper 先退再让子进程跑，
+        #   则要赌网关是否会在 job 关闭时清掉整个 job 树 → 不赌）。
+        #   420 秒 < 平台 600 秒总时长上限 → wrapper 一定能在被杀之前正常返回。
+        #   子进程没跑完也不清场：它会继续跑完并更新指纹表 → 下一个 cron 轮次「已有进程在跑」。
+        try:
+            rc_child = p.wait(timeout=420)
+            print("→ 后台重建已完成 rc=%d（日志 %s）" % (rc_child, logf))
+        except subprocess.TimeoutExpired:
+            print("→ 后台重建仍在跑（pid %d），wrapper 已返回；它会继续跑完并更新指纹表" % p.pid)
+        return 0
+
     if mode == "--sync":
         if not changed:
             print("无变更，图谱已是最新（秒退）")
@@ -390,10 +493,14 @@ def main():
                 #   —— 167 分钟 × 60 = 10020 秒 ≈ 9999，完全吻合。
                 #   **教训：用数值大小表达状态转移是脆弱的 —— 必须用显式控制流。**
                 try:
-                    _pid = int(open(lock, encoding="utf-8").read().split()[0])
+                    # ★ 2026-12-19 修（第七个缺陷）：锁文件可能带 BOM（utf-8-sig 写入）——
+                    #   用 utf-8 读会拿到 '\ufeff37672' → int() 抛 ValueError → 被 except 兜成「当作活着」
+                    #   → 永远跳过 → 图谱永不同步。utf-8-sig 自动剥离 BOM。
+                    _pid = int(open(lock, encoding="utf-8-sig").read().split()[0])
                     _alive = _pid_alive(_pid)
                 except Exception:
-                    _pid, _alive = -1, True
+                    # 读不出 PID 时**不能**假定进程活着：宁可删锁继续，也不能永远跳过
+                    _pid, _alive = -1, False
                 if _alive and age < 4 * 3600:
                     print("已有同步进程在跑（锁 %.0f 分钟前），本次跳过" % (age / 60.0))
                     return 0
@@ -416,9 +523,15 @@ def main():
         import atexit as _atexit   # 局部导入，不依赖文件头，任何情况下都不会 NameError
 
         def _release_lock():
+            # ★ 2026-12-19：释放前必须核对**锁的归属仍是本进程** —— 否则一个被杀的旧进程
+            #   在 atexit 里会把**新进程正在使用的锁**删掉 → 锁形同虚设 → 并发重建撞车。
             try:
-                if os.path.exists(lock):
-                    os.remove(lock)
+                if not os.path.exists(lock):
+                    return
+                owner = open(lock, encoding="utf-8").read().split()[0]
+                if owner != str(os.getpid()):
+                    return
+                os.remove(lock)
             except Exception:
                 pass
         _atexit.register(_release_lock)
@@ -467,7 +580,7 @@ def main():
             print("★ 收口失败（rc=%d），指纹表未更新 —— 下次会自动重试" % rc)
         return rc
 
-    print("用法: --status | --sync | --init | --mark <dir>")
+    print("用法: --status | --sync | --sync-bg | --init | --mark <dir>")
     return 1
 
 
