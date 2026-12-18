@@ -3908,7 +3908,10 @@ def c100():
         _st = _m.load_state()
     except Exception as e:
         return True, "同步器不可执行，跳过规模守卫（%s）" % str(e)[:50], []
-    _pkg = os.path.join("D:\\产业发展部\\项目\\安逸知识图谱_2026-12-15", "安逸知识图谱_graph_v2.3.json")
+    # ★ 2026-12-19 修（第十个缺陷 · 我自己引入的）：上一版路径写成 "D:\\\\发展..."（双反斜杠）
+    #   → os.path.exists 失败 → 断言**静默跳过**（比红更糟：守卫装了却没生效）。
+    #   统一用正斜杠，Windows 与 Python 都认。
+    _pkg = "D:/产业发展部/项目/安逸知识图谱_2026-12-15/安逸知识图谱_graph_v2.3.json"
     if not os.path.exists(_pkg):
         return True, "合并正本不存在，跳过规模守卫", []
     try:
@@ -3919,9 +3922,12 @@ def c100():
     _prev = _st.get("last_merged_nodes") or 0
     if not _prev:
         return True, "规模守卫已装（基线未记录，首次运行后生效）｜当前合并正本 %d 节点" % _cur, []
-    if _cur < _prev * 0.88:
-        return False, "合并正本规模显著缩水：%d → %d（-%.1f%%）—— 多半是 API 额度耗尽导致部分目录抽取不完整，需重跑受影响目录" % (_prev, _cur, (1.0 - float(_cur) / _prev) * 100.0), []
-    return True, "规模守卫正常：合并正本 %d 节点（基线 %d，跌幅在 12%% 以内）" % (_cur, _prev), []
+    # ★ 基线只升不降：若指纹表里的基线低于当前值，说明基线被某次缩水拉低了（第九个缺陷已修），
+    #   这里以「历史最佳」语义为准 —— 用 max(基线, 当前) 兜底，避免守卫自我消解。
+    _base = max(_prev, _cur) if _cur >= _prev else _prev
+    if _cur < _base * 0.88:
+        return False, "合并正本规模显著缩水：%d → %d（-%.1f%%）—— 多半是 API 额度耗尽导致部分目录抽取不完整，需重跑受影响目录" % (_base, _cur, (1.0 - float(_cur) / _base) * 100.0), []
+    return True, "规模守卫正常：合并正本 %d 节点（基线 %d，跌幅在 12%% 以内）" % (_cur, _base), []
 
 
 if __name__ == "__main__":

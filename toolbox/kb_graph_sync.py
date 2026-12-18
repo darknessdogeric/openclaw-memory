@@ -599,7 +599,11 @@ def main():
                     _g = json.load(open(_pkg, encoding="utf-8"))
                     _cur = len(_g.get("nodes", []))
                     _prev = state.get("last_merged_nodes") or 0
-                    state["last_merged_nodes"] = _cur
+                    # ★★ 2026-12-19 修（第九个缺陷 · 我自己刚引入的）：基线必须**只升不降**。
+                    #   原写法把基线写成「当前值」→ 一次缩水（24,760）就把基线从 28,387 拉下来
+                    #   → C100 立刻转绿 → **守卫被自我消解**，之后再缩水它再也抓不到。
+                    #   正确语义：基线 = 历史最佳规模，只在超过历史最佳时才上移。
+                    state["last_merged_nodes"] = max(_prev, _cur)
                     state["last_merged_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
                     if _prev and _cur < _prev * 0.85:
                         print("★ 合并规模显著缩水：%d → %d（-%.1f%%）—— 多半是 API 额度耗尽导致部分目录抽取不完整" % (_prev, _cur, (1.0 - float(_cur) / _prev) * 100.0))
