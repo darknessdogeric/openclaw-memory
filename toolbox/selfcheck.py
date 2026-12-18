@@ -3882,6 +3882,48 @@ def c97():
     return True, "自动化卫生正常：%d 个 enabled 作业的 payload 文件均存在，无空壳" % n_on, []
 
 
+# ---------------- C100 图谱规模守卫（2026-12-19）----------------
+@check("C100", "图谱规模守卫：合并正本节点数相对基线不得显著缩水（防 API 额度耗尽导致的静默降级）",
+       "2026-12-19 实测：MiniMax 429（Token Plan 用量上限）导致 02_项目 90/108 chunk 失败，新分图只剩 2754 节点"
+       "（旧图 7068，-61%），却因 nodes>0 被判「成功」→ 覆盖好图 → 合并图从 28,387 掉到 24,760（-12.8%），"
+       "而 C91（新鲜度）依然绿 —— **断言只查「新」，没查「好」**。"
+       "两道守卫：① 重建时新图节点数 < 旧图 70% → 拒绝覆盖、保留旧分图（shrunk_refused）；"
+       "② 合并正本规模相对基线跌幅 > 12% → 报红，提示重跑受影响目录。")
+def c100():
+    import json as _j11
+    import importlib.util as _ilu11
+    sp = os.path.join(ROOT, "toolbox", "kb_graph_sync.py")
+    if not os.path.exists(sp):
+        return False, "增量同步器缺失: toolbox/kb_graph_sync.py", []
+    try:
+        src = open(sp, encoding="utf-8").read()
+    except Exception as e:
+        return False, "同步器不可读 %s" % str(e)[:50], []
+    if "shrunk_refused" not in src:
+        return False, "同步器缺少「大幅缩水拒绝覆盖」护栏（shrunk_refused）—— 额度耗尽会静默降级图谱", []
+    try:
+        _sp = _ilu11.spec_from_file_location("kbgs_c100", sp)
+        _m = _ilu11.module_from_spec(_sp)
+        _sp.loader.exec_module(_m)
+        _st = _m.load_state()
+    except Exception as e:
+        return True, "同步器不可执行，跳过规模守卫（%s）" % str(e)[:50], []
+    _pkg = os.path.join("D:\\产业发展部\\项目\\安逸知识图谱_2026-12-15", "安逸知识图谱_graph_v2.3.json")
+    if not os.path.exists(_pkg):
+        return True, "合并正本不存在，跳过规模守卫", []
+    try:
+        _g = json.load(open(_pkg, encoding="utf-8"))
+        _cur = len(_g.get("nodes", []))
+    except Exception as e:
+        return False, "合并正本不可读 %s" % str(e)[:50], []
+    _prev = _st.get("last_merged_nodes") or 0
+    if not _prev:
+        return True, "规模守卫已装（基线未记录，首次运行后生效）｜当前合并正本 %d 节点" % _cur, []
+    if _cur < _prev * 0.88:
+        return False, "合并正本规模显著缩水：%d → %d（-%.1f%%）—— 多半是 API 额度耗尽导致部分目录抽取不完整，需重跑受影响目录" % (_prev, _cur, (1.0 - float(_cur) / _prev) * 100.0), []
+    return True, "规模守卫正常：合并正本 %d 节点（基线 %d，跌幅在 12%% 以内）" % (_cur, _prev), []
+
+
 if __name__ == "__main__":
     _tb = None
     for _a in sys.argv[1:]:

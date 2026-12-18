@@ -269,6 +269,25 @@ def rebuild(dirs):
                 except Exception:
                     good = False
             if good:
+                # ★★ 2026-12-19 护栏补强（第八个缺陷）：**「空图不覆盖好图」不够**，
+                #   还要防「大幅缩水覆盖」—— 2026-12-19 02_项目 重建时 MiniMax 429（Token Plan 用量上限）
+                #   导致 90/108 chunk 失败，新图只剩 2754 节点（旧图 7068，-61%），
+                #   却因 nodes>0 被判「成功」→ 覆盖好图 → 图谱覆盖面静默缩水，
+                #   而 C91（新鲜度）依然绿 —— **断言只查「新」，没查「好」**。
+                #   新规则：新图节点数 < 旧图 70% → 拒绝覆盖、保留旧图、判失败（下次自动重试）。
+                _old_n = 0
+                _ogj = os.path.join(out, "graph.json")
+                if os.path.exists(_ogj):
+                    try:
+                        _og = json.load(open(_ogj, encoding="utf-8"))
+                        _old_n = len(_og.get("nodes", []))
+                    except Exception:
+                        _old_n = 0
+                if _old_n > 0 and nn < _old_n * 0.7:
+                    return {"dir": d, "status": "shrunk_refused(nn=%d,old=%d)" % (nn, _old_n),
+                            "name": name, "sec": round(time.time() - t0, 1),
+                            "nodes": nn, "edges": ee, "ok": False,
+                            "hint": "新图节点数不足旧图 70%，已保留旧分图未覆盖；多半是 API 额度耗尽或抽取不完整，等额度恢复后自动重试"}
                 if os.path.isdir(out):
                     shutil.rmtree(out, ignore_errors=True)
                 shutil.move(src_out, out)
@@ -572,6 +591,20 @@ def main():
                     print("     ", os.path.basename(x.get("dir", ""))[:56], x.get("status"), x.get("hint", ""))
             for d in [x for x in list(state["dirs"]) if x not in live]:
                 state["dirs"].pop(d, None)
+            # ★ 2026-12-19：记录本次合并规模，供断言 C100（规模守卫）比对 ——
+            #   检测「API 额度耗尽导致图谱静默缩水」这类降级（新鲜度是绿的、规模却在缩）。
+            try:
+                _pkg = r"D:\产业发展部\项目\安逸知识图谱_2026-12-15\安逸知识图谱_graph_v2.3.json"
+                if os.path.exists(_pkg):
+                    _g = json.load(open(_pkg, encoding="utf-8"))
+                    _cur = len(_g.get("nodes", []))
+                    _prev = state.get("last_merged_nodes") or 0
+                    state["last_merged_nodes"] = _cur
+                    state["last_merged_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+                    if _prev and _cur < _prev * 0.85:
+                        print("★ 合并规模显著缩水：%d → %d（-%.1f%%）—— 多半是 API 额度耗尽导致部分目录抽取不完整" % (_prev, _cur, (1.0 - float(_cur) / _prev) * 100.0))
+            except Exception:
+                pass
             state["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
             state.pop("dirty", None)
             save_state(state)
