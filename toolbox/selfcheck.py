@@ -3071,6 +3071,29 @@ def c81():
     efiles = m.collect_text_files([ev])
     if not efiles:
         return True, "评测目录无可比对文件，跳过", []
+    # ★ 2026-12-18：eval 目录里混着「运行状态与扫描记录」文件（点开头状态文件、每日自进化扫描记录、
+    #   各类 *_baseline.json 的运行快照），它们不是评测样本，却会被算进「评测集」，
+    #   于是与语料里同源的扫描日志/日记产生假重叠（实测 2 处）。此处按类别排除，不放宽阈值。
+    import json as _j81
+    _skip_eval = []
+    _efiles = []
+    for _f in efiles:
+        _bn = os.path.basename(_f)
+        _state = _bn.startswith(".")
+        if not _state and _bn.endswith(".json"):
+            try:
+                _d = _j81.load(open(_f, encoding="utf-8"))
+                if isinstance(_d, dict) and ({"scanner", "wake_source", "exit_code", "task_type"} & set(_d.keys())):
+                    _state = True
+            except Exception:
+                pass
+        if _state:
+            _skip_eval.append(_bn)
+        else:
+            _efiles.append(_f)
+    efiles = _efiles
+    if not efiles:
+        return True, "评测目录只剩状态/记录文件，无评测样本，跳过", []
     sigs = m.build_index(files)
     esigs = m.build_index(efiles)
     # ★ 2026-12-18 性能修复：原来做「每个评测文件 × 每个语料文件」的全量两两 Jaccard，
@@ -3113,7 +3136,7 @@ def c81():
     skipped = sum(1 for _p in esigs if m.is_registry_like(_p))
     if bad:
         return False, "评测集与语料重叠 %d 个：%s" % (len(bad), bad[:5]), bad
-    return True, "评测集 %d 个（清单类豁免 %d），与语料零重叠（LSH 候选对 %d 组）" % (len(efiles), skipped, _cand), []
+    return True, "评测集 %d 个（清单类豁免 %d，状态/记录文件排除 %d），与语料零重叠（LSH 候选对 %d 组）" % (len(efiles), skipped, len(_skip_eval), _cand), []
 
 
 # ---------------- C82 AHL 知识图谱在位且新鲜（2026-12-10） ----------------
@@ -3492,10 +3515,6 @@ def c92():
 
 
 # ---------------- C93 定时作业不得投到「当前会话」（2026-12-15） ----------------
-@check("C93", "定时作业必须投到指定会话框，不得用 sessionTarget=current（否则定时结果漂进当前会话框造成串台）",
-       "Eric 2026-12-15 13:48 串台治理。实测：9 个 automation 里 7 个是 sessionTarget=current（政策雷达与 6 个台账结算），"
-       "投递目标随「当时正在用的会话框」漂移 —— 定时结果会落进与该作业无关的任务线会话。已全部改为固定 sessionKey（集团主线会话框）。"
-       "CLI 不可用时按「跳过」处理，不因环境问题误红。")
 def _automations_jobs():
     """取 `openclaw automations list --json` 的原始文本。
 
@@ -3556,6 +3575,10 @@ def _automations_jobs():
         return None, note
 
 
+@check("C93", "定时作业必须投到指定会话框，不得用 sessionTarget=current（否则定时结果漂进当前会话框造成串台）",
+       "Eric 2026-12-15 13:48 串台治理。实测：9 个 automation 里 7 个是 sessionTarget=current（政策雷达与 6 个台账结算），"
+       "投递目标随「当时正在用的会话框」漂移 —— 定时结果会落进与该作业无关的任务线会话。已全部改为固定 sessionKey（集团主线会话框）。"
+       "CLI 不可用时按「跳过」处理，不因环境问题误红。")
 def c93():
     raw, _note = _automations_jobs()
     if raw is None:
