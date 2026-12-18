@@ -253,7 +253,11 @@ def rebuild(dirs):
                     g = json.load(open(new_gj, encoding="utf-8"))
                     nn = len(g.get("nodes", []))
                     ee = len(g.get("links", []))
-                    good = (nn > 0 and r.returncode == 0)
+                    # ★ 2026-12-16 修正：只要产出非空图就采纳，不再以 rc 判生死。
+                    #   实测 12 个目录「graphify 已写出有效 graph.json（140 nodes 等）却因后续分块重试
+                    #   返回 rc=1，脚本遂按失败处理并 rmtree 掉已建好的分图 —— 白跑。
+                    #   12-15 那次「深搜 402 时把正常分图换成空图」的教训仍由 nn>0 兜住：空图 nn=0 不采纳。
+                    good = (nn > 0)
                 except Exception:
                     good = False
             if good:
@@ -385,6 +389,11 @@ def main():
                     _alive = True
                 if not _alive:
                     os.remove(lock)
+                    # ★ 2026-12-18 修：释放残留锁后必须把 age 置位。
+                    #   否则 age 仍是「几分钟前」→ 下面的 age < 4*3600 成立 → 照样跳过 →
+                    #   一次崩溃的同步会连续堵死后续所有运行（cron 每半小时一次就是连跳 8 次）。
+                    #   2026-12-18 实测：打印了「已释放」却仍返回「已有同步进程在跑，本次跳过」。
+                    age = 9999
                     print("★ 发现残留锁（持锁进程 PID %s 已死）→ 已释放" % _pid)
             except Exception:
                 age = 9999
