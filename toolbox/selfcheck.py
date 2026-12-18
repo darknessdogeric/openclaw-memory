@@ -3728,5 +3728,7 @@ if __name__ == "__main__":
     for _a in sys.argv[1:]:
         if _a.startswith("--time-budget="):
             _tb = float(_a.split("=", 1)[1])
+    if _tb is None:
+        _tb = 600.0   # ★ 2026-12-18：默认上限 10 分钟——单条断言退化时整轮有界，未跑到的会列出来
     sys.exit(run("--json" in sys.argv, time_budget=_tb))
 
