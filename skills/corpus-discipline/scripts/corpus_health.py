@@ -3,6 +3,7 @@
 v1.1 修正：近似去重按语料层分阈值 —— 流水账/日报类（同模板）用严阈值，判「模板相似」不判「内容重复」；
          eval 扫描纳入 .json（评测基线是 json，之前被扩展名过滤漏掉）
 """
+import hashlib
 import io, os, sys, re, json, zlib, collections, argparse
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -23,11 +24,20 @@ def shingles(text, k=SHINGLE):
     return {s[i:i+k] for i in range(0, n, step)[:MAX_SH]}
 
 def minhash(shs):
-    base = [zlib.crc32(sh.encode("utf-8")) & 0x7FFFFFFF for sh in shs]
+    # ★ 2026-12-18 修（真 bug）：原实现用 crc32 & 0x7FFFFFFF 作 base —— 只有 31 位熵，
+    #   却拿去喂 61 位空间的置换。min 值因此几乎完全由「各文件里 crc32 最小的那个 shingle」
+    #   决定：两个内容毫无关系的文件只要共有一个 crc32 很小的 shingle，32 个置换的最小值
+    #   就全部相同，Jaccard 估计恒为 1.0000。
+    #   实测：eval/.last_scan.json 与 memory/dreaming/light/2026-08-26.md 真实 Jaccard
+    #   仅 0.0125（交集 4／并集 319），minhash 估计却是 1.0000 —— 由此 C80 的语料重复率
+    #   与 C81 的评测隔离判定全部失真。
+    #   修法：base 换成 64 位强散列（blake2b），置换用质数模（% MERSENNE）而非位掩码。
+    base = [int.from_bytes(hashlib.blake2b(sh.encode("utf-8"), digest_size=8).digest(), "big") & MERSENNE
+            for sh in shs]
     sig = [MERSENNE] * K
     for h in base:
         for i in range(K):
-            v = (h * MULTS[i] + ADDS[i]) & MERSENNE
+            v = (h * MULTS[i] + ADDS[i]) % MERSENNE
             if v < sig[i]:
                 sig[i] = v
     return sig

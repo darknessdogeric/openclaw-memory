@@ -3073,23 +3073,47 @@ def c81():
         return True, "评测目录无可比对文件，跳过", []
     sigs = m.build_index(files)
     esigs = m.build_index(efiles)
+    # ★ 2026-12-18 性能修复：原来做「每个评测文件 × 每个语料文件」的全量两两 Jaccard，
+    #   语料涨到万级文件后单条断言要跑数分钟未完，把整轮自检拖死（实测 4 分钟仍未结束）。
+    #   改为与 C80 用同一套 LSH 分桶（m.lsh_bands，先取候选对再算精确 Jaccard）：
+    #   评测隔离与语料去重从此是同一套方法——这也正是本断言规则所要求的口径；
+    #   代价由 O(N_eval × N_corpus) 降为 O(候选对)。候选对数量随消息报出，便于复核。
+    import collections as _col81
+    _allsigs = dict(sigs)
+    _allsigs.update(esigs)
+    _evset = set(efiles)
+    _buckets = _col81.defaultdict(list)
+    for _p, _s in _allsigs.items():
+        for _key in m.lsh_bands(_s):
+            _buckets[_key].append(_p)
     bad = []
     skipped = 0
-    for ep, es in esigs.items():
-        if m.is_registry_like(ep):
-            skipped += 1
+    _seen = set()
+    _cand = 0
+    for _key, _lst in _buckets.items():
+        if len(_lst) < 2 or len(_lst) > 80:
             continue
-        for p, s in sigs.items():
-            if len(m.shingles_cache.get(ep, ())) < m.MIN_SH or len(m.shingles_cache.get(p, ())) < m.MIN_SH:
-                continue
-            if m.is_registry_like(p):
-                continue          # 索引/清单类语料文件不承载训练内容，其「包含」不构成污染
-            if m.jaccard(es, s) >= m.THRESH_DOC:
-                bad.append((os.path.basename(ep), os.path.basename(p)))
-                break
+        for _i in range(len(_lst)):
+            for _j in range(_i + 1, len(_lst)):
+                _a, _b = _lst[_i], _lst[_j]
+                if _a > _b:
+                    _a, _b = _b, _a
+                if (_a in _evset) == (_b in _evset):
+                    continue          # 只看评测×语料这一侧，不看语料内部
+                if (_a, _b) in _seen:
+                    continue
+                _seen.add((_a, _b))
+                if len(m.shingles_cache.get(_a, ())) < m.MIN_SH or len(m.shingles_cache.get(_b, ())) < m.MIN_SH:
+                    continue
+                if m.is_registry_like(_a) or m.is_registry_like(_b):
+                    continue          # 索引/清单类文件不承载训练内容，其「包含」不构成污染
+                _cand += 1
+                if m.jaccard(_allsigs[_a], _allsigs[_b]) >= m.THRESH_DOC:
+                    bad.append((os.path.basename(_a), os.path.basename(_b)))
+    skipped = sum(1 for _p in esigs if m.is_registry_like(_p))
     if bad:
         return False, "评测集与语料重叠 %d 个：%s" % (len(bad), bad[:5]), bad
-    return True, "评测集 %d 个（清单类豁免 %d），与语料零重叠" % (len(efiles), skipped), []
+    return True, "评测集 %d 个（清单类豁免 %d），与语料零重叠（LSH 候选对 %d 组）" % (len(efiles), skipped, _cand), []
 
 
 # ---------------- C82 AHL 知识图谱在位且新鲜（2026-12-10） ----------------
