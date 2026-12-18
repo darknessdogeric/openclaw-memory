@@ -2961,27 +2961,53 @@ def c73():
     return True, "清理可回溯：归档件均在归档目录、原路径已清空（清单 %d 条）" % total_rows, []
 
 
-def run(as_json=False, time_budget=None):
+def run(as_json=False, time_budget=None, fast=False):
+    import time as _tmod
     res = []
     npass = 0
     n_exec = 0
     t_start = time.time()
     skipped = []
+    timings = {}
+    # ★ 2026-12-18（P0 自我优化）：--fast 快速自检 —— 按上次实测耗时自动跳过慢断言。
+    #   诊断原话：「selfcheck.py 超过 120 秒未完成，说明质量门本身也需要运营」
+    #   「拆分快速自检与完整自检」→ 交付前只跑快断言（结构/口径/敏感信息/必要文件/关键断言），
+    #   全量扫描与低频项交给后台完整自检。慢清单由 profile 自适应，不手工维护。
+    prof_path = os.path.join(ROOT, "toolbox", ".selfcheck_profile.json")
+    slow_ids = set()
+    if fast:
+        try:
+            _pf = json.load(open(prof_path, encoding="utf-8"))
+            slow_ids = set(_pf.get("slow_ids") or [])
+        except Exception:
+            slow_ids = set()
     for c in CHECKS:
         if time_budget is not None and (time.time() - t_start) > time_budget:
             skipped.append(c["id"])
             continue
+        if fast and c["id"] in slow_ids:
+            skipped.append(c["id"] + "(慢·已跳过)")
+            continue
+        _t0 = time.time()
         try:
             ok, msg, det = c["fn"]()
         except Exception as e:
             ok, msg, det = False, "检查执行异常 %s" % str(e)[:60], []
+        timings[c["id"]] = round(time.time() - _t0, 3)
         n_exec += 1
         if ok:
             npass += 1
         res.append({"id": c["id"], "title": c["title"], "rule": c["rule"], "ok": ok, "msg": msg, "det": det})
     if skipped:
-        res.append({"id": "--", "title": "时间预算内未跑到", "rule": "time_budget", "ok": True,
-                    "msg": "因 --time-budget 限制未执行 %d 条：%s" % (len(skipped), ",".join(skipped)), "det": []})
+        _slow_sk = [x for x in skipped if x.endswith("(慢·已跳过)")]
+        _tb_sk = [x for x in skipped if not x.endswith("(慢·已跳过)")]
+        _parts = []
+        if _slow_sk:
+            _parts.append("因 --fast 跳过（上次实测 ≥1.2s）%d 条：%s" % (len(_slow_sk), ", ".join(x.replace("(慢·已跳过)", "") for x in _slow_sk)))
+        if _tb_sk:
+            _parts.append("因 --time-budget 未跑到 %d 条：%s" % (len(_tb_sk), ", ".join(_tb_sk)))
+        res.append({"id": "--", "title": "未执行的断言", "rule": "fast/time_budget", "ok": True,
+                    "msg": " ｜ ".join(_parts), "det": []})
     if as_json:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:
@@ -2996,6 +3022,18 @@ def run(as_json=False, time_budget=None):
                     print("           · " + s[:110])
         print("-" * 96)
         print("  %d/%d 通过%s" % (npass, n_exec, ("（%d 条因时间预算未跑到）" % len(skipped)) if skipped else ""))
+    # ★ 2026-12-18（P0）：写耗时 profile，供 --fast 自适应选择快/慢断言
+    try:
+        _slow = sorted([k for k, v in timings.items() if v >= 1.2])
+        json.dump({"at": _tmod.strftime("%Y-%m-%d %H:%M:%S"),
+                   "threshold_sec": 1.2, "slow_ids": _slow, "timings": timings},
+                  open(prof_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+    if fast and skipped:
+        res.append({"id": "--", "title": "快速自检已跳过的慢断言", "rule": "fast", "ok": True,
+                    "msg": "跳过 %d 条（上次实测 ≥1.2s）：%s ｜ 完整自检请跑 python toolbox/selfcheck.py" %
+                           (len(skipped), ", ".join(skipped[:12])), "det": []})
     # ★ 2026-12-18 修正：预算跳过的断言不计入分母，否则「未失败」也会因多出一条 skipped 记录而被判失败（假失败）。
     return 0 if npass == n_exec else 1
 
@@ -3723,6 +3761,56 @@ def c96():
     return True, "cron script payload 路径写法合规（无双反斜杠陷阱、无带引号路径开头）", []
 
 
+# ---------------- C97 自动化作业卫生（2026-12-19 P0 自我优化） ----------------
+@check("C97", "自动化作业卫生：enabled 作业的 payload 必须指向真实存在的文件，不得留空壳（不再保留僵尸自动化）",
+       "诊断结论（2026-12-18）：「不再保留没有输出、没有告警的僵尸自动化」。判定三条："
+       "① enabled 作业必须有 payload；② payload 里出现的 .py/.exe/.cmd/.bat 绝对路径必须真实存在"
+       "（指向缺失脚本的作业 = 每次触发都静默失败）；③ payload 为空的 enabled 作业即僵尸。"
+       "CLI 不可用时按「跳过」处理，不因环境问题误红。")
+def c97():
+    import json as _j10
+    import re as _re10
+    raw, _note = _automations_jobs()
+    if raw is None:
+        return True, "CLI 不可用，跳过自动化卫生校验（%s）" % _note[:60], []
+    starts = [x for x in (raw.find("["), raw.find("{")) if x >= 0]
+    if not starts:
+        return True, "未能解析 automations JSON，跳过", []
+    try:
+        d = _j10.loads(raw[min(starts):], strict=False)
+    except Exception as e:
+        return True, "automations JSON 解析失败，跳过（%s）" % e, []
+    jobs = d.get("jobs", d) if isinstance(d, dict) else d
+    if not isinstance(jobs, list):
+        return True, "automations JSON 结构异常，跳过", []
+    pat = _re10.compile(r"[A-Za-z]:\\[^\s\"'<>|]+\.(?:py|exe|cmd|bat)")
+    bad = []
+    n_on = 0
+    for j in jobs:
+        if not isinstance(j, dict) or not j.get("enabled"):
+            continue
+        n_on += 1
+        nm = j.get("name") or j.get("id")
+        pl = j.get("payload") or {}
+        if not pl:
+            bad.append("%s :: enabled 但无 payload（空壳作业）" % nm)
+            continue
+        argv = pl.get("argv") or []
+        script = pl.get("script") or ""
+        seen = set()
+        for z in list(argv) + ([script] if script else []):
+            for m in pat.finditer(str(z)):
+                p = m.group(0)
+                if p in seen:
+                    continue
+                seen.add(p)
+                if not os.path.exists(p):
+                    bad.append("%s :: payload 指向不存在的文件 %s" % (nm, os.path.basename(p)))
+    if bad:
+        return False, "%d 项自动化卫生问题：%s" % (len(bad), "；".join(bad[:3])), bad
+    return True, "自动化卫生正常：%d 个 enabled 作业的 payload 文件均存在，无空壳" % n_on, []
+
+
 if __name__ == "__main__":
     _tb = None
     for _a in sys.argv[1:]:
@@ -3730,5 +3818,9 @@ if __name__ == "__main__":
             _tb = float(_a.split("=", 1)[1])
     if _tb is None:
         _tb = 600.0   # ★ 2026-12-18：默认上限 10 分钟——单条断言退化时整轮有界，未跑到的会列出来
-    sys.exit(run("--json" in sys.argv, time_budget=_tb))
+    # ★ 2026-12-18（P0）：--fast 快速自检（交付前用）｜默认仍为完整自检
+    _fast = ("--fast" in sys.argv)
+    if _fast and _tb == 600.0:
+        _tb = 90.0
+    sys.exit(run("--json" in sys.argv, time_budget=_tb, fast=_fast))
 

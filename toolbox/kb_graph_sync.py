@@ -382,24 +382,29 @@ def main():
                 age = time.time() - os.path.getmtime(lock)
                 # ★ 2026-12-16：持锁进程可能已死（崩溃/被杀）→ 立即释放，不必等 TTL 到期。
                 #   教训：一次 NameError 让整条自动入库链路停摆 4 小时（cron 全部秒退）。
+                # ★★ 2026-12-19 修（第六个机制性缺陷）：12-18 那版把 age 设成 9999 来"骗过"
+                #   age < 4*3600 的判断 —— 但 9999 秒（2.8 小时）**仍然小于** 4 小时阈值，
+                #   于是照样打印「已有同步进程在跑，本次跳过」→ cron 每半小时「删锁后仍跳过」
+                #   → 图谱永远不同步（C91 连续报红 22.6 小时）。
+                #   实测 cron 诊断摘要：「★ 发现残留锁…已释放」紧跟「已有同步进程在跑（锁 167 分钟前）」
+                #   —— 167 分钟 × 60 = 10020 秒 ≈ 9999，完全吻合。
+                #   **教训：用数值大小表达状态转移是脆弱的 —— 必须用显式控制流。**
                 try:
                     _pid = int(open(lock, encoding="utf-8").read().split()[0])
                     _alive = _pid_alive(_pid)
                 except Exception:
-                    _alive = True
-                if not _alive:
+                    _pid, _alive = -1, True
+                if _alive and age < 4 * 3600:
+                    print("已有同步进程在跑（锁 %.0f 分钟前），本次跳过" % (age / 60.0))
+                    return 0
+                # 持锁进程已死 或 锁已过期 → 释放并**继续执行本轮**（不再走 age 数值判断）
+                try:
                     os.remove(lock)
-                    # ★ 2026-12-18 修：释放残留锁后必须把 age 置位。
-                    #   否则 age 仍是「几分钟前」→ 下面的 age < 4*3600 成立 → 照样跳过 →
-                    #   一次崩溃的同步会连续堵死后续所有运行（cron 每半小时一次就是连跳 8 次）。
-                    #   2026-12-18 实测：打印了「已释放」却仍返回「已有同步进程在跑，本次跳过」。
-                    age = 9999
-                    print("★ 发现残留锁（持锁进程 PID %s 已死）→ 已释放" % _pid)
+                except Exception:
+                    pass
+                print("★ 残留锁（PID %s 已死或过期）→ 已释放，本轮继续执行" % _pid)
             except Exception:
-                age = 9999
-            if age < 4 * 3600:
-                print("已有同步进程在跑（锁 %.0f 分钟前），本次跳过" % (age / 60.0))
-                return 0
+                pass
         try:
             with open(lock, "w", encoding="utf-8") as f:
                 f.write(str(os.getpid()) + " " + time.strftime("%Y-%m-%d %H:%M:%S"))
