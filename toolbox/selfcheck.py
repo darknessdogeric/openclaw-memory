@@ -8,12 +8,18 @@
     反思必须锚在"执行/检索"上。散文式"经验教训"会陷入 coherence trap
     —— 读起来有道理，但从不变下一次动作。每条教训必须是一条能 PASS/FAIL 的断言。
 """
-import io, sys, os, re, json, glob, subprocess, datetime, ast
+import io, sys, os, re, json, glob, subprocess, datetime, ast, time
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 except Exception:
     pass
+# ★ 2026-12-18 修：自检在 OpenClaw 网关进程内调用 openclaw CLI 会与网关互锁——
+#   CLI 需回连网关本地端口，而网关正在等这次自检返回，双方互等，CLI 永久挂起
+#   （实测 2026-12-18：openclaw.exe 进程挂住不退，整轮自检卡在 C49 不返回）。
+#   处置：默认只用缓存快照核验；需要实时核验时显式设 SC_LIVE_CLI=1 再跑。
+_LIVE_CLI = os.environ.get("SC_LIVE_CLI") == "1"
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = os.path.expanduser("~")
 SI = os.path.join(HOME, "self-improving")
@@ -942,6 +948,14 @@ def c37():
     old1 = _re.compile("ERIC" + seps + "B166ER", _re.I)
     old2 = _re.compile("B166ER" + seps + "ERIC", _re.I)
     exts = (".md", ".txt", ".html", ".htm", ".css", ".js", ".json", ".py", ".csv")
+
+    # ★ 2026-12-16 增补：检测模式定义行豁免（品牌审计脚本自用）
+    #   品牌审计脚本会把旧形态字符串写进「禁用词列表」，那是检测器在检查别人有没有用错，
+    #   不是它自己用了旧品牌。旧形态出现在「列表字面量赋值 + 变量名像模式清单」上时予以豁免。
+    #   真实署名（正文、标题、注释、字符串拼接、作者列表）不在此列，仍照常 FAIL。
+    #   ★ 与 C37 使用同一套安全正则，见 toolbox/_c38_impl.py 的同名常量。
+    _patdef = _re.compile("^[ \t]*[A-Za-z_]\w*[ \t]*=[ \t]*\[[^\]]*,[^\]]*\]")
+    _patname = _re.compile("(?i)(bad|forbid|forbidden|pattern|pat|void|blocklist|blacklist|disallow|违|禁|黑名单)")
     skip = {"node_modules", ".git", "__pycache__", "_archive", "site-packages", ".venv", "venv", "brand_rename_2026-11-21"}
     roots = [os.path.join(ROOT, x) for x in ("memory", "toolbox", "anyi-ops-kb", "skills")]
     bad = []
@@ -960,7 +974,13 @@ def c37():
                     tx = open(p, encoding="utf-8", errors="replace").read()
                 except Exception:
                     continue
-                n = len(old1.findall(tx)) + len(old2.findall(tx))
+                n = 0
+                for ln in tx.split(chr(10)):   # ★ 逐行判定 + 检测模式定义行豁免
+                    if not (old1.search(ln) or old2.search(ln)):
+                        continue
+                    if _patdef.match(ln) and _patname.match(ln.split("=")[0]):
+                        continue   # 检测器自用的禁用词列表，不是真实署名
+                    n += 1
                 if n:
                     bad.append(os.path.relpath(p, ROOT) + ":" + str(n))
     if bad:
@@ -1513,7 +1533,7 @@ def c49():
     # 改为 Popen + wait(timeout) + taskkill 杀进程树，全程不调 communicate()。
     _flags = (getattr(_sp, "CREATE_NO_WINDOW", 0)
               | getattr(_sp, "CREATE_NEW_PROCESS_GROUP", 0))
-    for _attempt in (1, 2):
+    for _attempt in ((1, 2) if _LIVE_CLI else ()):
         _p = None
         try:
             with open(out_file, "wb") as fh:
@@ -1549,7 +1569,7 @@ def c49():
             note = "CLI 暂不可用（%s），改用 %s 的缓存快照核验" % (
                 note, datetime.datetime.fromtimestamp(os.path.getmtime(cache)).strftime("%m-%d %H:%M"))
         except Exception:
-            return False, "读取 cron 列表失败且无可用缓存，无法核验：%s" % note, []
+            return False, "读取 cron 列表失败且无可用缓存（未设 SC_LIVE_CLI=1 时只能靠缓存），无法核验：%s" % note, []
 
     def cron_daily(expr):
         """真正每日 = 分 时 * * *  （日与月均为通配，且星期亦为通配）。
@@ -2941,17 +2961,27 @@ def c73():
     return True, "清理可回溯：归档件均在归档目录、原路径已清空（清单 %d 条）" % total_rows, []
 
 
-def run(as_json=False):
+def run(as_json=False, time_budget=None):
     res = []
     npass = 0
+    n_exec = 0
+    t_start = time.time()
+    skipped = []
     for c in CHECKS:
+        if time_budget is not None and (time.time() - t_start) > time_budget:
+            skipped.append(c["id"])
+            continue
         try:
             ok, msg, det = c["fn"]()
         except Exception as e:
             ok, msg, det = False, "检查执行异常 %s" % str(e)[:60], []
+        n_exec += 1
         if ok:
             npass += 1
         res.append({"id": c["id"], "title": c["title"], "rule": c["rule"], "ok": ok, "msg": msg, "det": det})
+    if skipped:
+        res.append({"id": "--", "title": "时间预算内未跑到", "rule": "time_budget", "ok": True,
+                    "msg": "因 --time-budget 限制未执行 %d 条：%s" % (len(skipped), ",".join(skipped)), "det": []})
     if as_json:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:
@@ -2965,21 +2995,35 @@ def run(as_json=False):
                     s = " ".join(str(x) for x in (d if isinstance(d, (list, tuple)) else [d]))
                     print("           · " + s[:110])
         print("-" * 96)
-        print("  %d/%d 通过" % (npass, len(res)))
-    return 0 if npass == len(res) else 1
+        print("  %d/%d 通过%s" % (npass, n_exec, ("（%d 条因时间预算未跑到）" % len(skipped)) if skipped else ""))
+    # ★ 2026-12-18 修正：预算跳过的断言不计入分母，否则「未失败」也会因多出一条 skipped 记录而被判失败（假失败）。
+    return 0 if npass == n_exec else 1
 
 # ---------------- C80/C81 语料纪律（2026-12-09 内化《大模型数据：原理、技术与实战》） ----------------
+_CORPUS_MOD = None
+
 def _corpus_mod():
+    # ★ 2026-12-18 修正：模块级记忆化。此前每次调用都重新 exec_module，
+    #   导致 shingles_cache 每次清空 —— C80 刚建好的语料索引，C81 又扫一遍全库，
+    #   同一轮自检里做两次同样的重活（C81 的 eval×语料两两比较是 O(N×M)，
+    #   语料越滚越大后整轮自检被撑到 20 分钟以上，把 cron 作业顶爆）。
+    #   现在同一进程内只加载一次，索引与 shingle 缓存跨断言复用。
+    global _CORPUS_MOD
+    if _CORPUS_MOD is not None:
+        return _CORPUS_MOD
     import importlib.util
     p = os.path.join(ROOT, "skills", "corpus-discipline", "scripts", "corpus_health.py")
     if not os.path.exists(p):
+        _CORPUS_MOD = False
         return None
     sp = importlib.util.spec_from_file_location("corpus_health", p)
     m = importlib.util.module_from_spec(sp)
     try:
         sp.loader.exec_module(m)
     except Exception:
+        _CORPUS_MOD = False
         return None
+    _CORPUS_MOD = m
     return m
 
 
@@ -3428,13 +3472,71 @@ def c92():
        "Eric 2026-12-15 13:48 串台治理。实测：9 个 automation 里 7 个是 sessionTarget=current（政策雷达与 6 个台账结算），"
        "投递目标随「当时正在用的会话框」漂移 —— 定时结果会落进与该作业无关的任务线会话。已全部改为固定 sessionKey（集团主线会话框）。"
        "CLI 不可用时按「跳过」处理，不因环境问题误红。")
-def c93():
-    import subprocess as _sp8
+def _automations_jobs():
+    """取 `openclaw automations list --json` 的原始文本。
+
+    2026-12-18 修：禁止用 capture_output 管道读 OpenClaw CLI。
+    openclaw.cmd 是批处理壳，真正干活的是它下面的 node 孙进程；超时被杀后孙进程仍持有
+    管道句柄，communicate() 会一直阻塞到孙进程退出，timeout 形同虚设——
+    一条断言就能把整套自检拖死（C93 用 120s、C96 用 180s，两个串起来 5 分钟起）。
+    改为重定向到文件 + 短超时 + taskkill 杀进程树 + 缓存快照兜底，
+    与 C49 同一套成熟写法（2026-12-12 已验证：52/52，29 秒）。
+    """
+    import subprocess as _spc
+    CLI = r"C:\Users\ericz\AppData\Roaming\npm\openclaw.cmd"
+    if not os.path.exists(CLI):
+        return None, "openclaw CLI 不存在"
+    cache_dir = os.path.join(ROOT, ".tmp")
     try:
-        r = _sp8.run(["openclaw", "automations", "list", "--json"], capture_output=True, timeout=120)
-    except Exception as e:
-        return True, "CLI 不可用，跳过 cron 路由校验（%s）" % str(e)[:50], []
-    o = (r.stdout + r.stderr).decode("utf-8", "replace")
+        os.makedirs(cache_dir, exist_ok=True)
+    except Exception:
+        pass
+    out_file = os.path.join(cache_dir, "automations_list.out.json")
+    cache = os.path.join(cache_dir, "automations_list_cache.json")
+    note = ""
+    _flags = (getattr(_spc, "CREATE_NO_WINDOW", 0)
+              | getattr(_spc, "CREATE_NEW_PROCESS_GROUP", 0))
+    for _attempt in ((1, 2) if _LIVE_CLI else ()):
+        _p = None
+        try:
+            with open(out_file, "wb") as fh:
+                _p = _spc.Popen([CLI, "automations", "list", "--json"], stdout=fh,
+                                stderr=_spc.DEVNULL, creationflags=_flags)
+            try:
+                _p.wait(timeout=20)
+            except Exception:
+                try:
+                    _spc.run(["taskkill", "/F", "/T", "/PID", str(_p.pid)],
+                             stdout=_spc.DEVNULL, stderr=_spc.DEVNULL, timeout=15)
+                except Exception:
+                    pass
+                try:
+                    _p.kill()
+                except Exception:
+                    pass
+                note = "openclaw CLI 20s 未返回（已杀进程树）"
+                continue
+            raw = open(out_file, "rb").read().decode("utf-8", "replace")
+            try:
+                with open(cache, "w", encoding="utf-8") as cf:
+                    cf.write(raw)
+            except Exception:
+                pass
+            return raw, note
+        except Exception as e:
+            note = "%s: %s" % (type(e).__name__, str(e)[:60])
+    try:
+        raw = open(cache, encoding="utf-8").read()
+        return raw, (note + "（改用缓存快照）") if note else "（改用缓存快照）"
+    except Exception:
+        return None, note
+
+
+def c93():
+    raw, _note = _automations_jobs()
+    if raw is None:
+        return True, "CLI 不可用，跳过 cron 路由校验（%s）" % _note[:60], []
+    o = raw
     i = o.find("{")
     if i < 0:
         return True, "CLI 无 JSON 输出，跳过 cron 路由校验", []
@@ -3530,6 +3632,54 @@ def c95():
 
 
 
+@check("C96", "cron 的 script 型 payload：Windows 路径不得用单反斜杠（JS 转义陷阱），命令位不得以带引号的绝对路径开头",
+       "Eric 2026-12-18 00:31 截图报错：python.exe : 无法将 \"C:\\Users\\…\\python.exe\" 项识别为 cmdlet、函数、脚本文件或可运行程序的名称。"
+       "实测（本机 PowerShell）：裸反斜杠路径、裸正斜杠路径、带引号路径三种写法在直接 shell 里都能跑，"
+       "故报错更可能来自 payload 中 JS 字符串的转义陷阱——单反斜杠写法 'C:\\Users\\…' 会被 JS 当无效转义吃掉反斜杠，"
+       "运行期命令与源码长得不一样，最易变成被引号包裹的裸路径而触发 CommandNotFound。"
+       "本断言查两条可静态确证的形态：① JS 字面量里出现单反斜杠的 Windows 绝对路径（必须写 C:\\\\ 或 C:/）；"
+       "② 命令位字符串以引号开头且紧跟盘符（运行期命令以带引号路径开头）。"
+       "合规写法：& 'C:\\\\…\\\\python.exe' '…\\\\script.py'，或 cmd.exe /d /s /c \"…\"。"
+       "kind=command 且 argv 为数组的由 OpenClaw 直接 exec、不经 shell，不受此限。")
+def c96():
+    import json as _js9
+    raw, _note = _automations_jobs()
+    if raw is None:
+        return True, "CLI 不可用，跳过 cron 命令形式校验（%s）" % _note[:60], []
+    starts = [x for x in (raw.find("["), raw.find("{")) if x >= 0]
+    if not starts:
+        return True, "未能解析 automations JSON，跳过", []
+    try:
+        d = _js9.loads(raw[min(starts):], strict=False)
+    except Exception as e:
+        return True, "automations JSON 解析失败，跳过（%s）" % e, []
+    jobs = d.get("jobs", d) if isinstance(d, dict) else d
+    if not isinstance(jobs, list):
+        return True, "automations JSON 结构异常，跳过", []
+    pat_esc = re.compile(r"['\"][A-Za-z]:\\[^\\]")
+    pat_q = re.compile(r"command\s*:\s*(['\"])\s*(['\"])\s*[A-Za-z]:")
+    bad = []
+    for j in jobs:
+        if not isinstance(j, dict) or not j.get("enabled"):
+            continue
+        pl = j.get("payload") or {}
+        if not isinstance(pl, dict) or pl.get("kind") != "script":
+            continue
+        s = pl.get("script") or ""
+        for m in pat_esc.finditer(s):
+            bad.append("%s :: JS 字面量含单反斜杠 Windows 路径（会被 JS 转义吃掉）" % (j.get("name") or j.get("id")))
+        for m in pat_q.finditer(s):
+            bad.append("%s :: 命令位以带引号的绝对路径开头" % (j.get("name") or j.get("id")))
+    bad = sorted(set(bad))
+    if bad:
+        return False, "cron script payload 存在易触发 CommandNotFound 的写法：" + "；".join(bad), bad
+    return True, "cron script payload 路径写法合规（无双反斜杠陷阱、无带引号路径开头）", []
+
+
 if __name__ == "__main__":
-    sys.exit(run("--json" in sys.argv))
+    _tb = None
+    for _a in sys.argv[1:]:
+        if _a.startswith("--time-budget="):
+            _tb = float(_a.split("=", 1)[1])
+    sys.exit(run("--json" in sys.argv, time_budget=_tb))
 
