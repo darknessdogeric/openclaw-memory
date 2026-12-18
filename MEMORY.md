@@ -238,7 +238,7 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **96** 条（toolbox/selfcheck.py 内 @check 计数；C94 知识库册齐备／C95 暗规则层边界／C96 cron 路径写法／**C97 自动化作业卫生**） |
+| 自检断言 | **98** 条（toolbox/selfcheck.py 内 @check 计数；C94 知识库册齐备／C95 暗规则层边界／C96 cron 路径写法／C97 自动化作业卫生／**C98 进程存活探针须非破坏性**／**C99 图谱同步作业须用非阻塞模式**） |
 | 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **87** 条（self-improving/rules.md） |
 | 知识库（15 个载体 / 共 **9643** 件） | 见下方 KB 注册表 |
@@ -826,4 +826,29 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **同步机制要点**：kb_graph_sync.py --status 显示的「待入库」是指纹表 last-sync 时间与磁盘现状的差集，检测本身约 1 秒；真正慢的是重建目录分图（graphify）。--sync 只重建变更目录并自动 finalize 收口。
 
 ---
+
+---
+
+## ★ 2026-12-19 图谱自动入库链路：两个真缺陷（600 秒总时长硬上限 + 破坏性探活）
+
+> 触发：cron「知识图谱增量同步」报 `command timed out`（601622 ms）；C91 同时报红「1 个目录待入库已超 23.1 小时」。
+
+### 缺陷一：命令型 payload 有 **600 秒总时长硬上限**
+
+1. `noOutputTimeoutSeconds: 14400` **只管「无输出超时」，管不了总时长** —— 写大也无效（与 2026-12-16 记录的「`timeoutSeconds` 被钳到 900 秒」同源，只是钳的是另一档）。
+2. 本次只需重建 `02_项目`（939 件），必然超限 → payload 被杀 → **指纹表不更新** → 图谱停在旧快照 → C91 连红。
+3. **修法**：`kb_graph_sync.py` 新增 `--sync-bg` —— 检测 + 拉起后台重建（`DETACHED_PROCESS|CREATE_NEW_PROCESS_GROUP|CREATE_NO_WINDOW`，stdout 落盘不接管道），wrapper **有界等待 420 秒**后返回；cron payload 改为 `--sync-bg`，并把 `timeoutSeconds` 也设为 14400。
+4. 实证：平台超时杀掉 wrapper 后，**子孙 python 进程仍能存活**（实测 00:08 起的那轮被超时杀 wrapper，python 继续跑到 00:26 才被手动收掉）→ 后台模式可行。
+
+### 缺陷二：`os.kill(pid, 0)` 在 Windows 上不是「探活」
+
+1. 旧 `_pid_alive` 用 `os.kill(pid, 0)` 判存活 → 对**非本用户会话**的进程抛 `PermissionError` → 被 `except OSError` 吞掉当成「已死」→ **锁被偷走** → 两个重建进程并发写同一目录 → `graphify-out` 混合污染（实测 609 个文件混在一起）。
+2. **修法**：Windows 走 `ctypes` `OpenProcess(SYNCHRONIZE|PROCESS_QUERY_LIMITED_INFORMATION)` + `WaitForSingleObject(handle, 0)`（**纯查询，绝不动进程**），打不开时用 `tasklist` 兜底；POSIX 才用 `os.kill(pid,0)`。实测：活进程探完仍活、死进程判 False。
+3. **配套**：`_release_lock` 释放前必须核对**锁的归属仍是本进程**，否则旧进程退出时会删掉别人正在用的锁。
+
+### 红线
+
+1. **C98**：进程存活探针不得无条件用 `os.kill(pid,0)`（须有 Windows 只查询实现）。
+2. **C99**：图谱同步作业不得用阻塞式 `--sync`（须 `--sync-bg`）。
+3. **教训**：凡「用信号 0 探活」的写法，在 Windows 上都要重新审计；凡 cron 里要跑「可能超 10 分钟」的重活，一律走后台 + 有界等待。
 

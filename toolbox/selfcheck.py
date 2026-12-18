@@ -2961,6 +2961,77 @@ def c73():
     return True, "清理可回溯：归档件均在归档目录、原路径已清空（清单 %d 条）" % total_rows, []
 
 
+# ---------------- C98 进程存活探针必须非破坏性（2026-12-19） ----------------
+@check("C98", "进程存活探针不得使用 os.kill(pid, 0)（Windows 上会抛权限错/误杀），必须用只查询不动作的方式",
+       "2026-12-19 实测：kb_graph_sync.py 的 _pid_alive 用 os.kill(pid,0) 判活 -> 对非本用户会话的进程抛 "
+       "PermissionError -> 被当成「已死」-> 锁被偷走 -> 两个重建进程并发写同一目录 -> 图谱污染；"
+       "正确做法：Windows 用 OpenProcess+WaitForSingleObject(0) 纯查询，POSIX 才用 os.kill(pid,0)。")
+def c98():
+    import re as _re98
+    f = os.path.join(ROOT, "toolbox", "kb_graph_sync.py")
+    if not os.path.exists(f):
+        return True, "未找到 kb_graph_sync.py，跳过", []
+    try:
+        src = io.open(f, encoding="utf-8").read()
+    except Exception as e:
+        return True, "读取失败，跳过（%s）" % str(e)[:50], []
+    det = []
+    m = _re98.search("def _pid_alive\(([^)]*)\):(.*?)(?=\ndef |\nclass )", src, _re98.S)
+    if not m:
+        det.append("未找到 _pid_alive 定义")
+        return False, "无法校验探针实现", det
+    body = m.group(2)
+    if "os.kill" in body and ('os.name == "nt"' not in body) and ("os.name != 'nt'" not in body):
+        det.append("_pid_alive 无条件使用 os.kill(pid,0) -> Windows 上会误判为已死/误杀")
+    if "WaitForSingleObject" not in body and "psutil" not in body:
+        det.append("_pid_alive 未使用只查询不动作的探针（WaitForSingleObject / psutil）")
+    if det:
+        return False, "探针实现不安全: " + det[0][:70], det
+    return True, "探针为非破坏性实现（WaitForSingleObject 纯查询 + tasklist 兜底）", []
+
+
+# ---------------- C99 图谱同步作业必须用非阻塞模式（2026-12-19） ----------------
+@check("C99", "知识图谱增量同步作业不得使用阻塞式 --sync（会撞平台 600 秒总时长上限），须用 --sync-bg",
+       "2026-12-19 实测：命令型 cron payload 有 600 秒总时长硬上限（noOutputTimeoutSeconds 只管无输出超时，"
+       "管不了总时长）-> 重建 939 件耗时超限 -> payload 被判 command timed out -> 指纹表不更新 -> 图谱停在旧快照。"
+       "修法：payload 改为 --sync-bg（检测+拉起后台重建，wrapper 有界等待后返回）。")
+def c99():
+    import json as _j99
+    import re as _re99
+    raw, _note = _automations_jobs()
+    if raw is None:
+        return True, "CLI 不可用，跳过同步作业模式校验（%s）" % _note[:60], []
+    starts = [x for x in (raw.find("["), raw.find("{")) if x >= 0]
+    if not starts:
+        return True, "未能解析 automations JSON，跳过", []
+    try:
+        d = _j99.loads(raw[min(starts):], strict=False)
+    except Exception as e:
+        return True, "automations JSON 解析失败，跳过（%s）" % e, []
+    jobs = d.get("jobs", d) if isinstance(d, dict) else d
+    if not isinstance(jobs, list):
+        return True, "automations JSON 结构异常，跳过", []
+    det = []
+    n_graph = 0
+    for j in jobs:
+        if not isinstance(j, dict) or not j.get("enabled"):
+            continue
+        nm = str(j.get("name", "")) + " " + str(j.get("declarationKey", ""))
+        if "图谱" not in nm and "graph" not in nm.lower():
+            continue
+        n_graph += 1
+        pl = j.get("payload") or {}
+        argv = pl.get("argv") or []
+        line = " ".join(str(x) for x in argv)
+        if "--sync-bg" not in line and _re99.search("kb_graph_sync\.py\"?\s+--sync\b", line):
+            det.append("同步作业仍用阻塞式 --sync -> 会撞 600 秒上限")
+    if det:
+        return False, "同步作业模式不安全: " + det[0][:70], det
+    if n_graph == 0:
+        return True, "未发现启用中的图谱同步作业，跳过", []
+    return True, "图谱同步作业使用非阻塞模式 --sync-bg（%d 个作业）" % n_graph, []
+
+
 def run(as_json=False, time_budget=None, fast=False):
     import time as _tmod
     res = []
