@@ -34,11 +34,21 @@ H = 1920
 # ── 内容 ───────────────────────────────────────────────────────────────
 LAYERS = [
     {
-        "kicker": "L1 · 知识资产层",
+        "kicker": "L1 · 知识底座层",
         "title": "我有什么",
-        "desc": "可检索、可溯源、可复用的知识底座",
+        "desc": "酒店为主战场，资本与财务为新增层；一个载体一个角色，不重叠不互抄",
         "tone": "cyan",
-        "nodes": ["15 载体 / 9,643 件", "13 册 资本·资产·金融·财务 KB", "图谱 24,760 节点"],
+        "nodes": [
+            "酒店·地图坐标系：48 件",
+            "酒店·案例方法论：57 件",
+            "酒店·口径与数据：安逸口径",
+            "酒店·外部原文：53 件（只读）",
+            "资本·资产·金融·财务：13 册 / 377 KB",
+            "全域商业市场认知：14 子域（情报·方法论·调研·战略·政策·合规）",
+            "记忆主题库：1,818 件（审美·博弈·收益管理·量化·跨境·TMC…）",
+            "第三方研判原文：108 件｜巴蜀文化 18｜SOP 骨架 26",
+            "知识图谱：24,760 节点 · 15 载体全覆盖",
+        ],
     },
     {
         "kicker": "L2 · 作业层",
@@ -97,64 +107,64 @@ body{background:var(--bg0);color:var(--ink);
   box-shadow:0 0 16px var(--mint)}
 .eyebrow .tx{font-size:21px;letter-spacing:.32em;color:var(--dim);font-weight:700}
 .eyebrow .ln{flex:1;height:1px;background:linear-gradient(90deg,rgba(75,227,162,.5),transparent)}
-h1{margin-top:20px;font-size:76px;line-height:1.25;font-weight:900;letter-spacing:-.5px}
+h1{margin-top:16px;font-size:68px;line-height:1.25;font-weight:900;letter-spacing:-.5px}
 /* ★ 中文字体 em 盒约 1.32em —— 76px 字的字形盒比 line-height 行盒高，
    两行间距必须 ≥0.4em，否则 PROBE 会判「真实重叠」（2026-12-19 实测） */
-.g{margin-top:30px;font-size:76px;line-height:1.2;font-weight:900;letter-spacing:-.5px;
+.g{margin-top:24px;font-size:68px;line-height:1.2;font-weight:900;letter-spacing:-.5px;
   background:linear-gradient(96deg,var(--cyan) 2%,var(--mint) 44%,var(--violet) 92%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 6px 24px rgba(75,227,162,.28));}
-.deck{margin-top:18px;font-size:25px;line-height:1.58;color:var(--dim);max-width:940px}
+.deck{margin-top:14px;font-size:23px;line-height:1.55;color:var(--dim);max-width:940px}
 .deck b{color:var(--ink);font-weight:800}
 
 /* ── 拓扑主体 ── */
-.topo{position:relative;margin-top:30px;padding-left:0}
+.topo{position:relative;margin-top:20px;padding-left:0}
 .topo .trunk{position:absolute;left:20px;top:16px;bottom:16px;width:2px;
   background:linear-gradient(180deg,rgba(53,224,255,.55),rgba(75,227,162,.45) 40%,rgba(255,201,120,.45));
   border-radius:2px}
-.layer{position:relative;padding-left:64px;margin-bottom:22px}
+.layer{position:relative;padding-left:64px;margin-bottom:13px}
 .layer .node{position:absolute;left:11px;top:22px;width:20px;height:20px;border-radius:50%;
   background:var(--bg0);border:3px solid var(--ac);box-shadow:0 0 18px var(--ac)}
 .layer .branch{position:absolute;left:31px;top:31px;width:30px;height:2px;background:var(--ac);opacity:.7}
-.layer .card{position:relative;border-radius:16px;padding:18px 22px 16px;
+.layer .card{position:relative;border-radius:16px;padding:13px 20px 12px;
   background:linear-gradient(150deg,rgba(255,255,255,.050),rgba(255,255,255,.015));
   border:1px solid var(--line);
   box-shadow:0 10px 26px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.06);}
 .layer .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
   background:linear-gradient(180deg,var(--ac),rgba(255,255,255,0));border-radius:16px 0 0 16px}
 .layer .kicker{font-size:18px;letter-spacing:.20em;color:var(--ac);font-weight:800}
-.layer .t{margin-top:5px;font-size:38px;font-weight:900;line-height:1.2}
-.layer .d{margin-top:5px;font-size:20px;color:var(--dim)}
-.chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:18px;line-height:1.35;padding:7px 12px;border-radius:9px;color:var(--dim);
+.layer .t{margin-top:4px;font-size:33px;font-weight:900;line-height:1.2}
+.layer .d{margin-top:4px;font-size:19px;color:var(--dim)}
+.chips{margin-top:10px;display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:17px;line-height:1.32;padding:6px 10px;border-radius:9px;color:var(--dim);
   background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10)}
 .chip i{font-style:normal;color:var(--ink);font-weight:700}
 
 /* ── 缺陷分布 ── */
-.dist{margin-top:6px;border-radius:16px;padding:20px 22px 18px;
+.dist{margin-top:4px;border-radius:16px;padding:15px 20px 13px;
   background:linear-gradient(140deg,rgba(255,201,120,.10),rgba(255,255,255,.015));
   border:1px solid var(--line)}
 .dist .h{font-size:19px;letter-spacing:.22em;color:var(--amber);font-weight:800}
 .dist .bar{margin-top:14px;height:26px;border-radius:13px;overflow:hidden;display:flex;
   background:rgba(255,255,255,.05)}
 .dist .bar span{display:block;height:26px}
-.dist .lg{margin-top:12px;display:flex;flex-wrap:wrap;gap:14px;font-size:18px;color:var(--dim)}
+.dist .lg{margin-top:10px;display:flex;flex-wrap:wrap;gap:14px;font-size:17px;color:var(--dim)}
 .dist .lg b{color:var(--ink);font-weight:800}
 .dist .note{margin-top:10px;font-size:18px;color:var(--dim2);line-height:1.5}
 
 /* ── 底部结论 ── */
-.out{margin-top:20px;border-radius:16px;padding:20px 22px;
+.out{margin-top:14px;border-radius:16px;padding:16px 20px;
   background:linear-gradient(140deg,rgba(53,224,255,.13),rgba(75,227,162,.07));
   border:1px solid rgba(255,255,255,.13)}
-.out .big{font-size:31px;font-weight:900;line-height:1.36}
+.out .big{font-size:28px;font-weight:900;line-height:1.34}
 .out .big em{font-style:normal;color:var(--mint)}
-.out .sm{margin-top:9px;font-size:19px;color:var(--dim);line-height:1.5}
-.stats{margin-top:16px;display:flex;gap:9px}
-.stat{flex:1;text-align:center;padding:11px 4px;border-radius:11px;
+.out .sm{margin-top:8px;font-size:18px;color:var(--dim);line-height:1.48}
+.stats{margin-top:12px;display:flex;gap:8px}
+.stat{flex:1;text-align:center;padding:9px 4px;border-radius:11px;
   background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10)}
 .stat .v{font-size:27px;font-weight:900;color:var(--cyan);line-height:1.1}
 .stat .k{font-size:15px;color:var(--dim2);margin-top:4px}
-.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:12px;
   font-size:18px;color:var(--dim2)}
 .sig .b{font-weight:800;letter-spacing:.14em;color:var(--dim)}
 """
@@ -208,13 +218,12 @@ def build():
     A("<span><b>5</b> 个是旧代码的机制缺陷</span>")
     A("<span><b>10</b> 个全部被断言抓住并留痕</span>")
     A("</div>")
-    A("<div class='note'>关键不是「不犯错」，而是<b>错了会在几分钟内被抓住 → 被归类 → 被变成一条以后会红的断言</b>。</div>")
     A("</div>")
 
     # 结论
     A("<div class='out'>")
     A("<div class='big'>不再靠我记得，<br>靠<em>机器替我记得</em>。</div>")
-    A("<div class='sm'>知识在，流程在，判据在，红线在 —— 状态会随会话变，机制不会。</div>")
+    A("<div class='sm'>关键不是「不犯错」，而是<b>错了会在几分钟内被抓住 → 被归类 → 变成一条以后会红的断言</b>；知识在，流程在，判据在，红线在 —— 状态会随会话变，机制不会。</div>")
     A("</div>")
 
     A("<div class='stats'>")
