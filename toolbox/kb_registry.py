@@ -168,6 +168,28 @@ REGISTRY = [
         "note": "2026-12-15 治理盘点新发现（此前连我自己的指针都没报过）：与 Hotel-Industry-KB 不重复 —— 前者是地图坐标系与玩家图谱，本库是案例与存量改造方法论（含决策树与清单模板）。属行业专业 KB 的组成部分。",
     },
     {
+        "id": "relations-partner-archive",
+        "graph_scope": "relations",    # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
+        "graph_policy": "whole",   # 整个目录建一个分图
+        "path": "relations/联营方",
+        "role": "canonical",
+        "layer": "关系",
+        "title": "联营方档案（关系型资产 · 需求侧）",
+        "scope": "联营方的可核验落地、权属与授权链、资质有效期、单店模型与合作方式、风险标注",
+        "note": "2026-12-19 建：单店空间联营模式的需求侧档案库（relations 级），范式源自潇游科技供应商档案"
+    },
+    {
+        "id": "relations-idle-space",
+        "graph_scope": "relations",    # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
+        "graph_policy": "whole",   # 整个目录建一个分图
+        "path": "relations/闲置空间",
+        "role": "canonical",
+        "layer": "关系",
+        "title": "闲置空间台账（关系型资产 · 供给侧）",
+        "scope": "单店闲置／低效空间的物理·合规·商业画像；填完即出业态白名单，再据此做定向寻访",
+        "note": "2026-12-19 建：单店空间联营模式的供给侧结构化台账（relations 级）"
+    },
+    {
         "id": "memory-hotel-industry-cn",
         "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
