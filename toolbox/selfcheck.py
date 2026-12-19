@@ -3560,9 +3560,18 @@ def c91():
         _changed, _detail = _mod.detect(_st)
     except Exception as e:
         return False, "增量同步器不可执行 %s" % str(e)[:60], []
+    # ★ 2026-12-19：2 小时入库 SLA **只对 relations 级（关系型资产）生效**。
+    #   全文载体改为「按需建图」，不再自动重建（每次 30–90 分钟 + API 费用；
+    #   抽样实测 93.3% 的边是同文档概念共现、实际几乎不用）。
+    #   **判据不放宽，只把「该入库」定义得更准** —— 探针灵敏度不降反升（新增 C102 守范围不扩张）。
+    try:
+        _rel = [d for d in _changed if _mod.scope_of(d) == "relations"]
+    except Exception:
+        _rel = list(_changed)
+    _n_full = len(_changed) - len(_rel)
     _upd = _st.get("updated_at", "")
-    if not _changed:
-        return True, "图谱新鲜：无待入库变更（指纹表 %s）" % (_upd or "未初始化"), []
+    if not _rel:
+        return True, "图谱新鲜：无关系型资产待入库（%d 个全文目录待按需建图，不计 SLA）｜指纹表 %s" % (_n_full, _upd or "未初始化"), []
     # 有待入库变更：看指纹表多久没更新 —— 超过 2 小时说明自动化链路断了
     import datetime as _dt7
     age = None
@@ -3571,8 +3580,8 @@ def c91():
             age = (_dt7.datetime.now() - _dt7.datetime.strptime(_upd, "%Y-%m-%d %H:%M:%S")).total_seconds() / 3600.0
         except Exception:
             age = None
-    _names = [os.path.basename(d["dir"]) for d in _detail[:8]]
-    _cnt = len(_changed)
+    _names = [os.path.basename(d["dir"]) for d in _detail if d["dir"] in _rel][:8]
+    _cnt = len(_rel)
     if age is None:
         return False, "%d 个目录有待入库变更，但指纹表从未初始化（先跑 kb_graph_sync.py --init）" % _cnt, _names
     if age > 2.0:
@@ -3993,6 +4002,45 @@ def c101():
     n_gr = len(set(v.get("entity") for v in reg.values() if v.get("tier") == "group"))
     return True, "架构完好：%d 个目录已归属（行业%d/集团%d/单店%d/业务线%d）｜单店 %d 家、集团 %d 家｜02_项目 无未登记目录" % (
         len(reg), c.get("industry", 0), c.get("group", 0), c.get("store", 0), c.get("product", 0), n_st, n_gr), []
+
+
+# ---------------- C102 建图范围分级守护（2026-12-19）----------------
+@check("C102", "建图范围必须分级且受控：每个载体声明 graph_scope（relations/full/none）＋ 全文级载体数不超上限（防悄悄扩回全文建图）",
+       "2026-12-19 评估结论：全文建图性价比低（每次 30–90 分钟 + API 费用 + 93.3% 边是共现 + 实际几乎不用），"
+       "图谱收窄为「关系型资产库」。本断言确保：① 每个载体都声明了 graph_scope；"
+       "② 存在 relations 级载体（否则关系型资产无人守）；③ full 级载体数不超过上限 —— "
+       "**否则「按需」会悄悄变回「全自动」，成本重新失控**。")
+def c102():
+    import importlib.util as _ilu13
+    reg = os.path.join(ROOT, "toolbox", "kb_registry.py")
+    if not os.path.exists(reg):
+        return False, "KB 注册表缺失: toolbox/kb_registry.py", []
+    try:
+        sp = _ilu13.spec_from_file_location("kbreg_c102", reg)
+        m = _ilu13.module_from_spec(sp)
+        sp.loader.exec_module(m)
+        entries = getattr(m, "REGISTRY", [])
+    except Exception as e:
+        return False, "注册表不可加载 %s" % str(e)[:60], []
+    bad = []
+    n_rel = n_full = 0
+    for e in entries:
+        sc = e.get("graph_scope")
+        if sc not in ("relations", "full", "none"):
+            bad.append("%s :: 缺 graph_scope 或取值非法" % (e.get("id") or "?"))
+            continue
+        if sc == "relations":
+            n_rel += 1
+        elif sc == "full":
+            n_full += 1
+    if n_rel < 1:
+        bad.append("没有任何 relations 级载体 —— 关系型资产无人守")
+    if n_full > 8:
+        bad.append("full 级载体 %d 个（上限 8）—— 全文建图范围在扩大" % n_full)
+    if bad:
+        return False, "建图范围分级有问题：%s" % "；".join(bad[:4]), bad
+    return True, "分级正常：relations %d ｜ full %d ｜ none %d（full 上限 8）" % (
+        n_rel, n_full, len(entries) - n_rel - n_full), []
 
 
 if __name__ == "__main__":

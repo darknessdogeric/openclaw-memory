@@ -59,6 +59,7 @@ GRAPH_SYNC_JOB = "eda708ea-5a23-451d-84e7-28fa064a7468"  # cron「知识图谱�
 REGISTRY = [
     {
         "id": "anyi-ops-kb",
+        "graph_scope": "full",    # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "subdirs",   # 按一级子目录各建一个分图
         "path": "anyi-ops-kb",
         "role": "canonical",
@@ -69,6 +70,7 @@ REGISTRY = [
     },
     {
         "id": "Hotel-Industry-KB",
+        "graph_scope": "full",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "Hotel-Industry-KB",
         "role": "canonical",
@@ -79,6 +81,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-hotel-industry",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/hotel-industry",
         "role": "legacy",
@@ -89,6 +92,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-hotel-standards",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/hotel-standards",
         "role": "legacy",
@@ -99,6 +103,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-bashu-culture",
+        "graph_scope": "none",    # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "knowledge/bashu-culture",
         "role": "legacy",
@@ -109,6 +114,7 @@ REGISTRY = [
     },
     {
         "id": "universal-kb",
+        "graph_scope": "full",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "subdirs",   # 按一级子目录各建一个分图
         "path": "universal-kb",
         "role": "archive",
@@ -119,6 +125,7 @@ REGISTRY = [
     },
     {
         "id": "AnYi-KB",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "AnYi-KB",
         "role": "archive",
@@ -129,6 +136,7 @@ REGISTRY = [
     },
     {
         "id": "anyi-ops-kb-fork",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "anyi/anyi-ops-kb",
         "role": "duplicate",
@@ -138,7 +146,19 @@ REGISTRY = [
         "note": "2026-12-15 查出：其中 34 件在主库无等价内容（含美团充电宝合作全案 13 件、2026 国庆酒店全景小红书 9 图 HTML）→ 须先回迁主库再归档。",
     },
     {
+        "id": "relations-player-graph",
+        "path": "relations/玩家图谱",
+        "role": "canonical",
+        "layer": "关系",
+        "title": "玩家图谱（关系型资产 · 第一类）",
+        "scope": "集团 ↔ 所有制 ↔ 业态 ↔ 规模 ↔ 区域 ↔ 品牌 的结构化关系表（关系本身即知识，故建图）",
+        "graph_policy": "whole",
+        "graph_scope": "relations",
+        "note": "2026-12-19 建：图谱收窄为「关系型资产库」的第一类。结构化关系表（同行共现＝真实关系边），与散文全文抽取不同（后者跨文件边仅 6.7%）。生成器 toolbox/relations_bootstrap.py",
+    },
+    {
         "id": "memory-hotel-industry",
+        "graph_scope": "full",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "memory/hotel-industry",
         "role": "canonical",
@@ -149,6 +169,7 @@ REGISTRY = [
     },
     {
         "id": "memory-hotel-industry-cn",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "whole",   # 整个目录建一个分图
         "path": "memory/酒店行业",
         "role": "legacy",
@@ -159,6 +180,7 @@ REGISTRY = [
     },
     {
         "id": "obsidian-vault-knowledge",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "obsidian-vault",
         "role": "archive",
@@ -169,6 +191,7 @@ REGISTRY = [
     },
     {
         "id": "knowledge-container",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "knowledge",
         "role": "working",
@@ -179,6 +202,7 @@ REGISTRY = [
     },
     {
         "id": "memory-topic-kb",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": "memory",
         "role": "legacy",
@@ -189,6 +213,7 @@ REGISTRY = [
     },
     {
         "id": "memory-hotel",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
         "path": "memory/hotel",
         "role": "legacy",
         "layer": "行业",
@@ -199,6 +224,7 @@ REGISTRY = [
     },
     {
         "id": "openclaw-knowledge",
+        "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
                 "graph_policy": "none",   # 不建图（原因见 note 栏）
         "path": ".openclaw/knowledge",
         "role": "working",

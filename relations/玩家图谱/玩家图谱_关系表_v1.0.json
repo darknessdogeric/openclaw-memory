@@ -1,0 +1,277 @@
+{
+ "asset": "玩家图谱",
+ "tier": "relations",
+ "as_of": "2026-12-19 09:07:47",
+ "players": [
+  {
+   "name": "中国旅游集团",
+   "own": "国资",
+   "src": "03-国资酒店玩家图谱.md",
+   "head": "香港",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": "香港主板 0308"
+  },
+  {
+   "name": "北京首旅集团",
+   "own": "国资",
+   "src": "03-国资酒店玩家图谱.md",
+   "head": "北京",
+   "scale": "4000+ (合并如家后)",
+   "brand": "",
+   "asset": "60%+",
+   "listing": "通过首旅酒店 (SH: 600258)"
+  },
+  {
+   "name": "上海锦江国际",
+   "own": "国资",
+   "src": "03-国资酒店玩家图谱.md",
+   "head": "上海",
+   "scale": "10000+ (全球，中国最大)",
+   "brand": "",
+   "asset": "",
+   "listing": "锦江酒店 (SH: 600754) + 锦江在线 (SH: 600650)"
+  },
+  {
+   "name": "广州岭南集团",
+   "own": "国资",
+   "src": "03-国资酒店玩家图谱.md",
+   "head": "广州",
+   "scale": "100+ (直营为主)",
+   "brand": "",
+   "asset": "",
+   "listing": "岭南控股 (SZ: 000524)"
+  },
+  {
+   "name": "安逸酒店集团",
+   "own": "国资",
+   "src": "03-国资酒店玩家图谱.md",
+   "head": "成都（推测）",
+   "scale": "167 家",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "雅斯特酒店集团",
+   "own": "民营",
+   "src": "04-民营酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "尚客优酒店",
+   "own": "民营",
+   "src": "04-民营酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "万豪国际 Marriott",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "希尔顿",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "洲际酒店集团 IHG",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "温德姆",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "文华东方 Mandarin Oriental",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "瑰丽 Rosewood",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "四季 Four Seasons",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "半岛 The Peninsula",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "朗廷 Langham",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "雅诗阁 Ascott",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "辉盛坊 Frasers",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "在华主要模式",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "外资在华的成功与困境",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "外资未来 5 年的战略应对",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "直接借鉴",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "万豪 50+ 品牌覆盖全档位 = AnYi 中高端品牌组合的方法论",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "不可复制",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "AnYi 的\"中国特色\"高端",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "高端市场",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "中端市场",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  },
+  {
+   "name": "数字化",
+   "own": "外资",
+   "src": "05-外资酒管玩家图谱.md",
+   "head": "",
+   "scale": "",
+   "brand": "",
+   "asset": "",
+   "listing": ""
+  }
+ ]
+}

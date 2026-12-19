@@ -63,6 +63,31 @@ def tag(p):
     return s.replace("(", "").replace(")", "").replace(".", "_")[-90:]
 
 
+
+def _registry_entries():
+    """读 kb_registry 的载体条目（唯一真源，不手写清单）"""
+    import importlib.util as _ilu9
+    reg = os.path.join(ROOT, "toolbox", "kb_registry.py")
+    if not os.path.exists(reg):
+        return []
+    sp = _ilu9.spec_from_file_location("kbreg_scope", reg)
+    m = _ilu9.module_from_spec(sp)
+    sp.loader.exec_module(m)
+    return getattr(m, "REGISTRY", [])
+
+
+def scope_of(d):
+    """该建图目录属于哪一层作用域：relations（关系型资产）｜full（全文载体）"""
+    dn = os.path.normcase(os.path.abspath(d))
+    for e in _registry_entries():
+        if e.get("graph_scope") != "relations":
+            continue
+        pn = os.path.normcase(os.path.abspath(os.path.join(ROOT, e["path"])))
+        if dn == pn or dn.startswith(pn + os.sep):
+            return "relations"
+    return "full"
+
+
 def graphable_dirs():
     """建图目录清单 —— **完全由 kb_registry 的 graph_policy 决定**。
 
@@ -561,6 +586,15 @@ def main():
         print()
         # ★ 2026-12-16 修：rebuild() 返回 done（每个目录的构建结果），必须接住 ——
         #   否则下面的 `for x in done` 抛 NameError，指纹表不更新 → C91 永远报红。
+        # ★ 2026-12-19：只重建 **relations 级**（关系型资产）。
+        #   full 级（全文载体）**不再自动重建** —— 成本高（每次 30–90 分钟 + API 费用）、
+        #   抽样实测 93.3% 的边是同文档概念共现、实际几乎不用（跨会话真实调用约 1–3 次）。
+        #   注意：full 级的变更**仍被 detect 如实判出**（不谎报指纹表），只是不再触发重建。
+        _rel = [d for d in changed if scope_of(d) == "relations"]
+        _full = [d for d in changed if scope_of(d) != "relations"]
+        if _full:
+            print("   （%d 个全文载体目录有变更，按需建图，本次不自动重建）" % len(_full))
+        changed = _rel
         done = rebuild(changed)
         print()
         rc, out = finalize()
