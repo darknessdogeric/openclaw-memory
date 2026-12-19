@@ -3930,6 +3930,71 @@ def c100():
     return True, "规模守卫正常：合并正本 %d 节点（基线 %d，跌幅在 12%% 以内）" % (_cur, _base), []
 
 
+# ---------------- C101 酒店知识体系架构不变量（2026-12-19）----------------
+@check("C101", "酒店知识体系必须是层级架构（行业/集团/单店/业务线）而非平行管理：每个目录归属唯一、单店实体不重名、02_项目 下无未登记目录",
+       "Eric 2026-12-19：「安逸应该作为整个酒店知识库的子域，和中旅酒店是平级的，都属于酒店集团了知识库。"
+       "各种酒店的内容应该列为单店知识库。而你的整个酒店知识库应该是行业级的。"
+       "你应该做类似的架构管理而不是平行管理。」—— 判据四条："
+       "① 归属登记唯一真源 kb_taxonomy.py 存在且可加载；"
+       "② 每个已登记目录的 tier 只能是 industry/group/store/product 之一，且 entity 与目标路径非空；"
+       "③ 同一实体在同一层只能有一个目标路径（单店不重名、集团不重名）；"
+       "④ anyi-ops-kb/02_项目 下所有目录必须已登记 —— 未登记即架构缺口。")
+def c101():
+    import importlib.util as _ilu12
+    tp = os.path.join(ROOT, "toolbox", "kb_taxonomy.py")
+    if not os.path.exists(tp):
+        return False, "归属登记真源缺失: toolbox/kb_taxonomy.py（架构无唯一真源 = 回到平行管理）", []
+    try:
+        _sp = _ilu12.spec_from_file_location("kbtax_c101", tp)
+        _m = _ilu12.module_from_spec(_sp)
+        _sp.loader.exec_module(_m)
+        reg = _m.build_registry()
+    except Exception as e:
+        return False, "归属登记不可加载 %s" % str(e)[:60], []
+    TIERS = ("industry", "group", "store", "product")
+    bad = []
+    for p, v in reg.items():
+        if not isinstance(v, dict) or v.get("tier") not in TIERS:
+            bad.append("%s :: tier 非法" % p)
+            continue
+        if not str(v.get("entity") or "").strip():
+            bad.append("%s :: entity 为空" % p)
+        if not str(v.get("target") or "").strip():
+            bad.append("%s :: 缺目标路径" % p)
+    seen = {}
+    fam = {}
+    for p, v in reg.items():
+        k = (v.get("tier"), v.get("entity"))
+        t = v.get("target") or ""
+        if v.get("tier") in ("store", "group"):
+            # 单店层与集团层：一个实体只能有一个目标路径（否则就是重复建册）
+            if k in seen and seen[k] != t:
+                bad.append("%s :: 实体 %s 出现第二个目标路径" % (p, v.get("entity")))
+            seen[k] = t
+        else:
+            # 行业层与业务线层：一个实体由多个载体构成（各有子目录，属设计而非冲突），
+            #   但必须同族 —— 不得跨族落到别处
+            root = t.split("/")[0] if "/" in t else t
+            if k in fam and fam[k] != root:
+                bad.append("%s :: 同层实体 %s 的目标跨族（%s vs %s）" % (p, v.get("entity"), fam[k], root))
+            fam[k] = root
+    gap = []
+    try:
+        gap = _m.uncovered()
+    except Exception:
+        pass
+    for g in gap:
+        bad.append("%s :: 未登记（架构缺口）" % g)
+    if bad:
+        return False, "酒店知识架构有 %d 处问题：%s" % (len(bad), "；".join(bad[:4])), bad
+    from collections import Counter as _Ct
+    c = dict(_Ct(v.get("tier") for v in reg.values()))
+    n_st = len(set(v.get("entity") for v in reg.values() if v.get("tier") == "store"))
+    n_gr = len(set(v.get("entity") for v in reg.values() if v.get("tier") == "group"))
+    return True, "架构完好：%d 个目录已归属（行业%d/集团%d/单店%d/业务线%d）｜单店 %d 家、集团 %d 家｜02_项目 无未登记目录" % (
+        len(reg), c.get("industry", 0), c.get("group", 0), c.get("store", 0), c.get("product", 0), n_st, n_gr), []
+
+
 if __name__ == "__main__":
     _tb = None
     for _a in sys.argv[1:]:
@@ -3940,6 +4005,9 @@ if __name__ == "__main__":
     # ★ 2026-12-18（P0）：--fast 快速自检（交付前用）｜默认仍为完整自检
     _fast = ("--fast" in sys.argv)
     if _fast and _tb == 600.0:
-        _tb = 90.0
+        # ★ 2026-12-19：--fast 的预算不能设太小 —— 慢断言已按 profile 剔除，
+        #   剩下的都是快的；若预算被前面的断言耗尽，**排在最后的断言会被饿死**
+        #   （实测 C101 刚加在末尾就被 90 秒预算截断，从未执行）。
+        _tb = 240.0
     sys.exit(run("--json" in sys.argv, time_budget=_tb, fast=_fast))
 
