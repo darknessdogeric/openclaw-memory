@@ -157,8 +157,7 @@ def c06():
             found.append(d)
     extra = [d for d in found if os.path.realpath(d) != os.path.realpath(SI)]
     if extra:
-        return False, ("发现 %d 个额外副本: %s" % (len(extra), "; ".join(os.path.basename(x) for x in extra)),
-                       [os.path.relpath(x, ROOT).replace(os.sep, "/") for x in extra])
+        return False, ("发现 %d 个额外副本: %s" % (len(extra), "; ".join(os.path.basename(x) for x in extra))), [os.path.relpath(x, ROOT).replace(os.sep, "/") for x in extra]
     return True, ("正本唯一（磁盘上仅 1 个 self-improving 目录）"), []
 
 # ---------------- C07 无重复造轮子 ----------------
