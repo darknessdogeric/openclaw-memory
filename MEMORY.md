@@ -897,6 +897,16 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 3. **教训**：凡「用信号 0 探活」的写法，在 Windows 上都要重新审计；凡 cron 里要跑「可能超 10 分钟」的重活，一律走后台 + 有界等待。
 
 
+## ★ 2026-12-20 C99 复检：12-19 记的"payload 已改为 --sync-bg"当时并未生效
+
+**实测（2026-12-20 14:52）**：作业 `eda708ea-5a23-451d-84e7-28fa064a7468`（kb-graph-sync，cron `7,37 * * * *`）的**实时 argv 仍是 `kb_graph_sync.py --sync`（阻塞式）**，即 12-19 那条"cron payload 改为 --sync-bg"的记录**没有落到磁盘**。
+
+**已真正修正并验证**：用 `C:\Users\ericz\AppData\Roaming\npm\openclaw.cmd`（**不是** `D:\B166ER-openclaw\tmp\agent-cli\openclaw.CMD`——后者改的是临时实例，缓存刷新后读出来仍是旧值）执行 `automations edit <id> --command-argv <json> --timeout-seconds 14400`，回显确认 argv = `... kb_graph_sync.py --sync-bg`、`timeoutSeconds: 14400`、`noOutputTimeoutSeconds: 14400`、`delivery.mode: none`。C99 复跑 **PASS**。
+
+**★ 两条硬教训**：
+1. **记忆层与磁盘可能不一致，不一致时以磁盘为准。** MEMORY.md 写"已改"不等于磁盘已改——**每条"已修"类记录都必须留一次实时回读验证**。
+2. **OpenClaw CLI 有多个入口**（npm 全局版 vs `tmp\agent-cli\` 临时版）。**自检探针用的是 npm 版；改作业也必须用同一个**，否则改的是另一个实例。
+
 ## ★ 2026-12-19 五部心理学经典内化（弗洛伊德／阿德勒／叔本华／马斯洛／荣格）
 
 > **触发**：Eric 2026-12-19 11:36「继续内化五本书：《自我意识》《灵魂与情感》《人生得失》《自我超越》《人生信仰》，分别对应佛洛依德，阿德勒，叔本华，马斯洛，荣格」
@@ -949,5 +959,32 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 > **提交**：`2281fab9`。
 
 **★ 同类教训（已入 R-PSY-24／R-PSY-25）**：**「断言报错」与「断言通过」不是一回事 —— 报错等于该检查失效，必须当成红灯处理，不能当成环境噪音。**
+
+---
+
+## ★ 2026-12-21 Trae 成果同步机制（我与 Trae 的第一条管道）
+
+> **触发**：Eric 2026-12-21 11:16「我在trae做了很多工作，你需要建立同步工作机制，那边的工作成果你需要吸收。」
+
+**根因（实测）**：Trae 在 `D:/treaworkspace` 独立产出，**61 个顶层项、不是 git 仓、git 近 200 提交作者 100% 是 B166ER** → 我原有的 git 同步链路对它**完全失效**。它的产出（海报／报告／信息图／数据）此前**全部落在我的检索与记忆之外**。
+**反向线索**：`~/.trae-cn/memory/openclaw-mirror/` 是 Trae 2026-12-06 建的**我的记忆只读副本**，且它自己写了刷新命令 —— **双向同步本就是双方都想要的，只是没人自动执行**。
+
+**五段式机制**（`toolbox/trae_sync.py`）：
+① **检测**：内容指纹表 `output/trae_sync/trae_sync_state.json`（text 用 md5／binary 用 size+mtime），无变更秒退
+② **分类**：noise／knowledge／deliverable／data／code／project（项目目录内除交付物外一律 project）
+③ **吸收**：knowledge → `trae-outputs/knowledge/`（**注入 source·as_of·未定版 front-matter**）；deliverable → **只出归档建议不自动搬**；其余只登记
+④ **守门**：**断言 C103**（48 小时内须完成扫描＋吸收，且无「已检测未吸收」积压）
+⑤ **反向镜像**：`--mirror` 把 MEMORY／日记／self-improving 刷进 Trae 侧副本（首刷 **1,788** 个文件）
+
+**调度**：cron「Trae 同步（吸收 Trae 工作区成果）」id `728af5f4-8f15-4666-965e-4b75a8508bd1`，cron `17,47 * * * *` Asia/Shanghai，payload=**command（无模型回合）**，timeout 900，sessionTarget isolated，`--no-deliver`。
+
+**首次吸收（2026-12-21 实测）**：扫描 2,226 件 → **入库 11 件**（3 件已在库跳过）＋ **归档建议 58 件已匹配／109 件待判定** ＋ 反向镜像 1,788 件。
+**清单**：`D:\产业发展部\数智化\Trae同步\01_Trae工作区成果_归档建议清单_v1.1.md`｜**方法论**：`anyi-ops-kb/05_方法论/Trae成果同步机制_v1.0_2026-12-21.md`
+
+**两条自我修正（实测发现，非设想）**：
+1. 第一版把 **NOCA 项目文档当知识入库 154 件** → 根因：项目识别漏了 knowledge → 已回滚重导
+2. **去重闸门后置**：Trae 也做安逸的活（临空锦江／经营数据），不比对内容就入库会造「同题材两个现行版」→ 入库前 md5 比对现有 KB，命中判「已在库·跳过」
+
+**★ 顺带查明**：Trae 工作区那份 `临空锦江宾馆_*_v2` ＝ 我 KB 里 v3/v4 的**底稿** → **C40 那 5 件「正式件含更正叙述」很可能是我在 Trae 底稿上改口径时把「口径修正」叙述写进了正式件本身**（待处置）。
 
 ---

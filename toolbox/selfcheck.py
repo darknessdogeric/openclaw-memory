@@ -953,7 +953,7 @@ def c37():
     #   不是它自己用了旧品牌。旧形态出现在「列表字面量赋值 + 变量名像模式清单」上时予以豁免。
     #   真实署名（正文、标题、注释、字符串拼接、作者列表）不在此列，仍照常 FAIL。
     #   ★ 与 C37 使用同一套安全正则，见 toolbox/_c38_impl.py 的同名常量。
-    _patdef = _re.compile("^[ \t]*[A-Za-z_]\w*[ \t]*=[ \t]*\[[^\]]*,[^\]]*\]")
+    _patdef = _re.compile(r"^[ \t]*[A-Za-z_]\w*[ \t]*=[ \t]*\[[^\]]*,[^\]]*\]")
     _patname = _re.compile("(?i)(bad|forbid|forbidden|pattern|pat|void|blocklist|blacklist|disallow|违|禁|黑名单)")
     skip = {"node_modules", ".git", "__pycache__", "_archive", "site-packages", ".venv", "venv", "brand_rename_2026-11-21"}
     roots = [os.path.join(ROOT, x) for x in ("memory", "toolbox", "anyi-ops-kb", "skills")]
@@ -2827,6 +2827,18 @@ def c76():
             checked += 1
             if os.path.exists(p):
                 continue
+            # 文件名含中文全角括号（如「（定稿）」）时，正则会在右括号前截断 → 先补全再判
+            buf = ""
+            for ch in t[m.end():m.end() + 200]:
+                if ch in (" ", chr(9), chr(10), chr(13), chr(39), chr(34), chr(96), "<", ">", "|", "、", "，", "；", ";", "：", "」", "【", "。"):
+                    break
+                buf += ch
+                if len(buf) >= 100:
+                    break
+            if buf:
+                full = (raw + buf).rstrip("\\")
+                if os.path.exists(full):
+                    continue
             if p in ex:
                 exempt_hits += 1
                 continue
@@ -2975,7 +2987,7 @@ def c98():
     except Exception as e:
         return True, "读取失败，跳过（%s）" % str(e)[:50], []
     det = []
-    m = _re98.search("def _pid_alive\(([^)]*)\):(.*?)(?=\ndef |\nclass )", src, _re98.S)
+    m = _re98.search(r"def _pid_alive\(([^)]*)\):(.*?)(?=\ndef |\nclass )", src, _re98.S)
     if not m:
         det.append("未找到 _pid_alive 定义")
         return False, "无法校验探针实现", det
@@ -3022,7 +3034,7 @@ def c99():
         pl = j.get("payload") or {}
         argv = pl.get("argv") or []
         line = " ".join(str(x) for x in argv)
-        if "--sync-bg" not in line and _re99.search("kb_graph_sync\.py\"?\s+--sync\b", line):
+        if "--sync-bg" not in line and _re99.search(r"kb_graph_sync\.py\"?\s+--sync\b", line):
             det.append("同步作业仍用阻塞式 --sync -> 会撞 600 秒上限")
     if det:
         return False, "同步作业模式不安全: " + det[0][:70], det
@@ -4002,6 +4014,35 @@ def c101():
     return True, "架构完好：%d 个目录已归属（行业%d/集团%d/单店%d/业务线%d）｜单店 %d 家、集团 %d 家｜02_项目 无未登记目录" % (
         len(reg), c.get("industry", 0), c.get("group", 0), c.get("store", 0), c.get("product", 0), n_st, n_gr), []
 
+
+# ---------------- C103 Trae 同步链路守护（2026-12-21）----------------
+@check("C103", "Trae 工作区同步链路：48 小时内须完成一次扫描＋吸收，且无「已检测未吸收」积压",
+       "2026-12-21 Eric：「我在trae做了很多工作，你需要建立同步工作机制，那边的工作成果你需要吸收。」"
+       "Trae 在 D:/treaworkspace 独立产出（海报／报告／信息图／数据），此前对我完全不可见 —— 不是它没干，是我看不见。"
+       "本断言确保：① 同步状态文件存在（链路已建立）；② 上次扫描距今 ≤48 小时（链路没断）；"
+       "③ 没有「已检测但未吸收」的积压（扫了不吸＝白扫）。**否则 Trae 的成果会静默堆积，直到某天才发现。**")
+def c103():
+    st_path = os.path.join(ROOT, "output", "trae_sync", "trae_sync_state.json")
+    if not os.path.exists(st_path):
+        return False, "同步状态文件缺失: output/trae_sync/trae_sync_state.json（Trae→B166ER 链路从未建立）", []
+    try:
+        st = json.load(open(st_path, encoding="utf-8"))
+    except Exception as e:
+        return False, "状态文件读取失败 %s" % str(e)[:60], []
+    files = st.get("files") or {}
+    last_scan = str(st.get("last_scan") or "")
+    try:
+        t_scan = datetime.datetime.strptime(last_scan, "%Y-%m-%d %H:%M:%S")
+        age_h = (datetime.datetime.now() - t_scan).total_seconds() / 3600.0
+    except Exception:
+        return False, "last_scan 时间戳不可解析: %r" % last_scan, []
+    pend = [(k, v) for k, v in files.items() if not v.get("absorbed")]
+    if age_h > 48.0:
+        return False, "上次扫描距今 %.1f 小时（阈值 48）→ 同步链路已断" % age_h, []
+    if pend:
+        oldest = min(str(v.get("detected_at") or "") for k, v in pend)
+        return False, "有 %d 项已检测未吸收（最早 %s）" % (len(pend), oldest), [k for k, v in pend][:20]
+    return True, "链路正常：上次扫描 %.1f 小时前，在册 %d 件，待吸收 0" % (age_h, len(files)), []
 
 # ---------------- C102 建图范围分级守护（2026-12-19）----------------
 @check("C102", "建图范围必须分级且受控：每个载体声明 graph_scope（relations/full/none）＋ 全文级载体数不超上限（防悄悄扩回全文建图）",
