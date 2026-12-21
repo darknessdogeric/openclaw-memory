@@ -1063,3 +1063,20 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **Gap 5（把 R-FETCH-01 从规则变成代码路径）—— 已落地**：`toolbox/fetch.py`（**降级链：RustXNG 本地通道 → 直连 HTTPS**）＋每次取数记台账（用了哪一路／成功否／耗时／字节数）→ `output/fetch/ledger.jsonl`，`--stats` 出汇总
 
 **新增规则 R-FETCH-06 / R-FETCH-07**（`~/self-improving/rules_外部取数通道_v1.0_2026-12-21.md`）：**R-FETCH-06 持久性验证必须跨 ≥30 分钟、两个以上会话、期间不 kill 父会话**（今天我 9 分钟就下「持久」结论，被自己打脸）｜**R-FETCH-07 CLI 报状态库归属错时先查残留锁：读 pid → 验存活 → 死了就备份后删 → 重试对比报错**（删锁后报错不变即证明闸门不是锁）
+
+## ★ 2026-12-21 RustXNG v2.3 缺口收口（5 个缺口全有结论 ＋ 再更正两处过度概括）
+
+**★ 更正三、四（我又一次以样本否定一整类）**：v2.2 写「中文站 502」「维基要剔除」—— **过度概括**。实测：**www.gov.cn 用 RustXNG 抓取成功（3,953 字）**；只有 **Wikipedia 整域**真的 502；且**直连降级把维基（en 584 KB）与 gov.cn（65.7 KB）都拿到了** → **「维基要剔除」不成立**。
+
+**5 个缺口结论**：
+① **MCP**：根因＝**网关进程仍持有状态库**（残留锁已排除：五个多月的 `openclaw.sqlite.cron-authority.lock`、pid 11184 已死、备份删除后**报错一字未变**）→ 解法＝`gateway {action:"restart"}`；docs 已确认 `mcp.servers` 形态正确（trendradar 同形且能加载）
+② **中文站/Wikipedia**：**关闭** —— gov.cn RustXNG ✅、Wikipedia RustXNG ❌ 但直连 ✅ → **降级链兜住**
+③ **/crawl**：**关闭** —— 端点可用（example.com → 200，含 pages/depth）；rust-lang.org 的 502 属**站点策略**，非端点缺陷；`/map` 亦 200
+④ **Python SSL**：**关闭** —— certifi 实际早就装了（是我误判环境缺 CA）→ fetch.py 用 `ssl.create_default_context(cafile=certifi.where())`
+⑤ **R-FETCH-01 落成代码路径**：**关闭** —— `toolbox/fetch.py`（RustXNG 优先 → 直连降级 ＋ 逐次台账 `output/fetch/ledger.jsonl` ＋ `--stats`）；**实测台账：rustxng 3 败 → direct 3 成（平均 1,225 ms）**
+
+**★ 今天同类错误共 5 次**（C06 断言崩了当噪音／raw_content 空判 PDF 没接通／9 分钟判持久／残留锁当根因／Wikipedia 样本当中文站通病）→ **R-FETCH-02（验输出看内容）与 R-FETCH-03（边界逐项实测）就是从这 5 次里长出来的**。
+
+**交付件终稿**：`D:\产业发展部\数智化\RustXNG评估\05_RustXNG评估与用法建议_v2.3_缺口收口终稿.md`｜**唯一日常入口**：`python toolbox/fetch.py --url/--search/--research/--stats`
+
+---
