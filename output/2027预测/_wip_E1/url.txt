@@ -1,0 +1,2 @@
+URL: name
+FETCH_ERROR: unknown url type: 'name'
