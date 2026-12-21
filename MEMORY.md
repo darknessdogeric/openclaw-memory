@@ -1025,3 +1025,13 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **交付件**：D:/产业发展部/数智化/RustXNG评估/（v1.0 装前评估稿 ＋ **v2.0 实测定稿** ＋ 索引）｜**落点**：C:/Users/ericz/tools/rustxng/｜toolbox/rx_fetch.py
 
 ---
+
+## ★ 2026-12-21 RustXNG v2.1 修正（引擎全清单 ＋ 常驻说法更正 ＋ Poppler 与自启）
+
+**更正一条我说错的话**：v2.0 写「常驻服务 31–44 MB」**不准确** —— 实测**该服务不跨我的 exec 会话存活**（两次被杀：Start-Process 与 Popen 起的都随会话结束消失 → /healthz 连接被拒）。**持久路径只有两条**：① **MCP stdio**（OpenClaw 每会话自拉，已实测全通）② **开机自启**（启动文件夹 RustXNG.cmd，用户级无需管理员；schtasks /Create 被拒 Access denied）。
+
+**38 引擎全清单（实测抽取，通用搜索引擎 0 个，结论坐实）**：artic／arxiv／crates.io／crossref／dailymotion／**e-gov laws（法规）**／europepmc／github／hackernews／hex／iconify／mdn／mixcloud／mwmbl／npm／open_meteo／openstreetmap／openverse／packagist／photon／repology／rubygems／semantic scholar／stack overflow／wiby／维基族 13 个 → **全是公开 API 或特定垂直库**；**通用搜索引擎 0 个**（google/bing/brave/ddg/mojeek/startpage/yandex/baidu/sogou 全无）。**→ 结论完全坐实：替代不了通用搜索；但法规／学术／地图气象／维基／开发文档这几类正覆盖行业研判取数需求。**
+
+**本轮新增配套（已落地）**：① **Poppler 26.09.0**（oschwartz10612/poppler-windows，41.7 MB）→ 落位 `C:/Users/ericz/tools/poppler-bin/`（**143 文件含 131 DLL —— exe 单独拷会缺 DLL 跑不起来，踩过**）→ `pdftotext -v` 通过、已入用户 PATH ② 开机自启脚本（启动文件夹 RustXNG.cmd）。
+
+**仍未解决**：① **RustXNG 抽 PDF 的 raw_content 仍 0 字**（Poppler 装了但 RustXNG 侧没接上，可能需显式指定路径）② 中文站 502 ③ `openclaw mcp probe/reload/list` 仍被 state ownership 挡住（**非配置问题**，待网关重载后自动接管）④ Python 直连 arxiv 遇 SSL 证书链缺签发者。
