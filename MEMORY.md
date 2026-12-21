@@ -1034,7 +1034,7 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 **本轮新增配套（已落地）**：① **Poppler 26.09.0**（oschwartz10612/poppler-windows，41.7 MB）→ 落位 `C:/Users/ericz/tools/poppler-bin/`（**143 文件含 131 DLL —— exe 单独拷会缺 DLL 跑不起来，踩过**）→ `pdftotext -v` 通过、已入用户 PATH ② 开机自启脚本（启动文件夹 RustXNG.cmd）。
 
-**仍未解决**：① **RustXNG 抽 PDF 的 raw_content 仍 0 字**（Poppler 装了但 RustXNG 侧没接上，可能需显式指定路径）② 中文站 502 ③ `openclaw mcp probe/reload/list` 仍被 state ownership 挡住（**非配置问题**，待网关重载后自动接管）④ Python 直连 arxiv 遇 SSL 证书链缺签发者。
+**仍未解决（本段已由下方 v2.2 更正，PDF 一项作废）**：① ~~RustXNG 抽 PDF 的 raw_content 仍 0 字~~ → **已证伪：PDF 文本在 `markdown` 字段，实测 arxiv 论文 4,001 字正文，Poppler 生效** ② 中文站 502 ③ `openclaw mcp probe/reload/list` 仍被 state ownership 挡住（**非配置问题**，待网关重载后自动接管）④ Python 直连 arxiv 遇 SSL 证书链缺签发者。
 
 ## ★ 2026-12-21 RustXNG v2.2 终稿（含两条更正）＋ 外部取数通道规则 v1.0
 
