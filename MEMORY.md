@@ -275,17 +275,17 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **规则**: R26-R33
 # MEMORY.md - 长期记忆
 
-## ★ 当前状态指针（as-of 2026-12-19）
+## ★ 当前状态指针（as-of 2026-12-21）
 
 > 下方历史段落里的**数字是当时的快照，不代表现在**。本指针是现状唯一入口，超过 30 天未更新则断言 C75 报错。
 
 | 项 | 现状 |
 |---|---|
-| 自检断言 | **101** 条（toolbox/selfcheck.py 内 @check 计数） |
+| 自检断言 | **102** 条（toolbox/selfcheck.py 内 @check 计数） |
 | 技能 | **124** 个含 SKILL.md（技能目录共 131 个） |
 | 规则 | 标题级 **87** 条（self-improving/rules.md） |
-| 知识库（18 个载体 / 共 **9605** 件） | 见下方 KB 注册表 |
-| KB · 安逸集团知识库主库 | **2863** 件（正本，`anyi-ops-kb`） |
+| 知识库（19 个载体 / 共 **9668** 件） | 见下方 KB 注册表 |
+| KB · 安逸集团知识库主库 | **2912** 件（正本，`anyi-ops-kb`） |
 | KB · 酒店知识体系根（四层架构：行业通用 / 集团 / 单店 / 业务产品线） | **57** 件（正本，`Hotel-Industry-KB`） |
 | KB · 酒店行业职能知识（九大职能） | **28** 件（历史，`knowledge/hotel-industry`） |
 | KB · 酒店运营标准（SOP 骨架） | **26** 件（历史，`knowledge/hotel-standards`） |
@@ -296,11 +296,12 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 | KB · 玩家图谱（关系型资产 · 第一类） | **2** 件（正本，`relations/玩家图谱`） |
 | KB · 酒店行业专题研究（案例库 ＋ 存量改造方法论） | **57** 件（正本，`memory/hotel-industry`） |
 | KB · 联营方档案（关系型资产 · 需求侧） | **1** 件（正本，`relations/联营方`） |
+| KB · Trae 工作区导入件（外部产出归档区） | **11** 件（归档，`trae-outputs`） |
 | KB · 闲置空间台账（关系型资产 · 供给侧） | **1** 件（正本，`relations/闲置空间`） |
 | KB · 酒店行业中文早期笔记（2 件） | **2** 件（历史，`memory/酒店行业`） |
 | KB · Obsidian 发布库（对外可见层） | **3022** 件（归档，`obsidian-vault`） |
 | KB · knowledge 容器（三个历史子库的父目录） | **72** 件（工作区，`knowledge`） |
-| KB · memory 顶层主题知识库（单文件）与 memory/hotel/ 子库 | **1832** 件（历史，`memory`） |
+| KB · memory 顶层主题知识库（单文件）与 memory/hotel/ 子库 | **1835** 件（历史，`memory`） |
 | KB · memory/hotel/ 子库（酒店行业 v7 专题库） | **38** 件（历史，`memory/hotel`） |
 | KB · OpenClaw 运行时知识目录 | **2** 件（工作区，`.openclaw/knowledge`） |
 | KB 注册表 | `toolbox/kb_registry.py`（唯一权威清单；`--scan` 可查漂移与副本差异） |

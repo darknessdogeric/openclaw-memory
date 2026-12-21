@@ -183,11 +183,11 @@ REGISTRY = [
         "graph_scope": "none",   # relations=关系型资产（自动建图并受 2h SLA 守）｜full=全文载体（**不再自动重建**，按需）｜none=不建图
         "graph_policy": "whole",   # 整个目录建一个分图
         "path": "trae-outputs",
-        "role": "canonical",
+        "role": "archive",
         "layer": "外部",
         "title": "Trae 工作区导入件（外部产出归档区）",
         "scope": "Trae IDE 工作区（D:/treaworkspace）产出的知识类 md 导入件，一律带 source / as_of / 未定版标注；由 toolbox/trae_sync.py 自动入库",
-        "note": "2026-12-21 建：Trae→B166ER 同步管线的接收端。导入件一律标「未定版」，不得作为定版依据；交付类（docx/png/pdf）只出归档建议，不自动搬 —— 归档位置是后果性决策，交人裁决。",
+        "note": "2026-12-21 建：Trae→B166ER 同步管线的接收端。导入件一律标「未定版」，不得作为定版依据；交付类（docx/png/pdf）只出归档建议，不自动搬 —— 归档位置是后果性决策，交人裁决。role=archive 而非 canonical：① 源在 Trae 工作区（我只读那边），此处是只读副本；② 按 2026-12-19 决策「全文建图停止，只对 relations 级建图」，本载体不建图 —— 若标 canonical 会与断言 C90「正本载体必须有分图」冲突，且等于把全文建图悄悄扩回来。",
     },
     {
         "id": "relations-idle-space",
