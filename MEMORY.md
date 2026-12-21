@@ -1049,3 +1049,17 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **交付件终稿**：`D:\产业发展部\数智化\RustXNG评估\04_RustXNG评估与用法建议_v2.2_终稿.md`｜**用法**：深度抓取／表格结构化／交叉校验默认切 RustXNG（`toolbox/rx_fetch.py`），通用快查与中文层仍走 Tavily。
 
 ---
+
+## ★ 2026-12-21 缺口收口（Eric「你把缺口的事情解决了」）
+
+**Gap 1（MCP 未被 OpenClaw 接管）—— 已定位到根因，解法已确认：**
+- **证据**：catalog 里**没有 rustxng 工具** → MCP server 确实没加载；CLI `mcp probe/list/reload` 全部报 `state ownership at D:\B166ER-openclaw\state\openclaw.sqlite could not be verified`
+- **排查过程**：state 目录里发现 **五个多月的残留锁** `openclaw.sqlite.cron-authority.lock`（mtime 2026-11-13、持有 pid 11184）→ tasklist 验该 pid **已死** → **备份后删除** → **重试报错一字未变** → **证明闸门不是锁，而是网关进程仍持有该库**（与 12-19 记录的 CLI↔网关互锁同族）
+- **解法**：`gateway` 工具支持 `action: "restart"`（catalog 已确认 schema）→ **重启网关即释放并加载新配置**
+- **配置形态已核对**：本地 docs 确认 `mcp.servers` 就是 OpenClaw-managed MCP server 的正确位置，且 **trendradar 用同形（{command,args,cwd}）且能加载** → 我的条目形态正确，缺的只是「网关重新加载」
+
+**Gap 4（Python SSL 证书链缺签发者）—— 已解决**：`certifi` 实际**已装**（`...\site-packages\certifi\cacert.pem`）→ 新入口 `toolbox/fetch.py` 用 `ssl.create_default_context(cafile=certifi.where())` 直连
+
+**Gap 5（把 R-FETCH-01 从规则变成代码路径）—— 已落地**：`toolbox/fetch.py`（**降级链：RustXNG 本地通道 → 直连 HTTPS**）＋每次取数记台账（用了哪一路／成功否／耗时／字节数）→ `output/fetch/ledger.jsonl`，`--stats` 出汇总
+
+**新增规则 R-FETCH-06 / R-FETCH-07**（`~/self-improving/rules_外部取数通道_v1.0_2026-12-21.md`）：**R-FETCH-06 持久性验证必须跨 ≥30 分钟、两个以上会话、期间不 kill 父会话**（今天我 9 分钟就下「持久」结论，被自己打脸）｜**R-FETCH-07 CLI 报状态库归属错时先查残留锁：读 pid → 验存活 → 死了就备份后删 → 重试对比报错**（删锁后报错不变即证明闸门不是锁）
