@@ -1035,3 +1035,17 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **本轮新增配套（已落地）**：① **Poppler 26.09.0**（oschwartz10612/poppler-windows，41.7 MB）→ 落位 `C:/Users/ericz/tools/poppler-bin/`（**143 文件含 131 DLL —— exe 单独拷会缺 DLL 跑不起来，踩过**）→ `pdftotext -v` 通过、已入用户 PATH ② 开机自启脚本（启动文件夹 RustXNG.cmd）。
 
 **仍未解决**：① **RustXNG 抽 PDF 的 raw_content 仍 0 字**（Poppler 装了但 RustXNG 侧没接上，可能需显式指定路径）② 中文站 502 ③ `openclaw mcp probe/reload/list` 仍被 state ownership 挡住（**非配置问题**，待网关重载后自动接管）④ Python 直连 arxiv 遇 SSL 证书链缺签发者。
+
+## ★ 2026-12-21 RustXNG v2.2 终稿（含两条更正）＋ 外部取数通道规则 v1.0
+
+**★ 更正一（我上一条结论错了）**：v2.1 写「PDF raw_content 0 字 → Poppler 没接上、未解决」—— **错**。官方 CONTENT-API 明确：**PDF 的抽取文本放在 `markdown` 字段**（`raw_content` 对 PDF 按设计就是空）。实测 **arxiv 论文 → `markdown` = 4,001 字真实正文**（Attention Is All You Need，media_type=pdf）→ **PDF 抽取一直是好的，Poppler 生效**。**教训：验输出要看内容，不能看某字段是否非空**（已写成 R-FETCH-02）。
+
+**★ 更正二**：**Wikipedia 是整域不可抓**（zh.wikipedia 与 en.wikipedia 均 502），不只是中文维基 → **可用来源清单要剔掉维基族 13 个引擎**。
+
+**其余实测结论**：`/extract` 可用（records[{id,fields:{text},source,path}]）｜`/research` depth=2 → 124.8 KB 带 evidence（独立信源标志）｜`/crawl` 502（对 scrape 成功的站也 502，未深查）｜**官方 `--help` 把 full 档标注为「private use only」→ 国资背景不可用于组织业务**，这给我「不启用 full」提供了官方背书。
+
+**★ 新增外部取数通道规则 v1.0**（`~/self-improving/rules_外部取数通道_v1.0_2026-12-21.md`，5 条）：R-FETCH-01 多路降级不得单通道依赖｜**R-FETCH-02 验输出要看内容不看字段非空**（我今天判错的那次）｜R-FETCH-03 能力边界实测成清单不照文档推断｜R-FETCH-04 第三方组件装后验依赖完整（Poppler 只拷 exe 会缺 DLL 静默失败）｜R-FETCH-05 进程型工具的持久性要跨会话实测。
+
+**交付件终稿**：`D:\产业发展部\数智化\RustXNG评估\04_RustXNG评估与用法建议_v2.2_终稿.md`｜**用法**：深度抓取／表格结构化／交叉校验默认切 RustXNG（`toolbox/rx_fetch.py`），通用快查与中文层仍走 Tavily。
+
+---
