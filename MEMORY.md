@@ -989,3 +989,23 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **★ 顺带查明**：Trae 工作区那份 `临空锦江宾馆_*_v2` ＝ 我 KB 里 v3/v4 的**底稿** → **C40 那 5 件「正式件含更正叙述」很可能是我在 Trae 底稿上改口径时把「口径修正」叙述写进了正式件本身**（待处置）。
 
 ---
+
+## ★ 2026-12-21 RustXNG 评估（自建搜索/抓取层的候选）
+
+> **触发**：Eric「https://github.com/RustXNG/RustXNG 评估一下这个，看看怎么用」
+
+**底牌（实测）**：`RustXNG/RustXNG`｜组织账号 RustXNG｜**v1.2.0**｜**AGPL-3.0**｜**1,492 stars／112 forks／open issues 仅 2**｜**建仓 2026-10-18（仅两个月）**｜最近推送 2026-12-20｜Rust。
+**定位**：SearXNG 的 Rust 重写 —— 单二进制同时给 HTTP API／Web UI／MCP，**不需 API key、不需外部索引**；端点含 `/search`（JSON/CSV/RSS/HTML）、`/scrape`（Markdown＋links＋**fingerprint**）、`/crawl`（守 robots.txt）、`/map`（sitemap）、`/extract`（JSON-LD/表格→结构化记录）、`/research`（**evidence：独立信源数／引语／冲突项**，SSE/NDJSON）、`/mcp`（4 个只读工具）。安全设计：目标与每跳重定向禁落非公网 IP、遵 robots.txt（RFC 9309）、MCP 只读同次 search 的 URL、页面文本标为不可信外部数据。
+
+**★ 三 profile 的合规边界（最重要）**：**standard**＝许可已确认的来源集（公开 API 类：OpenAlex／Crossref／Semantic Scholar／arXiv／Wikipedia／GitHub／npm／crates.io／Openverse／OSM／Open-Meteo ＋ 浏览器式 UA；官方 CI 有 `tools/check_provider_policy.py` 校验）｜**clean**＝纯本地索引，**搜索不调外部 provider**｜**full**＝追加「未确认·受限条款」来源 ＋ 付费 Exa（官方明示**不视为与 standard 同等许可**）。
+**三条硬限制**：① Mojeek 条款 §3(5) 禁未经许可的自动访问与 scraping，Bing 受微软条款约束（**选 Full 不等于获得许诺**）② **Bing Search API 已于 2025-08-11 退役** → 只能 HTML 解析 ③ 限速 crates.io/Repology/Packagist/Wiby/Mwmbl 1,100ms、arXiv/Openverse 3,100ms。
+
+**我的判断（结论）**：**它不是 Tavily 的完全替代品**（通用网页搜索靠 scraping，有条款与封号风险）—— 它补的是**「外部取数层」**：本地 Markdown 抓取 ＋ 表格结构化 ＋ 带证据与冲突项的交叉校验，正好接上「多供应商并行取数、按类目交叉校验」与「每次动作全网搜索汲取」两条方法论。**成熟度风险**：建仓仅两个月 → 按「评估件」而非「基础设施」对待。
+
+**本机实测**：无 cargo／无 rustc／无 docker（wsl 有）｜内存 31.7 GB（可用 10.8）｜端口 29483 空闲｜无既有 SearXNG → **唯一省事路径＝官方 release 的 Windows 二进制 ＋ 校验 .sha256 ＋ 绑 127.0.0.1 ＋ stdio 接 MCP**。
+**额外依赖**：PDF 抽取需 Poppler(pdftotext)；扫描件需 OCR；JS 页需 Firefox renderer。**部署后必须实测 `/search` 能出结果**（`/readyz` 在无可用来源时返 503，`/healthz` 只看进程活）。
+
+**交付件**：`D:\产业发展部\数智化\RustXNG评估\01_RustXNG评估与用法建议_v1.0.md` ＋ `00_RustXNG评估_文件索引.md`（**未安装、未运行**）
+**待 Eric 裁决**：① 是否执行 L1 评估跑（下载 Windows 二进制并跑 10 问对照 Tavily 的测试设计已写在交付件第七节）② 通过后是否接成 OpenClaw MCP ③ Tavily 充值是否随之降档（建议降档不取消，两者互补）④ AGPL-3.0 内部自用边界是否走法务口径
+
+---
