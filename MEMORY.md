@@ -1009,3 +1009,19 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **待 Eric 裁决**：① 是否执行 L1 评估跑（下载 Windows 二进制并跑 10 问对照 Tavily 的测试设计已写在交付件第七节）② 通过后是否接成 OpenClaw MCP ③ Tavily 充值是否随之降档（建议降档不取消，两者互补）④ AGPL-3.0 内部自用边界是否走法务口径
 
 ---
+
+## ★ 2026-12-21 RustXNG 已安装并接成 MCP（定位按实测收窄）
+
+> **Eric 裁决**：「1、是。2、是。3、你自己决定。4、不需要。」
+
+**已执行（非计划）**：官方 Windows 二进制 rustxng-v1.2.0-x86_64-pc-windows-msvc.exe（28.32 MB）→ **sha256 对官方旁证校验通过** → 起服务（127.0.0.1:29483，standard 档，日志 RustXNG 1.2.0 engines=38，常驻 31–44 MB，只绑本机）→ **写入 openclaw.json 的 mcp.servers.rustxng（先备份 openclaw.json.bak-20261221-125724，再以 JSON 结构插入＋原子替换）** → **stdio 直连实测全通**（initialize → serverInfo rustxng 1.2.0；instructions 明示 Profile: standard. External engines: 38; local indexes: none；tools/list → **4 个只读工具** search／read_page／scrape_page／research）→ 写助手 toolbox/rx_fetch.py（py_compile 通过 ＋ 实抓成功）。
+
+**★ 实测收窄后的定位（关键）**：**它不是通用搜索替代品，是「结构化抓取 ＋ 交叉校验」层** —— standard 档 **38 个引擎里零个通用搜索引擎**（google/bing/brave/ddg/mojeek/startpage/yandex/baidu/sogou 全无）。实测：/search 英文与中文通用词有命中但**全来自 mwmbl 独立小索引**；**具体公司名「安逸酒店集团」0 命中**；/scrape 英文站 **3,726 字 markdown ＋ 16 links ＋ fingerprint** ✅，**中文站 zh.wikipedia → 502** ❌；/research depth=2 → **124.8 KB 含 evidence**（sources 带 independent 标志）✅。
+
+**★ Tavily 决策（我自决）**：**维持充值，不降档** —— ① 它替代不了通用搜索（中文具体查询 0 命中）② 中文站点抓取 502 ③ 要补广度必须进条款风险区（Mojeek 禁未授权 scraping、Bing Search API 已退役）→ 国资背景不宜。**但把「深度抓取／表格结构化／交叉校验」默认切到 RustXNG（零边际成本）→ 省的是调用量，不是档位。**
+
+**遗留**：① openclaw mcp probe 报 state ownership … could not be verified（**网关在跑、CLI 需独占状态库**，与 12-19 记录的 CLI↔网关互锁同族；**非配置问题**，stdio 直连已验证通过）② 中文站 502 未解 ③ PDF 抽取需 Poppler（未装）④ 常驻服务无开机自启（MCP stdio 不依赖它）⑤ **仓库建仓仅两个月 → 按评估件常态运行，回退成本极低（删配置项＋停进程即可）**。
+
+**交付件**：D:/产业发展部/数智化/RustXNG评估/（v1.0 装前评估稿 ＋ **v2.0 实测定稿** ＋ 索引）｜**落点**：C:/Users/ericz/tools/rustxng/｜toolbox/rx_fetch.py
+
+---
