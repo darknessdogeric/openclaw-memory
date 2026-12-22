@@ -1,0 +1,1509 @@
+{
+ "created": "2026-12-22",
+ "total_urls": 192,
+ "domains": 91,
+ "sources": [
+  {
+   "id": "RES01",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e309caaf07409461\">>>\nSour",
+   "domain": "sgpjbg.com",
+   "url": "https://sgpjbg.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 28,
+   "sample_urls": [
+    "https://www.sgpjbg.com/searchtag/27641478.html",
+    "https://www.sgpjbg.com/searchtag/27656579.html",
+    "https://www.sgpjbg.com/searchtag/27436424.html"
+   ]
+  },
+  {
+   "id": "RES02",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"42f6e9373ce4ffb9\">>>\nSour",
+   "domain": "sgpjbg.com.cn",
+   "url": "https://sgpjbg.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 12,
+   "sample_urls": [
+    "https://www.sgpjbg.com.cn/searchtag/27441295.html",
+    "https://www.sgpjbg.com.cn/searchtag/25811794.html",
+    "https://www.sgpjbg.com.cn/searchtag/25814161.html"
+   ]
+  },
+  {
+   "id": "RES03",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"1b64177607948f8c\">>>\nSour",
+   "domain": "wingontravel.com",
+   "url": "https://wingontravel.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 7,
+   "sample_urls": [
+    "https://www.wingontravel.com/hotel/detail?CheckInDate=2026-03-28&CheckOutDate=2026-03-29&HotelID=114024972&Person=1&Room=1&tab=comment",
+    "https://www.wingontravel.com/hotel/detail?CheckInDate=2026-12-11&CheckOutDate=2026-12-12&HotelID=132615530&Person=1&display=exavg",
+    "https://www.wingontravel.com/hotel/detail-weiyuan-21077-31403288/huangxiaowu-hotel/"
+   ]
+  },
+  {
+   "id": "RES04",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e862cf5eb36999e9\">>>\nSour",
+   "domain": "news.qq.com",
+   "url": "https://news.qq.com/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 6,
+   "sample_urls": [
+    "https://news.qq.com/rain/a/20260809A06VCC00",
+    "https://news.qq.com/rain/a/20260807A0G82L00",
+    "https://news.qq.com/rain/a/20261125A06PED00"
+   ]
+  },
+  {
+   "id": "RES05",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"121d252420838869\">>>\nSour",
+   "domain": "tw.trip.com",
+   "url": "https://tw.trip.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 6,
+   "sample_urls": [
+    "https://tw.trip.com/hotels/ya-an-yucheng-district/hotels-c3277l1136s2/",
+    "https://tw.trip.com/hotels/ya-an-yucheng-district/hotels-c3277l1136s4",
+    "https://tw.trip.com/travel-guide/destination/dazhu-3138/"
+   ]
+  },
+  {
+   "id": "RES06",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"96376b27e5899d42\">>>\nSour",
+   "domain": "toutiao.com",
+   "url": "https://toutiao.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 5,
+   "sample_urls": [
+    "https://www.toutiao.com/a7716132931374170662",
+    "https://www.toutiao.com/article/7590215008395526690/",
+    "https://www.toutiao.com/article/7592084043336843811/"
+   ]
+  },
+  {
+   "id": "RES07",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"295d34076d39fe22\">>>\nSour",
+   "domain": "hk.trip.com",
+   "url": "https://hk.trip.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 5,
+   "sample_urls": [
+    "https://hk.trip.com/hotels/ya-an-hotels-list-3277/location1136/",
+    "https://hk.trip.com/moments/poi-city-136002826",
+    "https://hk.trip.com/moments/nanjiang-3109-stay-50"
+   ]
+  },
+  {
+   "id": "RES08",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f8dfd3d331e2390b\">>>\nSour",
+   "domain": "hotels.ctrip.com",
+   "url": "https://hotels.ctrip.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 5,
+   "sample_urls": [
+    "https://hotels.ctrip.com/hotel/91447051.html",
+    "https://hotels.ctrip.com/international/110652807.html",
+    "https://hotels.ctrip.com/international/81087645.html"
+   ]
+  },
+  {
+   "id": "RES09",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"af8d0ef29d37ee0f\">>>\nSour",
+   "domain": "hotel.eztravel.com.tw",
+   "url": "https://hotel.eztravel.com.tw/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 5,
+   "sample_urls": [
+    "https://hotel.eztravel.com.tw/detail-bazhong-21980-6299767/%5Bobject%20Object%5D",
+    "https://hotel.eztravel.com.tw/detail-dazhu-21952-133417879/dazhu-yujianxi-hotel",
+    "https://hotel.eztravel.com.tw/detail-dazhu-21952-136061832/cheermay-hotel-dazhou-dazhu"
+   ]
+  },
+  {
+   "id": "RES10",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c775afd1f359cc96\">>>\nSour",
+   "domain": "shangpu99.com",
+   "url": "https://shangpu99.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 4,
+   "sample_urls": [
+    "https://www.shangpu99.com/newsdetail/id/37504.html",
+    "https://www.shangpu99.com/newsdetail/id/37274.html",
+    "https://www.shangpu99.com/newsdetail/id/37786.html"
+   ]
+  },
+  {
+   "id": "RES11",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"4222ba10fb77380d\">>>\nSour",
+   "domain": "thepaper.cn",
+   "url": "https://thepaper.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 4,
+   "sample_urls": [
+    "https://www.thepaper.cn/newsDetail_forward_34280327",
+    "https://www.thepaper.cn/newsDetail_forward_34280100",
+    "https://www.thepaper.cn/newsDetail_forward_34708453"
+   ]
+  },
+  {
+   "id": "RES12",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"93e8312e3b20a9c6\">>>\nSour",
+   "domain": "cbgc.scol.com.cn",
+   "url": "https://cbgc.scol.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 4,
+   "sample_urls": [
+    "https://cbgc.scol.com.cn/news/7270524",
+    "https://cbgc.scol.com.cn/news/8093247",
+    "https://cbgc.scol.com.cn/news/7557323"
+   ]
+  },
+  {
+   "id": "RES13",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"108acc9fec3e187a\">>>\nSour",
+   "domain": "news.sohu.com",
+   "url": "https://news.sohu.com/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 3,
+   "sample_urls": [
+    "https://news.sohu.com/a/1094778871_121161648",
+    "https://news.sohu.com/a/1065891052_100116740",
+    "https://news.sohu.com/a/1102760259_120357701"
+   ]
+  },
+  {
+   "id": "RES14",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"71e10a18e7afda00\">>>\nSour",
+   "domain": "m.toutiao.com",
+   "url": "https://m.toutiao.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 3,
+   "sample_urls": [
+    "https://m.toutiao.com/article/7677181764170859010",
+    "https://m.toutiao.com/article/7696477235145867830",
+    "https://m.toutiao.com/article/7657162685393469967"
+   ]
+  },
+  {
+   "id": "RES15",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"50f8528bab491374\">>>\nSour",
+   "domain": "travelnews.qunar.com",
+   "url": "https://travelnews.qunar.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 3,
+   "sample_urls": [
+    "https://travelnews.qunar.com/hotel/ziyang_1448",
+    "https://travelnews.qunar.com/guide/city/guangwu-mountain-november-2026",
+    "https://travelnews.qunar.com/hotel/leshan_11761/detail"
+   ]
+  },
+  {
+   "id": "RES16",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e6b7b8a4a5b3e6b5\">>>\nSour",
+   "domain": "chinatravelnews.com",
+   "url": "https://chinatravelnews.com/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.chinatravelnews.com/article/191113/",
+    "https://www.chinatravelnews.com/article/191113"
+   ]
+  },
+  {
+   "id": "RES17",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"5189e0b09c926941\">>>\nSour",
+   "domain": "ttgchina.com",
+   "url": "https://ttgchina.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://ttgchina.com/2026/08/11/2026%e4%b8%ad%e5%9b%bd%e6%96%b0%e5%bc%80%e4%b8%9a%e9%85%92%e5%ba%97%e9%80%be1100%e5%ae%b6-%e5%93%81%e7%89%8c%e8%bd%ac%e6%8d%a2%e8%a7%84%e6%a8%a1%e5%86%8d%e5%88%9b%e6%96%b0%e9%ab%98",
+    "https://ttgchina.com/2026/02/11/%E4%B8%AD%E5%9B%BD%E9%85%92%E5%BA%97%E5%BC%80%E5%8F%91%E8%BD%AC%E5%90%91%E5%AD%98%E9%87%8F%E7%84%95%E6%96%B0-%E4%B8%AD%E9%AB%98%E7%AB%AF%E4%B8%8E%E9%AB%98%E7%AB%AF%E5%8D%A0%E6%AF%94%E8%B6%85%E5%85%AD/"
+   ]
+  },
+  {
+   "id": "RES18",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"b367451c88e3ebad\">>>\nSour",
+   "domain": "workercn.cn",
+   "url": "https://workercn.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.workercn.cn/c/2026-04-01/8769845.shtml",
+    "https://www.workercn.cn/c/2026-10-13/8913994.shtml"
+   ]
+  },
+  {
+   "id": "RES19",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c08e6b49c15f1f6b\">>>\nSour",
+   "domain": "m.fenganju.com",
+   "url": "https://m.fenganju.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "http://m.fenganju.com/tr/article-detail-29076.html",
+    "http://m.fenganju.com/sl/article-detail-29925.html"
+   ]
+  },
+  {
+   "id": "RES20",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"d1a69d527f3df9be\">>>\nSour",
+   "domain": "caifuhao.eastmoney.com",
+   "url": "https://caifuhao.eastmoney.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://caifuhao.eastmoney.com/news/20260626150503726545510",
+    "https://caifuhao.eastmoney.com/news/20261026134103884767600"
+   ]
+  },
+  {
+   "id": "RES21",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e76300bdbea041cc\">>>\nSour",
+   "domain": "wlt.sc.gov.cn",
+   "url": "https://wlt.sc.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://wlt.sc.gov.cn/scwlt/hydt/2026/3/6/0e3601e0f8d7486b9e8fb215e3a4240a.shtml",
+    "https://wlt.sc.gov.cn/scwlt/hydt/2026/5/3/e0c338db5ba84136be0b87ae3f143753.shtml"
+   ]
+  },
+  {
+   "id": "RES22",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"dffc6d6c0cbdb284\">>>\nSour",
+   "domain": "jilu.china.com.cn",
+   "url": "https://jilu.china.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://jilu.china.com.cn/2026-11/17/content_43503470.htm",
+    "https://jilu.china.com.cn/2026-05/06/content_43419607.htm"
+   ]
+  },
+  {
+   "id": "RES23",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"6798d968802f23ac\">>>\nSour",
+   "domain": "sctv.com",
+   "url": "https://sctv.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.sctv.com/news/2051964177506942978",
+    "https://www.sctv.com/news/2132826545510993922"
+   ]
+  },
+  {
+   "id": "RES24",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"d247a755e1775d52\">>>\nSour",
+   "domain": "scjjrb.cn",
+   "url": "https://scjjrb.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.scjjrb.cn/2026/08/11/99470836.html",
+    "https://www.scjjrb.cn/2026/10/09/wap_99475283.html"
+   ]
+  },
+  {
+   "id": "RES25",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f88256e4f31b743f\">>>\nSour",
+   "domain": "xichang.gov.cn",
+   "url": "https://xichang.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.xichang.gov.cn/jrxc_15841/202611/t20261103_3032475.html",
+    "https://xichang.gov.cn/jrxc_15841/202604/t20260415_2967302.html"
+   ]
+  },
+  {
+   "id": "RES26",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"99c138d90506cb2b\">>>\nSour",
+   "domain": "hotels.corporatetravel.ctrip.com",
+   "url": "https://hotels.corporatetravel.ctrip.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://hotels.corporatetravel.ctrip.com/hotel/136658105.html",
+    "https://hotels.corporatetravel.ctrip.com/hotel/90186801.html"
+   ]
+  },
+  {
+   "id": "RES27",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"8d2e8b80d75a8294\">>>\nSour",
+   "domain": "ziyang.gov.cn",
+   "url": "https://ziyang.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://ziyang.gov.cn/zysrmzf/zsxm/pc/content/content_2061717388469641216.html",
+    "https://ziyang.gov.cn/zysrmzf/zxwyta/pc/content/content_2076584340277096448.html"
+   ]
+  },
+  {
+   "id": "RES28",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"978d8881d5298ae0\">>>\nSour",
+   "domain": "epaper.scdaily.cn",
+   "url": "https://epaper.scdaily.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://epaper.scdaily.cn/shtml/scrb/20260306/1072688.html",
+    "https://epaper.scdaily.cn/shtml/scrb/20260508/1078203.html"
+   ]
+  },
+  {
+   "id": "RES29",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"07eced7c3f917c6f\">>>\nSour",
+   "domain": "cnqc.gov.cn",
+   "url": "https://cnqc.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://cnqc.gov.cn/New/Detail/20261217084732112.html",
+    "https://cnqc.gov.cn/govop/show/20260911160117105.html"
+   ]
+  },
+  {
+   "id": "RES30",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c68f1f56e0f3b9ff\">>>\nSour",
+   "domain": "163.com",
+   "url": "https://163.com/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.163.com/dy/article/L9AI4GQD0552JI1P.html",
+    "https://www.163.com/dy/article/LEBMFLN10524CMD3.html"
+   ]
+  },
+  {
+   "id": "RES31",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"3634782232931bf0\">>>\nSour",
+   "domain": "zhidiantu.com",
+   "url": "https://zhidiantu.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 2,
+   "sample_urls": [
+    "https://www.zhidiantu.com/newsdetail/id/2008098.html",
+    "https://www.zhidiantu.com/newsdetail/id/2006685.html"
+   ]
+  },
+  {
+   "id": "RES32",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"826fa7dca00aa85b\">>>\nSour",
+   "domain": "mct.gov.cn",
+   "url": "https://mct.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://mct.gov.cn/whzx/zsdw/zglyyjy/202604/t20260401_965250.html"
+   ]
+  },
+  {
+   "id": "RES33",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"63d370a320e88718\">>>\nSour",
+   "domain": "finance.people.com.cn",
+   "url": "https://finance.people.com.cn/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://finance.people.com.cn/BIG5/n1/2026/1101/c1004-40825298.html"
+   ]
+  },
+  {
+   "id": "RES34",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"a18fe340b9a522b2\">>>\nSour",
+   "domain": "news.youth.cn",
+   "url": "https://news.youth.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://news.youth.cn/gn/202611/t20261101_16943235.htm"
+   ]
+  },
+  {
+   "id": "RES35",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"b49a4bc106189e61\">>>\nSour",
+   "domain": "m.sgpjbg.com.cn",
+   "url": "https://m.sgpjbg.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.sgpjbg.com.cn/labelsyh/zhongguojiudianshichangjingqidiaochabaogao2026q4.html"
+   ]
+  },
+  {
+   "id": "RES36",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e70072db165db7d5\">>>\nSour",
+   "domain": "fxbaogao.com",
+   "url": "https://fxbaogao.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.fxbaogao.com/detail/5811717"
+   ]
+  },
+  {
+   "id": "RES37",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"db54c302633cbae4\">>>\nSour",
+   "domain": "scpublic.cn",
+   "url": "https://scpublic.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.scpublic.cn/news/getNewsDatail?id=884039"
+   ]
+  },
+  {
+   "id": "RES38",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"382a225dd4242e44\">>>\nSour",
+   "domain": "stcn.com",
+   "url": "https://stcn.com/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.stcn.com/article/detail/4224830.html"
+   ]
+  },
+  {
+   "id": "RES39",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"0721246cfca910a1\">>>\nSour",
+   "domain": "gmt8press.com",
+   "url": "https://gmt8press.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://gmt8press.com/flash/detail/1561987"
+   ]
+  },
+  {
+   "id": "RES40",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"bb42e8e7db3cdb31\">>>\nSour",
+   "domain": "huanqiu.com",
+   "url": "https://huanqiu.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.huanqiu.com/article/4USzXtuVoPu"
+   ]
+  },
+  {
+   "id": "RES41",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"8723c1d05029cebc\">>>\nSour",
+   "domain": "zhunaqu.com",
+   "url": "https://zhunaqu.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.zhunaqu.com/beijing/article/18690"
+   ]
+  },
+  {
+   "id": "RES42",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"e30586f8369642c8\">>>\nSour",
+   "domain": "baike.baidu.com",
+   "url": "https://baike.baidu.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://baike.baidu.com/item/%E9%85%92%E5%BA%97%E5%8D%95%E6%88%BF%E9%80%A0%E4%BB%B7/69271364"
+   ]
+  },
+  {
+   "id": "RES43",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"81f9c9144d2a71d6\">>>\nSour",
+   "domain": "jinnanghotel.com",
+   "url": "https://jinnanghotel.com/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.jinnanghotel.com/newsdetail/id/10010.html"
+   ]
+  },
+  {
+   "id": "RES44",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"2e1e63e6ff40dc7f\">>>\nSour",
+   "domain": "sc.gov.cn",
+   "url": "https://sc.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.sc.gov.cn/scszfgb/1402/2642/2645/202604/MIT114291.shtml"
+   ]
+  },
+  {
+   "id": "RES45",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"5d44fef8408c6535\">>>\nSour",
+   "domain": "stocknews.scol.com.cn",
+   "url": "https://stocknews.scol.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://stocknews.scol.com.cn/shtml/jrtzb/20261117/1094529.html"
+   ]
+  },
+  {
+   "id": "RES46",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"61ac8365a4870a55\">>>\nSour",
+   "domain": "cinic.org.cn",
+   "url": "https://cinic.org.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://cinic.org.cn/xy/sc/1626198.html"
+   ]
+  },
+  {
+   "id": "RES47",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"1fd1ab77c5733f03\">>>\nSour",
+   "domain": "swt.sc.gov.cn",
+   "url": "https://swt.sc.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://swt.sc.gov.cn/sccom/dtsl/2026/11/17/4a060fa9bfe340fb91cc2a44c6ec517e.shtml"
+   ]
+  },
+  {
+   "id": "RES48",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f236824c2adb863e\">>>\nSour",
+   "domain": "chinanews.com.cn",
+   "url": "https://chinanews.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.chinanews.com.cn/cj/2026/11-23/10736372.shtml"
+   ]
+  },
+  {
+   "id": "RES49",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f6ed63b2c14db374\">>>\nSour",
+   "domain": "xinwen.bjd.com.cn",
+   "url": "https://xinwen.bjd.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://xinwen.bjd.com.cn/content/s6b030a16e4b039a8e2f3ec61.html"
+   ]
+  },
+  {
+   "id": "RES50",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"57eafbaf3170b6fa\">>>\nSour",
+   "domain": "m.chinanews.com",
+   "url": "https://m.chinanews.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.chinanews.com/wap/detail/cht/zw/10742544.shtml"
+   ]
+  },
+  {
+   "id": "RES51",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"132bfcca1472e1e8\">>>\nSour",
+   "domain": "ce.cn",
+   "url": "https://ce.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261204_3319570.shtml"
+   ]
+  },
+  {
+   "id": "RES52",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"fea08c512d691749\">>>\nSour",
+   "domain": "egsea.com",
+   "url": "https://egsea.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.egsea.com/news/detail?id=2319374"
+   ]
+  },
+  {
+   "id": "RES53",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"100a843f41f9791c\">>>\nSour",
+   "domain": "yzrbepaper.nbyztv.cn",
+   "url": "https://yzrbepaper.nbyztv.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "http://yzrbepaper.nbyztv.cn/html/2026-11/30/content_145140_4060785.htm"
+   ]
+  },
+  {
+   "id": "RES54",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"6fd37e3e62c7d4d2\">>>\nSour",
+   "domain": "cnpiw.cn",
+   "url": "https://cnpiw.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.cnpiw.cn/m/view.php?aid=39791"
+   ]
+  },
+  {
+   "id": "RES55",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"39522f452c6ecd55\">>>\nSour",
+   "domain": "cimx-beijing.com",
+   "url": "https://cimx-beijing.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.cimx-beijing.com/why-china-why-now"
+   ]
+  },
+  {
+   "id": "RES56",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"d7bdc8063b459840\">>>\nSour",
+   "domain": "nbyznews.cn",
+   "url": "https://nbyznews.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "http://www.nbyznews.cn/zddoc/202611/t20261127_7856013.shtml"
+   ]
+  },
+  {
+   "id": "RES57",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"0946ac14151d753a\">>>\nSour",
+   "domain": "finance.sina.com.cn",
+   "url": "https://finance.sina.com.cn/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://finance.sina.com.cn/cj/2026-11-20/doc-inizkize7215337.shtml"
+   ]
+  },
+  {
+   "id": "RES58",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f515bf14f486c177\">>>\nSour",
+   "domain": "m.meadin.com",
+   "url": "https://m.meadin.com/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.meadin.com/293651.html"
+   ]
+  },
+  {
+   "id": "RES59",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"aaad1fdb83a1719f\">>>\nSour",
+   "domain": "cbnweek.com",
+   "url": "https://cbnweek.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.cbnweek.com/article_detail/34977"
+   ]
+  },
+  {
+   "id": "RES60",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"4c357cdcdf21eaca\">>>\nSour",
+   "domain": "m.chinairn.com",
+   "url": "https://m.chinairn.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.chinairn.com/news/20261110/173122937.shtml"
+   ]
+  },
+  {
+   "id": "RES61",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"290dabc260b088d1\">>>\nSour",
+   "domain": "m.e23.cn",
+   "url": "https://m.e23.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.e23.cn/caijing/2026-12-09/2026C0900265.html"
+   ]
+  },
+  {
+   "id": "RES62",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"fbd4a5eccf188933\">>>\nSour",
+   "domain": "m.caijing.com.cn",
+   "url": "https://m.caijing.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.caijing.com.cn/article/202609/442287"
+   ]
+  },
+  {
+   "id": "RES63",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"5da37247c63e89fa\">>>\nSour",
+   "domain": "nfnews.com",
+   "url": "https://nfnews.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.nfnews.com/content/46NdzxlAym.html"
+   ]
+  },
+  {
+   "id": "RES64",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c2ceea60f1971b08\">>>\nSour",
+   "domain": "cncaprc.gov.cn",
+   "url": "https://cncaprc.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://cncaprc.gov.cn/xwszyw/772125.jhtml"
+   ]
+  },
+  {
+   "id": "RES65",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"1965197193937929\">>>\nSour",
+   "domain": "czt.xinjiang.gov.cn",
+   "url": "https://czt.xinjiang.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://czt.xinjiang.gov.cn/xjczt/c115019/202607/17d2d45ca9e548659fa373ed565969be.shtml"
+   ]
+  },
+  {
+   "id": "RES66",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f085a8053be08abf\">>>\nSour",
+   "domain": "wlt.xizang.gov.cn",
+   "url": "https://wlt.xizang.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://wlt.xizang.gov.cn/zwgk_69/zcfg/bmgz/202607/t20260708_549148.html"
+   ]
+  },
+  {
+   "id": "RES67",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"7f267096ee7e354e\">>>\nSour",
+   "domain": "m.cntour.cn",
+   "url": "https://m.cntour.cn/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "http://m.cntour.cn/h-nd-4561.html"
+   ]
+  },
+  {
+   "id": "RES68",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"8fc4ac66f748cf16\">>>\nSour",
+   "domain": "scsjb.cn",
+   "url": "https://scsjb.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.scsjb.cn/news/53163"
+   ]
+  },
+  {
+   "id": "RES69",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"6dc84439943023c2\">>>\nSour",
+   "domain": "abazhou.gov.cn",
+   "url": "https://abazhou.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://abazhou.gov.cn/abazhou/c101960/202610/51e978dd4a88471dba815bdfac66ee47.shtml"
+   ]
+  },
+  {
+   "id": "RES70",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"096cda09f44ba6fd\">>>\nSour",
+   "domain": "sclyxw.com",
+   "url": "https://sclyxw.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://sclyxw.com/contents/20260217/9527.html"
+   ]
+  },
+  {
+   "id": "RES71",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"68c42949625d4620\">>>\nSour",
+   "domain": "lsz.gov.cn",
+   "url": "https://lsz.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.lsz.gov.cn/jrls/lsyw/202608/t20260807_3007897.html"
+   ]
+  },
+  {
+   "id": "RES72",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"2bb9674ddd7b43ad\">>>\nSour",
+   "domain": "m-epaper.scjjrb.cn",
+   "url": "https://m-epaper.scjjrb.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m-epaper.scjjrb.cn/index.php/home/article/index/appkey/192/date/2026-09-30/page/1805034/aid/10003351.html"
+   ]
+  },
+  {
+   "id": "RES73",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c5e9e94797da5f3d\">>>\nSour",
+   "domain": "yanjiang.gov.cn",
+   "url": "https://yanjiang.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.yanjiang.gov.cn/yjqrmzf/zxwyta/pc/content/content_2072946704580800512.html"
+   ]
+  },
+  {
+   "id": "RES74",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"f355bbb2c0ac3c23\">>>\nSour",
+   "domain": "shunqing.gov.cn",
+   "url": "https://shunqing.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://shunqing.gov.cn/zwgk/zdlygk/ggwhfw/t_2364700.html"
+   ]
+  },
+  {
+   "id": "RES75",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"7c02c01b65b7a6e6\">>>\nSour",
+   "domain": "nanchong.gov.cn",
+   "url": "https://nanchong.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.nanchong.gov.cn/zwgk/wgk/glgk/zfjd_4883/lysc_4890/202607/t20260703_2344605.html"
+   ]
+  },
+  {
+   "id": "RES76",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"a17efd57e74bf04f\">>>\nSour",
+   "domain": "neijiangpeace.gov.cn",
+   "url": "https://neijiangpeace.gov.cn/",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.neijiangpeace.gov.cn/njfx/20260901/3069005.html"
+   ]
+  },
+  {
+   "id": "RES77",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"67cbf2cfcc216d57\">>>\nSour",
+   "domain": "woyts.com",
+   "url": "https://woyts.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "http://www.woyts.com/gt/1756.html"
+   ]
+  },
+  {
+   "id": "RES78",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"2cfe22bad1d6bc4f\">>>\nSour",
+   "domain": "cqrb.cn",
+   "url": "https://cqrb.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://cqrb.cn/wusheng/2026-05-02/2655366_pc.html"
+   ]
+  },
+  {
+   "id": "RES79",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"5977bff306b0bd0f\">>>\nSour",
+   "domain": "epaper.cqrb.cn",
+   "url": "https://epaper.cqrb.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://epaper.cqrb.cn/paper/cqrb/202605/05/content_523252.html"
+   ]
+  },
+  {
+   "id": "RES80",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"986a7e3651201559\">>>\nSour",
+   "domain": "scjjrb.com",
+   "url": "https://scjjrb.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.scjjrb.com/2026/05/02/99463020.html"
+   ]
+  },
+  {
+   "id": "RES81",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"5c18c68feab82934\">>>\nSour",
+   "domain": "big5.china.com.cn",
+   "url": "https://big5.china.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://big5.china.com.cn/gate/big5/iot.china.com.cn/content/2026-01/04/content_43326260.shtml"
+   ]
+  },
+  {
+   "id": "RES82",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"318f74233e632daf\">>>\nSour",
+   "domain": "m.weibo.cn",
+   "url": "https://m.weibo.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.weibo.cn/status/5250302808167039"
+   ]
+  },
+  {
+   "id": "RES83",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"604ce69fdf3a8c7e\">>>\nSour",
+   "domain": "m.163.com",
+   "url": "https://m.163.com/",
+   "group": "主流媒体与统计",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://m.163.com/dy/article/KIHJK5GG0538462H.html"
+   ]
+  },
+  {
+   "id": "RES84",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"70fc4e98192962ce\">>>\nSour",
+   "domain": "canouan.mandarinorientals.cn",
+   "url": "https://canouan.mandarinorientals.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://canouan.mandarinorientals.cn/big5/newsdetail-826217.html"
+   ]
+  },
+  {
+   "id": "RES85",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"daeffeecd232df69\">>>\nSour",
+   "domain": "quanjijd.cn",
+   "url": "https://quanjijd.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.quanjijd.cn/article_view_816512.html"
+   ]
+  },
+  {
+   "id": "RES86",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"a0cc244e5dc65cf8\">>>\nSour",
+   "domain": "expedia.com.tw",
+   "url": "https://expedia.com.tw/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.expedia.com.tw/Ebian-County.dx3000390034"
+   ]
+  },
+  {
+   "id": "RES87",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"cd0e24a9d97e0c9a\">>>\nSour",
+   "domain": "baike.tz1288.com",
+   "url": "https://baike.tz1288.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://baike.tz1288.com/wiki/article-gwrk-2873197.html"
+   ]
+  },
+  {
+   "id": "RES88",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"c6005d73804a70c6\">>>\nSour",
+   "domain": "ly.com",
+   "url": "https://ly.com/",
+   "group": "行业与OTA读数",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.ly.com/hotel/hoteldetail?hotelId=93463205"
+   ]
+  },
+  {
+   "id": "RES89",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"7710bcc44762ff32\">>>\nSour",
+   "domain": "jywl.cnjiayu.com.cn",
+   "url": "https://jywl.cnjiayu.com.cn/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "http://jywl.cnjiayu.com.cn/hyzx/article-kkyo-24653474.html"
+   ]
+  },
+  {
+   "id": "RES90",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"bad99c638e416233\">>>\nSour",
+   "domain": "lukelvyou.com",
+   "url": "https://lukelvyou.com/",
+   "group": "行业媒体",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.lukelvyou.com/tour/39.html"
+   ]
+  },
+  {
+   "id": "RES91",
+   "name": "\n<<<EXTERNAL_UNTRUSTED_CONTENT id=\"837c899a712a4c19\">>>\nSour",
+   "domain": "sfccn.com",
+   "url": "https://sfccn.com/",
+   "group": "其他公开来源",
+   "free": "免费",
+   "decision": "区域画像与全国趋势取证",
+   "cadence": "季度",
+   "method": "搜索摘要仅作线索，须回原文核验",
+   "status": "待实测",
+   "hits": 1,
+   "sample_urls": [
+    "https://www.sfccn.com/2026/8-10/5MMDE0NzNfMjIwNDM5Mg.html"
+   ]
+  }
+ ]
+}
