@@ -66,7 +66,12 @@ FORBIDDEN = [
              '华美达',
              '锦著蓉城',
              '锦著太古里',
+             '华龙',
+             '蒙顶山假日',
              ]
+
+WS_RULES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), '_project_to_region.json')
+PROJECT_TO_REGION = json.load(open(WS_RULES_PATH, encoding='utf-8'))
 
 DELETE_CHAPTER_KEYS = ['十五、全量底册', '十七、2027季度路线图', '附录A｜106项摸排底册', '十一、', '十二、', '十三、', '十四、', '二十一、']
 DELETE_SECTION_PATTERNS = [r'^##\s*9\.4\b', r'^##\s*8\.4\b', r'^##\s*16\.1\b', r'^##\s*16\.2\b', r'^##\s*16\.3\b',
@@ -246,6 +251,27 @@ def scrub_lines(text):
     return NL.join(out), dropped, neutralized
 
 
+def apply_project_to_region(text):
+    hits = []
+    cfg = PROJECT_TO_REGION
+    for old, new in cfg.get('literal', []):
+        if old in text:
+            text = text.replace(old, new)
+            hits.append(old[:34])
+    for pat, rep in cfg.get('regex', []):
+        try:
+            n = len(re.findall(pat, text))
+        except Exception:
+            continue
+        if n:
+            text = re.sub(pat, rep, text)
+            hits.append('[regex] ' + pat[:22] + ' x' + str(n))
+    for old, new in cfg.get('simple_replace', []):
+        if old in text:
+            text = text.replace(old, new)
+            hits.append(old[:34])
+    return text, hits
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--in', dest='src', required=True)
@@ -282,6 +308,8 @@ def main():
     for ti, body in other:
         parts.append(body)
     out = NL.join(parts)
+    out, p2r = apply_project_to_region(out)
+    print('项目级→区域级改写 ' + str(len(p2r)) + ' 处')
     out, nfix = fix_region_titles(out)
     out, ncol = drop_group_columns(out)
     out, ncite = neutralize_cite_rows(out)

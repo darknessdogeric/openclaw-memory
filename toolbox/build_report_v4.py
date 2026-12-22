@@ -70,6 +70,8 @@ FORBIDDEN = [
              '华美达',
              '锦著蓉城',
              '锦著太古里',
+             '华龙',
+             '蒙顶山假日',
              ]
 
 NEW_CHAPTERS = [
@@ -107,7 +109,7 @@ def title_of(ch):
 NEUTRALIZE = {
  '安逸': '某集团', '本集团': '该集团', '锦著': '某品牌', '锦苑': '某品牌',
  '花园宾馆': '某品牌', '美庐': '某品牌', '华美达': '某品牌', '总府': '某品牌',
- '锦著蓉城': '某品牌', '锦著太古里': '某品牌', '星云酒店': '某品牌', '颐悦': '某品牌',
+ '锦著蓉城': '某品牌', '锦著太古里': '某品牌', '华龙': '存量物业', '蒙顶山假日': '某茶旅度假酒店', '星云酒店': '某品牌', '颐悦': '某品牌',
 }
 
 
@@ -271,6 +273,17 @@ def main():
     # 章节内段落替换（研报级重写的两级章节）
     if SECTION_REPLACE:
         out = NL.join(replace_sections(out.split(NL), SECTION_REPLACE))
+    # 个案条款行级清洗：按区域层边界移除单个项目的投资条款
+    def _clean_case_terms(txt):
+        pats = []
+        pats.append((re.compile('兜底[^、）]*?以上[、，]?'), ''))
+        pats.append((re.compile('轻改单房[^、）]*?元[、，]?'), ''))
+        pats.append((re.compile('大改[0-9]+间单房[^、）]*?以上[、，]?'), ''))
+        pats.append((re.compile('（不得单独设运营主体、流水须走国资对公账户、[）]*'), '（不得单独设运营主体、流水须走国资对公账户）'))
+        for pa, pb in pats:
+            txt = pa.sub(pb, txt)
+        return txt
+    out = _clean_case_terms(out)
     # 格式修复：空表格行删除；缺前导管道的表头补齐
     fixed = []
     for l in out.split(NL):
