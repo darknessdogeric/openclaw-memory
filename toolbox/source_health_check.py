@@ -51,6 +51,21 @@ def latest_year_month(text):
     return best
 
 
+def extract_titles(text):
+    out = []
+    seen = set()
+    for m in re.finditer(r'《[^》]{4,40}》', text):
+        v = m.group(0)
+        if v not in seen:
+            seen.add(v)
+            out.append(v)
+    for m in re.finditer(r'[一-龥]{4,30}(?:通知|办法|条例|意见|决定|规划|方案|公告|细则|批复|指南|标准|通报|公示)', text):
+        v = m.group(0)
+        if v not in seen:
+            seen.add(v)
+            out.append(v)
+    return out[:60]
+
 def check_one(src, timeout):
     url = src['url']
     t0 = datetime.datetime.now()
@@ -60,6 +75,7 @@ def check_one(src, timeout):
     rec['latest_mark'] = ''
     rec['status'] = '未检'
     rec['note'] = ''
+    rec['titles'] = []
     try:
         r = subprocess.run([PYEXE, FETCH, '--url', url, '--timeout', str(timeout)],
                            capture_output=True, timeout=timeout + 30, cwd=WS)
@@ -67,6 +83,7 @@ def check_one(src, timeout):
         rec['bytes'] = len(body)
         plain = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body))
         rec['latest_mark'] = latest_year_month(plain)
+        rec['titles'] = extract_titles(plain)
         if r.returncode == 0 and len(body) > 3000:
             rec['status'] = '可达'
         elif r.returncode == 0 and len(body) > 0:
@@ -146,7 +163,16 @@ def write_report(res, changed, prev_file, started):
     L += ['', '## 三、逐条明细', '', '| id | 名称 | 层级 | 组 | 免费 | 状态 | 字节 | 最新可见年月 | 备注 |', '|---|---|---|---|---|---|---|---|---|']
     for r in res:
         L.append('| ' + r['id'] + ' | ' + r['name'] + ' | ' + r['level'] + ' | ' + r['group'] + ' | ' + r['free'] + ' | ' + r['status'] + ' | ' + str(r['bytes']) + ' | ' + (r['latest_mark'] or '—') + ' | ' + (r['note'] or '')[:60] + ' |')
-    L += ['', '## 四、处置要求', '',
+    L += ['', '## 四、本月新增政策文件标题（仅列政策类信源）', '']
+    for r in res:
+        ts = r.get('titles') or []
+        if ts and ('政策' in r.get('group', '') or '政府' in r.get('group', '')):
+            L.append('**' + r['id'] + ' ' + r['name'] + '**')
+            L.append('')
+            for x in ts[:25]:
+                L.append('- ' + x)
+            L.append('')
+    L += ['', '## 五、处置要求', '',
           '1. **失败项须登记原因并给替代路径**，不允许在体系里留打不开的URL（政策信源体系的既有纪律）。',
           '2. **「可达但内容少」必须人工判一次**：多数是被风控（412）或需交互，不是没有内容。',
           '3. **最新可见年月**若明显滞后于该信源的应有节奏，说明信源仍在但更新停滞，应记为「信源失效」并找替代。',

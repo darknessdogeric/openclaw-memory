@@ -1,0 +1,107 @@
+[
+ {
+  "label": "网络数据安全管理条例",
+  "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+  "ok": true,
+  "bytes": 51126,
+  "title": " 网络数据安全管理条例_信息产业（含电信）_中国政府网 var INFO_FLAG={ channelinfo:\"信息产业（含电信）gc23117554\" } /* 20231023添加无障碍代码 */ .header_toolbar li"
+ },
+ {
+  "label": "商业特许经营管理条例",
+  "url": "https://www.gov.cn/flfg/2007-02/14/content_527299.htm",
+  "ok": true,
+  "bytes": 17504,
+  "title": " 商业特许经营管理条例（国务院令第485号） &#160; 当前位置： 首页 &#62;&#62; 法律法规 &#62;&#62; 行政法规 &#160; 中央政府门户网站 www.gov.cn 2007年02月14日 来源：国务院办公厅 "
+ },
+ {
+  "label": "饭店管理公司管理暂行办法",
+  "url": "https://www.lawyers.org.cn/info/0c43327eaa30423499c7a893247e7c4e",
+  "ok": true,
+  "bytes": 59127,
+  "title": " 酒店投资经营法律实务问答（二） - 专业论文 - 并购与重组专业委员会 - 专业委员会 - 业务研究大厅 - 东方律师网 var _hao = {}; //如需指定统计网址使用以下语句，默认的统计网址为当前页面路径，即：document."
+ },
+ {
+  "label": "人脸识别技术应用安全管理办法",
+  "url": "https://www.cac.gov.cn/2025-03/21/c_1743654684782215.htm",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 404 "
+ },
+ {
+  "label": "数据出境安全管理政策问答",
+  "url": "https://www.cac.gov.cn/2025-10/31/c_1757128007560403.htm",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 404 "
+ },
+ {
+  "label": "人工智能+消费政策意见",
+  "url": "https://www.gov.cn/zhengce/202606/content_7036896.htm",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 404 "
+ },
+ {
+  "label": "四川省十五五规划纲要",
+  "url": "https://www.sc.gov.cn/10462/c103045/2026/4/13/8a8d6b8a2b0b4ba5a2b4e2f9a6c3a1f3a.shtml",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 404 "
+ },
+ {
+  "label": "四川省文旅融合发展决定",
+  "url": "https://www.sc.gov.cn/10462/c103045/2025/6/30/8b2a4e4f0a1c4f2b9d3e5c6a7b8c9d0e.shtml",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 404 "
+ },
+ {
+  "label": "锦江区十五五规划纲要",
+  "url": "https://www.cdjq.gov.cn/",
+  "ok": false,
+  "bytes": 204,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct= "
+ },
+ {
+  "label": "成都文旅局门户",
+  "url": "https://cdwglj.chengdu.gov.cn/",
+  "ok": false,
+  "bytes": 109,
+  "title": "[fetch] ����·��ʧ��: rustxng= | direct=HTTP 412 "
+ },
+ {
+  "label": "住建部门户",
+  "url": "https://www.mohurd.gov.cn/",
+  "ok": true,
+  "bytes": 65578,
+  "title": " 中华人民共和国住房和城乡建设部 window.location.href = '/isLowVersionBrowser.html' 2026年世界城市日全球主场活动暨第四届全球可持续发展城市奖（上海奖）颁奖活动将于10月31日至11月2"
+ },
+ {
+  "label": "四川省住建厅",
+  "url": "https://jst.sc.gov.cn/",
+  "ok": true,
+  "bytes": 168059,
+  "title": "﻿ 四川省住房和城乡建设厅 @media screen and (max-width: 800px) { .hideMore { display: none !important; } .tab_tag1 > ul a{ padding:0"
+ },
+ {
+  "label": "四川省人社厅",
+  "url": "https://rst.sc.gov.cn/",
+  "ok": true,
+  "bytes": 137384,
+  "title": " 四川省人力资源和社会保障厅 //判断IE浏览器版本 function judge(){ if(navigator.appName == \"Microsoft Internet Explorer\" && navigator.appVersi"
+ },
+ {
+  "label": "自然资源部",
+  "url": "https://www.mnr.gov.cn/",
+  "ok": true,
+  "bytes": 111217,
+  "title": " 自然资源部门户网站 .con_title a {color:#0A5F9E;} .con_left .swiper-slide{overflow:hidden;} .con_left .swiper-slide img{display: "
+ },
+ {
+  "label": "生态环境部",
+  "url": "https://www.mee.gov.cn/",
+  "ok": true,
+  "bytes": 180267,
+  "title": " 中华人民共和国生态环境部 var localName = 'waterData' var localData = JSON.parse( localStorage.getItem(localName) ) || [] var limitT"
+ }
+]

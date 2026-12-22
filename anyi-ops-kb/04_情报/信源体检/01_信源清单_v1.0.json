@@ -1,5 +1,5 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "date": "2026-12-22",
  "owner": "安逸酒店集团产业发展部",
  "policy": "免费优先；标注收费的暂不接入；粒度为域名或稳定栏目，深链由体检脚本定期发现并回填",
@@ -19,12 +19,12 @@
   "资产与交易"
  ],
  "counts": {
-  "total": 116,
-  "free": 103,
+  "total": 120,
+  "free": 107,
   "partial": 11,
   "paid_excluded": 2,
-  "tested": 36,
-  "pending": 76
+  "tested": 43,
+  "pending": 73
  },
  "sources": [
   {
@@ -125,7 +125,7 @@
   },
   {
    "id": "GOV09",
-   "name": "住建部·政策入口",
+   "name": "住建部门户",
    "url": "https://www.mohurd.gov.cn/",
    "level": "国家",
    "group": "政策与政府",
@@ -133,11 +133,11 @@
    "decision": "建筑用途、消防、改造审批口径",
    "cadence": "随时",
    "method": "旧路径404，须重新定位",
-   "status": "已实测-路径失效"
+   "status": "已实测"
   },
   {
    "id": "GOV10",
-   "name": "生态环境部·政策",
+   "name": "生态环境部门户",
    "url": "https://www.mee.gov.cn/",
    "level": "国家",
    "group": "政策与政府",
@@ -145,11 +145,11 @@
    "decision": "康养项目环保与取水口径",
    "cadence": "随时",
    "method": "待定位栏目",
-   "status": "待实测"
+   "status": "已实测"
   },
   {
    "id": "GOV11",
-   "name": "自然资源部·政策",
+   "name": "自然资源部门户",
    "url": "https://www.mnr.gov.cn/",
    "level": "国家",
    "group": "政策与政府",
@@ -157,7 +157,7 @@
    "decision": "土地出让、用途变更",
    "cadence": "随时",
    "method": "待定位栏目",
-   "status": "待实测"
+   "status": "已实测"
   },
   {
    "id": "GOV12",
@@ -221,7 +221,7 @@
   },
   {
    "id": "GOV17",
-   "name": "四川省人社厅",
+   "name": "四川省人社厅门户",
    "url": "https://rst.sc.gov.cn/",
    "level": "省",
    "group": "政策与政府",
@@ -229,7 +229,7 @@
    "decision": "工资指导价位、社保缴费基数",
    "cadence": "年度",
    "method": "待定位栏目",
-   "status": "待实测"
+   "status": "已实测"
   },
   {
    "id": "GOV18",
@@ -1418,6 +1418,54 @@
    "cadence": "年度",
    "method": "待定位",
    "status": "待实测"
+  },
+  {
+   "id": "GOV26",
+   "name": "网络数据安全管理条例原文",
+   "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+   "level": "国家",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "会员与数据合规（790号令第二十二条与第五章）",
+   "cadence": "随时",
+   "method": "原文可读，已逐字摘录",
+   "status": "已实测"
+  },
+  {
+   "id": "GOV27",
+   "name": "商业特许经营管理条例原文",
+   "url": "https://www.gov.cn/flfg/2007-02/14/content_527299.htm",
+   "level": "国家",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "特许经营两店一年与15日备案（485号令）",
+   "cadence": "随时",
+   "method": "原文可读，已逐字摘录",
+   "status": "已实测"
+  },
+  {
+   "id": "GOV28",
+   "name": "饭店管理公司管理暂行办法（引述页）",
+   "url": "https://www.lawyers.org.cn/info/0c43327eaa30423499c7a893247e7c4e",
+   "level": "全国",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "饭店管理公司四类经营方式",
+   "cadence": "1993年",
+   "method": "引述文本，办法原文待取",
+   "status": "已实测"
+  },
+  {
+   "id": "GOV29",
+   "name": "四川省住房和城乡建设厅",
+   "url": "https://jst.sc.gov.cn/",
+   "level": "省",
+   "group": "政策与政府",
+   "free": "免费",
+   "decision": "建筑用途、消防与改造审批口径",
+   "cadence": "随时",
+   "method": "门户可达",
+   "status": "已实测"
   }
  ]
 }
