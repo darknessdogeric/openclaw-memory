@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "file": "2027年酒店行业全景分析预测_行业版_v2.2.md",
+  "chars": 182110,
+  "lines": 3531,
+  "date": "2026-12-22"
+ },
+ "judgment": {
+  "total": 10,
+  "with_conf_and_falsify": 10,
+  "complete_5req": 10,
+  "detail": [
+   {
+    "id": "J1",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J2",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J3",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J4",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J5",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J6",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J7",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J8",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J9",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   },
+   {
+    "id": "J10",
+    "exists": true,
+    "has_conf": true,
+    "has_falsify": true,
+    "has_counter": true,
+    "has_asof": true,
+    "has_evidence": true,
+    "has_mech": true
+   }
+  ]
+ },
+ "data": {
+  "citations_used": 257,
+  "citations_defined": 257,
+  "broken": 0,
+  "asof_marks": 50,
+  "source_rows": 133,
+  "rows_AB": 82,
+  "rows_C": 9,
+  "rows_unverified": 33
+ },
+ "derivation": {
+  "mech_mentions": 13,
+  "sensitivity": true,
+  "sensitivity_vars": 16,
+  "selfcheck": true,
+  "counter_evidence": 24,
+  "framework": true,
+  "evidence_grade": true,
+  "six_class": true
+ },
+ "coverage": {
+  "region_profiles": 18,
+  "micro_markets": 9,
+  "samples_total": 46,
+  "samples_selected": 46,
+  "samples_auto_unreviewed": 40,
+  "collection_records": 0
+ },
+ "mechanism": {
+  "resampling_tool": true,
+  "build_chain": true,
+  "source_health": true,
+  "policy_cards": true,
+  "backtest_ready": true,
+  "match_check": true,
+  "monthly_report": true
+ },
+ "gaps": {
+  "p0_total": 3,
+  "p1_total": 4,
+  "closed_guess": [
+   "2026 全年 STR/CoStar 实际值",
+   "公共资源交易中标价样本",
+   "分省 RevPAR 与分城市序列",
+   "2026 全国关店总量与退出结构",
+   "人工成本率基准",
+   "2026 全年星级饭店公报"
+  ]
+ }
+}
