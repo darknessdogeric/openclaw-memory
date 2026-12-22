@@ -11,8 +11,8 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 NL = chr(10)
 D = 'D:/产业发展部/数智化/区域抽样'
 REC = D + '/03_采集记录_v1.0.json'
-REPORT_MD = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.1.md'
-REPORT_MD_FALLBACK = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.0.md'
+REPORT_MD = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.2.md'
+REPORT_MD_FALLBACK = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.1.md'
 
 
 def load(p, default=None):

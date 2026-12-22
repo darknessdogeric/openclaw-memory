@@ -1,0 +1,161 @@
+# STR 分类法 ＋ 中国星级评定 · 查证证据
+
+## ST1 ｜ STR hotel classification chain scale 2025 luxury upper upscale upscale upper midscale midscale lower midscale economy extended stay definition
+
+- <<<EXTERNAL_UNTRUSTED_CONTENT id="97fd3f92d4d90412">>> Source: Web Search --- Chain scale The Hospitality Newsletter
+  - https://www.thehospitalitynewsletter.com/glossary/chain-scale
+
+## ST2 ｜ STR 酒店 分类 规模 档次 经济型 中端 高端 豪华 划分 标准 口径
+
+- STR等级说明 史密斯旅游研究(Smith Travel Research,简称STR)是一家专门从事酒店研究的咨询公司,主要向酒店提供市场供给、需求分析数据报告等,国内基本上所有的国际酒店集团都会使用STR的服务,以下是STR对酒店市场品牌等级的分类: Luxury奢华 Upper Upscale超高端 Upscale高端 Upper Mid-scale中档偏上 Mid-scale中档 Economy经济型 以下是目前5大酒店集团的品牌等级分类图,以及其他不属于这5大酒店集团、但为人们熟知的五星级酒店等级
+  - https://www.kczn.com/news/228.html
+- 国家旅游局制定的《旅游饭店星级的划分与评定》(GB/T14308-2010)将酒店分为五星级、四星级、三星级、二星级和一星级 5个等级
+  - http://chinasihan.com/news/cyxw/3518.html
+- 中国饭店协会发布的《2018年中国酒店连锁发展与投资报告》中,将STR Global的等级标准与《旅游饭店星级的划分与评定》(GB/T14308-2010)的等级标准大致进行了对应,高端以上为五星级,高端和中端偏上为四星级,中端为三星级,经济型为二星级及以下,通过对主流分类标准的比较,具体对应关系如下图所示: 资料来源:STR Global、国家旅游局、中国饭店协会 根据STR Global的《术语汇编》,从服务类型将酒店产品分为全服务型(一般为较高星级酒店标准,涵盖服务各个领域)和有限服务型(以住宿为核心业务,只提供住宿和早餐服务即 Bed & Breakfast)两类
+  - http://chinasihan.com/news/cyxw/3518.html
+- STR将酒店细分为6个等级:Luxury(奢华)、Upper Upscale(超高端)、Upscale(高端)、Upper Mid scale(超中端)、Mid scale(中端)、Economy(经济)
+  - https://hznews.hangzhou.com.cn/jingji/content/2024-04/26/content_8721405.htm
+- 其中,“高端”这一级大致对应中国的五星级标准
+  - https://hznews.hangzhou.com.cn/jingji/content/2024-04/26/content_8721405.htm
+- 此外还包括奢华酒店1家、准奢华级酒店3家、豪华五星级酒店9家、高端五星级酒店1家等
+  - https://hznews.hangzhou.com.cn/jingji/content/2024-04/26/content_8721405.htm
+- 经济型(二星级及以下)客房1020.4万间、占54.46%
+  - https://www.sgpjbg.com.cn/searchtag/27331935.html
+- 中档(三星级)421.3万间、占22.48%
+  - https://www.sgpjbg.com.cn/searchtag/27331935.html
+- 高档(四星级)288.6万间、占15.40%
+  - https://www.sgpjbg.com.cn/searchtag/27331935.html
+- 豪华(五星级)143.3万间、占7.65%
+  - https://www.sgpjbg.com.cn/searchtag/27331935.html
+- 又根据国家旅游局的划分,将酒店分为五星级、四星级、三星级、二星级和一星级5个等级
+  - https://free.chinabaogao.com/jiudiancanyin/202007/0H1505R32020.html
+- 通过对主流分类标准的比较,具体对应关系如下所示: 酒店等级划分及服务类型 STR美国价格等级 STR Global酒店等级 国家旅游局(中国饭店协会) STR服务类型 领先的15% 奢华和超高端 奢华连锁 五星级(豪华) 全服务型(一般为较高星级酒店标准,涵盖服务各个领域)
+  - https://free.chinabaogao.com/jiudiancanyin/202007/0H1505R32020.html
+- 随后的15% 超高端连锁 居中的30% 高端及中端偏上 高端连锁 四星级(高端) 中端偏上连锁 靠后的20% 中端及经济型 中端连锁 三星级(中端) 最低的20% 经济型连锁 二、一星级(经济型) 资料来源:STR Global、国家旅游局、中国饭店协会 受益于国家经济发展水平与人民生活消费水平的提高,近年来,我国酒店行业规模持续增长,正逐步走向大规模、高质量的发展时代
+  - https://free.chinabaogao.com/jiudiancanyin/202007/0H1505R32020.html
+
+## ST3 ｜ 中国 星级饭店 评定标准 GB/T 14308-2023 修订 五星级 四星级 三星级 经济型 定义 变化
+
+- GB/T 14308-2023 旅游饭店星级的划分与评定 Classification and Rating of Tourist Hotel Stars GBT14308-2023, GB14308-2023 一、标准制定背景与技术演进 旅游饭店星级评定标准自1993年首次发布以来,历经1997、2003、2010年三次修订,本次为第四次修订
+  - https://m.antpedia.com/standard/1338860815-10.html
+- 二、核心框架对比 新标准维持一星至五星的等级划分,但评定体系更加全面
+  - https://m.antpedia.com/standard/1338860815-10.html
+- 设施设备及其他项目(附录B)采用评分制,三星、四星、五星最低分分别为220分、320分、420分
+  - https://m.antpedia.com/standard/1338860815-10.html
+- 运营质量(附录C)引入宾客网络评价,五星级饭店在前厅、客房、餐饮等部分需纳入网络数据
+  - https://m.antpedia.com/standard/1338860815-10.html
+- 2. 智能化与数字化 标准要求三星级及以上饭店具备网络预订服务,四星级及以上需有独立官方网站或APP
+  - https://m.antpedia.com/standard/1338860815-10.html
+- 大多数三星级饭店处于盈亏平衡点上,部分地区甚至出现了严重亏损
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 4.主要成本控制不佳 5.薪酬偏低,员工流失多 相当多的三星级饭店薪酬还不如经济型饭店,而且也没有建立健全合理的绩效激励机制,导致三星级饭店留不住人才,优秀管理人员和业务骨干大量流失
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 2011年,全国三星级饭店从业人员比2010年减少4.9%,大专以上学历人数比2010年度减少5.34%
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 6.集约化程度低 三星级饭店普遍以单体饭店为主,由业主自己管理,集约化程度低,绝大多数未形成集团化、连锁化、规模化发展
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 7.同质化严重,生存困难,发展缓慢 多数三星级饭店功能小而全,缺乏市场危机意识,没有经营创新,不注重个性化和品牌化发展,严重同质化
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 8.达不到三星级标准而被摘星的饭店数量较多 近三年来,旅游行政主管部门加强了对三星级饭店的监管
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 2011年全国各级星评委共取消三星级饭店286家
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 困境对策 一、首先要对“三星级”标准真正认识和理解
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 一星级是适用性饭店,二星级是经济型饭店,三星级是中档饭店,这三者是有限服务型饭店
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 四星级是高档饭店,五星级是豪华饭店,这两者是完全服务型饭店
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 三星级饭店定位为有限服务饭店,适合大众消费,不是简单意义上的“价格便宜”,也不是单纯减少功能与服务,而是适当减少配套设施要求,为客人提供基本的专业服务,强调饭店住宿的核心功能,关注价格与质量的性价比
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 二三星级饭店发展的潜力巨大,要树立市场信心,抢抓机遇,及早制定和实施发展计划
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 尽管三星级饭店的经营遭遇到了各种困难,但是市场却显示了对优质中档饭店(包括三星级饭店、部分四星级饭店以及达到三四星级标准但未挂牌的饭店)的强烈现实需求
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 相对于提供全方位服务的四、五星级饭店相比,中产阶级已经成为中等价位的三星级饭店潜在目标市场,随着我国新兴的中产阶层消费力持续大幅增长,未来中档饭店的需求量非常巨大
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 1.通过资产重组和结构调整,在市场公平竞争中优胜劣汰 我国三星级饭店投资结构的市场化开放程度较低
+  - https://baike.baidu.com/item/%E4%B8%89%E6%98%9F%E7%BA%A7%E9%85%92%E5%BA%97
+- 大多数三星级饭店对消费者核心需求不关注,陷入低质量、低价格的恶性循环,导致在消费者当中的认知度持续下降,市场绩效表现欠佳
+  - https://baike.baidu.com/item/%e4%b8%89%e6%98%9f%e7%ba%a7%e5%ae%be%e9%a6%86/2161145
+- 面临的主要困境 1.设施设备落后陈旧 大部分三星级饭店因建造较早,或由于资金短缺,未能及时对设施设备进行更新或升级改造,因此相对比较陈 旧,服务设施小而全、档次不高,难以与新建饭店的基本硬件竞争
+  - https://baike.baidu.com/item/%e4%b8%89%e6%98%9f%e7%ba%a7%e5%ae%be%e9%a6%86/2161145
+- 2.粗放式运营管理,专业化程度不高 四五星级饭店和经济型饭店管理人员基本实行职业经理人制度,管理人员职业化程度很高,而三星级饭店管理人员普遍为半职业化或非职业化,管理未能实现规范化、标准化,整体管理和服务水平较低
+  - https://baike.baidu.com/item/%e4%b8%89%e6%98%9f%e7%ba%a7%e5%ae%be%e9%a6%86/2161145
+- 3.经济效益偏低 多年来,我国物价持续上涨,饭店业的原料成本、能耗、人工费用一直在大幅增加,而全国三星级饭店的平均房价却一直在200元左右徘徊,仅与经济型饭店的房价相当,北京、上海等一线城市则在350元左右浮动
+  - https://baike.baidu.com/item/%e4%b8%89%e6%98%9f%e7%ba%a7%e5%ae%be%e9%a6%86/2161145
+- 困境对策 播报 一、首先要对“三星级”标准真正认识和理解
+  - https://baike.baidu.com/item/%e4%b8%89%e6%98%9f%e7%ba%a7%e5%ae%be%e9%a6%86/2161145
+- 《旅游饭店星级的划分与评定》(GB/T 14308-2010),于2010年10月发布,2011年1月开始实施
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- 该酒店由上海华亭集团投资建设,是上海第一家中外合营的涉外五星级酒店
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- 02. 我国现行的酒店星级评定标准 我国现行的酒店星级评定标准是《旅游饭店星级的划分与评定》(GB/T 14308-2023),于2023年11月发布,2024年3月开始实施,详细标准可以在“全国标准信息公共服务平台”官网查看
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- ▲图为北京中国大饭店,于1990年开业,开业以来一直由香格里拉酒店集团(Shangri-La)管理,是我国首批三家“白金五星级旅游饭店”之一
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- 2.星级和标志 旅游饭店星级分为五个级别,由低到高为一星级、二星级、三星级、四星级、五星级
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- 星级标志由长城与五角星图案构成,用星的数量和颜色表示旅游饭店的星级,一颗金色五角星表示一星级,两颗金色五角星表示二星级,三颗金色五角星表示三星级,四颗金色五角星表示四星级,五颗金色五角星表示五星级
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- 广州花园酒店是国内首批三家五星级饭店之一,也是我国首批三家“白金五星级旅游饭店”之一
+  - https://www.baileehotel.com/xingyeyanjiu/682.html
+- [杜政科二级调研员](16:15) ** 旅游星级饭店分为五个级别,从低到高依次为一星级、二星级、三星级、四星级、五星级
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 一颗金色五角星表示一星级,两颗金色五角星表示二星级,三颗金色五角星表示三星级,四颗金色五角星表示四星级,五颗金色五角星表示五星级
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- [主持人](16:17) ** 星级评定权限、流程及对应标准 [杜政科二级调研员](16:18) ** 一般由国家、省、市各级星评委依据新国标进行评定,其中,五星级由国家最终评定,四星级由省级评定,三星级及以下由市级评定
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 如五星级饭店有7大类共74项必备项目,任何一项不达标都不能通过
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 设备设施及其他项目:考核酒店的位置、结构、数量、面积、功能、装修材质、设计、装饰等和其他项目总分630分,最低得分要求:五星不低于420分,四星不低于320分,三星不低于220分
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 考核酒店的管理制度与规范、服务质量、清洁卫生、维护保养等运营质量三、四星级总分525分,五星级600分(含网络分值75分)
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 最低得分率:三星70%,四星80%,五星85%
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- [主持人](16:25) ** 普通百姓能参与星级饭店的评定吗?​ [杜政科二级调研员](16:26) ** 虽然普通老百姓不能直接参与评定过程,但标准星级酒店特别是五星级旅游饭店的运营质量引入了宾客评价机制
+  - https://wlt.fujian.gov.cn/hdjl/zxft/202601/t20260115_7079048.htm
+- 該標準將旅遊飯店分為一星至五星級,其中五星級為最高等級,通過必備項目檢查、設施設備評分和運營質量評價等多維度進行綜合評定
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+- 2023年發布的修訂版本(GB/T 14308-2023)進一步強化服務功能、智慧型化要求及文化推廣,並引入網路評價機制
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+- 基本介紹 標準編號:GB/T 14308-2023 發布日期:2023年11月27日 實施日期:2024年3月1日 主要起草人:侯振剛、李曉勇、李明星等 主管部門:國家市場監督管理總局 星級分類:一星至五星級 標準制定與修訂 該標準最初由國家質檢總局和標準化管理委員會於2010年10月發布(GB/T 14308-2010),2011年1月實施
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+- 2023年修訂版由國家市場監督管理總局(國家標準化管理委員會)於2023年11月27日批准發布(GB/T 14308-2023),自2024年3月1日開始正式實施
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+- 三星級:設備齊全,提供綜合服務設施,服務質量較好
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+- 一星與二星級:設備簡單/一般,滿足基本旅行需求,提供基本服務
+  - https://www.newton.com.tw/wiki/%E6%97%85%E9%81%8A%E9%A3%AF%E5%BA%97%E6%98%9F%E7%B4%9A%E7%9A%84%
+
+## ST4 ｜ STR classification vs star rating comparison chain scale independent not same as China star
+
+- 国内与国外的星级酒店评星标准是否有不异同 旅游参谋小常 摘要 您好,国内酒店星级评定标准和国外不一样
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 根据《中华人民共和国星级酒店评定标准》将酒店按等级标准是以星级划分,分为一星级到五星级5个标准
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 星级以镀金五角星为符号,用一颗五角星表示一星级,两颗五角星表示二星级,三颗五角星表示三星级,四颗五角星表示四星级,五颗五角星表示五星级,五颗白金五角星表示白金五星级
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 简介:根据《中华人民共和国星级酒店评定标准》将酒店按等级标准是以星级划分,分为一星级到五星级5个标准
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 国内外酒店星级评定标准有什么异同? 你这答非所问吧 主要的差异是国内根据官方文件,美国则是根据酒店专业研究机构出具的等级标准来进行划分(没有评定一说)
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 先说说中国的:具体来说,国内的酒店可以依照旅游局出具的《中华人民共和国星级酒店评定标准》,结合酒店具体的硬件配套,来判断处于一星至五星中的哪一个等级
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- 一、二星级由区旅游局评定后报市旅游局备案,三星级由市旅游局评定,四星级由省旅游局评定,五星级由国家旅游局评定,四、五星级酒店星级评定材料报市旅游局递交上级旅游局
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- STR将酒店等级划分为Economy经济型、Mid-Scale中端、Upper Mid-Scale中高端、Upscale高端、Upper Upscale超高端、Luxury奢华,六个等级
+  - https://zhidao.baidu.com/question/1827403738922631788.html
+- ► Luxury(奢华) 对应5星级,如丽兹卡尔顿、华尔道夫、洲际等
+  - http://www.hsy10000.com/news/industry/628.html
+- ► Upper Upscale(超高端) 对应4-5星级,如万丽、希尔顿、凯悦等
+  - http://www.hsy10000.com/news/industry/628.html
+- ► Upscale(高端) 对应3-4星级,如万怡、希尔顿逸林、皇冠假日等
+  - http://www.hsy10000.com/news/industry/628.html
+- ► Economy/Budget(经济型) 对应3星及以下星级,如星程、汉庭等
+  - http://www.hsy10000.com/news/industry/628.html
+- **Luxury(奢华):**万豪旗下的丽兹卡尔顿酒店 **Upper Upscale(超高端):**万豪旗下的万丽酒店 **Upsacle(高端):**万豪集团旗下的万怡酒店 星级:国人最熟悉的酒店等级制度 星级制度无需多说,国人大多非常熟悉
+  - http://www.hsy10000.com/news/industry/628.html
+- 根据国家旅游局制定的《旅游饭店星级的划分与评定》中将酒店分为五星级、四星级、三星级、二星级和一星级5个等级
+  - https://new.qq.com/rain/a/20220923A02XHR00

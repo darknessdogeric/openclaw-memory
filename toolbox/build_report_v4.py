@@ -73,7 +73,7 @@ FORBIDDEN = [
              ]
 
 NEW_CHAPTERS = [
- ('一、研究范围、方法与数据纪律', 'ch01_research_method.md'),
+ ('一、研究范围、方法与数据纪律', ['ch01_research_method.md', 'ch01_6_class.md']),
  ('七、中国酒店业2027三情景预测', 'ch07_scenarios.md'),
  ('九、成都市及所在微市场', ['ch09_chengdu.md', 'ch09_5_micro.md']),
  ('十、覆盖区域市场分析', ''),
