@@ -1,0 +1,2521 @@
+
+
+<!DOCTYPE html>
+<html>
+<head><meta content="text/html; charset=utf-8" http-equiv="Content-Type" /><meta http-equiv="Content-Language" content="zh-cn" /><title>
+	酒店建设投资估算指标-三个皮匠报告-全行业研究报告分享下载平台
+</title>
+    <meta name="KeyWords" content="酒店建设投资估算指标,酒店造价,酒店单房造价,酒店投资成本构成,酒店回报周期" />
+    <meta name="description" content="2025年中国酒店业客房总数1873.6万间，酒店建设单方造价从经济型的2000-3500元/㎡到五星级超10000元/㎡不等。本页聚合合纵酒店顾问、HVS、浩华及中国饭店协会数据深度解读：土地成本占比25%-35%、建安工程费占55%-66%、中端酒店单房造价8-15万元、平均融资成本4.7%。" />
+
+    <link href="https://www.sgpjbg.com/FileUpload/Images/c23c51ee-8e1b-40e1-aa5d-b17b9ce6e7d7.png" rel="shortcut icon" type="image/x-icon" />
+    
+    <link rel="canonical" href="https://www.sgpjbg.com/searchtag/26691896.html" />
+    
+    <meta name="copyright" content="www.sgpjbg.com" />
+    <meta name="applicable-device" content="pc" />
+    <link rel="alternate" media="only screen and (max-width: 640px)" href="https://m.sgpjbg.com/" />
+    
+    <link href="https://cache.sgpjbg.com/css/new/base.css" rel="stylesheet" type="text/css" />
+    <link href="https://cache.sgpjbg.com/css/new/style.css" rel="stylesheet" type="text/css" />
+    <script src="https://cache.sgpjbg.com/sgpjbg/js/jquery.1.91.js"></script>
+    <link href="https://www.sgpjbg.com/FileUpload/Images/c23c51ee-8e1b-40e1-aa5d-b17b9ce6e7d7.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="https://cache.sgpjbg.com/css/new/base.css" rel="stylesheet" type="text/css" />
+    <link href="https://cache.sgpjbg.com/css/new/style.css" rel="stylesheet" type="text/css" />
+    <link href="https://cache.sgpjbg.com/css/BookReport.css" rel="stylesheet" type="text/css" />
+    <link href="https://cache.sgpjbg.com/css/new/listpage.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="https://cache.sgpjbg.com/JS/jquery-1.7.2.min.js"></script>
+    <script type="text/javascript" src="https://cache.sgpjbg.com/JS/Prototype.js"></script>
+    <script type="text/javascript" src="https://cache.sgpjbg.com/JS/slides.banner.js"></script>
+    <script src="https://cache.sgpjbg.com/JS/dialog.js"></script>
+    <link href="https://cache.sgpjbg.com/js/dialog.css" rel="stylesheet" />
+    <link href="https://cache.sgpjbg.com/css/new/slides.css" rel="stylesheet" type="text/css" />
+    <meta name="copyright" content="www.sgpjbg.com" />
+    <meta name="applicable-device" content="pc" />
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/layout.css">
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/css.css">
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/index.css">
+    <script src="https://cache.sgpjbg.com/sgpjbg/js/js.js"></script>
+    <style type="text/css">
+        body {
+            background-color: #F8FBFF;
+        }
+
+        #page-head {
+            background-color: #0F1C41 !important;
+            border-radius: 0px 0px 10px 10px !important;
+        }
+
+        .page-menu.top2 {
+            background-color: rgb(255 255 255 / 0%) !important;
+        }
+
+
+        .toplogindiv1 {
+            background-color: #E9F2FF !important;
+            color: #101A2A !important;
+        }
+
+            .toplogindiv1 a {
+                color: #101A2A !important;
+            }
+    </style>
+
+    <script src="https://cache.sgpjbg.com/JS/dialog.js"></script>
+    <link href="https://cache.sgpjbg.com/js/dialog.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/index_new.css">
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/top.css">
+    <link rel="stylesheet" href="https://cache.sgpjbg.com/sgpjbg/css/UserCoupon.css">
+    <script src="https://cache.sgpjbg.com/sgpjbg/js/js20230107.js"></script>
+    <style>
+        .cssnone {
+            display: none;
+        }
+
+        a.topuser1 {
+            background: initial !important;
+        }
+
+        .headercontentnewlogin2 .nav_vip, .headercontentnewlogin2 .topupload1, .headercontentnewlogin2 .span1 {
+            color: #ffffff !important;
+        }
+    </style>
+    <style type="text/css">
+        #divSeachSelType1 {
+            position: absolute;
+            height: 100%;
+            width: 60px;
+            border: none;
+            background-color: rgb(255 255 255 / 0%);
+            margin-left: 10px;
+            box-shadow: none;
+            text-align: center;
+            outline: none;
+            z-index: 10;
+            top: 0px;
+            line-height: 56px;
+            cursor: pointer;
+        }
+
+        #divSeachSelType2 {
+            display: none;
+            width: 100%;
+            background-color: #ffffff;
+            margin-top: 1px;
+            border: solid 1px #ebebeb;
+        }
+
+            #divSeachSelType2 span {
+                display: table;
+                width: 100%;
+                line-height: 36px;
+            }
+
+                #divSeachSelType2 span:hover {
+                    background-color: #F7F7F7;
+                    color: #5FA7FF;
+                }
+    </style>
+<script defer src="/bt-stats.js?site=66af9ef6-6dd8-43a8-b6ad-fcce7762c427&version1"></script><script defer src="/bt-replay.js?site=66af9ef6-6dd8-43a8-b6ad-fcce7762c427"></script></head>
+<body>
+    
+
+<script src="https://cache.sgpjbg.com/sgpjbg/js/popups.js"></script>
+<script type="text/javascript">
+    function BaseToast(content, timeout) {
+        BaseAlertRemove();
+        jqtoast(content, timeout);
+    }
+    function BaseAlert(content, yesfn) {
+        BaseAlertRemove();
+        jqalert({
+            content: content,
+            click_bg: false,
+            yesfn: yesfn,
+        });
+    }
+    function BaseConfirm(content, yesfn, nofn, yestext, notext) {
+        yestext = yestext == undefined || yestext == "" ? "确定" : yestext;
+        notext = notext == undefined || notext == "" ? "取消" : notext;
+        BaseAlertRemove();
+        jqalert({
+            content: content,
+            yestext: yestext,
+            notext: notext,
+            click_bg: false,
+            yesfn: yesfn,
+            nofn: nofn
+        });
+    }
+    function BaseAlertRemove() {
+        $(".jq-alert").remove();
+        $(".jq-toast").remove();
+    }
+</script>
+
+<style type="text/css">
+    .jq-alert {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-flex-direction: row;
+        flex-direction: row;
+        -webkit-justify-content: center;
+        -webkit-align-items: center;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.3);
+        z-index: 99;
+    }
+
+        .jq-alert .alert {
+            background-color: #fff;
+            width: 15%;
+            height: auto;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+            .jq-alert .alert .title {
+                position: relative;
+                margin: 0;
+                font-size: 0.3rem;
+                height: 0.8rem;
+                line-height: 0.8rem;
+                text-align: center;
+                font-weight: 400;
+                color: rgba(0, 0, 0, 0.8);
+            }
+
+            .jq-alert .alert .content {
+                padding: 2rem 0.3rem;
+                color: rgba(0, 0, 0, 0.6);
+                font-size: 13px;
+                color: rgb(143, 143, 143);
+                line-height: 2rem;
+                text-align: center;
+            }
+
+                .jq-alert .alert .content .prompt {
+                    width: 100%;
+                }
+
+                    .jq-alert .alert .content .prompt .prompt-content {
+                        font-size: 0.28rem;
+                        color: rgba(0, 0, 0, 0.54);
+                    }
+
+                    .jq-alert .alert .content .prompt .prompt-text {
+                        background: 0 0;
+                        border: 0;
+                        outline: 0;
+                        width: 100%;
+                        height: 0.6rem;
+                        box-sizing: border-box;
+                        margin-top: 0.2rem;
+                        background-color: #fff;
+                        border: 1px solid #dcdcdc;
+                        text-indent: 5px;
+                    }
+
+                        .jq-alert .alert .content .prompt .prompt-text:focus {
+                            border: 1px solid #2196f3;
+                            background-color: rgba(33, 150, 243, 0.08);
+                        }
+
+            .jq-alert .alert .fd-btn {
+                position: relative;
+                display: -webkit-box;
+                display: -webkit-flex;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-flex-direction: row;
+                flex-direction: row;
+                -webkit-justify-content: center;
+                -webkit-align-items: center;
+                justify-content: center;
+                align-items: center;
+            }
+
+                .jq-alert .alert .fd-btn:after {
+                    position: absolute;
+                    content: "";
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 1px;
+                    background-color: #f3f3f3;
+                }
+
+                .jq-alert .alert .fd-btn a {
+                    width: 100%;
+                    height: 2rem;
+                    font-size: 0.26rem;
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: center;
+                    color: rgba(0, 0, 0, 0.8);
+                }
+
+                    .jq-alert .alert .fd-btn a.cancel {
+                        position: relative;
+                        color: rgba(0, 0, 0, 0.5);
+                        font-size: 14px;
+                    }
+
+                        .jq-alert .alert .fd-btn a.cancel:after {
+                            content: "";
+                            position: absolute;
+                            top: 0.1rem;
+                            right: 0;
+                            width: 1px;
+                            height: 0.6rem;
+                            background-color: #f3f3f3;
+                        }
+
+                    .jq-alert .alert .fd-btn a.confirm {
+                        color: rgb(42, 42, 42);
+                        font-size: 14px;
+                    }
+
+                        .jq-alert .alert .fd-btn a.confirm:active {
+                            /* background-color: #2196f3;
+    color: #fff; */
+                        } 
+
+    .jq-toast {
+        z-index: 999;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        flex-direction: row;
+        -webkit-flex-direction: row;
+        -ms-flex-direction: row;
+        justify-content: center;
+        -webkit-justify-content: center;
+        align-items: center;
+        -webkit-align-items: center;
+    }
+
+        .jq-toast .toast {
+            max-width: 80%;
+            padding: 0.5rem 0.5rem;
+            background-color: rgba(0, 0, 0, 0.48);
+            color: #fff;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+</style>
+ 
+
+<script>
+    var _hmt = _hmt || [];
+    (function () {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?2f6a6348b312e21238267c6833e7ae57";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+    <header id="page-head">
+        
+        <div id="divChuHaiHeader" style="display: table; width: 100%; float: left; background: linear-gradient(to right, #E0EDFF, #EDEDFC); padding: 5px 0px;">
+            <div style="display: table; margin: 0 auto;">
+                <a href="https://www.sgpjbg.com/outintelligencelist.html" target="_blank" style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/Images/header1.png" style="display: table; float: left; margin-top: 3px; width: 35px;" />
+                    <div style="display: table; float: left; font-size: 12px; color: #17243D; margin-top: 2px; margin-left: 10px;">
+                        出海情报库正式上线，探索全球市场新机遇
+                    </div>
+                    <img src="https://cache.sgpjbg.com/Images/header2.png" style="display: table; float: left; width: 66px; margin-top: 4px; margin-left: 10px;" />
+                </a>
+                <img id="imgChuHaiHeader" src="https://cache.sgpjbg.com/Images/header3.png" style="display: table; float: left; width: 10px; margin-top: 5px; margin-left: 15px; cursor: pointer;" />
+            </div>
+        </div>
+        <script type="text/javascript">
+            $("#imgChuHaiHeader").click(function () {
+                $.ajax({
+                    type: "post",
+                    url: "https://www.sgpjbg.com/sgpjbg/Index.aspx/CloseChuHaiHeader",
+                    data: null,
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (data) {
+                        $("#divChuHaiHeader").hide();
+                    }
+                });
+            });
+        </script>
+        
+        <div class="page-top-info width-full" style="display: none">
+            <div class="container" style="width: max-content !important; min-width: 1200px;">
+                三个皮匠报告—— 严选型全行业研究报告分享下载平台，您的专属行业智库！
+                <div class="right">
+                    欢迎来到三个皮匠报告！
+                    <a href="javascript:void(0);" id="aLogin" class="top-login color-y">登录</a>
+                    <a href="https://www.sgpjbg.com/h-0.html" target="_blank" rel="nofollow">帮助中心</a>
+                </div>
+            </div>
+        </div>
+        <div class="page-menu width-full left">
+            <div class="container" style="width: max-content !important; min-width: 1200px;">
+                <div class="page-logo-pc">
+                    <a href="https://www.sgpjbg.com/">
+                        
+                        <img alt="三个皮匠报告" style="width: 220px; height: 61px;" src="https://cache.sgpjbg.com/sgpjbg/images/logo-b.png">
+                        
+                    </a>
+                </div>
+                <div class="page-nav-pc page-nav-pc1 left">
+                    
+                    <div id="divTanChuangIndex0" style="display: block; float: left; width: 70px; position: relative;">
+                        <a href="https://www.sgpjbg.com/" style="display: block; width: 100%; float: left;">
+                            <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px; position: relative;" class='nav '>
+                                首页
+                                
+                            </div>
+                        </a>
+                        
+                    </div>
+
+                    <div id="divTanChuangCategroy0" style="display: inline-flex; align-items: center; float: left; width: 80px; padding-left: 0px; position: relative;">
+                        <a href="https://www.sgpjbg.com/Search.html?cd=1" style="display: block; width: 100%; float: left; position: relative;">
+                            <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav'>
+                                
+                                <img alt="报告分类" src="https://cache.sgpjbg.com/sgpjbg1/images/menu_icon.png" style="width: 26px; margin-right: 0px; margin-top: 22px;">
+                                
+                                报告
+                            </div>
+                            <span style="display: table; background-color: #2174FF; border-radius: 10px 10px 10px 0px; padding: 1px 5px 1px 4px; color: #ffffff; font-size: 12px; position: absolute; right: 9px; top: 8px;">
+                                <img src="https://cache.sgpjbg.com/Images/header5.png" style="display: table; float: left; width: 13px; margin-top: 2px;" />
+                                搜最新
+                            </span>
+                        </a>
+                        
+                    </div>
+
+                    <div style="display: inline-flex; align-items: center; float: left; font-size: 16px; height: 70px; line-height: 70px; cursor: pointer; position: relative; margin-left: 10px; margin-right: 0px;">
+                        <div onclick="location.href = 'https://www.sgpjbg.com/yanbaokulist.html';" class="menu" style="margin-left: 0px;">
+                            
+                            <div style="position: relative; display: table; float: left; height: initial; line-height: initial; margin-top: -1px; width: 70px; margin-left: 10px; text-align: center;">
+                                研报中心
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    
+
+<link rel="stylesheet" href="https://www.sgpjbg.com/sgpjbg/images/HeadNav/headnav-sprite.css">
+
+<style type="text/css">
+    #divTanChuangIndex0:hover #imgTanChuangIndex {
+        transform: rotate(180deg) !important;
+    }
+
+    #divTanChuangGroup0:hover #imgTanChuangGroup {
+        transform: rotate(180deg) !important;
+    }
+
+    #divTanChuangYingWen0:hover #imgTanChuangYingWen {
+        transform: rotate(180deg) !important;
+    }
+
+    #divTanChuangHuiYi0:hover #imgTanChuangHuiYi {
+        transform: rotate(180deg) !important;
+    }
+
+    #divTanChuangCaiBaoKu0:hover #imgTanChuangCaiBaoKu {
+        transform: rotate(180deg) !important;
+    }
+
+    .img25 {
+        width: 20px;
+        margin-top: 1px;
+        margin-left: 5px;
+        transition: transform 0.5s;
+    }
+
+        .img25:hover {
+            transform: translateX(10px);
+        }
+</style>
+
+
+
+<div id="divTanChuangGroup0" style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/bggroup.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px; position: relative;" class='nav '>
+            合集
+            
+        </div>
+    </a>
+    
+</div>
+
+<div id="divTanChuangYingWen0" style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/yingwenbaogao.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            英文
+             
+        </div>
+    </a>
+    
+</div>
+
+<div id="divTanChuangHuiYi0" style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/huiyibaogao.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            会议
+             
+        </div>
+    </a>
+    
+</div>
+
+<div id="divTanChuangShuJu0" style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/hyshuju.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            数据
+        </div>
+    </a>
+    
+</div>
+
+<div id="divTanChuangCaiBaoKu0" style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/caibaoku.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            财报库
+            
+        </div>
+        
+    </a>
+    
+</div>
+
+<div style="display: block; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/zc.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            政策库
+        </div>
+    </a>
+</div>
+
+<div style="display: table; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/selfdevelopedlist.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            自研报告
+        </div>
+        <img src="https://cache.sgpjbg.com/FileUpload/Images/3ff3e1d6-4ffa-4d54-ac9f-1b6fca2d867a.gif" style="position: absolute; right: -10px; top: 15px;" alt="new">
+    </a>
+</div>
+
+<div style="display: table; float: left; width: 80px; position: relative;">
+    <a href="https://www.sgpjbg.com/outintelligencelist.html" style="display: block; width: 100%; float: left;">
+        <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav '>
+            出海
+        </div>
+    </a>
+</div>
+
+
+<div id="divGengDuo1" style="display: table; float: left; width: 20px; cursor: pointer; position: relative;">
+    <div style="display: block; float: none; width: auto; text-align: center; margin-left: 0px;" class='nav'>
+        <img src="https://cache.sgpjbg.com/sgpjbg/images/HeadNav/headnavgd1.png" style="width: 12px; margin-top: 25px;" />
+    </div>
+    <div id="divGengDuo2" style="display: none; width: 60px; background-color: #ffffff; box-shadow: 0px 0px 12px rgb(162 162 206 / 40%); border-radius: 5px; padding: 10px; position: absolute; top: 62px; left: -30px;">
+        <img src="https://cache.sgpjbg.com/sgpjbg/images/HeadNav/headnavgd3.png" style="display: table; width: 20px; margin: -20px auto 0 auto;" />
+        <a href="https://www.sgpjbg.com/smlist.html" target="_blank" style="display: table; width: 100%; text-align: center; line-height: 28px; color: #333333;">入驻
+        </a>
+        <a href="https://www.sgpjbg.com/zhuantis.html" target="_blank" style="display: table; width: 100%; text-align: center; line-height: 28px; color: #333333;">专题资讯
+        </a>
+        <a href="https://www.sgpjbg.com/info-0-0-1.html" target="_blank" style="display: table; width: 100%; text-align: center; line-height: 28px; color: #333333;">行业资讯
+        </a>
+        <a href="https://www.sgpjbg.com/baike.html" target="_blank" style="display: table; width: 100%; text-align: center; line-height: 28px; color: #333333;">行业百科
+        </a>
+        <a href="https://www.sgpjbg.com/customizelist.html" target="_blank" style="display: table; width: 100%; text-align: center; line-height: 28px; color: #333333;">定制报告
+        </a>
+    </div>
+</div>
+
+
+
+<script type="text/javascript">
+    var divGengDuo0Timer;
+    $("#divGengDuo1").hover(
+        function () {
+            divGengDuo0Timer = setTimeout(function () {
+                $("#divGengDuo2").show();
+            }, 500);
+        },
+        function () {
+            clearTimeout(divGengDuo0Timer);
+            $("#divGengDuo2").hide();
+        }
+    );
+</script>
+
+                </div>
+
+                <div style="float: left; margin-left: 0px; height: 70px;">
+                    <span class="headercontentnewlogin2"></span>
+                </div>
+
+                <script type="text/javascript">
+                    function ReloadNewLogin2() {
+                        var arr = $(".headercontentnewlogin2");
+                        for (var i = 0; i < arr.length; i++) {
+                            (function (index) {
+                                var url = "https://www.sgpjbg.com/header_v1.aspx?getcate=newlogin_baogao";
+                                $.get(url + "&t=" + (new Date()).valueOf(), function (d) {
+                                    try {
+                                        arr.eq(index).empty().html(d);
+                                    } catch (e) { }
+                                    try {
+                                        arr.html(d);
+                                    } catch (e) { }
+                                    $("#imgVip").attr("src","https://cache.sgpjbg.com/sgpjgl/images/vip5.png");
+                                });
+                            })(i);
+                        }
+                    }
+                    $(document).ready(function () { ReloadNewLogin2(); });
+                </script>
+            </div>
+            <div class="seach-box" style="display: none;">
+                <script type="text/javascript"> 
+                    $(function () {
+                        $("#keyword,#keyword1").bind('input porpertychange', function () {
+                            IsHideQuXiaoImg();
+                        });
+                        IsHideQuXiaoImg();
+
+                        $("#searchQuXiaoImg").click(function () {
+                            $("#keyword,#keyword1").val("");
+                            IsHideQuXiaoImg();
+                        });
+                    });
+
+                    function IsHideQuXiaoImg() {
+                        if (($("#keyword").val() != undefined && $("#keyword").val() != '') || ($("#keyword1").val() != undefined && $("#keyword1").val() != '')) {
+                            $("#searchQuXiaoImg").show();
+                        } else {
+                            $("#searchQuXiaoImg").hide();
+                        }
+                    }
+
+                    function GetCheckedKeyword(s) {
+                        if (!s) return "";
+                        var pattern = new RegExp("[`~%!@#$^&*()=|{}';',\\[\\]<>/?~！@#￥……&*（）——|{}【】‘；：”“'。，、？]");
+                        var rs = "";
+                        for (var i = 0; i < s.length; i++) {
+                            rs = rs + s.substr(i, 1).replace(pattern, '');
+                        }
+                        return rs;
+                    }
+                    function SearchWord(keyword) {
+                        debugger;
+                        var SeachSelType = $("#seachSelType").val();
+                        keyword = GetCheckedKeyword(keyword);
+                        if (keyword == "在这里搜索") keyword = "";
+                        var url = "https://www.sgpjbg.com/search.html?q=" + encodeURIComponent(keyword);
+
+                        if (SeachSelType == "2") {
+                            url = "https://www.sgpjbg.com/bggrouplist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "3") {
+                            url = "https://www.sgpjbg.com/hyshuju-0-0-1-" + encodeURIComponent(keyword) + ".html?qws=0&jingpin=0";
+                        }
+                        else if (SeachSelType == "4") {
+                            url = "https://www.sgpjbg.com/search.html?q=" + encodeURIComponent(keyword) + "&d=-1&type=2&cd=0&qws=0";
+                        }
+                        else if (SeachSelType == "5") {
+                            url = "https://www.sgpjbg.com/zc.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "6") {
+                            url = "https://www.sgpjbg.com/yanbaokulist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "102") {
+                            url = "https://www.sgpjbg.com/customizelist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "103") {
+                            url = "https://www.sgpjbg.com/selfdevelopedlist.html?q=" + encodeURIComponent(keyword);
+                        }
+
+                        if (window.parent)
+                            window.parent.location.href = url;
+                        else
+                            location.href = url;
+                    }
+                    function SearchWord1(keyword) {
+                        debugger;
+                        var SeachSelType = $("#seachSelType").val();
+                        keyword = GetCheckedKeyword(keyword);
+                        if (keyword == "在这里搜索") keyword = "";
+                        var url = "https://www.sgpjbg.com/search.html?q=" + encodeURIComponent(keyword) + "&type=" + SeachSelType;
+                        if (SeachSelType == "1002") {
+                            url = "https://www.sgpjbg.com/hyshuju-0-0-1-" + encodeURIComponent(keyword) + ".html?qws=0&jingpin=0";
+                        }
+                        else if (SeachSelType == "1006") {
+                            url = "https://www.sgpjbg.com/CaiBaoKuList.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "1007") {
+                            url = "https://www.sgpjbg.com/zc.html?q=" + encodeURIComponent(keyword);
+                        }
+                        if (window.parent)
+                            window.parent.location.href = url;
+                        else
+                            location.href = url;
+                    }
+                    function SearchWord2(keyword) {
+                        debugger;
+                        var SeachSelType = $("#seachSelType").val();
+                        keyword = GetCheckedKeyword(keyword);
+                        var url = "https://www.sgpjbg.com/search.html?q=" + encodeURIComponent(keyword);
+                        if (SeachSelType == "2") {
+                            url = "https://www.sgpjbg.com/bggrouplist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "3") {
+                            url = "https://www.sgpjbg.com/hyshuju-0-0-1-" + encodeURIComponent(keyword) + ".html?qws=0&jingpin=0";
+                        }
+                        else if (SeachSelType == "4") {
+                            url = "https://www.sgpjbg.com/caibaokulist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "5") {
+                            url = "https://www.sgpjbg.com/zc.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "6") {
+                            url = "https://www.sgpjbg.com/yanbaokulist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "102") {
+                            url = "https://www.sgpjbg.com/customizelist.html?q=" + encodeURIComponent(keyword);
+                        }
+                        else if (SeachSelType == "103") {
+                            url = "https://www.sgpjbg.com/selfdevelopedlist.html?q=" + encodeURIComponent(keyword);
+                        }
+
+                        if (window.parent)
+                            window.parent.location.href = url;
+                        else
+                            location.href = url;
+                    }
+                </script>
+            </div>
+        </div>
+    </header>
+
+    <div class="zhe-bg" style="display: none;"></div>
+
+    
+    <div class="page-con width-full left">
+        <div class="container">
+            <div class="page-add">您的当前位置：<a href="https://www.sgpjbg.com/">首页</a> &gt; 酒店建设投资估算指标</div>
+        </div>
+    </div>
+    
+    <div style="display: table; width: 1240px; margin: 10px auto 0 auto;">
+        <div style="display: table; width: calc(100% - 20px); float: left; border-radius: 5px; padding: 10px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; float: left; width: 810px; padding: 10px 20px; background-color: #F1F6FF;">
+                <div style="display: table; float: left; color: #0052D9;">
+                    <img src="https://cache.sgpjbg.com/img/searchtag1.png" style="display: table; float: left; width: 18px; margin-top: 2px; margin-right: 10px;" />
+                    酒店建设投资估算指标
+                </div>
+                <div style="display: table; float: left; color: #6B7D9E;">
+                    丨 相关报告、白皮书、英文原版+PDF中译版…    
+                </div>
+                <div style="display: table; float: right; color: #6B7D9E;">
+                    
+                最近更新：<span style="color: #1568F1;">2026-10-05</span>
+                </div>
+            </div>
+            <a href="https://www.sgpjbg.com/search.html?q=酒店建设投资估算指标" target="_blank" style="display: table; float: right; width: 330px; border: solid 1px #D1D7E0; height: 37px; padding: 0px 10px;">
+                <div style="display: table; float: left; width: 300px; height: 37px; color: #97A3B7; line-height: 37px;">
+                    搜索全行业研究报告、财报、数据、政策
+                </div>
+                <img src="https://cache.sgpjbg.com/img/jigoujuhe10.png" style="display: table; float: right; width: 22px; margin-top: 10px; margin-right: -5px;" />
+            </a>
+        </div>
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px 30px 20px 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 10px;">
+                <h1 style="display: table; float: left;">酒店建设投资估算指标</h1>
+                <div style="display: table; float: left; margin-left: 40px; margin-top: 2px;">
+                    
+                    <a href="https://www.sgpjbg.com/searchtag/27648609.html" target="_blank" style="display: table; color: #4B5B76; font-size: 12px; line-height: 24px; background-color: #F1F2F5; padding: 2px 5px; float: left; margin-right: 10px; border-radius: 5px; cursor: pointer;">
+                        <img src="https://cache.sgpjbg.com/img/baike7.png" style="width: 14px; margin-top: 6px;" />
+                        酒店投资估算指南最新
+                    </a>
+                    
+                    <a href="https://www.sgpjbg.com/searchtag/26349895.html" target="_blank" style="display: table; color: #4B5B76; font-size: 12px; line-height: 24px; background-color: #F1F2F5; padding: 2px 5px; float: left; margin-right: 10px; border-radius: 5px; cursor: pointer;">
+                        <img src="https://cache.sgpjbg.com/img/baike7.png" style="width: 14px; margin-top: 6px;" />
+                        中国酒店投资估算指南
+                    </a>
+                    
+                    <a href="https://www.sgpjbg.com/searchtag/26693184.html" target="_blank" style="display: table; color: #4B5B76; font-size: 12px; line-height: 24px; background-color: #F1F2F5; padding: 2px 5px; float: left; margin-right: 10px; border-radius: 5px; cursor: pointer;">
+                        <img src="https://cache.sgpjbg.com/img/baike7.png" style="width: 14px; margin-top: 6px;" />
+                        2025年酒店投资估算指标
+                    </a>
+                    
+                    <a href="https://www.sgpjbg.com/searchtag/26692821.html" target="_blank" style="display: table; color: #4B5B76; font-size: 12px; line-height: 24px; background-color: #F1F2F5; padding: 2px 5px; float: left; margin-right: 10px; border-radius: 5px; cursor: pointer;">
+                        <img src="https://cache.sgpjbg.com/img/baike7.png" style="width: 14px; margin-top: 6px;" />
+                        中国酒店投资估算指南 2023
+                    </a>
+                    
+                    <a href="https://www.sgpjbg.com/searchtag/26692356.html" target="_blank" style="display: table; color: #4B5B76; font-size: 12px; line-height: 24px; background-color: #F1F2F5; padding: 2px 5px; float: left; margin-right: 10px; border-radius: 5px; cursor: pointer;">
+                        <img src="https://cache.sgpjbg.com/img/baike7.png" style="width: 14px; margin-top: 6px;" />
+                        中国酒店投资估算指南最新
+                    </a>
+                    
+                </div>
+            </div>
+
+            
+            <div style="display: table; float: left; width: 100%; margin-top: 10px; margin-bottom: 0px;">
+                <div style="padding: 10px 20px; background-color: #F7F9FC; border-radius: 5px; margin-bottom: 10px; color: #4B5B76;">酒店建设投资估算正从依赖经验判断向系统化、数据化的指标体系演进。2025年中国住宿业在营设施达59.3万家，客房总规模突破2051万间，其中酒店业客房1873.6万间，占比超91%，行业规模全面超越历史峰值。酒店建设投资估算的核心逻辑由四大板块构成：土地与前期开发费用占总预算的15%至35%，建筑安装工程费占总预算的55%至66%，设备与设施购置费占总预算的15%至20%，运营筹备费及预备费占总预算的8%至15%。从单方造价指标看，经济型酒店约2000至3500元/平方米，中端商务酒店约4000至6000元/平方米，四星级酒店约6000至9000元/平方米，五星级及豪华度假酒店普遍在10000至20000元/平方米以上，部分高端项目甚至超过30000元/平方米。从单房造价看，经济型酒店新建单房造价约5.5至6.7万元，中端酒店行业单房综合造价中位数约10.55万元，中档酒店单房投资约12至18万元。地域差异显著，一线城市人工与材料成本普遍上浮15%至30%，二线城市单位造价中位数已接近一线城市。投资回报方面，行业平均静态回收周期拉长至约5.5至6年，对应年化投资回报率降至8%至12%。平均融资成本约4.7%，国央企更具优势。HVS与Nehmer联合发布的2026版《酒店成本估算指南》已更新至第18年，覆盖经济型至奢华型六大档次，涵盖客房、公区、餐饮、基础设施等九大成本类别。</div>
+            </div>
+            
+        </div>
+
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【酒店建设投资估算指标】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=酒店建设投资估算指标" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                          <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/608204.html" target="_blank" title="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）" data-original="https://file.sgpjbg.com/fileroot2/2025-2/10/8021cb72-6a1f-4025-979b-6c668d06ea78/c7bf4ebcb5984d71a632866423305ae8.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="白日梦派对" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/608204.html" target="_blank" title="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2024-12-29
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        28页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+
+                
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【酒店投资估算指南最新】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=酒店投资估算指南最新" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                     <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/16/263eb3aa-cf5e-4234-96fb-3a113fc63ab3/7093860bab4640668b0a6cf5634db0f2.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        8页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1390977.html" target="_blank" title="厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="厚海：2026年中国酒店业投资与资产管理白皮书（37页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/5/1a4ac8d8-f856-4ab8-94b2-f427f6ea403c/a08ec4873d75432bae6929bde8896107.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="B-ing" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1390977.html" target="_blank" title="厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-05
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        37页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1379027.html" target="_blank" title="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）" data-original="https://file.sgpjbg.com/fileroot3/2026-10/30/fe636b5e-cbf5-4261-a3f7-e34a55ae283d/20721b3357924881959a167ff9a34ade.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="strive" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1379027.html" target="_blank" title="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-10-30
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        92页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:0px;">
+                        <a href="https://www.sgpjbg.com/baogao/1263396.html" target="_blank" title="世邦魏理仕（CBRE）：2026年欧洲酒店投资意向调研报告（英文版）（23页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="世邦魏理仕（CBRE）：2026年欧洲酒店投资意向调研报告（英文版）（23页）" data-original="https://file.sgpjbg.com/fileroot3/2026-6/3/cc4b0af7-864b-4938-a74a-bc353bdb575e/9ff51363affd49f5b5b3ff6162bd8877.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1263396.html" target="_blank" title="世邦魏理仕（CBRE）：2026年欧洲酒店投资意向调研报告（英文版）（23页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                世邦魏理仕（CBRE）：2026年欧洲酒店投资意向调研报告（英文版）（23页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-06-03
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        23页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【中国酒店投资估算指南】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=中国酒店投资估算指南" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                     <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1399980.html" target="_blank" title="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/13/70b253ae-8970-4e96-81fb-324bf4dc8157/1dbeb7c948674be780128044f7a92427.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="环球旅讯（TravelDaily）" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1399980.html" target="_blank" title="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-13
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        14页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1329641.html" target="_blank" title="Cloudbeds：2026从品牌加盟到自主运营：酒店去品牌化转型实操指南（英文版）（24页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="Cloudbeds：2026从品牌加盟到自主运营：酒店去品牌化转型实操指南（英文版）（24页）" data-original="https://file.sgpjbg.com/fileroot3/2026-9/8/b5d411e9-02af-4174-be24-ccdc759d8101/3d9225fbed944e349a98e195de40478d.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1329641.html" target="_blank" title="Cloudbeds：2026从品牌加盟到自主运营：酒店去品牌化转型实操指南（英文版）（24页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                Cloudbeds：2026从品牌加盟到自主运营：酒店去品牌化转型实操指南（英文版）（24页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-09-09
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        24页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/608204.html" target="_blank" title="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）" data-original="https://file.sgpjbg.com/fileroot2/2025-2/10/8021cb72-6a1f-4025-979b-6c668d06ea78/c7bf4ebcb5984d71a632866423305ae8.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="白日梦派对" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/608204.html" target="_blank" title="Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                Cvent：2024酒店会议场地装修升级广告投资回报率（ROI）最大化终极指南（英文版）（28页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2024-12-29
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        28页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【2025年酒店投资估算指标】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=2025年酒店投资估算指标" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                     <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/16/263eb3aa-cf5e-4234-96fb-3a113fc63ab3/7093860bab4640668b0a6cf5634db0f2.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        8页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1399980.html" target="_blank" title="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/13/70b253ae-8970-4e96-81fb-324bf4dc8157/1dbeb7c948674be780128044f7a92427.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="环球旅讯（TravelDaily）" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1399980.html" target="_blank" title="环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                环球旅讯：2026酒店加盟品牌AI搜索表现研究报告（14页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-13
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        14页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1390977.html" target="_blank" title="厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="厚海：2026年中国酒店业投资与资产管理白皮书（37页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/5/1a4ac8d8-f856-4ab8-94b2-f427f6ea403c/a08ec4873d75432bae6929bde8896107.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="B-ing" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1390977.html" target="_blank" title="厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                厚海：2026年中国酒店业投资与资产管理白皮书（37页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-05
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        37页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:0px;">
+                        <a href="https://www.sgpjbg.com/baogao/1379027.html" target="_blank" title="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）" data-original="https://file.sgpjbg.com/fileroot3/2026-10/30/fe636b5e-cbf5-4261-a3f7-e34a55ae283d/20721b3357924881959a167ff9a34ade.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="strive" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1379027.html" target="_blank" title="戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                戴德梁行：2026中国酒店业市场投资与价值洞察报告（92页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-10-30
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        92页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【中国酒店投资估算指南 2023】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=中国酒店投资估算指南 2023" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                     <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1442507.html" target="_blank" title="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/15/97dc724e-f1ac-400e-9ca4-98a22f5e17de/29d843025b5f45518cfeb3f47c8bad28.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1442507.html" target="_blank" title="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        28页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/16/263eb3aa-cf5e-4234-96fb-3a113fc63ab3/7093860bab4640668b0a6cf5634db0f2.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        8页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1442536.html" target="_blank" title="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/15/6df9f10b-dc24-4828-8609-97efe9f446e2/a767c43e7c064bb7a2853ae2084cbad5.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1442536.html" target="_blank" title="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        7页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:0px;">
+                        <a href="https://www.sgpjbg.com/baogao/1410497.html" target="_blank" title="鹿朋商管：2026酒店行业白皮书（55页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="鹿朋商管：2026酒店行业白皮书（55页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/23/2405077f-2855-4917-8d86-6e01abd8b9c0/187d175ffa3949ed93b1426dba54b8fb.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="stock" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1410497.html" target="_blank" title="鹿朋商管：2026酒店行业白皮书（55页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                鹿朋商管：2026酒店行业白皮书（55页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-23
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        55页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/jigoujuhe2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">【中国酒店投资估算指南最新】报告</span>
+                </div>
+                <a href="https://www.sgpjbg.com/search.html?q=中国酒店投资估算指南最新" target="_blank" style="display: table; float: right; color: #333333; margin-top: 2px;">查看更多报告
+                     <img src="https://cache.sgpjbg.com/img/jigoujuhe11.png" style="display: table; float: right; width: 12px; margin-top: 4px; margin-left: 5px;" />
+                </a>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <ul class="zy-list" style="width: 100%; margin-left: 0px;">
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1442507.html" target="_blank" title="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/15/97dc724e-f1ac-400e-9ca4-98a22f5e17de/29d843025b5f45518cfeb3f47c8bad28.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1442507.html" target="_blank" title="世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                世邦魏理仕（CBRE）：2027年加拿大酒店业展望报告（2026）（英文版）（28页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        28页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/16/263eb3aa-cf5e-4234-96fb-3a113fc63ab3/7093860bab4640668b0a6cf5634db0f2.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1443083.html" target="_blank" title="第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                第一太平戴维斯：2026年欧洲酒店投资展望报告（英文版）（8页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        8页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:30px;">
+                        <a href="https://www.sgpjbg.com/baogao/1442536.html" target="_blank" title="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）" data-original="https://file.sgpjbg.com/fileroot3/2026-12/15/6df9f10b-dc24-4828-8609-97efe9f446e2/a767c43e7c064bb7a2853ae2084cbad5.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="小欣oo" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1442536.html" target="_blank" title="Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                Anarock：2026年印度酒店业月度监测报告：全国行业趋势与入住率概览（11月版）（英文版）（7页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-12-16
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        7页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                    <li style="display: table; float: left; width: 272.5px; border-radius: 10px; margin-bottom: 20px; border-bottom: none; margin-right:0px;">
+                        <a href="https://www.sgpjbg.com/baogao/1410497.html" target="_blank" title="鹿朋商管：2026酒店行业白皮书（55页）.pdf">
+                            <div style="width: 290.5px; display: table-cell; vertical-align: top; text-align: center; background-color: #F1F6FF; border-radius: 10px 10px 0px 0px; position: relative;">
+                                <img class="lazys" alt="鹿朋商管：2026酒店行业白皮书（55页）" data-original="https://file.sgpjbg.com/fileroot3/2026-11/23/2405077f-2855-4917-8d86-6e01abd8b9c0/187d175ffa3949ed93b1426dba54b8fb.gif"
+                                    src="/images/filetype/d_pdf.png" style="max-width: 238px; margin: 18px auto 0px; max-height: 160px; display: inline; height: 160px;">
+                            </div>
+                        </a>
+                        <div style="display: table; float: left; width: 100%; margin-bottom: 10px; position: relative;">
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div title="stock" class="num2" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; width: 50%; margin-top: 10px; font-size: 12px; color: #646A73;">
+                                    <img src="https://cache.sgpjbg.com/img/jigoujuhe1.png" style="width: 16px; margin-top: -1px;" />
+                                    酒店住宿
+                                </div>
+                            </div>
+                            <div style="display: table; font-size: 12px; background-color: #000000; color: #ffffff; padding: 2px 5px; position: absolute; right: -1px; top: 8px;">
+                                报告
+                            </div>
+                        </div>
+                        <a href="https://www.sgpjbg.com/baogao/1410497.html" target="_blank" title="鹿朋商管：2026酒店行业白皮书（55页）.pdf">
+                            <div style="width: 92%; margin: 20px auto 0 auto; line-height: 22px; margin-top: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 44px; text-align: left; color: #000000;">
+                                鹿朋商管：2026酒店行业白皮书（55页）.pdf
+                            </div>
+                            <div class="con" style="display: table; width: 92%; margin: 0 auto; float: initial;">
+                                <div class="num2" style="margin-top: 10px;">
+                                    <span style="float: left; margin-right: 0px; color: #646A73;">
+                                        <img alt="" src="https://cache.sgpjbg.com/img/searchtag3.png" style="width: 14px;">2026-11-23
+                                    </span>
+                                    <span style="float: right; margin-right: 0px; color: #646A73;">
+                                        <img src="https://cache.sgpjbg.com/img/searchtag4.png" style="width: 14px;" />
+                                        55页
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                <div style="display: table; float: left;">
+                    <img src="https://cache.sgpjbg.com/img/searchtag2.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                    <span style="color: #181818; font-size: 18px; font-weight: bold;">酒店建设投资估算指标分析：市场规模、竞争格局与细分赛道</span>
+                </div>
+            </div>
+            <div style="display: table; width: 100%; float: left;">
+                <div id="divContentMuLu0" style="display: -webkit-box; float: left; width: calc(100% - 0px); padding: 10px 0px; position: relative;">
+                    <div id="divContentMuLu1" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; height: 112px; overflow: hidden; margin-bottom: 0px;">
+                        <h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>一、投资总额构成：四大板块的预算逻辑</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>酒店建设投资估算的范围覆盖从土地获取到开业筹备的全周期成本。根据行业实践，投资估算的编制需要综合考量酒店的星级标准、建筑规模、地理位置、装修档次及配套设施等因素。酒店建设投资由工程费用（建筑工程费、设备购置费、安装工程费）、工程建设其他费用和预备费（基本预备费和涨价预备费）组成。<br/>土地与前期开发费用。 土地成本是预算的“基础盘”，受区域能级和地块区位影响显著。一线城市核心地段土地出让金或拆迁补偿费用通常占总预算的25%至35%，二三线城市则降至15%至25%。前期开发费用包含可行性研究、环境评估、规划审批等，整体占比约3%至5%。<br/>建筑安装工程费。 这是预算的主体部分，涵盖主体结构施工、室内外装修、机电安装（给排水、电气、暖通）等。从成本结构看，土建占25%至30%，装修占40%至60%，设备采购占15%至20%。以五星级酒店为例，建筑主体及外装饰约占31%，建筑内装饰工程约占25%，机电设备工程约占20%，辅助设施约占12%，绿化约占4%，不可预见费用约占8%。<br/>设备与设施购置费。 包括客房设备（床品、智能系统）、公共区域设施（电梯、中央空调）、后勤设备（厨房灶具、洗衣设备）等。客房设备单方造价约500至1000元/平方米，公共区域设施单方造价约400至800元/平方米，后勤设备占总预算的5%至8%。<br/>运营筹备费与预备费。 涵盖员工招聘培训、首批物资采购、市场预热推广等，通常按客房数量或建筑面积计提。每间客房筹备费约2至5万元，或按总预算的3%至5%预留。风险预判要求预留10%至15%预算应对审批延误或设计变更。<br/><table><thead><tr><th>投资构成板块</th><th>占比范围</th><th>主要费用项</th><th>管控要点</th></tr></thead><tbody><tr><td>土地与前期开发费用</td><td>15%-35%</td><td>土地出让金、拆迁补偿、可行性研究、环评、规划审批</td><td>一线城市核心地段可达35%，需预留政策调整弹性</td></tr><tr><td>建筑安装工程费</td><td>55%-66%</td><td>主体结构、室内外装修、机电安装</td><td>装配式技术可降低主体结构成本10%-15%</td></tr><tr><td>设备与设施购置费</td><td>15%-20%</td><td>客房设备、公共区域设施、后勤设备</td><td>国产品牌替代可降低30%-40%成本</td></tr><tr><td>运营筹备费与预备费</td><td>8%-15%</td><td>员工培训、首批物资、市场推广、不可预见费用</td><td>每间客房筹备费约2-5万元</td></tr></tbody></table></div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>二、分档次单方造价指标：从经济型到奢华级的全谱系</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>酒店建设投资估算指标的核心维度是单方造价，即每平方米建筑面积的建设投资额。行业通常根据酒店的星级标准和定位档次进行差异化估算。<br/>经济型酒店。 如连锁快捷酒店，单方造价约为2000至3500元/平方米，侧重功能实用与高效运营。以海友全自助酒店为例，新建单房造价5.71万元，45间房起步，总投资300万元。尚客优7酒店将单房造价严控在5.5万元/间起。东呈集团城市便捷4.0版本将单房造价成本刷新至6.7万元。<br/>中端商务酒店。 造价在4000至6000元/平方米之间，注重舒适性与品牌化设计，配备会议室、餐厅等基础配套。行业单房综合造价中位数约10.55万元，回报周期普遍超5年。丽橙酒店智4.0版本单房综合造价8万元。逸柏酒店集团途客都市酒店单房新建成本7.98万元，对比同类中端品牌百间房门店可节省约500万元投资成本。中档酒店单房投资约12至18万元，总投资约1000至2500万元。<br/>四星级酒店。 造价约为6000至9000元/平方米，强调空间品质与服务功能，常包含健身房、宴会厅、行政楼层等。以某四星级酒店项目为例，建筑面积62000平方米，其中地上50000平方米、地下12000平方米，单方造价8330元/平方米。<br/>五星级及豪华度假酒店。 造价普遍在10000至20000元/平方米以上，部分高端项目甚至超过30000元/平方米。合纵酒店顾问发布的估算指南显示，不包含土地成本，柏悦级别每平方米造价约22000元，每钥匙间造价约410万元；君悦级别约16000元/平方米。上海奢华级别每平方米造价在15000至18000元之间。五星级酒店（100米以下高层）每平方米投资总额建议控制在8000至9000元。<br/><table><thead><tr><th>酒店档次</th><th>单方造价（元/㎡）</th><th>单房造价（万元）</th><th>典型特征</th></tr></thead><tbody><tr><td>经济型酒店</td><td>2000-3500</td><td>5.5-6.7</td><td>功能实用、高效运营、45-80间房</td></tr><tr><td>中端商务酒店</td><td>4000-6000</td><td>8-12（中位数10.55）</td><td>舒适性、品牌化、会议室、餐厅配套</td></tr><tr><td>中高端精品酒店</td><td>6000-9000</td><td>12-18</td><td>亚朵、希尔顿欢朋等，200间房规模</td></tr><tr><td>四星级酒店</td><td>6000-9000</td><td>15-25</td><td>健身房、宴会厅、行政楼层，250间房规模</td></tr><tr><td>五星级酒店</td><td>10000-20000</td><td>30-50</td><td>高档建材、智能化系统、景观园林，300间房规模</td></tr><tr><td>奢华五星级酒店</td><td>20000-30000+</td><td>50-80+</td><td>柏悦、丽思卡尔顿级别，300间房，55000㎡规模</td></tr></tbody></table></div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>三、地域差异与关键影响因素</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>酒店建设投资估算指标在不同城市能级之间存在显著差异。一线城市人工与材料成本较高，造价普遍上浮15%至30%。一线城市的单位造价中位数约1.21万元/平方米，但二线城市的单位造价中位数已经接近一线城市，并且高于新一线城市。一线城市酒店市场呈现典型的“三高”特征：北京核心商圈酒店坪效同比下降15%，上海陆家嘴区域高端酒店RevPAR增速连续三年低于5%，广州珠江新城酒店投资回报周期延长至9.8年。<br/>影响酒店建设投资估算的关键变量还包括以下方面。后勤面积占比对投资效率影响显著，行业标准要求后勤区域面积占总建筑面积的比例不应超过23%。人房比是运营成本的重要驱动因素，中高端酒店人房比约0.22，每间客房每晚的综合运营成本一线城市约160元、二线城市约145元。客房比例方面，一个合理的客房比例能最大化客房收入，同时兼顾其他配套设施的体验。租金红线方面，对于中端酒店，如果租金超过60元/平方米/月，模型基本崩盘。<br/>此外，酒店投资商必须重视卓越的设计方案和高效的项目管理水平，通过巧妙的设计概念和精准的项目管理，不仅能在项目中大幅节约投资成本，而且能有效地控制预算，降低预算膨胀的风险。建议在专业顾问公司的指导下进行详细的成本预估，最科学的方法是委托专业的第三方咨询公司进行酒店的可行性研究，其中应包含一份详尽的功能建议和投资估算。</div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>四、投资回报与融资成本</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>酒店投资回报指标是投资决策的核心参考。从投资回报率分布看，42%的企业要求投资回报率在0至5%之间，38%要求6%至10%；IRR要求0至5%占41%，6%至10%占26%。行业平均静态回收周期已拉长至约5.5至6年，对应年化投资回报率降至8%至12%，而在竞争饱和区域这一指标更为严峻。经济型酒店的年回报率约为12%至18%，中端品牌约为15%至25%。<br/>从运营效率看，行业平均入住率约51.3%，平均回本周期拉长至5.4至5.6年。优质项目（位于旅游或产业集聚区）年回报率可达15%至25%，回本周期1.5至2.5年。但需注意，从早期的“三年回本”到现在的“五年回本都岌岌可危”，五年回本代表投资回报率约10%，已是租赁型酒店常规投资的上限。<br/>融资成本方面，酒店行业平均融资成本约4.7%，其中国央企更具优势。约23%的企业综合融资成本在0至3%之间，70%在4%至6%之间，7%超过6%。亚朵集团为加盟商提供的融资方案中，朵易投项目最高资金额度2500万元，综合年化利率最低3.2%，融资期限3至5年；朵经营项目最高额度500万元，综合年化利率3.3%起，融资期限3年。锦江酒店有息负债规模2025年达141亿元，财务费用率4.6%，国金证券预测2026至2028年财务费用率将降至3.9%/3.9%/3.5%，持续下行。</div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>五、国际估算体系与行业标准</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>国际层面，HVS与Nehmer联合发布的2026版《酒店成本估算指南》已更新至第18年，是酒店业建设成本估算的权威参考。该指南覆盖经济型、长住型、中端、高端、超高端和奢华型六大档次，每个档次下的成本分为客房、客房浴室、客房走廊、公共空间、餐饮、功能空间、宾客设施、基础设施和常见附加项九大类别。Ironstar Construction、POK Construction、Zerr Enterprises、Reliance Construction Company和Benjamin West等五家公司提供了单位成本数据。<br/>从国际成本结构看，硬成本（材料、施工）占55%至66%，土地成本占10%至21%，软成本（非施工费用）约占15%至25%。这些估算涵盖所有硬成本和软成本、土地、家具、固定装置和设备。<br/>在国内标准建设方面，DB64/T 2155-2025《建设工程造价指标指数分类与采集标准》已于2025年发布，将旅馆酒店建筑明确纳入建设工程造价指标体系，分为酒店和民宿两个子类。国家层面持续推进建设工程造价指标指数体系建设，为酒店建设投资估算提供标准化的数据采集和分类基础。</div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>酒店建设投资估算指标核心数据一览表</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'><table><thead><tr><th>指标</th><th>数据</th></tr></thead><tbody><tr><td>中国住宿业在营设施总数</td><td>59.3万家（2025年），客房总规模2051万间</td></tr><tr><td>酒店业客房总数</td><td>1873.6万间，占住宿业91%以上</td></tr><tr><td>住宿和餐饮业增加值</td><td>2.6万亿元（2025年），同比增长4.9%</td></tr><tr><td>土地与前期开发费用占比</td><td>一线城市核心地段25%-35%，二三线城市15%-25%</td></tr><tr><td>建安工程费占比</td><td>55%-66%（土建25%-30%，装修40%-60%，设备15%-20%）</td></tr><tr><td>设备与设施购置费占比</td><td>15%-20%</td></tr><tr><td>运营筹备费占比</td><td>3%-5%，每间客房2-5万元</td></tr><tr><td>经济型酒店单方造价</td><td>2000-3500元/平方米，单房5.5-6.7万元</td></tr><tr><td>中端酒店单方造价</td><td>4000-6000元/平方米，单房中位数10.55万元</td></tr><tr><td>四星级酒店单方造价</td><td>6000-9000元/平方米</td></tr><tr><td>五星级酒店单方造价</td><td>10000-20000元/平方米，部分超30000元</td></tr><tr><td>柏悦级别每平方米造价（不含土地）</td><td>约22000元，每钥匙间约410万元</td></tr><tr><td>一线城市单位造价中位数</td><td>约1.21万元/平方米</td></tr><tr><td>地域造价差异</td><td>一线城市人工与材料成本较其他城市上浮15%-30%</td></tr><tr><td>后勤面积占比上限</td><td>不超过总建筑面积的23%</td></tr><tr><td>中端酒店租金红线</td><td>超过60元/平方米/月模型基本崩盘</td></tr><tr><td>行业平均入住率</td><td>约51.3%</td></tr><tr><td>行业平均静态回收周期</td><td>约5.5-6年，年化ROI 8%-12%</td></tr><tr><td>经济型酒店年回报率</td><td>12%-18%</td></tr><tr><td>中端品牌年回报率</td><td>15%-25%</td></tr><tr><td>行业平均融资成本</td><td>约4.7%，国央企更具优势</td></tr><tr><td>企业融资成本分布</td><td>23%在0-3%，70%在4-6%，7%超过6%</td></tr><tr><td>投资回报率要求分布</td><td>42%企业要求0-5%，38%要求6-10%</td></tr><tr><td>HVS成本估算指南档次</td><td>经济型、长住型、中端、高端、超高端、奢华型（六大档次）</td></tr><tr><td>HVS指南九大成本类别</td><td>客房、客房浴室、客房走廊、公共空间、餐饮、功能空间、宾客设施、基础设施、常见附加项</td></tr></tbody></table></div><h2 style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;border-left: none;padding-left: 0px;line-height: 38px;'>说明</h2><div style='display: table;width: 100%;margin-top: 0px;margin-bottom: 15px;'>本文全部估算指标、成本数据、市场统计等均引自合纵酒店顾问《中国酒店投资估算指南2023》、HVS与Nehmer联合发布的2026版《Hotel Cost Estimating Guide》、中国饭店协会联合香港理工大学酒店及旅游业管理学院、上海盈蝶企业管理咨询有限公司及携程集团共同编写的《2026中国酒店业发展报告》、浩华酒店投资回报与融资成本白皮书、迈点研究院酒店投资回报与融资成本研究、思源恒岳酒店资产管理行业报告、中伦律师事务所酒店改造类REITs法律问题研究、DB64/T 2155-2025《建设工程造价指标指数分类与采集标准》、各类酒店造价估算指标文件（竹楼人平台）及海友、尚客优、城市便捷、丽橙、途客都市、亚朵等品牌公开投资模型数据。统计数据口径以2023至2026年各机构最新可获取数据为准，不同机构因统计口径差异，同一指标可能存在数值差异，具体数据口径请以原始报告为准。</div>
+                    </div>
+                    <div id="divContentMuLu2" style="display: table; width: 100%; float: left; padding: 60px 0px 20px 0px; position: absolute; left: 0px; bottom: 10px; background: linear-gradient(to bottom, rgba(255, 255, 255, 0),rgba(255, 255, 255, 1));">
+                        <div style="display: table; margin: 0 auto; background-color: #2174FF; color: #ffffff; padding: 8px 20px; border-radius: 20px; cursor: pointer;">
+                            展开阅读更多<img src="https://cache.sgpjbg.com/img/jigoujuhe14.png" style="display: table; float: right; width: 16px; margin-top: 1px; margin-left: 10px;" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            $(function () {
+                $("#divContentMuLu1").find("table").attr("style", "margin: 10px 0;border-collapse: collapse;width: 100%;")
+                $("#divContentMuLu1").find("table").find("th").attr("style", "padding: 5px 8px;border: 1px solid #333333;background-color: #F1F8FF;text-align: center;height: 30px;")
+                $("#divContentMuLu1").find("table").find("td").attr("style", "padding: 5px 8px;border: 1px solid #333333;text-align: center;height: 30px;")
+
+                $("#divContentMuLu2").click(function () {
+                    $("#divContentMuLu2").hide();
+                    $("#divContentMuLu1").css("display", "table").css("margin-bottom", "0px");
+                });
+            })
+        </script>
+        
+        <div id="divQuestions" style="display: table; width: calc(100% - 60px); float: left; border-radius: 5px; padding: 30px; background-color: #ffffff; box-shadow: 0px 0px 12px #435e8333; margin-bottom: 20px;">
+            <div style="display: table; width: 100%; float: left; margin-top: 0px;">
+                <div style="display: table; width: 100%; float: left; border-bottom: solid 1px #D6DBE3; padding-bottom: 20px;">
+                    <div style="display: table; float: left;">
+                        <img src="https://cache.sgpjbg.com/img/jigoujuhe12.png" style="display: table; float: left; width: 24px; margin-top: 2px; margin-right: 10px;" />
+                        <span style="color: #181818; font-size: 18px; font-weight: bold;">关于酒店建设投资估算指标的常见问题</span>
+                    </div>
+                </div>
+                <div id="divQuestions0" style="display: table; width: 100%; float: left; margin-top: 0px; border-radius: 6px; position: relative;">
+                    <div id="divQuestions1" style="display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; height: 300px; overflow: hidden; width: 100%; float: left;">
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                酒店建设投资估算的核心构成是什么？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>酒店建设投资估算由四大板块构成。土地与前期开发费用占总预算的15%至35%，其中一线城市核心地段土地成本占比可达25%至35%，二三线城市降至15%至25%。建筑安装工程费是预算主体，占总预算的55%至66%，涵盖主体结构施工、室内外装修、机电安装等。设备与设施购置费占总预算的15%至20%，包括客房设备、公共区域设施、后勤设备等。运营筹备费与预备费占总预算的8%至15%，涵盖员工培训、首批物资、市场推广等。此外还需预留10%至15%的预备费应对审批延误或设计变更。
+                            </div>
+                        </div>
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                不同档次酒店的单方造价差异有多大？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>单方造价因酒店档次差异显著。经济型酒店约2000至3500元/平方米，中端商务酒店约4000至6000元/平方米，四星级酒店约6000至9000元/平方米，五星级酒店约10000至20000元/平方米，奢华五星级酒店（如柏悦级别）可达22000元/平方米以上，部分高端项目甚至超过30000元/平方米。从单房造价看，经济型酒店新建单房造价约5.5至6.7万元，中端酒店行业单房综合造价中位数约10.55万元，中档酒店单房投资约12至18万元。合纵酒店顾问的估算指南显示，超豪华五星级酒店（300间房、55000平方米规模）造价最高，丽思卡尔顿、柏悦、四季等品牌均属此类。
+                            </div>
+                        </div>
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                酒店建设投资的地域差异有多大？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>地域差异显著。一线城市人工与材料成本较高，造价普遍上浮15%至30%，一线城市单位造价中位数约1.21万元/平方米。但二线城市的单位造价中位数已经接近一线城市，并且高于新一线城市。从投资回报看，一线城市酒店市场呈现“三高”特征：北京核心商圈酒店坪效同比下降15%，上海陆家嘴区域高端酒店RevPAR增速连续三年低于5%，广州珠江新城酒店投资回报周期延长至9.8年。土地成本高企与市场饱和形成双重挤压，酒店开发项目正从一线市场逐渐向新一线、二线市场转移，并呈现逐步下沉的趋势。
+                            </div>
+                        </div>
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                酒店投资的回报周期和收益率如何？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>酒店投资回报率正在经历结构性下降。行业平均静态回收周期已拉长至约5.5至6年，对应年化投资回报率降至8%至12%。经济型酒店的年回报率约为12%至18%，中端品牌约为15%至25%。从投资回报率要求分布看，42%的企业要求0至5%，38%要求6%至10%；IRR要求0至5%占41%，6%至10%占26%。优质项目（位于旅游或产业集聚区）年回报率可达15%至25%，回本周期1.5至2.5年。但需注意，从早期的“三年回本”到现在“五年回本都岌岌可危”，五年回本代表投资回报率约10%，已是租赁型酒店常规投资的上限。
+                            </div>
+                        </div>
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                酒店建设的融资成本是多少？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>酒店行业平均融资成本约4.7%，其中国央企更具优势。约23%的企业综合融资成本在0至3%之间，70%在4%至6%之间，7%超过6%。在加盟商融资方面，亚朵集团朵易投项目最高资金额度2500万元，综合年化利率最低3.2%，融资期限3至5年；朵经营项目最高额度500万元，综合年化利率3.3%起。锦江酒店有息负债规模2025年达141亿元，财务费用率4.6%，国金证券预测2026至2028年财务费用率将持续下行至3.5%左右。
+                            </div>
+                        </div>
+                        
+                        <div style="display: table; width: calc(100% - 42px); background-color: #FAFCFF; border: solid 1px #E5E8ED; padding: 20px; margin-top: 10px; border-radius: 5px;">
+                            <div style="display: table; width: 100%; float: left; color: #0B1A33; font-size: 15px; font-weight: bold;">
+                                <img src="https://cache.sgpjbg.com/img/jigoujuhe13.png" style="display: table; width: 15px; float: left; margin-top: 3px; margin-right: 6px;" />
+                                国际上有哪些权威的酒店建设投资估算参考标准？
+                            </div>
+                            <div style="display: table; width: 100%; float: left; margin-top: 10px; color: #4B5B76;">
+                                <span style="font-weight: bold; color: #0B1A33;">A：</span>国际层面，HVS与Nehmer联合发布的2026版《酒店成本估算指南》是最具权威性的参考标准之一。该指南已更新至第18年，覆盖经济型、长住型、中端、高端、超高端和奢华型六大档次，每个档次下的成本分为客房、客房浴室、客房走廊、公共空间、餐饮、功能空间、宾客设施、基础设施和常见附加项九大类别。从国际成本结构看，硬成本（材料、施工）占55%至66%，土地成本占10%至21%，软成本（非施工费用）约占15%至25%。该指南可在hotelcostestimatingguide.com免费下载。国内方面，DB64/T 2155-2025《建设工程造价指标指数分类与采集标准》已将旅馆酒店建筑明确纳入建设工程造价指标体系。
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div id="divQuestions2" style="display: table; width: 100%; float: left; padding: 60px 0px 40px 0px; position: absolute; left: 0px; bottom: 0px; background: linear-gradient(to bottom, rgba(255, 255, 255, 0),rgba(255, 255, 255, 1));">
+                        <div style="display: table; margin: 0 auto; background-color: #2174FF; color: #ffffff; padding: 8px 20px; border-radius: 20px; cursor: pointer;">
+                            展开阅读更多<img src="https://cache.sgpjbg.com/img/jigoujuhe14.png" style="display: table; float: right; width: 16px; margin-top: 1px; margin-left: 10px;" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            $(function () {
+                $("#divQuestions2").click(function () {
+                    $("#divQuestions2").hide();
+                    $("#divQuestions1").css("display", "table").css("margin-bottom", "0px");
+                });
+            })
+        </script>
+        
+    </div>
+    
+    <script src="https://cache.sgpjbg.com/JS/jquery.lazyload.js"></script>
+    <script type="text/javascript" charset="utf-8"> 
+        $(function () {
+            $("img.lazys").lazyload({
+                threshold: 200,
+                effect: "fadeIn"
+            });
+        });
+    </script> 
+
+
+    
+
+<style type="text/css">
+    .footer .nav {
+        color: #ffffff;
+        border-right: none;
+        height: auto;
+    }
+
+        .footer .nav a {
+            color: #ffffff;
+        }
+
+    .footer .nav1 ul li {
+        line-height: 32px;
+        font-size: 12px;
+    }
+
+    .footer .nav2 ul {
+        margin-top: 18px;
+    }
+
+        .footer .nav2 ul li {
+            line-height: 32px;
+            font-size: 12px;
+        }
+</style>
+
+
+
+<div class="footer width-full left" style="height: inherit; background-color: #0B0827;">
+    <div class="container" style="display: table; width: 1200px;">
+        <div class="nav nav1" style="width: 300px;">
+            <div style="display: table; float: left; width: 100%;">
+                <img src="https://cache.sgpjbg.com/sgpjbg/images/logo-b.png" loading="lazy" style="width: 220px;" />
+            </div>
+            <div style="display: table; float: left; width: 100%; margin-top: 20px; font-size: 16px;">
+                全行业研究报告分享下载平台
+            </div>
+            <ul style="display: table; float: left; width: 100%;">
+                <li>
+                    <img loading="lazy" src="https://cache.sgpjbg.com/sgpjbg/images/foot1.png">
+                    0731-84720580
+                </li>
+                <li style="position: relative;">
+                    <img loading="lazy" src="https://cache.sgpjbg.com/sgpjbg/images/foot2.png">
+                    商务合作：really158d
+                    <img loading="lazy" id="imgkefy1" src="https://cache.sgpjbg.com/sgpjbg/images/foot4.png" style="width: 14px; margin-left: 5px; cursor: pointer;">
+                    <img loading="lazy" id="imgkefy2" src="https://cache.sgpjbg.com/sgpjbg/images/hezuo.png" style="display: none; width: 128px; position: absolute; left: 165px; top: -50px; background-color: #ffffff; padding: 10px;" />
+                </li>
+                
+            </ul>
+        </div>
+        <div class="nav nav2" style="width: 220px; margin-top: 50px;">
+            <b>关于我们</b>
+            <ul>
+                <li><a href="https://www.sgpjbg.com/h-22277.html" target="_blank" rel="nofollow">网站声明</a></li>
+                <li><a href="https://www.sgpjbg.com/h-42671.html" target="_blank" rel="nofollow">免责声明</a></li>
+                <li><a href="https://www.sgpjbg.com/newslist.html" target="_blank" rel="nofollow">网站公告</a></li>
+                <li><a href="https://www.sgpjbg.com/JiGouRuZhu.html" target="_blank" rel="nofollow">我要入驻</a></li>
+            </ul>
+        </div>
+        <div class="nav nav2" style="width: 220px; margin-top: 50px;">
+            <b>更多</b>
+            <ul>
+                <li><a href="https://www.sgpjbg.com/h-24877.html" target="_blank" rel="nofollow">常见问题</a></li>
+                <li><a href="https://www.sgpjbg.com/h-33145.html" target="_blank" rel="nofollow">用户协议</a></li>
+                <li><a href="https://www.sgpjbg.com/sgpjbg/WebClause.aspx?id=12" target="_blank" rel="nofollow">认证协议</a></li>
+                <li><a href="https://www.sgpjbg.com/h-19193.html" target="_blank" rel="nofollow">版权申诉</a></li>
+            </ul>
+        </div>
+        <div class="nav nav3" style="width: 380px; margin-top: 50px; margin-left: 80px;">
+            <b>关于我们</b>
+            <div style="display: table; float: left; width: 100%; margin-top: 18px;">
+                <div style="display: table; float: left; width: 28%; margin-right: 8%;">
+                    <img loading="lazy" src="https://cache.sgpjbg.com/sgpjbg/images/fuwuhao.png" style="width: 100%;" />
+                    <div style="display: table; width: 100%; text-align: center; margin-top: 15px; font-size: 12px;">
+                        三个皮匠报告微信公众号
+                    </div>
+                </div>
+                <div style="display: table; float: left; width: 28%; margin-right: 8%;">
+                    <img loading="lazy" src="https://cache.sgpjbg.com/sgpjbg/images/xiaochengxulog.jpg" style="width: 100%;" />
+                    <div style="display: table; width: 100%; text-align: center; margin-top: 15px; font-size: 12px;">
+                        三个皮匠报告微信小程序
+                    </div>
+                </div>
+                <div style="display: table; float: left; width: 28%;">
+                    <img loading="lazy" src="https://cache.sgpjbg.com/sgpjbg/images/kefu.png" style="width: 100%;" />
+                    <div style="display: table; width: 100%; text-align: center; margin-top: 15px; font-size: 12px;">
+                        扫码咨询网站充值下载问题
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="foot-text width-full left" style="position: relative; display: table; width: 1200px !important; margin: 0px auto; border-top: 1px solid rgb(255 255 255 / 80%); float: initial !important; color: rgb(255 255 255 / 80%); padding: 10px 0px 20px 0px; font-size: 12px;">
+        <div style="display: table; float: left;">
+            copyright@2008-2013 长沙景略智创信息技术有限公司版权所有&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;网站备案/许可证号：湘B2-20190120&nbsp;|&nbsp;工信部备案号：湘ICP备17000430号-2&nbsp;|&nbsp;公安备案号：湘公网安备43010402001071号
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    $("#imgkefy1").hover(function () {
+        $("#imgkefy2").show();
+    }, function () {
+        $("#imgkefy2").hide();
+    });
+</script>
+
+
+<script src="https://cache.sgpjbg.com/js/www2m.js"></script>
+<script> 
+    browserRedirect("https://m.sgpjbg.com","https://www.sgpjbg.com");
+</script>
+
+
+    
+
+<style type="text/css">
+    .right-bar .comm, .right-bar .video, .right-bar > div {
+        border: none;
+        height: 68px;
+        border-bottom: solid 1px #e6e6e6;
+    }
+
+        .right-bar .comm .hover-box, .right-bar .video .hover-box, .right-bar > div .hover-box {
+            height: 110px;
+            left: -149px;
+            padding-top: 10px;
+        }
+
+        .right-bar .applet:hover,
+        .right-bar .comm:hover,
+        .right-bar .service:hover,
+        .right-bar .video:hover,
+        .right-bar .weixin:hover {
+            background: #6E6EFB;
+            border: none;
+        }
+
+    .right-bar .vip .RightNav1 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav1.png) no-repeat center center;
+        background-size: 100%;
+        width: 38px;
+        height: 38px;
+        margin-top: 8px;
+    }
+
+    .right-bar .vip:hover .RightNav1 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav1_1.png) no-repeat center center;
+        background-size: 100%;
+    }
+
+    .right-bar .kefu .RightNav2 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav2.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .kefu:hover .RightNav2 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav2_1.png) no-repeat center center;
+        background-size: 100%;
+        color: #ffffff;
+    }
+
+    .right-bar .hezuo .RightNav3 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav3.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .hezuo:hover .RightNav3 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav3.png) no-repeat center center;
+        background-size: 100%;
+        color: #ffffff;
+    }
+
+    .right-bar .xiaochengxu .RightNav4 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav4.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .xiaochengxu:hover .RightNav4 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav4_1.png) no-repeat center center;
+        background-size: 100%;
+        color: #ffffff;
+    }
+
+    .right-bar .fuwuhao .RightNav5 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav5.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .fuwuhao:hover .RightNav5 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav5_1.png) no-repeat center center;
+        background-size: 100%;
+        color: #ffffff;
+    }
+
+    .right-bar .dingbu .RightNav6 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav6.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .dingbu:hover .RightNav6 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav6_1.png) no-repeat center center;
+        background-size: 100%;
+        color: #ffffff;
+    }
+
+    .right-bar .vip .RightNav7 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/aitool21.png) no-repeat center center;
+        background-size: 100%;
+        width: 55px;
+        height: 55px;
+        margin-top: 5px;
+        animation: rotateLeftRight 3s infinite linear;
+    }
+
+    .right-bar .gerenzhongxin .RightNav8 {
+        background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav8.png) no-repeat center center;
+        background-size: 100%;
+        width: 32px;
+        height: 32px;
+        margin-top: 8px;
+    }
+
+    .right-bar .gerenzhongxin:hover {
+        border-radius: 10px 10px 0px 0px;
+    }
+
+        .right-bar .gerenzhongxin:hover .RightNav8 {
+            background: url(https://cache.sgpjbg.com/sgpjbg/images/RightNav8_1.png) no-repeat center center;
+            background-size: 100%;
+            color: #ffffff;
+        }
+
+    @keyframes rotateLeftRight {
+        0% {
+            transform: rotateY(0deg);
+        }
+
+        100% {
+            transform: rotateY(360deg);
+        } 
+    }
+</style>
+
+<div id="divRightNav1" class="right-bar" style="top: initial; bottom: 100px; border-radius: 10px; box-shadow: 0 0 10px 0 rgba(39,66,107,.1); border: solid 1px rgba(39,66,107,.1);">
+    <div id="rightnav_gerenzhongxin" style="display: none;" class="service gerenzhongxin">
+    </div>
+    <a class="comm vip" href="https://www.sgpjbg.com/searchai.html" rel="nofollow" style="height: 50px; bottom: 0px; background-color: rgb(255 255 255 / 0%); position: absolute; top: -60px; left: 0px; border: none;">
+        <div class="RightNav7">
+        </div>
+    </a>
+    <a class="comm vip" href="https://www.sgpjbg.com/sgpjbg/UserManage/Recharge.aspx?f=0" rel="nofollow" style="height: 50px; bottom: 0px;">
+        <div class="RightNav1"></div>
+    </a>
+    <div class="service kefu">
+        <div class="RightNav2"></div>
+        <span>客服</span>
+        <div class="hover-box" style="width: 110px;">
+            <img data-src="https://cache.sgpjbg.com/sgpjbg/images/kefu.png">
+        </div> 
+    </div>
+    <div class="service hezuo">
+        <a href="https://www.sgpjbg.com/sgpjbg/JiGouRuZhu.aspx" target="_blank" style="display: table; text-align: center; padding-top: 8px;">
+            <div class="RightNav3" style="margin: 0 auto;"></div>
+            <span>商务合作</span>
+        </a>
+        <div class="hover-box" style="width: 110px;">
+            <img data-src="https://cache.sgpjbg.com/sgpjbg/images/hezuo.png">
+        </div>
+    </div>
+    <div class="service xiaochengxu">
+        <div class="RightNav4"></div>
+        <span>小程序</span>
+        <div class="hover-box" style="width: 110px;">
+            <img data-src="https://cache.sgpjbg.com/sgpjbg/images/xiaochengxulog.jpg">
+        </div>
+    </div>
+    <div class="service fuwuhao" style="border-radius: 0px 0px 10px 10px;">
+        <div class="RightNav5"></div>
+        <span>服务号</span>
+        <div class="hover-box" style="width: 110px;">
+            <img data-src="https://cache.sgpjbg.com/sgpjbg/images/fuwuhao.png">
+        </div>
+    </div>
+    <div class="service dingbu" onclick="goTop();" style="border-radius: 0px 0px 10px 10px; display: none;">
+        <div class="RightNav6"></div>
+        <span>回到顶部</span> 
+    </div>
+</div>
+<div id="divRightNav2" data-ishide="0" style="position: fixed; bottom: 268px; right: 60px; background-color: #1F408C; height: 80px; width: 20px; padding: 0px 2px; color: #ffffff; font-size: 12px; border-radius: 10px 0px 0px 10px; cursor: pointer; z-index: 99;">
+    <img src="https://cache.sgpjbg.com/sgpjbg/images/RightNav10.png" style="display: table; width: 15px; margin: 10px auto 0 auto;">
+    <div style="display: table; margin: 2px auto 0 auto; text-align: center; line-height: 22px;">
+        折叠
+    </div>
+</div>
+ 
+<script type="text/javascript">
+    $("#divRightNav2").click(function () {
+        var ishide = $(this).data("ishide");
+        if (ishide == 0) {
+            $("#divRightNav1").hide();
+            $(this).data("ishide", "1");
+            $(this).css("right", "0px");
+            $(this).find("img").css("transform", "rotate(180deg)");
+            $(this).find("div").html("展开");
+        }
+        else {
+            $("#divRightNav1").show();
+            $(this).data("ishide", "0");
+            $(this).css("right", "60px");
+            $(this).find("img").css("transform", "rotate(0deg)");
+            $(this).find("div").html("折叠");
+
+            $("#divRightNav1").find("img").each(function () {
+                $(this).attr("src", $(this).data("src"));
+            });
+
+            rightnav_gerenzhongxin(); 
+        }
+    });
+
+    $("#divRightNav2").click();
+
+    function rightnav_gerenzhongxin() {
+        var arr = $("#rightnav_gerenzhongxin");
+        for (var i = 0; i < arr.length; i++) {
+            (function (index) {
+                var url = "https://www.sgpjbg.com/header_v1.aspx?getcate=rightnav_gerenzhongxin";
+                $.get(url + "&t=" + (new Date()).valueOf(), function (d) {
+                    try {
+                        arr.eq(index).empty().html(d);
+                    } catch (e) { }
+                    try {
+                        arr.html(d);
+                    } catch (e) { }
+                    arr.show();
+                });
+            })(i);
+        }
+    }
+
+    function goTop() {
+        // 由快到慢  （每次开启定时器都重新计算速度）
+        var timer = setInterval(function () {
+            //获取滚动条的滚动高度
+            var scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            //用于设置速度差，产生缓动的效果
+            var speed = Math.floor(-scrollTop / 8);
+            document.documentElement.scrollTop = document.body.scrollTop = scrollTop + speed;//用纯数字赋值
+            isTop = true;  //用于阻止滚动事件清除定时器
+            if (scrollTop == 0) {
+                clearInterval(timer);
+            }
+        }, 0);
+    }
+
+    // 监听页面滚动事件
+    window.addEventListener('scroll', function () {
+        if ($(document).scrollTop() > 0) {
+            $(".dingbu").show();
+            $(".fuwuhao").css("border-radius", "0px");
+        } else {
+            $(".dingbu").hide();
+            $(".fuwuhao").css("border-radius", "0px 0px 10px 10px");
+        }
+    });
+
+</script>
+
+
+
+
+    
+
+<style type="text/css">
+    .login-box .nav-box .nav.on {
+        color: #161617 !important;
+    }
+
+    .login-form .login-btn {
+        background: #5878F8 !important;
+        border-radius: 20px !important;
+        height: 54px;
+        line-height: 54px;
+    }
+
+    .login-box .nav-box .nav.on {
+        border-bottom: none !important;
+    }
+
+        .login-box .nav-box .nav.on .imgon {
+            display: block !important;
+            width: 100%;
+            height: 22px;
+            margin-left: 4px;
+            margin-top: -10px;
+        }
+
+    .login-form {
+        width: 100% !important;
+        position: relative;
+        margin-left: 0px;
+    }
+
+        .login-form input.login-input {
+            width: calc(100% - 0px);
+            border: none;
+            background-color: #F4F5F8;
+            border-radius: 20px;
+            padding: 0px 20px;
+        }
+
+        .login-form .login-ji span a {
+            color: #5994FF !important;
+        }
+</style>
+<!--登录-->
+<div id="divLoginContent1" class="login-box" style="display: none; width: 1040px; top: 20%; left: calc(50% - 520px); margin-left: 0px; background-color: initial;">
+    <input type="hidden" id="hidlohref" />
+    <div style="display: table; width: 460px; height: 588px; float: left; background-color: #ffffff; border-radius: 20px;">
+        <img data-src="https://cache.sgpjbg.com/Images/login1.png" style="width: 460px; height: 588px;">
+    </div>
+    <div style="display: table; width: 580px; height: 588px; float: right; position: relative;">
+        <div name="divLogin1" data-value="1" class="login-1" style="display: table; float: left; width: calc(100% - 20px); height: 100%; padding-left: 20px; padding-right: 20px; background-color: #ffffff; position: absolute; top: 0px; left: -20px; border-radius: 20px;">
+            <div style="display: table; margin: 0 auto; width: 420px;">
+                <div style="display: table; width: 100%; text-align: center; color: #161617; font-size: 20px; font-weight: bold; margin-top: 50px;">
+                    <img data-src="https://cache.sgpjbg.com/Images/login7.png" style="width: 26px; height: 26px; margin-top: 0px;" />
+                    微信扫码登录/注册
+                </div>
+                <div style="display: table; width: 100%; float: left; margin-top: 30px;">
+                    <img src="https://cache.sgpjbg.com/Images/login3.png" onerror="this.src='https://cache.sgpjbg.com/Images/login4.png'" id="payQRImg" style="display: table; width: 182px; height: 182px; border: solid 1px #BFD1FF; border-radius: 10px; margin: 0 auto; padding: 5px; cursor: pointer;">
+                </div>
+                <div style="display: table; width: 100%; float: left; margin-top: 30px; text-align: center; color: #AEAFB7; font-size: 13px;">
+                    没有账号？<span style="color: #81A4FE;">扫码即注册，登录更便捷</span>
+                </div>
+                <div style="display: table; width: 100%; float: left; margin-top: 30px; color: #586169; font-size: 12px;">
+                    <div style="display: table; margin: 0 auto;">
+                        <span style="display: table; float: left; width: 16px; height: 1px; background-color: #E5E2E2; margin-top: 8px; margin-right: 15px;"></span>
+                        <span style="display: table; float: left;">更多登录方式</span>
+                        <span style="display: table; float: left; width: 16px; height: 1px; background-color: #E5E2E2; margin-top: 8px; margin-left: 15px;"></span>
+                    </div>
+                    <div style="display: table; width: 100%; float: left; margin-top: 30px;">
+                        <div style="display: table; margin: 0 auto;">
+                            <div name="divLogin2" data-value="1" style="display: table; float: left; width: 90px; cursor: pointer;">
+                                <img data-src="https://cache.sgpjbg.com/Images/login5.png" style="display: table; width: 30px; height: 30px; margin: 0 auto; border: solid 1px #CED5E2; border-radius: 100px; padding: 6px;" />
+                                <div style="display: table; width: 100%; text-align: center; font-size: 12px; color: #000000C2; margin-top: 10px;">
+                                    手机验证码登录
+                                </div>
+                            </div>
+                            <div name="divLogin2" data-value="2" style="display: table; float: left; width: 90px; margin-left: 20px; cursor: pointer;">
+                                <img data-src="https://cache.sgpjbg.com/Images/login6.png" style="display: table; width: 30px; height: 30px; margin: 0 auto; border: solid 1px #CED5E2; border-radius: 100px; padding: 6px;" />
+                                <div style="display: table; width: 100%; text-align: center; font-size: 12px; color: #000000C2; margin-top: 10px;">
+                                    账号密码登录
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display: table; width: 100%; float: left; margin-top: 30px;">
+                        <div style="display: table; margin: 0 auto; color: #86868C; font-size: 13px;">
+                            登录代表您已阅读并同意
+                        <a href="https://www.sgpjbg.com/sgpjbg/WebClause.aspx" rel="nofollow" target="_blank" style="color: #1A6AD6;">《三个皮匠服务条款》</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div name="divLogin1" data-value="2" class="login-1" style="display: none; float: left; width: calc(100% - 20px); height: 100%; padding-left: 20px; padding-right: 20px; background-color: #ffffff; position: absolute; top: 0px; left: -20px; border-radius: 20px;">
+            <img id="imgLogin1" data-src="https://cache.sgpjbg.com/Images/login10.png" style="position: absolute; right: 10px; top: 10px; width: 86px; cursor: pointer;">
+            <div style="display: table; margin: 0 auto; width: 420px;">
+                <div class="nav-box" style="display: table; width: 100%; margin-bottom: 10px; height: 60px; margin-top: 40px; margin-left: 0px;">
+                    <div name="divLogin3" data-value="1" class="nav2 nav on" style="width: 50%; font-size: 20px; margin-right: 0px; text-align: left;">
+                        <img data-src="https://cache.sgpjbg.com/Images/login5.png" style="width: 28px; margin-top: 6px;" />
+                        手机验证码登录
+                        <img class="imgon" data-src="https://cache.sgpjbg.com/sgpjbg/images/login6.png" style="display: none; width: 140px; margin-left: 35px; margin-top: -5px;" />
+                    </div>
+                    <div name="divLogin3" data-value="2" class="nav1 nav " style="width: 50%; font-size: 20px; margin-right: 0px; text-align: right;">
+                        <img data-src="https://cache.sgpjbg.com/Images/login6.png" style="width: 28px; margin-top: 6px;" />
+                        账号密码登录
+                        <img class="imgon" data-src="https://cache.sgpjbg.com/sgpjbg/images/login6.png" style="display: none; width: 120px; margin-left: 35px; margin-top: -5px; float: right;" />
+                    </div>
+                </div>
+                <!--账号登录-->
+                <div class="login-form login-form-1" style="display: none; margin-top: -15px;">
+                    <form style="display: table; width: 100%; float: left; margin-top: 20px;">
+                        <input class="login-input" type="text" id="txtUserName" maxlength="50" placeholder="手机号/邮箱/昵称">
+                        <input class="login-input" type="password" id="txtPassword" maxlength="20" placeholder="登录密码">
+                        <div class="login-ji">
+                            <a href="https://www.sgpjbg.com/sgpjbg/GetPwd.aspx" rel="nofollow" style="color: #81A4FE; float: right;">忘记密码？</a>
+                        </div>
+                        <input class="login-btn" type="button" id="btnLogin1" value="登录">
+                    </form>
+                </div>
+                <!--短信登录-->
+                <div class="login-form login-form-2">
+                    <p style="color: #9598A9;">验证即登录，未注册将自动创建账号</p>
+                    <form style="display: table; width: 100%; float: left; margin-top: 20px;">
+                        <input class="login-input" type="text" id="txtMobile" maxlength="11" placeholder="手机号">
+                        <input class="login-input" type="text" id="txtSmsCode" maxlength="6" placeholder="请输入手机验证码" style="width: 64%;">
+                        <div class="login-yan" id="divSMSCode" style="display: table; float: left; margin-top: 20px; margin-left: 10px; width: calc(40% - 27px); height: 50px; line-height: 50px; background-color: #F4F5F8; text-align: center; border-radius: 20px; color: #999999;">
+                            获取验证码
+                        </div>
+                        <a href="https://www.sgpjbg.com/news/3557368.html" target="_blank" style="display: table; width: 100%; font-size: 12px; color: #81A4FE !important; margin-top: 20px; float: left;">收不到验证码？点此查看注意事项</a>
+                        <input class="login-btn" type="button" id="btnLogin2" value="登录" style="margin-top: 30px;">
+                    </form>
+                </div>
+                <!--以上登录结束-->
+            </div>
+            <div style="display: table; width: 100%; float: left; margin-top: 30px;">
+                <div id="divLogin1" style="display: table; margin: 0 auto; padding: 10px 20px; color: #27CD90; background-color: #EAFEF7; border-radius: 10px; cursor: pointer;">
+                    <img data-src="https://cache.sgpjbg.com/Images/login7.png" style="width: 16px; margin-top: 3px;" />
+                    微信扫码登录
+                </div>
+            </div>
+            <div style="display: table; width: 100%; float: left; margin-top: 30px;">
+                <div style="display: table; margin: 0 auto; color: #86868C; font-size: 13px;">
+                    登录代表您已阅读并同意
+                    <a href="https://www.sgpjbg.com/sgpjbg/WebClause.aspx" rel="nofollow" target="_blank" style="color: #1A6AD6;">《三个皮匠服务条款》</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="esc" style="top: 0px; right: -44px;">
+        <img data-src="https://cache.sgpjbg.com/Images/login2.png" style="display: table; width: 28px; height: 28px;">
+    </div>
+</div>
+<!--登录-->
+<script type="text/javascript">
+    $("#btnLogin1").click(function () {
+        debugger;
+        var hidlohref = $("#hidlohref").val();
+        var UserName = $("#txtUserName").val();
+        var Password = $("#txtPassword").val();
+        BaseToast("登录中，请稍后...", 10000);
+        $.ajax({
+            type: "post",
+            url: "https://www.sgpjbg.com/Login.aspx/Login1",
+            data: "{'UserName':'" + UserName + "','Password':'" + Password + "'}",
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (data) {
+                BaseAlertRemove();
+                if (data.d == "0") {
+                    if (hidlohref != "") {
+                        location.href = hidlohref;
+                    } else {
+                        location.reload();
+                    }
+                }
+                else {
+                    BaseAlert(data.d);
+                }
+            }
+        });
+    });
+    var divSMSCode = document.getElementById("divSMSCode");
+    var timer = null;
+    divSMSCode.onclick = function () {
+        var mobile = $("#txtMobile").val();
+
+        if (mobile != "") {
+            GetVerificationCode_Login(this);
+        }
+        else {
+            BaseAlert("请输入手机号码！");
+        }
+    };
+    function GetVerificationCode_Login(obj) {
+        divSMSCode.innerHTML = '信息发送中';
+        divSMSCode.disabled = true;
+        var _this = obj;
+        BaseToast("获取中，请稍后...", 10000);
+        $.ajax({
+            type: "post",
+            url: "https://www.sgpjbg.com/Login.aspx/GetUserSMSCode",
+            data: "{'userMobile':'" + $("#txtMobile").val() + "'}",
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (data) {
+                BaseAlertRemove();
+                if (data.d == "OK" || data.d == "OK1") {
+                    divSMSCode.onclick = function () { };
+                    var t = 90;
+                    //禁止使用
+                    clearInterval(timer);
+                    timer = setInterval(tick, 1000);
+                    tick();
+                    function tick() {
+                        t--;
+                        divSMSCode.innerHTML = t + '秒后重发';
+                        if (t == 0) {
+                            divSMSCode.onclick = function () {
+                                GetVerificationCode_Login(this);
+                            };
+                            divSMSCode.disabled = false;
+                            divSMSCode.innerHTML = '获取验证码';
+                            clearInterval(timer);
+                        }
+                    }
+                }
+                else {
+                    BaseAlert(data.d.replace(".", ""));
+                    divSMSCode.innerHTML = '获取验证码';
+                    divSMSCode.disabled = false;
+                }
+            }
+        });
+    }
+    $("#btnLogin2").click(function () {
+        debugger;
+        var hidlohref = $("#hidlohref").val();
+        var Mobile = $("#txtMobile").val(); 
+        var SmsCode = $("#txtSmsCode").val();
+        BaseToast("登录中，请稍后...", 10000);
+        $.ajax({
+            type: "post",
+            url: "https://www.sgpjbg.com/Login.aspx/Login2",
+            data: "{'Mobile':'" + Mobile + "','SmsCode':'" + SmsCode + "'}",
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (data) {
+                BaseAlertRemove();
+                if (data.d == "0") {
+                    if (hidlohref != "") {
+                        location.href = hidlohref;
+                    } else {
+                        location.reload();
+                    }
+                }
+                else {
+                    BaseAlert(data.d);
+                }
+            }
+        });
+    });
+
+    $("#payQRImg").click(function () {
+        $(this).attr("src", $(this).data("src"));
+    });
+
+    $("div[name='divLogin2']").click(function () {
+        $("div[name='divLogin1']").css("display", "none");
+        $("div[name='divLogin1'][data-value='2']").css("display", "table");
+
+        $("div[name='divLogin3'][data-value='" + $(this).data("value") + "']").click();
+    });
+
+    $("#imgLogin1,#divLogin1").click(function () {
+        $("div[name='divLogin1']").css("display", "none");
+        $("div[name='divLogin1'][data-value='1']").css("display", "table");
+    });
+</script>
+
+
+    <link href="https://cache.sgpjbg.com/js/artDialog-5.0.3/skins/default.css" rel="stylesheet" />
+    <script src="https://cache.sgpjbg.com/js/artDialog-5.0.3/artDialog.min.js"></script>
+    <script src="https://cache.sgpjbg.com/JS/Prototype.js"></script>
+    <script type="text/javascript">
+        var ShouCangObj;
+        var DialogObj;
+        var Delimg = 0;
+        $("a[name='aShouCang']").click(function () {
+            ShouCangObj = $(this);
+            var id = ShouCangObj.data("id");
+            var type = ShouCangObj.data("type");
+            Delimg = ShouCangObj.data("delimg");
+            var html = '<iframe src="https://www.sgpjbg.com/FlexPaper/BookFolderSelect.aspx?id=' + id + '&type=' + type + '" scrolling="no" frameborder="0" style="width: 550px; height: 300px"></iframe>'
+            DialogObj = art.dialog({
+                title: '收藏资源', content: html, cancel: CloseDocWindow, cancelValue: '取消',
+                close: CloseDocWindow, width: '540', height: '380', skin: 'blue', lock: true,
+                background: '#666', opacity: .6, duration: 300, fixed: true, left: '50%',
+                top: '38.2%', zIndex: 1987, resize: true, drag: true
+            });
+        });
+        $("a[name='aFenXiang']").click(function () {
+            var FenXiangObj = $(this);
+            var id = FenXiangObj.data("id");
+            var html = '<iframe src="https://www.sgpjbg.com/sgpjbg/Share.aspx?id=' + id + '" frameborder="0" style="width: 600px; height: 400px"></iframe>';
+            DialogObj = art.dialog({
+                title: '分享资源', content: html, cancel: CloseMe, cancelValue: '关闭',
+                close: CloseMe, width: '640', height: '410', skin: 'blue', lock: true, background: '#666', opacity: .6, duration: 300, fixed: true, left: '50%',
+                top: '38.2%', zIndex: 1987, resize: true, drag: true
+            });
+        });
+        function CloseMe(isLogin) {
+            CloseDocWindow();
+            DialogObj.close();
+            if (ShouCangObj != undefined) {
+                ShouCangObj.unbind("click");
+                if (Delimg == 1) {
+                    ShouCangObj.html('已收藏');
+                }
+                else if (Delimg == 2) {
+                    ShouCangObj.html('<span><img alt=""  src="https://cache.sgpjbg.com/sgpjbg/images/z-sc.png"></span>');
+                }
+                else if (Delimg == 3) {
+                    ShouCangObj.html('<span><img alt=""  src="https://cache.sgpjbg.com/sgpjbg/images/z-sc.png">已收藏</span>');
+                }
+                else {
+                    ShouCangObj.html('<img alt=""  src="https://cache.sgpjbg.com/sgpjbg/images/z-sc.png">已收藏');
+                }
+            }
+            if (isLogin) {
+                $("#aLogin").click();
+            }
+        }
+        function CloseDocWindow() { if ($("#pflashContent")) $("#pflashContent").show(); }
+        $("a[name='aZiXunShouCang']").click(function () {
+            var $this = $(this);
+            var id = $this.data("id");
+            new Ajax.Request("https://www.sgpjbg.com/InfoView.aspx",
+                {
+                    method: "post",
+                    parameters: "scid=" + id,
+                    onSuccess: function (transport) {
+                        var response = transport.responseText || "";
+                        if (response == "1") {
+                            alert("收藏成功！");
+                            $this.unbind("click");
+                            $this.html('<img alt=""  src="https://cache.sgpjbg.com/sgpjbg/images/z-sc.png">已收藏');
+                        }
+                        else {
+                        }
+                    },
+                    onFailure: function () {
+                    }
+                });
+        });
+    </script>
+
+
+    <script type="text/javascript">
+        $(function () {
+            $("#divSeachSelType1").mouseenter(function () {
+                $("#divSeachSelType2").show();
+            });
+            $("#divSeachSelType1").mouseleave(function () {
+                $("#divSeachSelType2").hide();
+            });
+            $("#divSeachSelType2 span").click(function () {
+                $("#seachSelType").val($(this).data("value"));
+                if ($(this).find("img").length > 0) {
+                    $("#seachSelHtml").html($(this).data("htmstr"));
+                }
+                else {
+                    $("#seachSelHtml").html($(this).html());
+                }
+                $("#divSeachSelType2").hide();
+            });
+        });
+    </script>
+</body>
+</html>

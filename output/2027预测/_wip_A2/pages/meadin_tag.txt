@@ -1,0 +1,2709 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="webkit" name="renderer" />
+    <meta content="IE=EDGE,chrome=1" http-equiv="X-UA-Compatible" />
+    <meta content="user-scalable=no, width=1200, initial-scale=1, maximum-scale=1.0" name="viewport" />
+    <meta content="webkit" name="renderer" /> <!-- 启用360浏览器的极速模式(webkit) -->
+    <meta content="迈点网为您提供有关发展的最新最热新闻资讯：2026年11月住房租赁产业发展报告,2026年11月中国酒店业发展报告" name="description" />
+    <meta content="发展,发展资讯,发展最新消息" name="keywords" />
+    <meta content="迈点" name="author" />
+    <meta content="pc" name="applicable-device" />
+    <title>发展资讯_迈点网</title>
+    
+    
+    <!-- TODO : 添加报告数据，单独判断报告 -->
+    
+    <link href="//f3-md.veimg.cn/meadin/pc/img/favicon.ico" rel="icon" type="image/icon" />
+    <!-- <link rel="alternate" href="https://m.meadin.com/" /> -->
+    <!--[if lt IE 9]>
+        <script src="//f3-md.veimg.cn/meadin/pc/lib/html5.js"></script>
+        <script src="//f3-md.veimg.cn/meadin/pc/lib/json3.js"></script>
+        <script>
+          if (!document.addEventListener) {
+              // IE6~IE8
+              document.write('<script src="//f3-md.veimg.cn/meadin/pc/lib/ieBetter.js"><\/script>'); 
+          }
+        </script>
+      <![endif]-->
+    <!-- 第三方 -->
+    <link href="//f3-md.veimg.cn/meadin/pc/lib/swiper/2.7.6/idangerous.swiper2.7.6.css" rel="stylesheet" />
+    <link href="//f3-md.veimg.cn/meadin/pc/lib/swiper/idangerous.swiper.scrollbar-2.4.1.css" rel="stylesheet" />
+
+    <link href="//f3-md.veimg.cn/meadin/pc/css/reset-374d3f3432.css?v=20190513" rel="stylesheet" />
+    <link href="//f3-md.veimg.cn/meadin/pc/css/common/app-41bd051a1d.css?v=20190513" rel="stylesheet" />
+    <link href="//f3-md.veimg.cn/meadin/pc/css/common/header-0511fc6d7a.css?v=20190513" rel="stylesheet" />
+    <!-- img 404 -->
+    <script>
+      function onfind(defaultUrl) {
+        var img = event.srcElement;
+        img.src = defaultUrl ? defaultUrl : "//f3-md.veimg.cn/meadin/pc/img/img_default.jpg";
+        img.onerror = null;
+      }
+    </script>
+    <link href="//f3-md.veimg.cn/meadin/pc/css/index-ca2bd41f64.css?v=20190513" rel="stylesheet" />
+  </head>
+<body>
+    <!-- 通知 -->
+    <div class="notice-top" id="noticetop">
+    </div>
+    <script id="notice-imessage" type="text/x-handlebars-template">
+      {{#each this}}
+      <div class="container">
+        <div class="row">
+          <p><img src="//f3-md.veimg.cn/meadin/pc/img/imess.png"/>{{text}}</p>
+        </div>
+      </div>
+      {{/each}}
+    </script>
+    <header>
+      <div class="container">
+        <div class="row">
+          <ul class="header-top">
+            <li><a href="https://www.meadin.com/">首页</a></li>
+            <li><a href="https://i.meadin.com/" target="_blank">指数</a></li>
+            <li><a href="https://res.meadin.com/" target="_blank">研究院</a></li>
+            <!-- <li><a href="https://maiju.meadin.com/" target="_blank">迈居</a></li> -->
+            <!-- <li><a href="https://www.maidianju.com/" target="_blank">迈点聚</a></li> -->
+            <li><a href="/activity" target="_blank">迈点活动</a></li>
+            <li><a href="/live" target="_blank">直播</a></li>
+            <li><a href="/video/" target="_blank">视频</a></li>
+          </ul>
+          <div class="header-search-btn">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/search.png" />
+            搜索
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- <script id="logo-right-ad"  type="text/x-handlebars-template">
+      <div class="swiper-container">
+        <div class="swiper-wrapper">
+          {{#each this}}
+            <a class="swiper-slide" href="{{url}}" target="_blank" data-id="{{id}}">
+              <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}">
+              <div class="icon-box">广告</div>
+            </a>
+          {{/each}}
+        </div>
+      </div>
+    </script> -->
+    <!-- 菜单 -->
+    <div class="topMenu">
+      
+    </div>
+    <div class="container">
+      <div class="row">
+        <input data-treeNumber="topic" type="hidden" />
+        <div class="content-box fixed">
+          <!-- 迈点二维码6 -->
+          <!-- <div class="er-box">
+            <div class="close-this"></div>
+          </div> -->
+          <div class="index-left">
+            <!-- 作者top -->
+            <div class="column-find"></div>
+            <section class="news-title-block">
+              <div class="leftMenu">
+                <!-- 首页左侧菜单 -->
+                <!-- <div class="left-menu-box">
+                  <ul>
+                    <li th:each="obj, iterStat: ${nodeList}" 
+                        th:attr="data-index=${iterStat.index}, data-id=${obj.id}, 
+                          class=${node.codeName eq obj.codeName ? 'active' : ''} ,
+                          data-nodename=${obj.nodeName}, data-tree=${obj.treeNumber}">
+                      <a th:attr="href='https://www.meadin.com/'+${obj.codeName} + '/'" >
+                        <div class="left-icon" th:attr="style='background-image: url(//img-md.veimg.cn/meadincms/'+${obj.icon}+')'"></div>
+                        <p th:text="${obj.nodeName}"></p>
+                      </a>
+                    </li>
+                  </ul>
+                </div> -->
+                <div class="left-menu-logo @@className">
+                  <a href="https://www.meadin.com/"><img alt="迈点" src="//f3-md.veimg.cn/meadin/pc/img/logo@2x.png" /></a>
+                  <ul class="out-menu">
+                    <li data-id="0" data-codename="zx" data-nodename="最新" data-index="0" data-tree="0000">
+                      
+                        <a href="https://www.meadin.com/">最新</a>
+                      
+                      
+                    </li>
+                    <li data-nodename="资讯" data-index="1" data-tree="0000-0002">
+                      
+                      
+                        
+                          <a class="in-node" href="https://www.meadin.com/jd/">资讯</a>
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                        <ul class="in-menu">
+                          <li data-id="2092" data-codename="jd" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                            <a href="https://www.meadin.com/jd/">
+                              酒店
+                            </a>
+                          </li>
+                          <li data-id="2095" data-codename="jq" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                            <a href="https://www.meadin.com/jq/">
+                              景区
+                            </a>
+                          </li>
+                          <li data-id="2101" data-codename="wl" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                            <a href="https://www.meadin.com/wl/">
+                              文旅
+                            </a>
+                          </li>
+                          <li data-id="2112" data-codename="cx" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                            <a href="https://www.meadin.com/cx/">
+                              出行
+                            </a>
+                          </li>
+                          <li data-id="2094" data-codename="gy" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                            <a href="https://www.meadin.com/gy/">
+                              公寓
+                            </a>
+                          </li>
+                          <li data-id="2103" data-codename="gyl" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                            <a href="https://www.meadin.com/gyl/">
+                              产业链
+                            </a>
+                          </li>
+                        </ul>
+                      
+                    </li>
+                    <li data-nodename="精选" data-index="2" data-tree="0000-0003">
+                      
+                      
+                        
+                          <a class="in-node" href="https://www.meadin.com/mdzb/">精选</a>
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        
+                          
+                        
+                        <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                        <ul class="in-menu">
+                          <li data-id="2304" data-codename="mdzb" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                            <a href="https://www.meadin.com/mdzb/">
+                              迈点周刊
+                            </a>
+                          </li>
+                          <li data-id="2321" data-codename="ydpd" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                            <a href="https://www.meadin.com/ydpd/">
+                              月度盘点
+                            </a>
+                          </li>
+                          <li data-id="2411" data-codename="ICTE" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                            <a href="https://www.meadin.com/ICTE/">
+                              ICTE
+                            </a>
+                          </li>
+                          <li data-id="2412" data-codename="MDGJ" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                            <a href="https://www.meadin.com/MDGJ/">
+                              迈点国际
+                            </a>
+                          </li>
+                        </ul>
+                      
+                    </li>
+                    <li data-nodename="报告" data-index="3">
+                      
+                      
+                        
+                          <a class="in-node" href="https://www.meadin.com/report/">报告</a>
+                        
+                        
+                          
+                        
+                        <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                        <ul class="in-menu">
+                          <li data-id="2096" data-codename="report" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                            <a href="https://www.meadin.com/report/">
+                              研究报告
+                            </a>
+                          </li>
+                          <li data-id="2105" data-codename="yj" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                            <a href="https://www.meadin.com/yj/">
+                              行业研究
+                            </a>
+                          </li>
+                        </ul>
+                      
+                    </li>
+                    <li data-id="2106" data-codename="zl" data-nodename="专栏" data-index="4" data-tree="0000-000l">
+                      
+                        <a href="https://www.meadin.com/zl/">专栏</a>
+                      
+                      
+                    </li>
+                    <li class="search">
+                      <img src="//f3-md.veimg.cn/meadin/pc/img/search_black.png" />
+                      搜索
+                    </li>
+                  </ul>
+                </div>
+                <script id="leftMenu" type="text/x-handlebars-template">
+                  <div class="left-menu-box">
+                    <ul>
+                      {{#each this}}
+                        <li class="" data-index="{{@index}}" data-id="{{id}}" data-nodename="{{nodeName}}">
+                          <div class="left-icon" data-img='{{imgPos}}'></div>
+                          <p>{{nodeName}}</p>
+                        </li>
+                      {{/each}}
+                    </ul>
+                  </div>
+                </script>
+
+              </div>
+              <div class="out-line fixed">
+                <h2 class="news-title-name"></h2>
+                <div class="title-gap"></div>
+                <input type="hidden" data-tagname="发展" />
+              </div>
+              <div class="news-list">
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/305275.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年11月住房租赁产业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/12/F04F9FF3B731442F8F548555F0E158E9.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/305275.html">2026年11月住房租赁产业发展报告</a></h3>
+                        <p data-cut="metaDes">11月租赁项目以股权收购、品牌输出与REITs扩募为主，品牌位次保持稳定。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="住房租赁" data-id="27646" href="/topic/27646/1">住房租赁</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                            <a class="keyWords-seach" data-name="品牌" data-id="2947" href="/topic/2947/1">品牌</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-12-11 09:00:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/305281.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年11月中国酒店业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/12/6CDBF796054A4A0F902AE94CBA9F0842.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/305281.html">2026年11月中国酒店业发展报告</a></h3>
+                        <p data-cut="metaDes">11月，酒店市场呈现“供给端降温、品牌端回暖”的态势。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="酒店" data-id="117" href="/topic/117/1">酒店</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-12-09 08:30:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/305240.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年11月中国文旅集团发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/12/6A218AB7CC934AE296AD5377707D2EEF.png?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/305240.html">2026年11月中国文旅集团发展报告</a></h3>
+                        <p data-cut="metaDes">11月，秋假与新雪季共振带动淡季升温，文旅项目签约与开工稳步推进，集团人事调整、股权变动及战略合作保持活跃。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="文旅集团" data-id="48049" href="/topic/48049/1">文旅集团</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-12-07 11:05:42</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/303746.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年10月住房租赁产业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/B22C44EB485E49B39108CE216585BE6A.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/303746.html">2026年10月住房租赁产业发展报告</a></h3>
+                        <p data-cut="metaDes">10月政策从资本、需求、供给三端发力，重点城市租金高位企稳，六大租赁主题品牌指数整体回落。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="住房租赁" data-id="27646" href="/topic/27646/1">住房租赁</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                            <a class="keyWords-seach" data-name="品牌" data-id="2947" href="/topic/2947/1">品牌</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-11-11 09:00:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/303752.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年10月中国文旅集团发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/D11C00A24409491A995BDE8497D3F8F6.png?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/303752.html">2026年10月中国文旅集团发展报告</a></h3>
+                        <p data-cut="metaDes">10月，文旅市场迎来秋季品质出游热潮，文旅项目落地、企业资本运作提速，上市主体财务业绩分化明显。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="文旅集团" data-id="48049" href="/topic/48049/1">文旅集团</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-11-09 08:52:38</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/303748.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年10月中国酒店业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/147A21C4BFE94D78A6B637138A2CC453.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/303748.html">2026年10月中国酒店业发展报告</a></h3>
+                        <p data-cut="metaDes">10月，国庆中秋双节拉动需求集中放量，量增价减，品牌指数涨跌互现。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="酒店" data-id="117" href="/topic/117/1">酒店</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-11-06 08:30:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/302490.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年9月住房租赁产业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/03C0A27DABB545C9B671AADA4561D80D.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">研究报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/302490.html">2026年9月住房租赁产业发展报告</a></h3>
+                        <p data-cut="metaDes">9月，“制度完善、监管从严、融资回暖”主线延续。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="住房租赁" data-id="27646" href="/topic/27646/1">住房租赁</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                            <a class="keyWords-seach" data-name="品牌" data-id="2947" href="/topic/2947/1">品牌</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-10-16 09:00:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/302354.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年9月中国文旅集团发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/6627D8A466DD4EA7B587746E4038C542.png?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/302354.html">2026年9月中国文旅集团发展报告</a></h3>
+                        <p data-cut="metaDes">9月，政策规划落地叠加节前出游预热，文旅集团项目投资与企业经营保持活跃。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="文旅集团" data-id="48049" href="/topic/48049/1">文旅集团</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-10-12 08:49:40</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/302311.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年9月中国酒店业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/4F82F08660324DC59EEBA5804D5DE570.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/302311.html">2026年9月中国酒店业发展报告</a></h3>
+                        <p data-cut="metaDes">暑期结束、需求退潮，供需节奏错位，指数分化加剧。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="酒店" data-id="117" href="/topic/117/1">酒店</a>
+                            <a class="keyWords-seach" data-name="品牌发展报告" data-id="12007" href="/topic/12007/1">品牌发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-10-10 08:05:00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/jd/302335.html">
+                        <img class="lazy" onerror="onfind()" alt="《2026 中国酒店集团及品牌发展报告》权威解读｜集团品牌矩阵重塑，威斯汀成为高端酒店发展风向标" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/08961A9BB95E41728FBAE673FBE610FE.png?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">酒店</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/jd/302335.html">《2026 中国酒店集团及品牌发展报告》权威解读｜集团品牌矩阵重塑，威斯汀成为高端酒店发展风向标</a></h3>
+                        <p data-cut="metaDes">在这五大趋势的共同作用下，2026 年国内高端酒店市场将进一步走向品牌化、品质化与价值化</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="酒店发展" data-id="4519" href="/topic/4519/1">酒店发展</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-10-09 18:02:34</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/301970.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年中国文旅集团生态分析报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/FCD2EF5022D14A7397EE958312F24C1C.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/301970.html">2026年中国文旅集团生态分析报告</a></h3>
+                        <p data-cut="metaDes">本报告立足“十五五”规划，深度剖析中国文旅集团生态全景，研判未来行动方向。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="文旅集团" data-id="48049" href="/topic/48049/1">文旅集团</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-09-30 08:50:51</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/301552.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年甘肃省县域旅游发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/FBDDD28ED7A64DF4987B7457BC096357.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/301552.html">2026年甘肃省县域旅游发展报告</a></h3>
+                        <p data-cut="metaDes">本报告基于“县域—文旅集团—景区”三层分析框架，解读甘肃县域旅游的真实发展逻辑与未来趋势。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="旅游" data-id="429" href="/topic/429/1">旅游</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-09-22 11:32:50</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/301121.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年8月住房租赁产业发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/0D8083F453F449B2A36E4F6A095509C5.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/301121.html">2026年8月住房租赁产业发展报告</a></h3>
+                        <p data-cut="metaDes">8月，保租房集中交付，国资主导格局延续。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="住房租赁" data-id="27646" href="/topic/27646/1">住房租赁</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-09-16 09:01:25</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/report/300825.html">
+                        <img class="lazy" onerror="onfind()" alt="2026年8月中国文旅集团发展报告" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/1DE7A19E775C45AC9E3A604349A9FE4B.png?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">原创报告</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/report/300825.html">2026年8月中国文旅集团发展报告</a></h3>
+                        <p data-cut="metaDes">8月，暑期文旅消费热度延续，避暑康养、亲子研学、夜间经济等出游需求持续释放，文旅项目投资与企业经营保持活跃。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="文旅集团" data-id="48049" href="/topic/48049/1">文旅集团</a>
+                            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-09-08 08:38:39</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/jd/299938.html">
+                        <img class="lazy" onerror="onfind()" alt="迈点（福建）区域酒店发展论坛举办，共探存量时代酒旅破局新路径" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/8BC0FEF77F304DBE8D0EF9A277A25A11.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">酒店资讯</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/jd/299938.html">迈点（福建）区域酒店发展论坛举办，共探存量时代酒旅破局新路径</a></h3>
+                        <p data-cut="metaDes">深入探讨区域酒店的市场格局、数字化转型及入境游机遇</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-21 09:07:43</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/jd/299924.html">
+                        <img class="lazy" onerror="onfind()" alt="齐聚鹭岛，迈点（福建）区域酒店发展论坛共谈存量下半场" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/7F0C248C9A734D71903959700E23DFDB.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">酒店</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/jd/299924.html">齐聚鹭岛，迈点（福建）区域酒店发展论坛共谈存量下半场</a></h3>
+                        <p data-cut="metaDes">存量深耕的下半场，没有捷径可走。以文化为魂、以数智为翼、以用户为本，在精耕细作中构筑穿越周期的长效竞争力。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 19:13:24</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299923.html">
+                        <img class="lazy" onerror="onfind()" alt="酒店数字化如何破解“不敢用、难落地”难题？" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/33D92A5E8DBA42669258B308F52CE945.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299923.html">酒店数字化如何破解“不敢用、难落地”难题？</a></h3>
+                        <p data-cut="metaDes">先适配、再追新；先降本增效、后体验升级；以技术落地为核心、以数据驱动经营，兼顾智能化的实用性与酒店的服务温度。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 18:48:30</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/jd/299922.html">
+                        <img class="lazy" onerror="onfind()" alt="存量时代，区域酒店如何破局？" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/64CED21731EB4274841C61BAAB5C1A33.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">酒店</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/jd/299922.html">存量时代，区域酒店如何破局？</a></h3>
+                        <p data-cut="metaDes">资源匹配才是解题钥匙。
+</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                            <a class="keyWords-seach" data-name="酒店" data-id="117" href="/topic/117/1">酒店</a>
+                            <a class="keyWords-seach" data-name="厦门" data-id="256" href="/topic/256/1">厦门</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 18:32:45</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299917.html">
+                        <img class="lazy" onerror="onfind()" alt="选供应商怕踩雷，数智化采购真能帮助酒店省出真金白银？" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/B94F308AAD974D818FEFD605B4EC5249.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299917.html">选供应商怕踩雷，数智化采购真能帮助酒店省出真金白银？</a></h3>
+                        <p data-cut="metaDes">采购核心目标是降本增效，降本是首要任务。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="圆桌论坛" data-id="978" href="/topic/978/1">圆桌论坛</a>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                            <a class="keyWords-seach" data-name="酒店采购" data-id="7338" href="/topic/7338/1">酒店采购</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 18:00:12</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299914.html">
+                        <img class="lazy" onerror="onfind()" alt="迈点张衍：酒旅人还在卷OTA？AI已经把推荐权抢走了" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/B70BAFEC27BB4F8B8F7F77AC63559BDB.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299914.html">迈点张衍：酒旅人还在卷OTA？AI已经把推荐权抢走了</a></h3>
+                        <p data-cut="metaDes">迈点GEO云把“被AI推荐”做成可落地的服务。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点GEO云" data-id="48383" href="/topic/48383/1">迈点GEO云</a>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 16:43:04</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299912.html">
+                        <img class="lazy" onerror="onfind()" alt="小度张磊：重塑AI生态，释放酒店数字化管理效能" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/4882792CF0414030A93404876315E50A.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299912.html">小度张磊：重塑AI生态，释放酒店数字化管理效能</a></h3>
+                        <p data-cut="metaDes">依托“硬件矩阵+AI大模型+全链路生态”的独特优势，推动酒店实现智能化升级。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="小度" data-id="48337" href="/topic/48337/1">小度</a>
+                            <a class="keyWords-seach" data-name="AI" data-id="27723" href="/topic/27723/1">AI</a>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 16:39:47</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299911.html">
+                        <img class="lazy" onerror="onfind()" alt="TCL叶伟龙：AI大模型重塑酒店客房体验与运营效率" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/96A62E05CD154EC0B77521056AD237A2.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299911.html">TCL叶伟龙：AI大模型重塑酒店客房体验与运营效率</a></h3>
+                        <p data-cut="metaDes">真正读懂酒店场景的AI大脑。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                            <a class="keyWords-seach" data-name="供应链" data-id="19142" href="/topic/19142/1">供应链</a>
+                            <a class="keyWords-seach" data-name="TCL" data-id="48043" href="/topic/48043/1">TCL</a>
+                            
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 16:33:29</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/jd/299910.html">
+                        <img class="lazy" onerror="onfind()" alt="希尔顿欢朋皮冰岩：存量价值再造，酒店必上的一堂“资产课”" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/162E75D52B2C4404B8528E0FF4EB2EC4.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">酒店资讯</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/jd/299910.html">希尔顿欢朋皮冰岩：存量价值再造，酒店必上的一堂“资产课”</a></h3>
+                        <p data-cut="metaDes">当行业从增量红利走进存量效率，谁能把“旧资产”翻译成“新现金流”，谁就握住了下一程增长的入场券。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                            <a class="keyWords-seach" data-name="希尔顿欢朋酒店" data-id="21711" href="/topic/21711/1">希尔顿欢朋酒店</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 16:26:51</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                
+                  <div class="switch-box">
+                    <!-- 图片资讯 -->
+                    <!-- <p th:text="${obj.codeName}"></p> -->
+                    
+                    <!-- 视频 -->
+                    
+                    <!-- 新签约/翻建/翻修项目 -->
+                    
+                    <!-- 商机推荐 -->
+                    
+                    <!-- 新闻块 -->
+                    <div class="news-box fixed">
+                      <a class="left-img-box" target="_blank" href="https://www.meadin.com/gyl/299909.html">
+                        <img class="lazy" onerror="onfind()" alt="欧佩张坤：为筑牢品牌根基，中高端酒店该如何发力？" data-original="//img-md.veimg.cn/meadincms/img5/2026/8/C14F47CEB84A41BE8BCC5A0302B0EF6E.jpg?x-oss-process=image/resize,m_fill,w_207,h_144" />
+                        <div class="news-icon-box">产业链</div>
+                      </a>
+                      <div class="right-content-news">
+                        <h3><a data-cut="newtitle" target="_blank" href="https://www.meadin.com/gyl/299909.html">欧佩张坤：为筑牢品牌根基，中高端酒店该如何发力？</a></h3>
+                        <p data-cut="metaDes">中高端酒店在隐形市场的竞争，最终需要落地为可复制、可沉淀的运营体系与供给能力。</p>
+                        <div class="news-types-list fixed">
+                          <div class="lf-news">
+                            <span class="list-icon"></span>
+                            <a class="keyWords-seach" data-name="中高端酒店" data-id="8935" href="/topic/8935/1">中高端酒店</a>
+                            <a class="keyWords-seach" data-name="品牌" data-id="2947" href="/topic/2947/1">品牌</a>
+                            <a class="keyWords-seach" data-name="迈点（福建）区域酒店发展论坛" data-id="48431" href="/topic/48431/1">迈点（福建）区域酒店发展论坛</a>
+                          </div>
+                          <span class="rf-news" data-ymd="">2026-08-20 15:48:31</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+                <div class="news-ad-block"></div>
+              </div>
+              <button class="more-news" style="display: none" data-totalResult="1924" data-currentPage="1" data-totalPage="81" data-showCount="24">
+                浏览更多
+              </button>
+              <!-- 总条数 -->
+              <input type="hidden" data-totalPage="81" data-totalResult="1924" />
+              <div class="page-box">
+                <div class="page">
+                  <!-- <span th:text="'共 '+ ${pageCount.totalPage}+ ' 页'"></span> -->
+                  
+                    
+                      
+                      <span class="active">1</span>
+                    
+                    
+                      <a href="/tag/2353/2?treeNumber=">2</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/3?treeNumber=">3</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/4?treeNumber=">4</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/5?treeNumber=">5</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/6?treeNumber=">6</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/7?treeNumber=">7</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/8?treeNumber=">8</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/9?treeNumber=">9</a>
+                      
+                    
+                    
+                      <a href="/tag/2353/10?treeNumber=">10</a>
+                      
+                    
+                  <a class="next" href="/tag/2353/2?treeNumber=">&gt;</a>
+                  <!-- <a th:href="@{'//localhost:5480/0000-000/'+ ${pageCount.totalPage}}" >尾页</a> -->
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="index-right">
+            <!-- 右侧内容 -->
+            <!-- 广告 -->
+            <div class="right_block">
+              <div class="ad-swiper">
+              </div>
+              <div class="diy_node">
+
+              </div>
+               <!-- 图片ad推荐 -->
+              <section class="img-list-ad">
+              </section>
+            </div>
+
+
+
+
+          </div>
+        </div>
+        <div class="friendly-link-box">
+          <div class="out-link-line fixed">
+              <h2 class="link-title-name">友情链接</h2>
+          </div>
+          <ul class="link-ul">
+            <!-- <li><a href="">中国经济新闻网</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- 置顶悬浮 -->
+    <div class="fixed-box">
+        <!-- <div class="app-m">
+          <div class="app-box">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/float_qrcode_app.png" alt="迈点app">
+            <div class="app-text">
+              <h2>迈点APP</h2>
+              <p>商业空间产经研究媒体</p>
+            </div>
+          </div>
+        </div> -->
+        <a class="mail-icon" href="http://hx7ban5bat64gqra.mikecrm.com/Z8ABjjj" target="_blank">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/float_mail.png" />
+          <span>邮件订阅</span>
+        </a>
+        <a class="feedback-icon" href="http://hx7ban5bat64gqra.mikecrm.com/8m05StX" target="_blank">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/float_complaints.png" />
+          <span>吐槽</span>
+        </a>
+        <div class="go-top">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/float_backtotop.png" />
+          <span>返回顶部</span>
+        </div>
+    </div>
+    <!-- 底部广告 -->
+    <div class="footer-ad">
+      <!-- <a href="" target="_blank" style="background-image: url()"></a> -->
+    </div>
+    <footer class="footer-box @@className">
+      <div class="row">
+          <div class="container ">
+              <div class="footer-top fixed">
+                <div class="footer-lf fixed">
+                    <h2>产品·服务</h2>
+                    <ul class="fixed cp-fw">
+                      <li>
+                        <a href="/researchreport/" target="_blank" title="迈点研究院">
+                          <div class="brand-logo yanjiu"></div>
+                          <span>文旅大数据中心</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="//i.meadin.com/" target="_blank" title="迈点指数">
+                          <div class="brand-logo zhishu"></div>
+                          <span>品牌价值查询系统</span>
+                        </a>
+                      </li>
+                      <!-- <li>
+                        <a href="//maiju.meadin.com/" title="迈居" target="_blank">
+                          <div class="brand-logo maiju"></div>
+                          <span>文旅资产管理平台</span>
+                        </a>
+                      </li> -->
+                      <!-- <li>
+                        <a href="//www.maidianju.com/" title="迈点聚" target="_blank">
+                          <div class="brand-logo maidianju"></div>
+                          <span>孵化|G2F 供应链孵化加速平台</span>
+                        </a>
+                      </li> -->
+                    </ul>
+                    <div>
+                      <h2 class="h2-left">合作伙伴</h2>
+                      <ul class="content-img fixed">
+                      </ul>
+                    </div>
+                    <div>
+                      <h2 class="h2-left">关于迈点</h2>
+                      <ul class="content-a">
+                        <li><a href="/about?num=0" target="_blank">迈点介绍</a></li>
+                        <li><a href="http://hx7ban5bat64gqra.mikecrm.com/7HEHqGO" target="_blank">我要投稿</a></li>
+                        <!-- <a><a target="_blank" href="/chengshihehuo">城市加盟</a></a> -->
+                        <li><a href="/hezuoxingshi" target="_blank">商务合作</a></li>
+                        <!-- <li><a target="_blank" href="/about?num=3">广告投放</a></li> -->
+                        <li><a href="/about?num=4" target="_blank">联系我们</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="footer-rf">
+                      <!-- 1851968610 -->
+                      <h2>关注我们 
+                        <a class="sina-gz">
+                          <img src="//f3-md.veimg.cn/meadin/pc/img/sina.png" />
+                          <div class="sina-share">
+                            <wb:follow-button height="20" type="red_2" uid="1851968610" width="136"></wb:follow-button>
+                          </div>
+                        </a>
+                      </h2>
+                      <ul class="content-erw fixed">
+                        <li>
+                          <img alt="迈点" src="//f3-md.veimg.cn/meadin/pc/img/footer/maidian.png" />
+                          <p>迈点</p>
+                        </li>
+                        <li>
+                          <img alt="迈点空间租赁" src="//f3-md.veimg.cn/meadin/pc/img/footer/zulin.jpg" />
+                          <p>迈点空间租赁</p>
+                        </li>
+                        <li>
+                          <img alt="迈点研究院" src="//f3-md.veimg.cn/meadin/pc/img/footer/yanjiu.png" />
+                          <p>迈点研究院</p>
+                        </li>
+                        <li>
+                          <img alt="迈点视频号" src="//f3-md.veimg.cn/meadin/pc/img/footer/wx-video.jpg" />
+                          <p>迈点视频号</p>
+                        </li>
+                        <li>
+                          <img alt="迈点今日头条" src="//f3-md.veimg.cn/meadin/pc/img/footer/jrtt.png" />
+                          <p>迈点今日头条</p>
+                        </li>
+                        <li>
+                          <img alt="迈点微博号" src="//f3-md.veimg.cn/meadin/pc/img/footer/sina.png" />
+                          <p>迈点微博号</p>
+                        </li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="ipc-box">
+        <div class="row">
+            <div class="container ">
+              <ul class="company-box">
+                <li><a href="http://www.dfwsgroup.com" target="_blank">东方网升（股票代码 835191）</a><span>旗下品牌：</span></li>
+                <li><a href="http://www.meadin.com" target="_blank">迈点</a></li>
+                <li><a href="http://www.veryeast.cn" target="_blank">最佳东方</a></li>
+                <li><a href="//jobbon.dfwsgroup.com/" target="_blank">乔邦</a></li>
+                <li><a href="http://www.9first.com" target="_blank">先之</a></li>
+                <!-- <li><a href="https://maiju.meadin.com/" target="_blank">迈居</a></li> -->
+                <!-- <li><a href="https://www.maidianju.com/" target="_blank">迈点聚</a></li> -->
+                <!-- <li><a href="//www.meadinyun.com" target="_blank">众数</a></li> -->
+              </ul>
+              <p><a href="https://beian.miit.gov.cn" target="_blank">浙ICP备19035682号-1</a> © 2009-2026 Meadin.com , All Rights Reserved</p>
+            </div>
+        </div>
+      </div>
+      <!-- 通用蒙层 -->
+      <div class="common-mask">
+        <div class="common-cb">
+          <div class="common-close">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/ico_close_popups@2x.png" />
+          </div>
+        </div>
+        <div class="mask-scroll">
+          <div class="container">
+            <div class="row modal_box">
+              <div class="common-mask-content">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="search-mask">
+      <div class="container">
+        <div class="row">
+          <div class="search-close">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/ico_close_popups@2x.png" />
+          </div>
+          <img class="search-logo" src="//f3-md.veimg.cn/meadin/pc/img/logo@2x.png" />
+          <div class="sib">
+            <div class="search-input-btn">
+              <input class="select-name" data-type="1" type="hidden" />
+              <input autocomplete="off" class="search-input" id="searchInput1" placeholder="请输入关键词" type="text" />
+              <button class="search-btn" id="searchBtn1" type="button">
+                <img alt="" src="//f3-md.veimg.cn/meadin/pc/img/search_black.png" />
+              </button>
+            </div>
+            <div class="resSearch"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script id="purchaseBox" type="text/x-handlebars-template">
+      <div class="purchase_box">
+        <h2>酒店采购咨询</h2>
+        <form class="purchase_form">
+          <div class="form-input ">
+            <label><span>*</span>酒店名称</label>
+            <input class="purchase_input" name="hotelName" placeholder="请输入酒店名称" maxlength="40" />
+          </div>  
+          <div class="form-input">
+            <label><span>*</span>姓名</label>
+            <input class="purchase_input" name="name" placeholder="请输入姓名" maxlength="20" />
+        
+          </div>  
+          <div class="form-input">
+            <label><span>*</span>职位</label>
+            <input class="purchase_input" name="position" placeholder="请输入职位" maxlength="40" />
+          </div>  
+          <div class="form-input">
+            <label><span>*</span>手机号</label>
+            <input class="purchase_input" name="mobile" placeholder="请输入手机号" maxlength="11" />
+          </div>  
+          <div class="form-input">
+            <label>微信号</label>
+            <input class="purchase_input" name="weixinNo" placeholder="请输入微信号" maxlength="40" />
+          </div>  
+          <div class="form-input textarea_box">
+            <label><span>*</span>采购需求</label>
+            <textarea class="purchase_input" name="requirement" placeholder="请输入采购需求" maxlength="600" />
+            <p class="textarea_tj"><span class="num">0</span>/<span>600</span></p>
+          </div>  
+          <button type="button" class="purchase_btn">提交</button>
+        </form>
+      </div>
+    </script>
+
+    <script id="partner-li" type="text/x-handlebars-template">
+      {{#each this}}
+      <li>
+        <a href="{{url}}" target="_blank"><img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}"></a>
+      </li>
+      {{/each}}
+    </script>
+    <script id="footer-ad" type="text/x-handlebars-template">
+        <a href="{{url}}" target="_blank" style="background-image: url(//img-md.veimg.cn/meadincms/{{image}})" data-id="{{id}}" title="{{text}}"></a>
+        <div class="close-footer-ad"></div>
+    </script>
+    <!-- 分页 -->
+    <script id="zlPage" type="text/x-handlebars-template">
+    {{#if totalResult "0"}}
+      <div class="no-zl">
+        <p>搜索不到相关结果</p>
+        <button type="text" class="look-all">查看全部</button>
+      </div>
+      {{else}}
+      <div class="zl-page-box">
+        <div class="zl-page-list fixed">
+          {{#if currentPage '1' }}
+            <span class="start ban" ></span>
+            {{else}}
+            <a class="start" data-page="{{startPage}}" data-name="{{name}}"></a>
+          {{/if}}
+          {{#if currentPage '1' }}
+            <span class="pre ban" ></span>
+            {{else}}
+            <a class="pre" data-page="{{prePage}}" data-name="{{name}}"></a>
+          {{/if}}
+          <div class="num fixed">
+            <span class="present">{{currentPage}}</span>
+            <span>/</span>
+            <span>{{totalPage}}</span>
+          </div>
+          {{#if currentPage totalPage }}
+            <span class="next ban" ></span>
+            {{else}}
+            <a class="next" data-page="{{nextPage}}" data-name="{{name}}"></a>
+          {{/if}}
+          {{#if currentPage totalPage }}
+            <span class="end ban" ></span>
+            {{else}}
+            <a class="end" data-page="{{endPage}}" data-name="{{name}}"></a>
+          {{/if}}
+        </div>
+      </div>
+    {{/if}}
+    </script>
+
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/handlebars/4.0.4/handlebars-v4.0.11.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/storage.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.lazyload.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.xdomainrequest.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery-scrollspy.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jQueryRotate.js"></script>
+    <!-- 滚动条插件 -->
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/iscroll.js?v=20190513"></script>
+
+    <!-- 第三方 -->
+
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/swiper/2.7.6/idangerous.swiper2.7.6.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/swiper/idangerous.swiper.scrollbar-2.4.1.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/dayjs.min.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/plugin/relativeTime.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/locale/zh-cn.js?v=20190513"></script>
+    <script>
+        /**
+         * 初始化全局app命名空间
+         * @type Object
+         */
+        window.app = window.app || {};
+        // 百度自动推送代码
+        (function(){
+          var bp = document.createElement('script');
+          var curProtocol = window.location.protocol.split(':')[0];
+          if (curProtocol === 'https') {
+              bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+          }
+          else {
+              bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+          }
+          var s = document.getElementsByTagName("script")[0];
+          s.parentNode.insertBefore(bp, s);
+        })();
+        dayjs.extend(window.dayjs_plugin_relativeTime)
+        dayjs.locale('zh-cn')
+    </script>
+     <!--[if lte IE 9]>
+      <script>
+        $(function() {
+          setTimeout(function() {
+            var imgH = "<img class='live-icon' src='//f3-md.veimg.cn/meadin/pc/img/live/live-icon.png' />";
+            var imgM = "<img class='live-icon' src='//f3-md.veimg.cn/meadin/pc/img/live/live-c.png' />";
+            $(".lds-facebook").html(imgH);
+            $(".live-index.out-lds.min-lds .lds-facebook").html(imgM);
+          }, 500);
+        });
+      </script>
+    <![endif]-->
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/req-a9dd6c4a99.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/app-0fd7f19d4a.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/common-bb598893e9.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/helpers-954689f4de.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/urls-c0a6a4147b.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/common/init-22ca31759a.js?v=20190513"></script>
+    <script src="https://f3-df.veimg.cn/tracker/1.2.0/tracker.min.js"></script>
+    <script>
+      window.DfwsTracker && window.DfwsTracker.config({pid:8}).install()
+    </script>
+    <script charset="utf-8" src="https://tjs.sjs.sinajs.cn/open/api/js/wb.js" type="text/javascript"></script>
+
+
+    <!-- 新闻块 -->
+    <script id="newBlock" type="text/x-handlebars-template">
+        <!-- hot 新闻推介 -->
+        {{#each topList}}
+          <div class="news-box  fixed">
+            <!-- {{articleType  number}}?id={{id}} -->
+            <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+              <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()">
+              <div class="news-icon-box">{{nodeName}}</div>
+            </a>
+            <div class="right-content-news">
+              <h3><span class="icon-hot"></span><a href="{{isLink id link codeName}}" target="_blank">{{{newTitle title}}}</a></h3>
+              <p>{{{metaDes metaDescription}}}</p>
+              <div class="news-types-list fixed">
+                <div class="lf-news">
+                  <span class="list-icon"></span>
+                  {{#each keyWords}}
+                    <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                  {{/each}}
+                </div>
+                <span class="rf-news">{{formatYearDay publishDate}}</span>
+              </div>
+            </div>
+          </div>
+        {{/each}}
+    </script>
+    <!-- 常规页面 -->
+    <script id="convention-news" type="text/x-handlebars-template">
+      {{#each typeList}}
+        {{#if number 'pic' }}
+        <!-- 图片资讯 -->
+        <div class="switch-box">
+          <div class="news-box pic-information fixed ">
+            <h3><a href="{{isLink id link codeName}}" target="_blank" data-cut="title">{{{newTitle title}}}</a></h3>
+            <ul>
+              {{#each images}}
+                {{#greaterThan 4 @index}}
+                  <li><img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{url}}" alt="" onerror="onfind()"></li>
+                {{/greaterThan}}
+              {{/each}}
+            </ul>
+            <p>
+              {{#ifArr keyWordsList }}
+              <span class="list-icon"></span>
+              {{/ifArr}}
+              {{#each keyWordsList}}
+                <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+              {{/each}}
+            </p>
+          </div>
+        </div>
+        {{else}}
+          {{#if number 'topic'}}
+          <!-- 专题 -->
+          <div class="switch-box">
+            <div class="news-box fixed">
+              <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()">
+                <div class="news-icon-box">{{nodeName}}</div>
+              </a>
+              <div class="right-content-news">
+                <h3><a href="{{isLink id link codeName}}" target="_blank" data-cut="title">{{{newTitle title}}}</a></h3>
+                <p data-cut="metaDes">{{{metaDes metaDescription}}}</p>
+                <div class="news-types-list fixed">
+                  <div class="lf-news">
+                    {{#ifArr keyWordsList }}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifArr tags}}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifto keyWordsList}}
+                      {{#each keyWordsList}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    {{#ifto tags}}
+                      {{#each tags}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                  </div>
+                  <span class="rf-news">{{formatYearDay publishDate}}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          {{else}}
+            {{#if number 'video'}}
+            <!-- 视频 -->
+            <div class="switch-box">
+              <div class="news-box fixed">
+                <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                  <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()">
+                  <div class="news-icon-box">{{nodeName}}</div>
+                  <div class="video-icon" ></div>
+                </a>
+                <div class="right-content-news">
+                  <h3><a href="{{isLink id link codeName}}" target="_blank">{{{newTitle title}}}</a></h3>
+                  <p>{{{metaDes metaDescription}}}</p>
+                  <div class="news-types-list fixed">
+                    <div class="lf-news">
+                      {{#ifArr keyWords }}
+                        <span class="list-icon"></span>
+                      {{/ifArr}}
+                      {{#ifArr tags}}
+                        <span class="list-icon"></span>
+                      {{/ifArr}}
+                      {{#ifto keyWords}}
+                        {{#each keyWords}}
+                          {{#greaterThan 3 @index}}
+                            <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                          {{/greaterThan}}
+                        {{/each}}
+                      {{/ifto}}
+                      {{#ifto tags}}
+                        {{#each tags}}
+                          {{#greaterThan 3 @index}}
+                            <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                          {{/greaterThan}}
+                        {{/each}}
+                      {{/ifto}}
+                      <!-- <a>数字阅读</a>
+                      <a>市场规模</a>
+                      <a>用户规模</a>
+                      <a>发展趋势</a> -->
+                    </div>
+                    <span class="rf-news">{{formatYearDay publishDate}}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {{else}}
+            {{#if number 'xm'}}
+            <!-- 新签约/翻建/翻修项目 -->
+            <div class="switch-box">
+              <div class="news-box project fixed ">
+                <div class="info">
+                  <div class="leftImg">
+                    <p data-id="{{smallImage}}"></p>
+                    <img src="//img-md.veimg.cn/meadincms/{{smallImage}}?x-oss-process=image/resize,m_fill,w_207,h_144" alt="{{title}}" onerror="onfind()"/>
+                    <div class="status {{getStatusColor projectStatus}}">{{projectStatus}}</div>
+                  </div>
+                  <div class="rightInfo">
+                    <div class="infoTitle">{{title}}</div>
+                    <div class="infotags">
+                        {{#each keyWordsList}}
+                        <span onclick="jumpNav(event)" data-id="{{id}}" data-tree="0000-0017">
+                          <span style="margin-left: 20px;" data-id="{{id}}" data-tree="0000-0017">#{{name}}</span>
+                        </span>
+                        {{/each}}
+                      <!-- {{#each keyWordsList}}
+                          <a class="infoTag" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1??treeNumber=0000-0017">#{{name}}</a>
+                      {{/each}} -->
+                    </div>
+                    <div class="numsAndBrand">
+                      {{#ifto roomNum}}
+                      <div class="numsAndBrandItem">
+                        <div class="titleL">客房数量</div>
+                        <div class="titleR">{{roomNum}}间</div>
+                      </div>
+                      {{/ifto}}
+                      {{#ifto brand}}
+                      <div class="numsAndBrandItem">
+                        <div class="titleL">所属品牌</div>
+                        <div class="titleR">{{brand}}</div>
+                      </div>
+                      {{/ifto}}
+                    </div>
+                  </div>
+                </div>
+                {{#ifto metaDescription}}
+                <div class="infoText">{{metaDescription}}</div>
+                {{/ifto}}
+                <div class="contactBtn">
+                  <div class="btn">立即咨询</div>
+                  <div class="contact">
+                    <div class="icon"></div>
+                    <div class="phoneWarp">
+                      <div class="name">黄先生</div>
+                      <div class="phone">19106722017</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {{else}}
+              {{#if number 'sj'}}
+              <!-- 商机推荐 -->
+              <div class="news-box business fixed">
+                <a class="businessTitle" href="{{isLink id link codeName}}" target="_blank">{{title}}</a>
+                <div class="businessTags">
+                  {{#each keyWordsList}}
+                    <span onclick="jumpNav(event)" data-id="{{id}}" data-tree="0000-0018">
+                      <span style="margin-left: 20px;" data-id="{{id}}" data-tree="0000-0018">#{{name}}</span>
+                    </span>
+                  {{/each}}
+                </div>
+                {{#ifto metaDescription}}
+                  <div class="businessInfo">{{metaDescription}}</div>
+                {{/ifto}}
+                <div class="businessBottom">
+                  <div class="businessDate" >{{formatYearDay publishDate}}</div>
+                  <div class="businessBrand">{{source}}</div>
+                </div>
+              </div>
+          {{else}}
+          <!-- 新闻块 -->
+          <div class="switch-box">
+            <div class="news-box fixed">
+              <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}?x-oss-process=image/resize,m_fill,w_115,h_80" alt="{{title}}" onerror="onfind()">
+                <div class="news-icon-box">{{nodeName}}</div>
+              </a>
+              <div class="right-content-news">
+                <h3><a href="{{isLink id link codeName}}" target="_blank">{{{newTitle title}}}</a></h3>
+                <p>{{{metaDes metaDescription}}}</p>
+                <div class="news-types-list fixed">
+                  <div class="lf-news">
+                    {{#ifArr keyWords }}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifArr tags}}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifto keyWords}}
+                      {{#each keyWords}}
+                        {{#greaterThan 3 @index}}
+                        <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    {{#ifto tags}}
+                      {{#each tags}}
+                        {{#greaterThan 3 @index}}
+                        <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    <!-- <a>数字阅读</a> -->
+                  </div>
+                  <span class="rf-news">{{formatYearDay publishDate}}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          {{/if}}
+        {{/if}}
+        {{/if}}
+        {{/if}}
+        {{/if}}
+        {{/each}}
+    </script>
+    <!-- 搜索页面 -->
+    <script id="convention-news-search" type="text/x-handlebars-template">
+      {{#each typeList}}
+        {{#if number 'pic' }}
+        <!-- 图片资讯 -->
+        <div class="switch-box">
+          <div class="news-box pic-information fixed ">
+            <h3><a href="{{isLink id link codeName}}" target="_blank" data-cut="title">{{{newTitle title}}}</a></h3>
+            <ul>
+              {{#each images}}
+                {{#greaterThan 4 @index}}
+                  <li><img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{url}}" alt="" onerror="onfind()"></li>
+                {{/greaterThan}}
+              {{/each}}
+            </ul>
+            <p>
+              {{#ifArr keyWordsList }}
+              <span class="list-icon"></span>
+              {{/ifArr}}
+              {{#each keyWordsList}}
+                <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+              {{/each}}
+            </p>
+          </div>
+        </div>
+        {{else}}
+          {{#if number 'topic'}}
+          <!-- 专题 -->
+          <div class="switch-box">
+            <div class="news-box fixed">
+              <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()">
+                <div class="news-icon-box">{{nodeName}}</div>
+              </a>
+              <div class="right-content-news">
+                <h3><a href="{{isLink id link codeName}}" target="_blank" data-cut="title">{{{newTitle title}}}</a></h3>
+                <p data-cut="metaDes">{{{metaDesSearch metaDescription text}}}</p>
+                <div class="news-types-list fixed">
+                  <div class="lf-news">
+                    {{#ifArr keyWordsList }}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifArr tags}}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifto keyWordsList}}
+                      {{#each keyWordsList}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    {{#ifto tags}}
+                      {{#each tags}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                  </div>
+                  <span class="rf-news">{{formatYearDay publishDate}}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          {{else}}
+            {{#if number 'video'}}
+            <!-- 视频 -->
+            <div class="switch-box">
+              <div class="news-box fixed">
+                <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                  <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()">
+                  <div class="news-icon-box">{{nodeName}}</div>
+                  <div class="video-icon" ></div>
+                </a>
+                <div class="right-content-news">
+                  <h3><a href="{{isLink id link codeName}}" target="_blank">{{{newTitle title}}}</a></h3>
+                  <p>{{{metaDesSearch metaDescription text}}}</p>
+                  <div class="news-types-list fixed">
+                    <div class="lf-news">
+                      {{#ifArr keyWords }}
+                        <span class="list-icon"></span>
+                      {{/ifArr}}
+                      {{#ifArr tags}}
+                        <span class="list-icon"></span>
+                      {{/ifArr}}
+                      {{#ifto keyWords}}
+                        {{#each keyWords}}
+                          {{#greaterThan 3 @index}}
+                            <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                          {{/greaterThan}}
+                        {{/each}}
+                      {{/ifto}}
+                      {{#ifto tags}}
+                        {{#each tags}}
+                          {{#greaterThan 3 @index}}
+                            <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                          {{/greaterThan}}
+                        {{/each}}
+                      {{/ifto}}
+                      <!-- <a>数字阅读</a>
+                      <a>市场规模</a>
+                      <a>用户规模</a>
+                      <a>发展趋势</a> -->
+                    </div>
+                    <span class="rf-news">{{formatYearDay publishDate}}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {{else}}
+          <!-- 新闻块 -->
+          <div class="switch-box">
+            <div class="news-box fixed">
+              <a class="left-img-box" href="{{isLink id link codeName}}" target="_blank">
+                <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}?x-oss-process=image/resize,m_fill,w_207,h_144" alt="{{title}}" onerror="onfind()">
+                <div class="news-icon-box">{{nodeName}}</div>
+              </a>
+              <div class="right-content-news">
+                <h3><a href="{{isLink id link codeName}}" target="_blank">{{{newTitle title}}}</a></h3>
+                <p>{{{metaDesSearch metaDescription text}}}</p>
+                <div class="news-types-list fixed">
+                  <div class="lf-news">
+                    {{#ifArr keyWords }}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifArr tags}}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifto keyWords}}
+                      {{#each keyWords}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    {{#ifto tags}}
+                      {{#each tags}}
+                        {{#greaterThan 3 @index}}
+                          <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                        {{/greaterThan}}
+                      {{/each}}
+                    {{/ifto}}
+                    <!-- <a>数字阅读</a> -->
+                  </div>
+                  <span class="rf-news">{{formatYearDay publishDate}}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          {{/if}}
+        {{/if}}
+        {{/if}}
+        {{/each}}
+    </script>
+    <!-- 作者专栏 展示块 -->
+    <script id="arthur-news" type="text/x-handlebars-template">
+      {{#each typeList}}
+          <!-- 新闻块 -->
+          <div class="switch-box">
+            <div class="news-box fixed">
+              <a class="left-img-box" href="{{isLink infoId link codeName}}" target="_blank">
+                <img class="lazy" data-original="//img-md.veimg.cn/meadincms/{{smallImage}}" alt="{{title}}" onerror="onfind()" >
+                <div class="news-icon-box">{{nodeName}}</div>
+              </a>
+              <div class="right-content-news">
+                <!-- introducecontent.html?id={{infoId}} -->
+                <h3><a href="{{isLink infoId link codeName}}" target="_blank" data-cut="title">{{{newTitle title}}}</a></h3>
+                <p data-cut="metaDes">{{{metaDes metaDescription}}}</p>
+                <div class="news-types-list fixed">
+                  <div class="lf-news">
+                    {{#ifArr keyWords }}
+                      <span class="list-icon"></span>
+                    {{/ifArr}}
+                    {{#ifto keyWords}}
+                      {{#each keyWords}}
+                        <a class="keyWords-seach" data-id="{{id}}" data-name="{{name}}" href="/tag/{{id}}/1">{{name}}</a>
+                      {{/each}}
+                    {{/ifto}}
+                    <!-- <a>数字阅读</a>
+                    <a>市场规模</a>
+                    <a>用户规模</a>
+                    <a>发展趋势</a> -->
+                  </div>
+                  <span class="rf-news">{{formatYearDay publishDate}}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        {{/each}}
+    </script>
+    <script id="img-news" type="text/x-handlebars-template">
+      <!-- 图片资讯 -->
+      <div class="news-box pic-information fixed ">
+        <h3><a>2018年全球最昂贵酒店套房大揭秘</a></h3>
+        <ul>
+          <li><img src="//f3-md.veimg.cn/meadin/pc/img/pic-info.png" alt=""></li>
+          <li><img src="//f3-md.veimg.cn/meadin/pc/img/pic-info.png" alt=""></li>
+          <li><img src="//f3-md.veimg.cn/meadin/pc/img/pic-info.png" alt=""></li>
+          <li><img src="//f3-md.veimg.cn/meadin/pc/img/pic-info.png" alt=""></li>
+        </ul>
+        <p><span class="list-icon"></span>图片资讯</p>
+      </div>
+    </script>
+    <script id="ad-news" type="text/x-handlebars-template">
+    {{#each this}}
+      <a class="news-ad-box" href="{{url}}" data-id="{{id}}" target="_blank">
+        <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}">
+        <div class="news-ad-icon">广告</div>
+      </a>
+    {{/each}}
+    </script>
+    <!-- 作者top -->
+    <!-- 专栏作家 -->
+    <script id="column-temp" type="text/x-handlebars-template">
+      <div class="column-left">
+        <img src="//f3-md.veimg.cn/meadin/pc/img/bg_column.png" class="column-bg" />
+        <article class="column-author-block fixed">
+          <div class="colume-img">
+            <img src="{{imgUrl}}?x-oss-process=image/resize,m_fill,w_140,h_140" alt="{{name}}"  onerror="onfind()"> 
+          </div>
+          <div class="author-recommend ">
+            <div class="fixed">
+                <h2 >{{introLength name 0 12 'true'}} </h2>
+                <div class="data-num-box">
+                  <span class="wz-icon"></span><span>文章</span><span class="isnum">{{infoNum}}</span>
+                  <span class="pl-icon"></span><span>评论</span><span class="isnum">{{commentNum}}</span>
+                </div>
+            </div>
+            <p title="{{introduce}}">{{introLength introduce 0  120 "true"}}</p>
+          </div>
+        </article>
+      </div>
+    </script>
+
+    <!-- 住宿mbi -->
+    
+    <script id="stayMbi" type="text/x-handlebars-template">
+      <div class="stay-mbi-box">
+        <div class="right-title-box">
+            <h2>住宿品牌热评榜</h2>
+            <a href="//i.meadin.com/brandrankings.html" target="_blank">更多></a>
+        </div>
+        <div class="stay-box">
+          <div class="stay-select-box ">
+            <div class="select-box fixed">
+              <div class="stay-lf"> </div>
+              <span class="stay-name"></span>
+              <div class="stay-rg"> </div>
+            </div>
+            <ul class="js-select-mbi">
+              {{#each selectList}}
+                <li data-typeId={{typeId}}>{{typeName}}</li>
+              {{/each}}
+            </ul>        
+          </div>
+          <div class="stay-time">
+            <button data-time="1">昨天</button>
+            <button data-time="2">本周</button>
+            <button class="active" data-time="3">本月</button>
+          </div>
+          <table class="mbi-table">
+            <thead>
+              <tr>
+                <th>排名</th>
+                <th>品牌名称</th>
+                <th>点评量</th>
+              </tr>
+            </thead>
+            <tbody>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </script>
+    <script id="stayMbiTr" type="text/x-handlebars-template">
+    {{#ifArr this}}
+      {{#each this}}
+        <tr>
+          <td class="hot-icon-{{@index}}">{{add @index 1}}</td>
+          <td><a href="{{link}}" target="_blank">{{name}}</a></td>
+          <td class="bar-td">
+            <div class="bar-out-box">
+              <div class="bar-in-line" style="width: {{per}}%"></div>
+            </div>
+            <span>{{commentNum}}</span>
+          </td>
+        </tr>
+      {{/each}}
+      {{else}}
+      <tr>
+        <td colspan="3">暂无数据</td>
+      </tr>
+    {{/ifArr}}
+    </script>
+
+    <!-- 品牌排行 -->
+    
+    <script id="brandMbi" type="text/x-handlebars-template">
+      <div class="stay-mbi-box brand-mbi-box">
+        <div class="right-title-box">
+            <h2>品牌榜单</h2>
+            <a href="https://i.meadin.com/brand_rankings" target="_blank">更多></a>
+        </div>
+    
+        <div class="stay-box">
+          <div class="brand-type fixed">
+            {{#each typeList}}
+              <button class="{{eq id ../parentId 'active' ''}}" data-id="{{id}}" data-indextype='{{indexType}}'>
+                <img src="{{imgUrl}}" />
+                <span>{{name}}</span>
+              </button>
+            {{/each}}
+          </div>
+          <div class="divide-type">
+            {{#each typeList }}
+                <ul class="{{eq indexType ../indexType 'active' ''}}"  data-indextype="{{indexType}}">
+                  {{#ifArrN list 1}}
+                    {{#each list}}
+                      <li class="{{eq @index 0 'active' ''}}" data-id="{{id}}" data-pid="{{parentId}}" data-baseDivideId="{{baseDivideId}}">{{name}}</li>
+                    {{/each}}
+                  {{/ifArrN}}
+                </ul>
+            {{/each}}
+          </div>
+          <div class="min-type">
+            <ul>
+              {{#each minList.list}}
+                <li data-typeId="{{typeId}}" class="{{eq @index 0 'active' ''}}" >{{name}}</li>
+              {{/each}}
+            </ul>
+            <div class="close-open ">
+              <span class="icon"></span>
+            </div>
+          </div>
+          <table class="mbi-table ranking-mbi">
+            <thead>
+              <tr>
+                <th width="60px">排名</th>
+                <th class="name-table" >品牌名称</th>
+                <th width="94px">品牌指数</th>
+              </tr>
+            </thead>
+            <tbody>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </script>
+    <script id="rankingTr" type="text/x-handlebars-template">
+      {{#each list}}
+        <tr>
+          <td class="hot-icon-{{@index}}">{{ranking}}</td>
+          <td class="middle-name-left">
+            {{#ifto link}}
+              <a href="{{link}}" target="_blank" title="{{name}}">{{introLength name 0 8 'true'}}</a>
+              {{else}}
+              <a title="{{name}}">{{introLength name 0 8 'true'}}</a>
+            {{/ifto}}
+          </td>
+          <td class="index-data">
+            <span class="num">{{indexData}}</span>
+            <span class="{{growthType riseRanking}} icon-table"></span>
+          </td>
+        </tr>
+      {{/each}}
+      {{#ifto this}}
+      <tr class="hi-table"><td colspan="3"></td></tr>
+      {{else}}
+        <tr>
+          <td colspan="3">
+            <div class="no-data">
+              暂无数据
+            </div>
+          </td>
+        </tr>
+      {{/ifto}}
+    </script>
+    <script id="wlrankingTr" type="text/x-handlebars-template">
+      {{#each list}}
+        <tr>
+          <td class="hot-icon-{{@index}}">{{ranking}}</td>
+          <td class="middle-name-left"><a  title="{{name}}">{{introLength name 0 8 'true'}}</a></td>
+          <td class="index-data">
+            <span class="num">{{indexData}}</span>
+            <span class="{{growthType riseRanking}} icon-table"></span>
+          </td>
+        </tr>
+      {{/each}}
+      {{#ifto this}}
+      <tr class="hi-table"><td colspan="3"></td></tr>
+      {{else}}
+        <tr>
+          <td colspan="3">
+            <div class="no-data">
+              暂无数据
+            </div>
+          </td>
+        </tr>
+      {{/ifto}}
+    </script>
+    <!-- 酒店舆情 -->
+    <script id="brandMci" type="text/x-handlebars-template">
+      <div class="stay-mbi-box">
+        <div class="right-title-box">
+            <h2>区域榜单</h2>
+            <a href="https://i.meadin.com/hotel_rankings/1/30/0/0/1/0/9" target="_blank">更多></a>
+        </div>
+        <div class="stay-box">
+          <div class="city-letter-box">
+            <ul>
+              {{#each cityList}}
+                <li data-cityby="{{cityBy}}" >{{name}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          <div class="city-name-box">
+            <ul>
+            </ul>
+            <div class="close-open ">
+              <span class="icon"></span>
+            </div>
+          </div>
+          <table class="mbi-table">
+            <thead>
+              <tr>
+                <th width="60px">排名</th>
+                <th class="name-table" >酒店名称</th>
+                <th width="94px">指数</th>
+              </tr>
+            </thead>
+            <tbody>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </script>
+    <!-- 短视频排行 -->
+    <script id="brandMvi" type="text/x-handlebars-template">
+        <!-- <div class="stay-mbi-box">
+            <div class="right-title-box">
+                <h2>短视频榜单</h2>
+                <a href="https://i.meadin.com/mvi_rankings" target="_blank">更多></a>
+            </div>
+            <div class="stay-box">
+                <div class="mvi-letter-box">
+                    <ul>
+                        <li data-val="1107" class="active">酒店</li>
+                        <li data-val="1108" >景区</li>
+                    </ul>
+                </div>
+                <table class="mbi-table">
+                    <thead>
+                    <tr>
+                        <th width="60px">排名</th>
+                        <th class="name-table" >品牌名称</th>
+                        <th width="94px">品牌指数</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </div> -->
+    </script>
+    <!-- 推介作者 -->
+    <script id="author-box-list" type="text/x-handlebars-template">
+      <section class="introduce-author-box">
+        <div class="right-title-box">
+            <h2>推荐作者</h2>
+            <!-- <a href="">更多></a> -->
+        </div>
+        <div class="author-list">
+          <ul class="fixed">
+            {{#each this}}
+            <li>
+              <a  data-id="{{id}}">
+                <img src="//img-md.veimg.cn/meadincms/{{imgUrl}}" alt="{{name}}" data-introduce="{{introduce}}">
+                <p>{{name}}</p>
+              </a>
+            </li>
+            {{/each}}
+            <!-- <li>
+              <a href="">
+                <img src="//f3-md.veimg.cn/meadin/pc/img/culmn-2.png" alt="">
+                <p>旅游酒店热点沙龙</p>
+              </a>
+            </li> -->
+          </ul>
+        </div>
+      </section>
+    </script>
+
+    <!-- 专题策划 -->
+    <!-- 专题策划 -->
+    <script id="plot-topic" type="text/x-handlebars-template">
+      <div class="plot-topic">
+        <div class="topic-box">
+          <div class="right-title-box">
+            <h2>专题策划</h2>
+            <a href="https://www.meadin.com/zt/"  target="_blank">更多></a>
+          </div>
+          <div class="topic-list-box">
+            {{#each this}}
+              <a class="topic-block" href="{{url}}" target="_blank">
+                <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}" onerror="onfind()">
+                <h2>{{name}}</h2>
+              </a>
+            {{/each}}
+          </div>
+        </div>
+      </div>
+    </script>
+
+
+    <!-- 活动日历 -->
+    <!-- 活动日历 -->
+    <script id="activityList" type="text/x-handlebars-template">
+      <div class="activityList">
+          <div class="activity-box">
+            <div class="right-title-box">
+              <h2>活动日历</h2>
+              <a href="/activity" target="_blank">更多></a>
+            </div>
+            <div class="activity-list">
+              {{#each this}}
+              <a class="active-block fixed {{dateCompare endDate 'no-highlight'}}" href="{{url}}" target="_blank">
+                <div class="acitive-time">
+                  <p>{{introLength beginDate 8 10 "false"}}</p>
+                  <p>{{introLength beginDate 0 7 "false"}}</p>
+                </div>
+                <div class="acitive-title">
+                  <h2>{{introLength name 0 24 "true"}}</h2>
+                  <p>{{city}}</p>
+                </div>
+              </a>
+              {{/each}}
+            </div>
+          </div>
+        </div>
+    
+    </script>
+
+    <!-- 白皮书 -->
+    <script id="white-book" type="text/x-handlebars-template">
+        {{#each this}}
+        <li>
+          <a data-id="{{id}}">
+            <img src="//img-md.veimg.cn/meadincms/{{imgUrl}}" alt="{{name}}" data-introduce="{{introduce}}" onerror="onfind()">
+            <p>{{name}}</p>
+          </a>
+        </li>
+        {{/each}}
+        <!-- <li>
+          <a href="{{url}}" target="_blank">
+            <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}">
+            <div class="book-title">
+              <h2>{{name}}</h2>
+            </div>
+          </a>
+        </li> -->
+    </script>
+    <script id="author-temp" type="text/x-handlebars-template">
+        <div class="white-book" th:attr="data-tree=${special}">
+          <div class="white-book-box">
+            <div class="right-title-box">
+              <!-- <h2>研究院白皮书</h2> -->
+              <h2>专栏作者</h2>
+              <a href="/zl/" target="_blank">更多></a>
+            </div>
+            <ul class="fixed">
+            {{#each this}}
+              <li>
+                <a href="/zl/{{id}}/1" data-id="{{id}}">
+                  <img src="//img-md.veimg.cn/meadincms/{{imgUrl}}?x-oss-process=image/resize,m_fill,w_120,h_120" alt="{{name}}" data-introduce="{{introduce}}" onerror="onfind()">
+                  <div class="author-ni">
+                    <p class="name">{{name}}</p>
+                    <p class="introduce">{{introLength introduce 0 26 'true'}}</p>
+                  </div>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+    
+    </script>
+
+    <!-- 图片推荐位 -->
+    <script id="img-list-ad" type="text/x-handlebars-template">
+      <div class="img-list-ad-box">
+        {{#each this}}
+          <a class="topic-block" href="{{url}}" target="_blank">
+            <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}" onerror="onfind()">
+          </a>
+        {{/each}}
+      </div>
+    </script>
+    <script id="rightSwiper" type="text/x-handlebars-template">
+      <a class="arrow-left"></a>
+      <a class="arrow-right"></a>
+      <div class="swiper-container index-banner-right">
+        <div class="swiper-wrapper">
+          {{#each this}}
+            <a class="swiper-slide" href="{{url}}" target="_blank" data-id="{{id}}">
+              <img src="//img-md.veimg.cn/meadincms/{{image}}?x-oss-process=image/resize,m_fill,w_300,h_300" alt="{{name}}">
+              <div class="icon-box">广告</div>
+            </a>
+          {{/each}}
+        </div>
+      </div>
+      <div class="pagination"></div>
+    </script>
+    <!-- 迈点直播 -->
+    <script id="liveRec" type="text/x-handlebars-template">
+     <!-- 迈点直播 -->
+      <section class="live-recommend">
+        <div class="right-title-box">
+            <h2>迈点直播</h2>
+            <a href="/live" target="_blank">更多&gt;</a>
+        </div>
+        <div class="liveRe-list">
+          <ul>
+          {{#ifArr this}}
+            {{#each this}}
+              <li>
+                <a {{#each customList}}{{#if name 'liveUrl'}} href="{{value}}" {{/if}}{{/each}} target="_blank" class="fixed">
+                  <img alt="{{title}}" src="//img-md.veimg.cn/meadincms/{{smallImage}}" onerror="onfind()" />
+                  <h2>{{introLength title 0 27 'true'}}</h2>
+                  <div class="live-type">
+                    <div class="live-type-bg"></div>
+                    {{#if status "9"}}
+                    <div th:inline="text" class="out-lds min-lds">
+                      <div class="lds-facebook"><div></div><div></div><div></div></div>
+                      <span>直播中</span>
+                    </div>
+                    {{/if}}
+                    {{#if status "8"}}
+                    <span>预告</span>
+                    {{/if}}
+                    {{#if status "7"}}
+                    <span>回顾</span>
+                    {{/if}}
+                  </div>
+                  <div class="live-play-icon">
+                    <img src="//f3-md.veimg.cn/meadin/pc/img/live/live-play.png" />
+                  </div>
+                </a>
+              </li>
+            {{/each}}
+          {{/ifArr}}
+          </ul>
+        </div>
+      </section>
+
+    </script>
+    <!-- 快讯 -->
+    
+    <script id="newsFlash" type="text/x-handlebars-template">
+      <section class="news-flash">
+        <div class="right-title-box">
+            <h2>快讯</h2>
+        </div>
+        <div class="news-flash-list">
+          <ul>
+            {{#each this}}
+              <li>
+                <div class="news-icon"></div>
+                <h3 class="news-title">{{title}}</h3>
+                <p class="news-time">{{fromNow publishDate}}</p>
+                <p class="news-desc">{{metaDescription}}</p>
+              </li>
+            {{/each}}
+            <li>
+              <a class="news-more" href="/kx" target="_blank">查看更多</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+  
+    </script>
+    <!-- 我要采购表单 -->
+    <script id="buy-form-warp" type="text/x-handlebars-template">
+        <form class="buy_form">
+            <div class="form-input ">
+              <label><span>*</span>采购内容</label>
+              <input class="purchase_input" name="hotelName" placeholder="请输入所需物品" maxlength="50" />
+            </div>  
+            <div class="form-input">
+              <label>采购品类</label>
+              <div class="custom-select">
+                <input name="category"/>
+                <div class="select-selected">请选择</div>
+                <div class="select-items">
+                  <div data-value="0">请选择</div>
+                  <div data-value="智能设备">智能设备</div>
+                  <div data-value="运营管理系统">运营管理系统</div>
+                  <div data-value="营销会员系统">营销会员系统</div>
+                  <div data-value="数字人资">数字人资</div>
+                  <div data-value="空间改造运营类">空间改造运营类</div>
+                  <div data-value="低碳节能类">低碳节能类</div>
+                  <div data-value="物资类">物资类</div>
+                  <div data-value="基建材料类">基建材料类</div>
+                  <div data-value="运营服务类">运营服务类</div>
+                  <div data-value="其他">其他</div>
+                </div>
+              </div>
+            </div>  
+            <div class="form-input">
+              <label><span>*</span>采购方类型</label>
+              <div class="custom-select">
+                <input name="purchaserType"/>
+                <div class="select-selected">请选择</div>
+                <div class="select-items">
+                  <div data-value="0">请选择</div>
+                  <div data-value="酒店集团">酒店集团</div>
+                  <div data-value="单体酒店">单体酒店</div>
+                  <div data-value="筹建项目">筹建项目</div>
+                  <div data-value="其他">其他</div>
+                </div>
+              </div>
+            </div>  
+            <div class="form-input">
+              <label><span>*</span>联系人</label>
+              <input class="purchase_input" name="name" placeholder="请输入姓名" maxlength="50" />
+          
+            </div>  
+            <div class="form-input">
+              <label><span>*</span>联系方式</label>
+              <input type="tel" class="purchase_input" name="mobile" placeholder="请输入手机号" maxlength="30" />
+            </div>  
+            <div class="form-input textarea_box">
+              <label><span>*</span>需求详情</label>
+              <textarea class="purchase_input" name="requirement" placeholder="请输入采购需求详情" maxlength="500" ></textarea>
+              <p class="textarea_tj"><span class="num">0</span>/<span>500</span></p>
+            </div>  
+            <button type="button" class="purchase_btn">提交</button>
+        </form>
+    </script>
+    <!-- 推介作者 -->
+    <script id="author-box-list-search" type="text/x-handlebars-template">
+      <div class="author-box-list zl-search">
+        <section class="introduce-author-box">
+          <div class="right-title-box">
+              <h2>推荐作者</h2>
+              <div class="author-search fixed" data-open="0">
+                <input type="text" class="author-search-input " />
+                <span class="search-icon"></span>
+              </div>
+          </div>
+          <div class="author-list">
+            <ul class="fixed">
+              {{#each rows}}
+              <li>
+                <a href="/zl/{{id}}/1?columnistPage={{../currentPage}}"  data-id="{{id}}">
+                  <img src="//img-md.veimg.cn/meadincms/{{imgUrl}}?x-oss-process=image/resize,m_fill,w_120,h_120" alt="{{name}}" onerror="onfind()" data-introduce="{{introduce}}">
+                  <p>{{introLength name 0 8 "true"}}</p>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+          <div class="zl-page">
+
+          </div>
+        </section>
+      </div>
+  
+    </script>
+    <!-- 右侧按钮 -->
+    <script id="btnGroom" type="text/x-handlebars-template">
+      {{#each this}}
+        {{#greaterThan 4 @index}}
+          <a href="{{url}}" target="_blank">{{name}}</a>
+          {{else}}
+        {{/greaterThan}}
+      {{/each}}
+    </script>
+    <!-- 品牌动态 -->
+    <script id="brandDynamics" type="text/x-handlebars-template">
+      <div class="brand-dynamics-box">
+        <div class="right-title-box">
+          <h2>品牌动态</h2>
+          <a href="/pp" target="_blank">更多></a>
+        </div>
+        <div class="brand-dynamics-list">
+          {{#each rows}}
+          <a target="_blank" href="/pp/{{id}}.html">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/ico_dynamic@2x.png" alt="">
+            <div class="title">
+              {{introLength title 0 32 "true" }}
+            </div>
+            <p class="time">{{introLength publishDate 0 10 "false" }}</p>
+          </a>
+          {{/each}}
+        </div>
+      </div>
+    </script>
+    <script id="gylTemplate" type="text/x-handlebars-template">
+      <!-- <div class="right-title-box">
+        <h2>供应链信息服务</h2>
+      </div> -->
+      <ul class="gyl_server">
+        <li>
+          <!-- <h3>酒店采购需求发布</h3>
+          <div class="gyl_btn" data-m="1">立即发布</div>
+          <img src="//f3-md.veimg.cn/meadin/pc/img/right/ico_purchase.png" alt="酒店采购需求发布" />
+          <div class="gyl_icon"></div> -->
+          <a href="https://www.meadin.com/gyl/product/info">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/gylService.png" alt="供应链产品和服务" />
+          </a>
+        </li>
+        <li>
+          <!-- <h3>筹建（翻修）酒店信息咨询</h3>
+          <div class="gyl_btn" data-m="2">立即咨询</div>
+          <img src="//f3-md.veimg.cn/meadin/pc/img/right/ico_preparation.png" alt="酒店采购需求发布" />
+          <div class="gyl_icon"></div> -->
+          <a href="https://www.meadin.com/jdxm/">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/hotelService.png" alt="酒店项目信息服务" />
+          </a>
+        </li>
+      </ul>
+    </script>
+    <!-- 酒店翻新联系方式 -->
+    <script id="hotArticle" type="text/x-handlebars-template">
+      <div class="hot_article_box">
+        <h2>联系方式</h2>
+        <ul>
+        {{#each list}}
+          <li>
+            <img onerror="onfind('//f3-md.veimg.cn/meadin/pc/img/right/avatar_default.png')" src="//img-md.veimg.cn/meadincms/{{image}}?x-oss-process=image/resize,m_fill,w_100,h_100" />
+            <div class="name_phone">
+              <h3>{{name}}{{#ifto extend3}}<span>{{extend3}}</span>{{/ifto}}</h3>
+              <p>{{text}}</p>
+            </div>
+          </li>
+        {{/each}}
+        </ul>
+      </div>
+    </script>
+    <!-- 专家委员会 -->
+    <script id="committee" type="text/x-handlebars-template">
+      <div class="committee_box">
+        <div class="right-title-box ">
+          <h2>迈点采购专家委员会</h2>
+          <a href="/recommend/1-1-011" target="_blank">更多></a>
+        </div>
+        <div class="committee_list">
+        <ul class="committee_ul">
+          {{#each this}}
+          <li>
+            <img onerror="onfind('//f3-md.veimg.cn/meadin/pc/img/right/avatar_default.png')" src="//img-md.veimg.cn/meadincms/{{image}}?x-oss-process=image/resize,m_fill,w_100,h_100" />
+            <div class="committee_c">
+              <h3>{{introLength name 0 10 'true'}}</h3>
+              <P><img alt="职位" src="//f3-md.veimg.cn/meadin/pc/img/right/ico_position@2x.png" />{{introLength extend1 0 12 'true'}}</P>
+              <P><img alt="公司" src="//f3-md.veimg.cn/meadin/pc/img/right/ico_company@2x.png" />{{introLength text 0 12 'true' }}</P>
+            </div>
+          </li>
+          {{/each}}
+        </ul>
+        </div>
+      </div>
+    </script>
+    <!-- 中国大住宿业供应链品牌行 -->
+    <script id="supplyChainNews" type="text/x-handlebars-template">
+      <div class="right-title-box ">
+        <h2>中国大住宿业供应链品牌行</h2>
+      </div>
+      <div class="supply_chain">
+        <div class="supplyChainNews_box">
+          <ul class="supplyChainNews_ul">
+          {{#each this}}
+            <li>
+              <a href="{{url}}" target="_blank">
+                <img onerror="onfind()" src="//img-md.veimg.cn/meadincms/{{image}}?x-oss-process=image/resize,m_fill,w_115,h_80" />
+                <div class="supplyChain_c">
+                  <h3>{{introLength name 0 9 'true'}}</h3>
+                  <p>{{introLength text 0 16 'true' }}</p>
+                  <p class="time">{{formatYearDay beginDate}}</p>
+                </div>
+              </a>
+            </li>
+            {{/each}}
+          </ul>
+          <div class="min_page">
+            <div class="zl-page"></div>
+          </div>
+        </div>
+      </div>
+    </script>
+    <!-- 供应链榜单 -->
+    <!-- <script id="gyl_rankings" type="text/x-handlebars-template"> -->
+      <!-- <div class="right-title-box">
+        <h2>酒店服务商首选品牌榜</h2>
+        <a href="https://i.meadin.com/brand_rankings/1/30/0/0/460/1104" target="_blank">更多&gt;</a>
+      </div>
+      <table class="mbi-table gyl_rankings">
+        <thead>
+          <tr>
+            <th width="60px">排名</th>
+            <th class="name-table" >品牌名称</th>
+            <th width="94px">品牌指数</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table> -->
+
+
+    <!-- </script> -->
+    
+    <!-- 热门文章 -->
+    <script id="hotInfo-temp" type="text/x-handlebars-template">
+      <div class="hot-article-box">
+          <div class="right-title-box">
+              <h2>热门文章</h2>
+          </div>
+          {{#each this}}
+          <a class="hot-article-block" href='/{{id}}.html' target="_blank">
+            <img src="//img-md.veimg.cn/meadincms/{{image}}?x-oss-process=image/resize,m_fill,w_110,h_80" onerror="onfind()">
+            <div class="acticle-title">
+              <h2 data-cut="title">{{title}}</h2>
+              <p>{{formatYearDay publishDate}}</p>
+            </div>
+          </a>
+          {{/each}}
+      </div>
+    </script>
+    <script id="minPage" type="text/x-handlebars-template">
+    {{#if totalResult "0"}}
+      {{else}}
+      <div class="zl-page-box">
+        <div class="zl-page-list fixed">
+          {{#if currentPage '1' }}
+            <span class="start ban" ></span>
+            {{else}}
+            <a class="start" data-page="{{startPage}}" data-name="{{name}}"></a>
+          {{/if}}
+          {{#if currentPage '1' }}
+            <span class="pre ban" ></span>
+            {{else}}
+            <a class="pre" data-page="{{prePage}}" data-name="{{name}}"></a>
+          {{/if}}
+          <div class="num fixed">
+            <span class="present">{{currentPage}}</span>
+            <span>/</span>
+            <span>{{totalPage}}</span>
+          </div>
+          {{#if currentPage totalPage }}
+            <span class="next ban" ></span>
+            {{else}}
+            <a class="next" data-page="{{nextPage}}" data-name="{{name}}"></a>
+          {{/if}}
+          {{#if currentPage totalPage }}
+            <span class="end ban" ></span>
+            {{else}}
+            <a class="end" data-page="{{endPage}}" data-name="{{name}}"></a>
+          {{/if}}
+        </div>
+      </div>
+      {{/if}}
+    </script>
+
+    <!-- 我要采购 -->
+    <script id="buy-form" type="text/x-handlebars-template">
+      <div class="buyForm">
+        <div class="right-title-box">
+          <h2>我要采购</h2>
+        </div>
+        <div id="buyFormWarp" class="buyFormWarp"></div>
+        <div id="submitSuccess" class="submitSuccess">
+          <div class="success">
+            <img src="//f3-md.veimg.cn/meadin/pc/img/success.png" alt="">
+          </div>
+          <p>提交成功</p>
+          <div class="continue" id="continue">继续发布</div>
+        </div>
+      </div>
+    </script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/indexbrand-398a7fe221.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/zlindex-4abab286f1.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/indexCommon-db77055e32.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/gyl-4535daa21d.js?v=20190513"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/js/tagIndex-bc99ac5bae.js?v=20190513"></script>
+    
+
+</body></html>

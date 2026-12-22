@@ -1,0 +1,107 @@
+[
+ {
+  "label": "国务院政策·zhengce目录",
+  "url": "https://www.gov.cn/zhengce/",
+  "status": "可达",
+  "len": 37400,
+  "year_marks": 22
+ },
+ {
+  "label": "国务院公报",
+  "url": "https://www.gov.cn/gongbao/",
+  "status": "失败/空",
+  "len": 870,
+  "year_marks": 0
+ },
+ {
+  "label": "发改委·规划文本",
+  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/",
+  "status": "可达",
+  "len": 54526,
+  "year_marks": 2
+ },
+ {
+  "label": "发改委·法律法规",
+  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/",
+  "status": "可达",
+  "len": 36811,
+  "year_marks": 49
+ },
+ {
+  "label": "住建部·政策文件库",
+  "url": "https://www.mohurd.gov.cn/gongkai/zhengce/zhengcefilelib/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "住建部·最新政策",
+  "url": "https://www.mohurd.gov.cn/xinwen/zhengce/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "成都·政府门户政策",
+  "url": "https://www.chengdu.gov.cn/chengdu/home/zhengce/list.shtml",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "成都·政府门户",
+  "url": "https://www.chengdu.gov.cn/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "成都·文广旅局栏目页",
+  "url": "https://cdwglj.chengdu.gov.cn/cdwglj/c133216/list.shtml",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "成都·国资委栏目页",
+  "url": "https://cdgzw.chengdu.gov.cn/cdgzw/c105961/list.shtml",
+  "status": "失败/空",
+  "len": 204,
+  "year_marks": 0
+ },
+ {
+  "label": "四川·政府门户政策",
+  "url": "https://www.sc.gov.cn/10462/zfwj_gz/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "四川·十五五规划专栏",
+  "url": "https://www.sc.gov.cn/10462/c103045/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "国家·文旅部规划司",
+  "url": "https://zwgh.mct.gov.cn/",
+  "status": "失败/空",
+  "len": 204,
+  "year_marks": 0
+ },
+ {
+  "label": "国家·国资委·政策发布",
+  "url": "http://www.sasac.gov.cn/n2588035/n2643314/index.html",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ },
+ {
+  "label": "国家·国资委·企业名录",
+  "url": "http://www.sasac.gov.cn/n2588035/n2643320/index.html",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0
+ }
+]

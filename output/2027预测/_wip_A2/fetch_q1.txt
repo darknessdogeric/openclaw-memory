@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+      <meta charset="utf-8" />
+      <meta content="mobile" name="applicable-device" />
+      <meta content=" initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover,width=device-width," name="viewport" />
+      <meta content="https://f3-md.veimg.cn/meadin/mobile/img/mdLogo.png" property="og:image" /> 
+      <meta content="北上广留不住，县城正狂欢" name="description" />
+      <meta content="酒店开业" name="keywords" />
+      <meta content="迈点" name="author" />
+      <title>一季度狂开1791家酒店，客房数集体“瘦身”_迈点网</title>
+      <link href="//f3-md.veimg.cn/meadin/mobile/img/favicon.ico" rel="icon" type="image/icon" />
+      <link href="https://www.meadin.com/295346.html" rel="canonical" />
+      <script src="//f3-md.veimg.cn/meadin/mobile/lib/flexible-9cbfc0685f.js?v=20190425"></script>
+
+      <!-- 第三方 -->
+      <link href="//f3-md.veimg.cn/meadin/mobile/css/reset-46f3e3814c.css?v=20190425" rel="stylesheet" />
+      <link href="//f3-md.veimg.cn/meadin/mobile/css/common/app-f79db64d43.css?v=20190425" rel="stylesheet" />
+      <link href="//f3-md.veimg.cn/meadin/mobile/css/common/header-69a4184704.css?v=20190425" rel="stylesheet" />
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "url": "https://www.meadin.com/jd/295346.html",
+        "headline": "一季度狂开1791家酒店，客房数集体“瘦身”",
+        "datePublished": "2026-04-20T09:00:09",
+        "dateModified": "",
+        "description": "北上广留不住，县城正狂欢",
+        "articleSection": "酒店资讯",
+        "keywords": "酒店开业",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Cornelia",
+            "jobTitle": "内容编辑"
+          }
+        ],
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://img-md.veimg.cn/meadincms/img5/2026/3/DE9E283B567D40A7A41778292453E393.jpg", 
+          "width": "207",
+          "height": "144"
+        }
+      }
+      </script>
+      
+
+      
+      <!-- img 404 -->
+      <script>
+        function onfind() {
+          var img = event.srcElement; 
+          img.src = "//f3-md.veimg.cn/meadin/mobile/img/img_default@2x.jpg"; 
+          img.onerror = null;
+        }
+      </script>
+    <link href="//f3-md.veimg.cn/meadin/mobile/css/content-5e1b31d766.css?v=20190425" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="menu-top">
+      <!-- 栏目跳转 -->
+      <form action="/node" enctype="application/x-www-form-urlencoded" id="menuForm" method="POST">
+        <input name="treeNumber" type="hidden" />
+      </form>
+      
+        <a class="logo-href" href="/" data-id="0" data-tree="0000"></a>
+      
+      
+        
+      
+      
+        
+      
+      
+        
+      
+      
+        
+      
+      
+        
+      
+      
+        
+      
+      <div class="logo-box">
+        <nav>
+          
+            
+              <a class="in-node" data-codename="zx" data-id="0" href="/zx/" data-nodename="最新" data-index="0" data-tree="0000">最新</a>
+            
+            
+            
+              
+            
+          
+          
+            
+            
+            
+              
+                
+                  <a class="in-node" data-codename="jd" data-id="2092" href="/jd/" data-nodename="酒店" data-index="1" data-tree="0000-0000">资讯</a>
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+              
+            
+          
+          
+            
+            
+            
+              
+                
+                  <a class="in-node" data-codename="mdzb" data-id="2304" href="/mdzb/" data-nodename="迈点周刊" data-index="2" data-tree="0000-000u">精选</a>
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+              
+            
+          
+          
+            
+            
+            
+              
+                
+                  <a class="in-node" data-codename="report" data-id="2096" href="/report/" data-nodename="研究报告" data-index="3" data-tree="0000-0009">报告</a>
+                
+                
+                  
+                
+              
+            
+          
+          
+            
+              <a class="in-node" data-codename="zl" data-id="2106" href="/zl/" data-nodename="专栏" data-index="4" data-tree="0000-000l">专栏</a>
+            
+            
+            
+              
+            
+          
+          
+            
+            
+              <a class="in-node" data-codename="video" data-id="2231" href="/video/" data-nodename="视频" data-index="5" data-tree="0000-000r">视频</a>
+            
+            
+          
+          
+            
+              <a class="in-node" data-codename="live" data-id="2232" href="/live/" data-nodename="直播" data-index="6" data-tree="0000-000s">直播</a>
+            
+            
+            
+              
+            
+          
+        </nav>
+      </div>
+      <button class="open-menu"><img alt="" src="//f3-md.veimg.cn/meadin/mobile/img/home_ico_menu@3x.png" /></button>
+      
+        
+          
+        
+      
+      
+        
+          
+            <ul class="in-menu" data-index="1">
+              <li data-id="2092" data-codename="jd" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                <a data-codename="jd" data-id="2092" href="/jd/" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                  酒店
+                </a>
+              </li>
+              <li data-id="2095" data-codename="jq" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                <a data-codename="jq" data-id="2095" href="/jq/" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                  景区
+                </a>
+              </li>
+              <li data-id="2101" data-codename="wl" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                <a data-codename="wl" data-id="2101" href="/wl/" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                  文旅
+                </a>
+              </li>
+              <li data-id="2112" data-codename="cx" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                <a data-codename="cx" data-id="2112" href="/cx/" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                  出行
+                </a>
+              </li>
+              <li data-id="2094" data-codename="gy" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                <a data-codename="gy" data-id="2094" href="/gy/" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                  公寓
+                </a>
+              </li>
+              <li data-id="2103" data-codename="gyl" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                <a data-codename="gyl" data-id="2103" href="/gyl/" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                  产业链
+                </a>
+              </li>
+            </ul>
+          
+        
+      
+      
+        
+          
+            <ul class="in-menu" data-index="2">
+              <li data-id="2304" data-codename="mdzb" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                <a data-codename="mdzb" data-id="2304" href="/mdzb/" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                  迈点周刊
+                </a>
+              </li>
+              <li data-id="2321" data-codename="ydpd" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                <a data-codename="ydpd" data-id="2321" href="/ydpd/" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                  月度盘点
+                </a>
+              </li>
+              <li data-id="2411" data-codename="ICTE" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                <a data-codename="ICTE" data-id="2411" href="/ICTE/" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                  ICTE
+                </a>
+              </li>
+              <li data-id="2412" data-codename="MDGJ" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                <a data-codename="MDGJ" data-id="2412" href="/MDGJ/" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                  迈点国际
+                </a>
+              </li>
+            </ul>
+          
+        
+      
+      
+        
+          
+            <ul class="in-menu" data-index="3">
+              <li data-id="2096" data-codename="report" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                <a data-codename="report" data-id="2096" href="/report/" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                  研究报告
+                </a>
+              </li>
+              <li data-id="2105" data-codename="yj" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                <a data-codename="yj" data-id="2105" href="/yj/" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                  行业研究
+                </a>
+              </li>
+            </ul>
+          
+        
+      
+      
+        
+          
+        
+      
+      
+        
+      
+      
+        
+          
+        
+      
+    </header>
+    <div class="list-menu-bg"></div>
+    <div class="icon-list-menu">
+      <div class="box-menu">
+        <h2>所有栏目</h2>
+        <div class="clear"></div>
+        <div class="saib-box">
+          <nav>
+            
+              
+                <a class="in-node" data-codename="zx" data-id="0" href="/zx/" data-nodename="最新" data-index="0" data-tree="0000">最新</a>
+              
+              
+            
+            
+              
+              
+                
+                  <h3 class="title-node" data-codename="jd" data-id="2092" data-nodename="酒店" data-index="1" data-tree="0000-0000">
+                    资讯</h3>
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                <ul class="in-menu" data-index="1">
+                  <div>资讯</div>
+                  
+                  <li data-id="2092" data-codename="jd" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                    
+                    
+                      <a data-codename="jd" data-id="2092" href="/jd/" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                        酒店
+                      </a>
+                    
+                  </li>
+                  <li data-id="2095" data-codename="jq" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                    
+                    
+                      <a data-codename="jq" data-id="2095" href="/jq/" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                        景区
+                      </a>
+                    
+                  </li>
+                  <li data-id="2101" data-codename="wl" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                    
+                    
+                      <a data-codename="wl" data-id="2101" href="/wl/" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                        文旅
+                      </a>
+                    
+                  </li>
+                  <li data-id="2112" data-codename="cx" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                    
+                    
+                      <a data-codename="cx" data-id="2112" href="/cx/" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                        出行
+                      </a>
+                    
+                  </li>
+                  <li data-id="2094" data-codename="gy" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                    
+                    
+                      <a data-codename="gy" data-id="2094" href="/gy/" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                        公寓
+                      </a>
+                    
+                  </li>
+                  <li data-id="2103" data-codename="gyl" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                    
+                    
+                      <a data-codename="gyl" data-id="2103" href="/gyl/" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                        产业链
+                      </a>
+                    
+                  </li>
+                </ul>
+              
+            
+            
+              
+              
+                
+                  <h3 class="title-node" data-codename="mdzb" data-id="2304" data-nodename="迈点周刊" data-index="2" data-tree="0000-000u">
+                    精选</h3>
+                
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+                <ul class="in-menu" data-index="2">
+                  <div>精选</div>
+                  
+                  <li data-id="2304" data-codename="mdzb" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                    
+                    
+                      <a data-codename="mdzb" data-id="2304" href="/mdzb/" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                        迈点周刊
+                      </a>
+                    
+                  </li>
+                  <li data-id="2321" data-codename="ydpd" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                    
+                    
+                      <a data-codename="ydpd" data-id="2321" href="/ydpd/" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                        月度盘点
+                      </a>
+                    
+                  </li>
+                  <li data-id="2411" data-codename="ICTE" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                    
+                    
+                      <a data-codename="ICTE" data-id="2411" href="/ICTE/" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                        ICTE
+                      </a>
+                    
+                  </li>
+                  <li data-id="2412" data-codename="MDGJ" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                    
+                    
+                      <a data-codename="MDGJ" data-id="2412" href="/MDGJ/" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                        迈点国际
+                      </a>
+                    
+                  </li>
+                </ul>
+              
+            
+            
+              
+              
+                
+                  <h3 class="title-node" data-codename="report" data-id="2096" data-nodename="研究报告" data-index="3" data-tree="0000-0009">
+                    报告</h3>
+                
+                
+                  
+                
+                <ul class="in-menu" data-index="3">
+                  <div>报告</div>
+                  
+                  <li data-id="2096" data-codename="report" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                    
+                    
+                      <a data-codename="report" data-id="2096" href="/report/" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                        研究报告
+                      </a>
+                    
+                  </li>
+                  <li data-id="2105" data-codename="yj" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                    
+                    
+                      <a data-codename="yj" data-id="2105" href="/yj/" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                        行业研究
+                      </a>
+                    
+                  </li>
+                </ul>
+              
+            
+            
+              
+                <a class="in-node" data-codename="zl" data-id="2106" href="/zl/" data-nodename="专栏" data-index="4" data-tree="0000-000l">专栏</a>
+              
+              
+            
+            
+              
+              
+                
+                  <h3 class="title-node" data-codename="gc" data-id="2233" data-nodename="资讯" data-index="5" data-tree="0000-000r-0000">
+                    视频</h3>
+                
+                
+                  
+                
+                
+                  
+                
+                <ul class="in-menu" data-index="5">
+                  <div>视频</div>
+                  
+                    <li>
+                      <a href="/video/">全部</a>
+                    </li>
+                  
+                  <li data-id="2233" data-codename="gc" data-nodename="资讯" data-index="0" data-tree="0000-000r-0000">
+                    
+                      <a data-codename="gc" data-id="2233" href="/video/gc/" data-nodename="资讯" data-index="0" data-tree="0000-000r-0000">
+                        资讯
+                      </a>
+                    
+                    
+                  </li>
+                  <li data-id="2234" data-codename="dj" data-nodename="榜单" data-index="1" data-tree="0000-000r-0001">
+                    
+                      <a data-codename="dj" data-id="2234" href="/video/dj/" data-nodename="榜单" data-index="1" data-tree="0000-000r-0001">
+                        榜单
+                      </a>
+                    
+                    
+                  </li>
+                  <li data-id="2236" data-codename="vlog" data-nodename="活动" data-index="2" data-tree="0000-000r-0003">
+                    
+                      <a data-codename="vlog" data-id="2236" href="/video/vlog/" data-nodename="活动" data-index="2" data-tree="0000-000r-0003">
+                        活动
+                      </a>
+                    
+                    
+                  </li>
+                </ul>
+              
+            
+            
+              
+                <a class="in-node" data-codename="live" data-id="2232" href="/live/" data-nodename="直播" data-index="6" data-tree="0000-000s">直播</a>
+              
+              
+            
+          </nav>
+        </div>
+      </div>
+    </div>
+    <!-- 展开菜单 -->
+    <script id="add-menu" type="text/x-handlebars-template">
+      {{#each this}}
+        <li>
+          <a href="{{url}}" data-id={{id}} data-nodename={{name}} data-tree={{treeNumber}} data-codename={{treeNumber}} >
+            <p>{{name}}</p>
+          </a>
+        </li>
+      {{/each}}
+    </script>
+    <script id="add-a-menu" type="text/x-handlebars-template">
+        {{#each this}}
+        <a href="{{url}}"  data-id={{id}} data-nodename={{name}} data-tree={{treeNumber}} data-codename={{treeNumber}}>{{name}}</a>
+        {{/each}}
+    </script>
+    <div id="myScroll">
+      <div class="scroll-box">
+        <div class="content-all">
+          <!-- 内容 -->
+          <div class="content-box">
+            <input id="codeName" type="hidden" data-codename="jd" />
+            <h2 class="content-h2" data-img="img5/2026/3/DE9E283B567D40A7A41778292453E393.jpg" data-id="295346" data-keyWords="[{&quot;name&quot;:&quot;酒店开业&quot;,&quot;id&quot;:2484}]" data-metades="北上广留不住，县城正狂欢">一季度狂开1791家酒店，客房数集体“瘦身”</h2>
+            <p class="author-time">
+              <span>迈点网   ·   </span><span>Cornelia   ·   </span><span>2026-04-20 09:00:09</span> 
+            </p>
+            <div class="content-open">
+              <article class="content-html"><p>如果你最近出差或旅行，可能会发现一个有趣的现象：现在新开的酒店，大堂不再追求夸张的挑高，游泳池配置不再追求标配，客房数量也变得更加“克制”。<br/>这不是个别现象，据迈点研究院不完全统计，2026年一季度全国新增超过1700家酒店，总客房数超过13.6万间。<br/>其中，有90.6%的品牌都来自本土阵营，国际品牌占比仅为9.4%，而且高达73.1%的酒店规模在50-150间客房之间。<br/>这些数据背后，藏着<a  target="_blank"  href=https://www.meadin.com/tag/3128/1>中国酒店业</a>不断变化的真实脉搏。</p><p>1、从抢地盘到“耕田地”</p><section><p>看数据，中国酒店市场最热闹的地方变了。</p><p>江苏省以180家的数量位居榜首，广东省以177家紧随其后，浙江省以111家位列第三。传统的一线城市在这份榜单中，位置明显靠后。</p></section><section><section><img class="rich_pages wxw-img" data-ratio="0.6212962962962963" data-s="300,640" data-type="png" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-imgfileid="503809388" data-aistatus="1" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="3" src="https://img-md.veimg.cn/meadincms/img5/2026/3/F929B0230EEE4718965C0C72BAEEB86D.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646648355" data-report-img-idx="3" data-fail="0"/></section></section><section><p>图注：2026年Q1个省份酒店开业数量对比（前15）</p></section><section><p>这种地域分布的变化，绝非偶然，而是资本在效率指挥棒下的必然选择。</p><p>我在苏南地区认识一位酒店投资人，他在过去三年里将主要投资从上海转移到了周边的县域市场。他给我算了一笔账：在苏州的县级市，一家120间房的中端酒店，总投资约2000万元，正常经营情况下2.5—3年就能回本。而在上海市区，同等标准的酒店，投资额至少需要3500万元，回本周期普遍更长。</p><p>“更关键的是，”他说，“县域市场的客源结构更加稳定。我们80%的客源来自本地商务接待、婚宴、家庭旅行，受经济波动的影响相对较小。而在大城市，过度依赖商务客和游客，业绩的波动性要大得多。”</p><p>而高星酒店也看到了这种机会。</p><p>浩枫温德姆酒店（镇雄观澜湖购物公园店）落地云南省昭通市镇雄县、罗浮山力天开元名都酒店开在了广东省惠州市博罗县、兴国沃尔顿皇家花园酒店在江西省赣州市兴国县开了一家，湖口江豚湾雷迪森度假酒店在江西省九江市湖口县双钟镇落子……</p></section><section><section><img class="rich_pages wxw-img" data-ratio="0.6666666666666666" data-s="300,640" data-type="jpeg" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-imgfileid="503809390" data-aistatus="1" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="4" src="https://img-md.veimg.cn/meadincms/img5/2026/3/B6FF84414C8B491DB148232E4E5F69DF.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646648555" data-report-img-idx="4" data-fail="0"/></section></section><section><p>图注：摄图网（id：500435606）<br/></p><p>这种转变的背后，是中国消费市场的一场变革。旅游需求从“观光打卡”转向“深度体验”，商务活动从“中心聚集”转向“多点分散”。酒店作为服务终端，必须跟随消费流量的脚步移动。当下，流量正在全面下沉，而效率最高的资金自然也随之而动。</p><p>这场迁徙不仅仅是地理位置的转移，更是投资逻辑的重构——从为稀缺地段支付高额溢价，转向为稳定回报和高效运营而投资。</p></section><section><p>2、本土品牌崛起，国际品牌“中国化”</p></section><section><p>看到本土品牌占据90.6%的市场份额，很多人会简单理解为“本土品牌崛起”。但现实远比这复杂，这背后是效率分层的自然结果，是不同品牌在不同市场区间的理性定位。</p><p>国际品牌的核心优势在于其全球化的标准体系和品牌积淀。曾有一位国际酒店集团的中国区负责人表示：“我们提供的是一种可预期的全球体验。无论你身处纽约、巴黎还是上海，打开房门的那一刻，你知道会看到什么、得到什么。”</p><p>这种确定性，在国际商旅和高端客群中，依然具有不可替代的价值。</p></section><section><section><img class="rich_pages wxw-img" data-aistatus="1" data-croporisrc="https://img-md.veimg.cn/meadincms/img5/2026/3/46030FAADACB428C8226C8D016CA5644.png" data-cropselx2="578" data-cropsely2="473" data-imgfileid="503809426" data-ratio="0.5666666666666667" data-s="300,640"  data-type="jpeg" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="6" src="https://img-md.veimg.cn/meadincms/img5/2026/3/B97F3D24B6F44DE099BE08F7C30E8E60.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646649120" data-report-img-idx="6" data-fail="0"/></section></section><section><p>图注：2026年Q1国际品牌与本土品牌开业数量对比</p></section><section><p>而本土品牌的竞争力，则根植于对本土市场的深刻理解和极致的运营效率。</p></section><section><p>它们更懂得中国消费者深夜需要一碗怎样的汤面，更了解家庭出行时儿童的需求如何满足，更擅长在三、四线城市构建高效的本地供应链体系。以<a  target="_blank"  href=https://www.meadin.com/tag/16106/1>华住</a>、亚朵为代表的集团，能够以惊人的速度扩张，凭借的正是这套深入毛细血管的运营网络。</p></section><section><section><img class="rich_pages wxw-img" data-aistatus="1" data-croporisrc="https://img-md.veimg.cn/meadincms/img5/2026/3/55B1585882264A389F79DA3CA9CA8AB2.png" data-cropselx2="578" data-cropsely2="429" data-imgfileid="503809424" data-ratio="0.5472222222222223" data-s="300,640"  data-type="jpeg" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="7" src="https://img-md.veimg.cn/meadincms/img5/2026/3/2C19A1CECBCC4DB89F5C9336C3C8F16A.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646649254" data-report-img-idx="7" data-fail="0"/></section></section><section><p>图注：2026年Q1不品类酒店开业数量对比</p><p>更有趣的现象正在发生：双向融合。国际品牌加速本土化，在餐饮、服务、营销上越来越“中国”；本土领先品牌则在设计美学和全球渠道建设上不断补课。这不是一场零和博弈，而是在各自优势领域深耕，共同推高整个行业的水准。</p></section><section><p>3、客房数集体下调，从大而全到“精而准”</p></section><section><p>与品牌选择同样值得关注的，是酒店规模的显著变化。数据显示，50-150间客房的酒店成为绝对主流，占比高达73.1%。而超过150间房的大型酒店，占比已降至9.6%以下。</p><p>这一变化揭示了酒店业产品哲学的根本转变：从追求物理规模的“大而全”，转向追求投资回报的“精而准”。</p></section><section><section><img class="rich_pages wxw-img" data-aistatus="1" data-croporisrc="https://img-md.veimg.cn/meadincms/img5/2026/3/DE9DEE21653443188AE1CA0B2E785265.png" data-cropselx2="578" data-cropsely2="444" data-imgfileid="503809425" data-ratio="0.5666666666666667" data-s="300,640"  data-type="jpeg" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="9" src="https://img-md.veimg.cn/meadincms/img5/2026/3/5F5B1CA158A34F09A71AA41C0FE17295.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646649471" data-report-img-idx="9" data-fail="0"/></section></section><section><p>图注：2026年Q1酒店按房间数分类的开业数量对比</p><p>这种转变并非偶然，而是多重市场力量共同作用下的理性选择。</p><p>一方面，消费者需求日趋精细化与圈层化。商旅客看重效率与便利，追求极致的睡眠与办公体验；休闲客则渴望个性化与在地文化连接。</p><p>传统的、试图满足所有客群的“全能型”大酒店，其标准化服务与庞杂的配套，在日益挑剔的消费者面前，正面临吸引力下降与成本高企的双重压力。</p></section><section><section><img class="rich_pages wxw-img" data-aistatus="1" data-imgfileid="503809397" data-ratio="0.6666666666666666" data-s="300,640"  data-type="jpeg" data-w="1080" style="vertical-align: middle; max-width: 100%; width: 677px !important; box-sizing: border-box; height: auto !important; visibility: visible !important;" data-original-style="vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;" data-index="10" src="https://img-md.veimg.cn/meadincms/img5/2026/3/1E171637091541C0835C8DCBBD098415.png" _width="100%" __sec_open_place_holder__="true" alt="图片" data-before-load-time="1776646649621" data-report-img-idx="10" data-fail="0"/></section></section><section><p>图注：摄图网（id：500652489）</p><p>另一方面，在投资回报压力与运营成本持续攀升的背景下，投资者与运营商不得不重新审视酒店的“坪效”。那些占用大量面积、但使用频率低下的豪华大堂、大型宴会厅、恒温泳池等配套设施，从过去的“加分项”逐渐变成了拉低整体投资回报率的“成本中心”。</p><p>因此，酒店产品的设计逻辑发生了根本性逆转。</p><p>核心从“我们有什么”转向“客人真正需要什么”。新的产品哲学聚焦于“核心功能体验的极致化”与“非核心功能的大胆剥离或共享化”。</p><p>可以说，现在的酒店正迈入以精准投资、高效运营、深度体验为特征的精益化发展阶段。</p><p>它不仅是产品形态的“瘦身”，更是整个行业在价值创造与成本结构上的一次深刻优化与重构。</p></section><section><p>4、写在最后</p></section><section><p>中国酒店市场的变革速度令人惊叹。</p><p>新的品牌、新的门店、新的模式层出不穷，唯一不变的只有变化本身。</p><p>然而在纷繁变化中，我们发现一个清晰的规律：能够在市场中长久立足的酒店，都成功地在效率与价值之间找到了最佳平衡点。</p><p>今天的<a  target="_blank"  href=https://www.meadin.com/tag/990/1>酒店行业</a>越来越清醒地认识到，一家成功的酒店，不在于它有多少间客房，不在于它的品牌有多响亮，而在于它能否在特定市场中，以最有效的方式，为特定客群创造真实、持续的价值。</p><p>作为行业观察者，迈点一直持续关注这场变革的每一个重要节点。</p><p>因为我们相信，理解变化背后的逻辑，才能更好地把握未来的方向。而在这个充满不确定性的时代，用数据说话，用效率衡量，或许是我们应对变化最可靠的方式。</p></section></article>
+            </div>
+            <!-- <div class="open-btn" id="seemore">
+              <div class="more">
+                <span>查看全文</span>
+                <img src="//f3-md.veimg.cn/meadin/mobile/img/ico_more@2x.png" alt="查看全文">
+              </div>
+              <a class="app-text" target="_blank">打开迈点APP，查看更多精彩资讯</a>
+            </div> -->
+            <div class="content-ad-001" id="ad001">
+            </div>
+            <div class="content-ad-002">
+            </div>
+          </div>
+          <script id="contentad" type="text/x-handlebars-template">
+            {{#each this}}
+              <a href="{{url}}" target="_blank" data-id="{{id}}">
+                <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{text}}">
+              </a>
+            {{/each}}
+          </script>
+
+          <!-- 相关文章 -->
+          <div class="related-box">
+          </div>
+          <script id="related" type="text/x-handlebars-template">
+              <div class="bg-line"></div>
+              <h2>相关文章</h2>
+              <div class="related-list-box">
+                {{#each this}}
+                  <div class="new-list-view">
+                    <div class="new-list-left">
+                      <h2><a href="{{isLink id link }}" target="_blank">{{introLength title 0 20 "true"}}</a></h2>
+                      <p class="keyWord-list">
+                        {{#each keyWordsList}}
+                          <a class="keyWords-seach" data-id="{{id}}">{{name}}</a>
+                        {{/each}}
+                      </p>
+                      <p class="new-time">{{timeAgo publishDate}}</p>
+                    </div>
+                    <div class="new-list-right">
+                      <a href="{{isLink id link}}" target="_blank">
+                        <img src="//img-md.veimg.cn/meadincms/{{smallImage}}?x-oss-process=image/resize,m_fill,w_270,h_188" alt="{{title}}" onerror="onfind()">
+                      </a>
+                    </div>
+                </div>
+                {{/each}}
+              </div>
+          </script>
+          <!-- 评论 -->
+          <div class="comment-box">
+            <h2>热门评论</h2>
+            <div class="comment-list-box">
+              <div class="comment"></div>
+            </div>
+            <div class="no-dx-box"></div>
+            <div class="loading-box">
+              <img src="//f3-md.veimg.cn/meadin/mobile/img/loading.gif" /><span>正在载入</span>
+            </div>
+            <div class="more-comment">
+              加载更多
+            </div>
+          </div>
+          <!-- <div class="show-height"></div> -->
+          <script id="comment" type="text/x-handlebars-template">
+              {{#each this}}
+                <div class="comment-content-box">
+                  <img class="user-icon" src="//f3-md.veimg.cn/meadin/mobile/img/avatar_default@3x.png">
+                  <div class="cmm-t">
+                    <div class="user-data">
+                      <div class="name-time">
+                        <p>热心网友</p>
+                      </div>
+                      <div class="good-btn" data-id="{{id}}">
+                        <span>{{compare likeCount 0 likeCount '' }}</span>
+                        <img src="//f3-md.veimg.cn/meadin/mobile/img/ico_laud_red@3x.png" alt="">
+                      </div>
+                    </div>
+                    <p class="comment-text">{{commentContent}}</p>
+                    <p class="time">{{safairYearDay creationDate}}</p>
+                  </div>
+                </div>
+              {{/each}}
+            <!--  -->
+          </script>
+          <div class="pageFooter">
+            <ul class="footer-nav"> 
+              <li><a href="/about?num=0">迈点简介 ｜ </a></li>
+              <li><a href="/about?num=4">联系我们</a> </li>
+            </ul>
+            <span>Copyright© 2009-2099 Meadin.com , All Rights Reserved</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- 评论输入 -->
+    <div class="commentInput "></div>
+    <script id="commentInput" type="text/x-handlebars-template">
+      <div class="comment-input-box">
+        <input type="text" class="content-input" placeholder="发表你的看法" maxlength="200" >
+        <button type="button" class="btn-comment">发表</button>
+      </div>
+    </script>
+
+    <script src="https://res2.wx.qq.com/open/js/jweixin-1.0.0.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/lib/jquery-725f2c44fc.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/lib/handlebars/4.0.4/handlebars-v4-502d150a29.0.11.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/lib/storage-d768f97970.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/lib/jquery-aeeb6574a9.lazyload.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/lib/jquery-0bbdabe7b0.xdomainrequest.min.js"></script>
+
+    <script>
+        /**
+         * 初始化全局app命名空间
+         * @type Object
+         */
+        window.app = window.app || {};
+    </script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/req-f7e15f5c6e.js?v=20190425"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/app-536e127ad0.js?v=20190425"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/common-4780035e61.js?v=20190425"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/helpers-0802063a3d.js?v=20190425"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/urls-4e99e32951.js?v=20190425"></script>
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/common/init-425228544a.js?v=20190425"></script>
+
+    <script src="//f3-md.veimg.cn/meadin/mobile/js/content-35b258e122.js?v=20190425"></script>
+  
+</body></html>

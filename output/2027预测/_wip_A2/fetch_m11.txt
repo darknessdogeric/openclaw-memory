@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="webkit" name="renderer" />
+  <meta content="IE=EDGE,chrome=1" http-equiv="X-UA-Compatible" />
+  <meta content="user-scalable=no, width=1200, initial-scale=1, maximum-scale=1.0" name="viewport" />
+  <meta content="webkit" name="renderer" /> <!-- 启用360浏览器的极速模式(webkit) -->
+  <meta content="11月，酒店市场呈现“供给端降温、品牌端回暖”的态势。" name="description" />
+  <meta content="酒店,发展报告" name="keywords" />
+  <meta content="迈点" name="author" />
+  <meta content="pc" name="applicable-device" />
+  <title>2026年11月中国酒店业发展报告_迈点网</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "url": "https://www.meadin.com/report/305281.html",
+    "headline": "2026年11月中国酒店业发展报告",
+    "datePublished": "2026-12-09T08:30:00",
+    "dateModified": "2026-12-11T01:40:09Z",
+    "description": "11月，酒店市场呈现“供给端降温、品牌端回暖”的态势。",
+    "articleSection": "原创报告",
+    "keywords": "酒店,发展报告",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "杨再升",
+        "jobTitle": "内容编辑"
+      }
+    ],
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://f3-md.veimg.cn/meadin/pc/img/img_default.jpg", 
+      "width": "207",
+      "height": "144"
+    }
+  }
+  </script>
+  
+  <!-- TODO : 添加报告数据，单独判断报告 -->
+  
+  <link href="//f3-md.veimg.cn/meadin/pc/img/favicon.ico" rel="icon" type="image/icon" />
+  <meta name="mobile-agent" content="format=xhtml; url=https://m.meadin.com/305281.html" />
+  <meta name="mobile-agent" content="format=html5; url=https://m.meadin.com/305281.html" />
+  <meta name="mobile-agent" content="format=wml; url=https://m.meadin.com/305281.html" />
+  <link media="only screen and (max-width:640px)" rel="alternate" href="https://m.meadin.com/305281.html" />
+  <!-- <link rel="alternate" href="https://m.meadin.com/" /> -->
+  <!--[if lt IE 9]>
+      <script src="//f3-md.veimg.cn/meadin/pc/lib/html5.js"></script>
+      <script src="//f3-md.veimg.cn/meadin/pc/lib/json3.js"></script>
+      <script>
+        if (!document.addEventListener) {
+            // IE6~IE8
+            document.write('<script src="//f3-md.veimg.cn/meadin/pc/lib/ieBetter.js"><\/script>'); 
+        }
+      </script>
+    <![endif]-->
+  <!-- 第三方 -->
+  <link href="//f3-md.veimg.cn/meadin/pc/lib/swiper/2.7.6/idangerous.swiper2.7.6.css" rel="stylesheet" />
+  <link href="//f3-md.veimg.cn/meadin/pc/lib/swiper/idangerous.swiper.scrollbar-2.4.1.css" rel="stylesheet" />
+
+  <link href="//f3-md.veimg.cn/meadin/pc/css/reset-374d3f3432.css?v=20190513" rel="stylesheet" />
+  <link href="//f3-md.veimg.cn/meadin/pc/css/common/app-41bd051a1d.css?v=20190513" rel="stylesheet" />
+  <link href="//f3-md.veimg.cn/meadin/pc/css/common/header-0511fc6d7a.css?v=20190513" rel="stylesheet" />
+  <!-- img 404 -->
+  <script>
+    function onfind(defaultUrl) {
+      var img = event.srcElement;
+      img.src = defaultUrl ? defaultUrl : "//f3-md.veimg.cn/meadin/pc/img/img_default.jpg";
+      img.onerror = null;
+    }
+  </script>
+  <link href="//f3-md.veimg.cn/meadin/pc/css/newscontent-bdfd49a10d.css?v=20190513" rel="stylesheet" />
+  <link href="//f3-md.veimg.cn/meadin/pc/css/reportComment-ef04b44557.css?v=20190513" rel="stylesheet" />
+  <!-- <link rel="stylesheet" href="//f3-md.veimg.cn/meadin/pc/css/report-1816ea87be.css"> -->
+</head>
+
+<body>
+  <!-- 通知 -->
+  <div class="notice-top" id="noticetop">
+  </div>
+  <script id="notice-imessage" type="text/x-handlebars-template">
+    {{#each this}}
+    <div class="container">
+      <div class="row">
+        <p><img src="//f3-md.veimg.cn/meadin/pc/img/imess.png"/>{{text}}</p>
+      </div>
+    </div>
+    {{/each}}
+  </script>
+  <header>
+    <div class="container">
+      <div class="row">
+        <ul class="header-top">
+          <li><a href="https://www.meadin.com/">首页</a></li>
+          <li><a href="https://i.meadin.com/" target="_blank">指数</a></li>
+          <li><a href="https://res.meadin.com/" target="_blank">研究院</a></li>
+          <!-- <li><a href="https://maiju.meadin.com/" target="_blank">迈居</a></li> -->
+          <!-- <li><a href="https://www.maidianju.com/" target="_blank">迈点聚</a></li> -->
+          <li><a href="/activity" target="_blank">迈点活动</a></li>
+          <li><a href="/live" target="_blank">直播</a></li>
+          <li><a href="/video/" target="_blank">视频</a></li>
+        </ul>
+        <div class="header-search-btn">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/search.png" />
+          搜索
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- <script id="logo-right-ad"  type="text/x-handlebars-template">
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        {{#each this}}
+          <a class="swiper-slide" href="{{url}}" target="_blank" data-id="{{id}}">
+            <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}">
+            <div class="icon-box">广告</div>
+          </a>
+        {{/each}}
+      </div>
+    </div>
+  </script> -->
+  <!-- 菜单 -->
+  <div class="topMenu">
+    
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="content-box fixed is-research">
+        <div class="leftMenu addMaskAnimation">
+          <!-- 首页左侧菜单 -->
+          <!-- <div class="left-menu-box">
+            <ul>
+              <li th:each="obj, iterStat: ${nodeList}" 
+                  th:attr="data-index=${iterStat.index}, data-id=${obj.id}, 
+                    class=${node.codeName eq obj.codeName ? 'active' : ''} ,
+                    data-nodename=${obj.nodeName}, data-tree=${obj.treeNumber}">
+                <a th:attr="href='https://www.meadin.com/'+${obj.codeName} + '/'" >
+                  <div class="left-icon" th:attr="style='background-image: url(//img-md.veimg.cn/meadincms/'+${obj.icon}+')'"></div>
+                  <p th:text="${obj.nodeName}"></p>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+          <div class="left-menu-logo detail">
+            <a href="https://www.meadin.com/"><img alt="迈点" src="//f3-md.veimg.cn/meadin/pc/img/logo@2x.png" /></a>
+            <ul class="out-menu">
+              <li data-id="0" data-codename="zx" data-nodename="最新" data-index="0" data-tree="0000">
+                
+                  <a href="https://www.meadin.com/">最新</a>
+                
+                
+              </li>
+              <li data-nodename="资讯" data-index="1" data-tree="0000-0002">
+                
+                
+                  
+                    <a class="in-node" href="https://www.meadin.com/jd/">资讯</a>
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                  <ul class="in-menu">
+                    <li data-id="2092" data-codename="jd" data-nodename="酒店" data-index="0" data-tree="0000-0000">
+                      <a href="https://www.meadin.com/jd/">
+                        酒店
+                      </a>
+                    </li>
+                    <li data-id="2095" data-codename="jq" data-nodename="景区" data-index="1" data-tree="0000-0003">
+                      <a href="https://www.meadin.com/jq/">
+                        景区
+                      </a>
+                    </li>
+                    <li data-id="2101" data-codename="wl" data-nodename="文旅" data-index="2" data-tree="0000-0004">
+                      <a href="https://www.meadin.com/wl/">
+                        文旅
+                      </a>
+                    </li>
+                    <li data-id="2112" data-codename="cx" data-nodename="出行" data-index="3" data-tree="0000-000e">
+                      <a href="https://www.meadin.com/cx/">
+                        出行
+                      </a>
+                    </li>
+                    <li data-id="2094" data-codename="gy" data-nodename="公寓" data-index="4" data-tree="0000-0001">
+                      <a href="https://www.meadin.com/gy/">
+                        公寓
+                      </a>
+                    </li>
+                    <li data-id="2103" data-codename="gyl" data-nodename="产业链" data-index="5" data-tree="0000-0007">
+                      <a href="https://www.meadin.com/gyl/">
+                        产业链
+                      </a>
+                    </li>
+                  </ul>
+                
+              </li>
+              <li data-nodename="精选" data-index="2" data-tree="0000-0003">
+                
+                
+                  
+                    <a class="in-node" href="https://www.meadin.com/mdzb/">精选</a>
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                  <ul class="in-menu">
+                    <li data-id="2304" data-codename="mdzb" data-nodename="迈点周刊" data-index="0" data-tree="0000-000u">
+                      <a href="https://www.meadin.com/mdzb/">
+                        迈点周刊
+                      </a>
+                    </li>
+                    <li data-id="2321" data-codename="ydpd" data-nodename="月度盘点" data-index="1" data-tree="0000-000y">
+                      <a href="https://www.meadin.com/ydpd/">
+                        月度盘点
+                      </a>
+                    </li>
+                    <li data-id="2411" data-codename="ICTE" data-nodename="ICTE" data-index="2" data-tree="0000-001b">
+                      <a href="https://www.meadin.com/ICTE/">
+                        ICTE
+                      </a>
+                    </li>
+                    <li data-id="2412" data-codename="MDGJ" data-nodename="迈点国际" data-index="3" data-tree="0000-001a">
+                      <a href="https://www.meadin.com/MDGJ/">
+                        迈点国际
+                      </a>
+                    </li>
+                  </ul>
+                
+              </li>
+              <li data-nodename="报告" data-index="3">
+                
+                
+                  
+                    <a class="in-node" href="https://www.meadin.com/report/">报告</a>
+                  
+                  
+                    
+                  
+                  <img class="in-node-icon" src="//f3-md.veimg.cn/meadin/pc/img/menu_ico_unfold.png" />
+                  <ul class="in-menu">
+                    <li data-id="2096" data-codename="report" data-nodename="研究报告" data-index="0" data-tree="0000-0009">
+                      <a href="https://www.meadin.com/report/">
+                        研究报告
+                      </a>
+                    </li>
+                    <li data-id="2105" data-codename="yj" data-nodename="行业研究" data-index="1" data-tree="0000-000a">
+                      <a href="https://www.meadin.com/yj/">
+                        行业研究
+                      </a>
+                    </li>
+                  </ul>
+                
+              </li>
+              <li data-id="2106" data-codename="zl" data-nodename="专栏" data-index="4" data-tree="0000-000l">
+                
+                  <a href="https://www.meadin.com/zl/" class="active">专栏</a>
+                
+                
+              </li>
+              <li class="search">
+                <img src="//f3-md.veimg.cn/meadin/pc/img/search_black.png" />
+                搜索
+              </li>
+            </ul>
+          </div>
+          <script id="leftMenu" type="text/x-handlebars-template">
+            <div class="left-menu-box">
+              <ul>
+                {{#each this}}
+                  <li class="" data-index="{{@index}}" data-id="{{id}}" data-nodename="{{nodeName}}">
+                    <div class="left-icon" data-img='{{imgPos}}'></div>
+                    <p>{{nodeName}}</p>
+                  </li>
+                {{/each}}
+              </ul>
+            </div>
+          </script>
+
+        </div>
+        <article class="news-content-box">
+          <h1 class="news-h1" data-id="305281" data-keyWords="[{&quot;name&quot;:&quot;酒店&quot;,&quot;id&quot;:117},{&quot;name&quot;:&quot;发展报告&quot;,&quot;id&quot;:20205}]" data-number="report" data-treenumber="0000-0009-0000">2026年11月中国酒店业发展报告</h1>
+          <div class="author-time">
+            <span>迈店研究院   ·   </span><span>杨再升   ·   </span><span>2026-12-09 08:30:00</span>
+            <span class="share-text">分享到</span>
+            <div class="newShare">
+              <a class="bds_weixin" data-cmd="weixin" href="javascript:void(0)" title="分享到微信" data-title="2026年11月中国酒店业发展报告" data-codeName="report" data-id="305281"></a>
+              <a class="only_tsina" target="_blank" title="分享到新浪微博" data-title="2026年11月中国酒店业发展报告" data-id="305281" data-href="https://www.meadin.com/report/305281.html"></a>
+              <div class="kx-wx-share">
+                <div class="kx-wx-qrcode"></div>
+                <p>打开微信“扫一扫”，打开网页后点击屏幕右上角分享按钮。</p>
+              </div>
+            </div>
+          </div>
+        <!--  <div class="minWindowShare bdsharebuttonbox fixed">-->
+        <!--    <span class="share-text">分享到：</span>-->
+        <!--    <a href="https://www.meadin.com" class="only_tsina" th:attr="data-id=${info.id}, data-title=${info.title}" title="分享到新浪微博" target="_blank" ></a>-->
+        <!--    <a href="javascript:void(0)" class="bds_weixin" th:attr="data-id=${info.id}, data-title=${info.title}" data-cmd="weixin" title="分享到微信"></a>-->
+        <!--  </div>-->
+          <p class="subhead">11月，酒店市场呈现“供给端降温、品牌端回暖”的态势。</p>
+          <div class="out-article">
+            <div class="article js-article"><p style="margin-top: 23px; break-after: avoid; text-align: justify; vertical-align: baseline; line-height: 240%; margin-bottom: 25px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px; font-size: 19px;">一、</span><span style="font-family: 微软雅黑;line-height: 240%;letter-spacing: 1px;font-size: 19px">市场动态总结</span></strong></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">1、酒店发展动态</span></strong></span></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">1）开业</span></strong></span><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;"></span></strong></span></p><p style="text-align: justify;"><span style="font-family: 微软雅黑; font-size: 16px;">据迈点研究院不完全统计，2026年11月新开业酒店共计249家，较上月547家明显回落，环比下跌54.48%。</span></p><p style="text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑;">从供给结构看</span></strong><span style="font-family: 微软雅黑;"><span style="font-family: 微软雅黑;">，本月开业延续“中端主导、中高端跟进、高端</span>谨慎”的格局。其中，中端酒店和国民经济型酒店分别达92家、50家，合计142家，占比近六成；国内中高端、国际中高端酒店分别有37家、32家；国内高端、国际高端、精品民宿和奢华酒店数量较少，分别为13家、12家、5家、2家。</span></span></p><p style="text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑;">从城市分布看</span></strong><span style="font-family: 微软雅黑;">，中端与经济型酒店主要集中于广州、成都、深圳、南宁、沈阳等核心城市；而高端及以上项目则多落位于泉州古城、深圳国际交流中心、厦门、拉萨、雄安等具备地标资源或枢纽功能的城市。</span></span></p><p style="text-align: center; vertical-align: baseline; line-height: 24px;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/3CD5DE7B6B024D0C85D83CBE6329D39B.jpg" title="" alt="11月中国酒店业报告图表12.7-1.jpg"/></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">2）资产交易</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">据迈点研究院不完全统计，2026年11月，共有68家酒店拍卖，其中拍卖价格在亿元以上的酒店23家，拍卖价格在5000万元至1亿元酒店19家，拍卖价格5000万元以下的酒店26家。统计周期内共有1家酒店项目成交，成交率约1.5%。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">从拍卖项目结构看，本月拍卖呈现“高总价、低成交”的特征。亿元以上项目有23宗，占比约三分之一，北京临空皇冠假日、上海银湖、海南陵水凯悦、长春净月凯悦嘉轩、南京银城皇冠假日等项目集中在核心区位与度假目的地。</span></p><p style="text-align: center; vertical-align: baseline; line-height: 24px;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/A226300DCCC645C185271585219E745C.jpg" title="" alt="11月中国酒店业报告图表12.7-2+3 拷贝.jpg"/></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">2、酒店经营数据</span></strong></span></p><p style="margin-top:17px;margin-bottom:17px;page-break-after:avoid;text-align:justify;text-justify:inter-ideograph;vertical-align:baseline;line-height:172%"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">1）财报数据</span></strong></span><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;"><br/>据迈点研究院统计，2026年三季度华住酒店集团营收与利润均增加，营收增长11.33%、净利润同比增长22.60%；亚朵酒店集团营收增长 30.49%、净利润同比下跌 5.29%，其中零售业务收入同比增长 61% 至 13.62 亿元，是营收增长的主要来源。</span></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; text-align: center; vertical-align: baseline; line-height: 172%;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/8112AF7D7EAA4CB9929CEF8251881046.jpg" title="" alt="11月中国酒店业报告图表12.7-4.jpg"/></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">2）OTA数据报告</span></strong></span></p><p style="margin-bottom: 13px; line-height: 114%; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">2026年11月，中小学秋假拉动住宿市场由淡季转向阶段性旺季。携程数据显示，来自有秋假省份的客源到北京的亲子订单同比增长149%，无秋假省份仅增长3%。总量上，去哪儿抢订11月入住酒店订单量同比增长五成，美团11月入住亲子家庭房预订量增长109%，途家广东、江苏、四川秋假期间民宿预订量同比增长均达五成左右。结构上，去哪儿高星酒店抢订量增长超八成、连锁酒店价格上涨14%；携程北京酒店亲子订单占比升至28%，每单平均间夜由2.0晚延至2.4晚；同程雪场周边5公里酒店民宿预订热度增长超45%，三亚、广州、大理等避寒目的地热度增长超47%。时长上，途家秋假连住5天民宿订单增长36%，美团连住2晚的民宿订单占比由17%升至21%，去哪儿县城酒店热度同比增长2倍。</span></p><p style="text-indent: 24px; text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/17E3A73150E7474CBC2442C84BA91845.jpg" title="" alt="11月中国酒店业报告图表12.7-5.jpg"/></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">3）酒店人事动态</span></strong></span></p><p style="text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">据迈点研究院不完全统计，2026年11月共有10位酒店高管履新，其中1位出任凯悦酒店集团亚太区总裁，9位为酒店总经理；集中落位在国家会展中心上海洲际、宜昌皇冠假日、苏州湾太湖洲际度假、西安浐灞凯悦、张家港万豪、海口万豪、海口绿发希尔顿、溧阳深溪岕安麓等高端项目。从区域看，岗位从上海、西安等核心商务城市延伸至宜昌、张家港、福州长乐机场等强二线与枢纽城市。</span></p><p style="text-align: center;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">&nbsp;</span><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/0C56B42392594AAAA0F7AAA0881D8A2F.jpg" title="" alt="11月中国酒店业报告图表12.7-6.jpg"/></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">4）酒店产业链动态</span></strong></span></p><p style="text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">2026年11月，酒店产业链动态呈现具身智能向酒店后场渗透、资本与场景方绑定加深、供应链企业业绩分化的格局。资本市场方面，优理奇机器人完成5亿元Pre-A轮融资，绿地集团以战略投资人身份加入，下游场景方入股上游技术方，缩短机器人从实验室到服务场景的距离。合作方面，黛萌母婴入驻湖州君澜大饭店，高星酒店以存量空间切入母婴休养业态。业绩方面，美团第三季度营收1155.56亿元、同比增长21.6%，净利润20.71亿元实现扭亏，到店酒旅稳定增长；慕思股份前三季度营收37.13亿元、同比下降1.28%，归母净利润2.43亿元、同比下降47.86%；郑中设计前三季度营收13.46亿元、同比增长36.05%，归母净利润1.60亿元、同比增长17.97%。场景应用方面，大晓机器人以双脑架构切入酒店洗衣场景，经165轮真机实验，推动服务机器人从单点演示迈向全流程作业；云迹科技以HDOS＋UP机器人＋AIoT体系支撑北京漂流熊酒店逾30%公共空间的社交化经营。</span></p><p style="text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/825AB6728F5C46A5964387B594354126.jpg" title="" alt="11月中国酒店业报告图表12.7-7.jpg"/></p><p style="text-align: justify; line-height: 2em; margin-bottom: 10px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px; font-size: 19px;">&nbsp;二、榜单数据分析</span></strong></p><p style="vertical-align: baseline; text-align: justify; line-height: 2em;"><span style="font-size: 16px;"><strong><span style="font-size: 16px; font-family: 微软雅黑; letter-spacing: 1px;">2026年11月酒店细分榜单分析：</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（1）据迈点研究院统计，11月分类型酒店指数呈现普涨的特征，八大类型中仅国内中高端与国民经济型酒店指数下跌，其余六类均上涨。</span></p><p style=";text-align:justify;text-justify:inter-ideograph;line-height:24px"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（2）主题酒店方面，个性化酒店涨幅位居本月首位，得益于冰雪季旅游与避寒游、双11预售带动。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（3）从区域来看，七大区域品牌指数延续多数下跌，局部小幅回升。</span></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; line-height: 172%; letter-spacing: 1px;">1、酒店品牌类型分布</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">1）酒店类型分布与品牌指数</span></strong><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;"></span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">奢华酒店、国际中高端酒店、国际高端酒店、国内高端酒店、精品民宿与中端酒店指数上涨，其余类型下跌。其中，奢华酒店上涨5.12%，受媒体指数榜单头部品牌媒体指数上行影响。国际中高端酒店上涨1.35%，国际高端酒店、国内高端酒店分别上涨0.94%、0.84%，精品民宿上涨0.48%，中端酒店微涨0.01%；国内中高端酒店下跌0.16%，国民经济型酒店下跌0.02%。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/24B09F68B4A24837992D9BAB2CBBE97A.jpg" title="" alt="11月中国酒店业报告图表12.7-8.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">2）酒店类型细分榜单</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">TOP10指数均值情况：奢华酒店（328.12）、国际高端酒店（407.80）、国内高端酒店（381.93）、国际中高端酒店（410.23）、国内中高端酒店（438.42）、中端酒店（539.32）、国民经济型酒店（485.29）、精品民宿（196.70）。</span></p><p style="text-align: center; vertical-align: baseline; line-height: 24px;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/16560693749F4F84855B4DD76CA0D7F2.jpg" title="" alt="11月中国酒店业报告图表12.7-9 拷贝.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">从各类型酒店品牌指数榜单内部结构看，各类型TOP10均值与品牌档次呈现反向变动：中端酒店以539.32居首，国民经济型酒店485.29次之，国内中高端酒店、国际中高端酒店、国际高端酒店、国内高端酒店依次递减，奢华酒店328.12，精品民宿196.70。这一排序反映的是榜单头部的集中度差异——中端酒店TOP1全季酒店与TOP10如家商旅酒店相差约110点，梯队相对紧凑；奢华酒店TOP1洲际酒店与TOP10柏悦酒店相差235点，首尾跨度接近一倍；精品民宿TOP1花筑民宿接近TOP2丽呈别院的两倍。</span></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; line-height: 172%; letter-spacing: 1px;">2、</span></strong><strong><span style="font-family: 微软雅黑; line-height: 172%; letter-spacing: 1px;">酒店品牌主题分布</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">1）</span></strong><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">酒店主题分布与品牌指数</span></strong></span></p><p style=";text-align:justify;text-justify:inter-ideograph;line-height:24px"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">本月各主题指数涨多跌少，15个主题中9涨6跌，环比幅度多在1%以内</span></strong><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">。</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">其中个性化酒店涨幅居首，环比上涨3.15%，商务酒店上涨0.93%、潮牌酒店上涨0.81%；下跌品类中，疗愈酒店下跌1.55%、设计师酒店下跌1.16%，社交酒店下跌0.65%、文化酒店下跌0.29%。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/7C719D6AC5B84832B1DC008F44FFC404.jpg" title="" alt="11月中国酒店业报告图表12.7-10.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">2）酒店主题细分榜单</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">TOP10指数均值情况：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">商务酒店（564.04）、度假酒店（287.03）、生活方式酒店（414.34）。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">TOP3指数均值情况：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">潮牌酒店（290.76）、个性化酒店（413.70）、设计师酒店（247.41）、疗愈酒店（214.36）、电竞酒店（316.54）、社交酒店（360.17）、文化酒店（437.28）、艺术酒店（253.97）、电影酒店（183.88）、美学酒店（251.79）、轻奢酒店（192.86）、情侣酒店（156.27）。</span></p><p style="text-align: center; vertical-align: baseline; line-height: 24px;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/E7A0961D1A5C4810928A5DD1EACB8B63.jpg" title="" alt="11月中国酒店业报告图表12.7-11+12 拷贝.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">从各主题酒店品牌榜单结构看</span></strong><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">，</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">商务酒店以564.04居首，TOP10由汉庭酒店、全季酒店、宜尚酒店、维也纳酒店等千店级品牌构成；生活方式酒店414.34次之，度假酒店均值287.03，其中花筑民宿与长隆酒店之间指数差值超过150点。<strong>小众主题中：</strong>潮牌酒店、美学酒店、情侣酒店的TOP3内部差值不超26点，品牌势能接近；疗愈酒店、文化酒店的TOP3酒店指数首尾差值明显，榜首领先第二名分别达130点、182点。</span></p><p style="margin-top: 17px; margin-bottom: 17px; break-after: avoid; vertical-align: baseline; line-height: 172%; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">3、酒店品牌区域分布</span></strong></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">1）酒店区域分布与品牌指数</span></strong></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">本月七大区域品牌指数延续“多数下跌、局部回升”的格局。华北区域上涨0.37%，得益于冰雪季旅游需求释放提升，涨幅居首；西北区域上涨0.09%；华东区域微涨0.06%。下跌区域中，西南区域下跌0.34%，受季节性旅游需求变化影响，降幅居前；华中区域下跌0.07%，华南区域下跌0.06%、东北区域下跌0.04%，延续小幅调整。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/810BDB7C07974F678AC0DAD01751471B.jpg" title="" alt="11月中国酒店业报告图表12.7-13.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">2）酒店区域细分榜单</span></strong></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">TOP10指数均值情况：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">华东地区（223.47）、华南地区（197.21）、华中地区（236.86）、华北地区（177.59）、西南地区（177.77）、西北地区（167.76）、东北地区（162.87）。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: center;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/CE81DD40101B4E1898A8DF3209FA84A6.jpg" title="" alt="11月中国酒店业报告图表12.7-14 拷贝.jpg"/></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">从区域TOP10均值看，</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">华中地区超越华东地区居首位，差异主要来自头部酒店：华中地区前三强莫林酒店、朵兰达酒店、廷泊酒店均在290点以上；而华东地区呈现出明显的梯队断档特征：前三名差距较小，但第四名（银座佳驿酒店）与第三名差值达 41.33点，首尾梯队落差显著；西南地区与华北地区几乎持平，但构成不同：西南地区以岷山饭店、四川锦江宾馆等城市国资与老牌酒店为主；华北地区则以朗丽兹酒店、锦颐优选酒店等区域连锁为主；东北地区均值为162.87，排名靠后。</span></p><p style="margin-top: 23px; margin-bottom: 22px; break-after: avoid; vertical-align: baseline; line-height: 240%; text-align: justify;"><span style="font-size: 18px;"><strong><span style="font-size: 18px; font-family: 微软雅黑; letter-spacing: 1px;"></span></strong></span><span style="font-size: 18px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">三、</span><span style="font-family: 微软雅黑; line-height: 240%; letter-spacing: 1px;">榜单维度分析</span></strong></span></p><p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0;text-align:justify;text-justify:inter-ideograph"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">迈点研究院数据显示，11月媒体指数大涨39.02%，点评指数基本持平，投资指数下滑5.28%。“双11”即买即约、冰雪与避寒游引发的南北客源对流等多重因素，共同拉动了本月媒体端指数的大幅上行。</span></p><p style="text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">1、媒体指数TOP10环比数据：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">万达嘉华酒店（+76.24%）、锦江酒店（+61.90%）、<a target="_blank" href="https://www.meadin.com/tag/16460/1">万达文华酒店</a>（+72.93%）、JW<a target="_blank" href="https://www.meadin.com/tag/605/1">万豪酒店</a>（+97.99%）、万达锦华酒店（+115.05%）、洲际酒店（+28.27%）、万达颐华酒店（+73.01%）、皇冠假日酒店（+8.21%）、<a target="_blank" href="https://www.meadin.com/tag/43385/1">万达瑞华酒店</a>（+52.20%）、维景酒店（-1.22%）。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">2、点评指数TOP10环比数据：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">希尔顿欢朋酒店（-0.14%）、亚朵酒店（+0.18%）、麗枫酒店（+0.28%）、智选假日酒店（+0.39%）、喆啡酒店（-0.17%）、维也纳国际酒店（+0.19%）、如家精选酒店（+0.04%）、希岸酒店（+0.09%）、宜尚酒店（+0.09%）、如家商旅酒店（-0.10%）。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">3、投资指数TOP10环比数据：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">全季酒店（0.00%）、汉庭酒店（0.00%）、桔子酒店（-0.71%）、希尔顿欢朋酒店（+4.99%）、亚朵酒店（-11.25%）、格林豪泰酒店（-6.67%）、星程酒店（-12.59%）、智选假日酒店（-7.62%）、维也纳国际酒店（-7.75%）、锦江之星酒店（+4.08%）。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">媒体指数方面，</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">媒体指数的高增长由少数集团集中贡献——万达系五家品牌全部入围且涨幅均在50%以上；锦江酒店、洲际酒店、JW万豪酒店涨幅居前。<strong>点评指数方面，</strong>TOP10的变化幅度处于-0.17%至+0.39%之间，变化幅度较为平稳。<strong>投资指数方面，</strong>全季酒店、汉庭酒店持平，亚朵酒店、星程酒店、智选假日酒店、维也纳国际酒店指数回落，希尔顿欢朋酒店、锦江之星酒店投资指数上行，TOP10中多数品牌指数下跌。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: center;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/CFEB737C73BC4215A89F46FC4B2F6246.jpg" title="" alt="11月中国酒店业报告图表12.7-16.jpg"/></span></p><p style="margin-top: 23px; margin-bottom: 22px; break-after: avoid; vertical-align: baseline; line-height: 240%; text-align: justify;"><span style="font-size: 18px;"><strong><span style="font-family: 微软雅黑; letter-spacing: 1px;">四、</span><span style="font-family: 微软雅黑; line-height: 240%; letter-spacing: 1px;">榜单数据说明</span></strong></span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">“2026年11月中国酒店业发展报告”数据来源于迈点品牌指数MBI，根据11月迈点MBI八大旅游住宿业品牌类目中的2135个品牌数据汇总统计而成。具体说明如下：</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">1、迈点品牌指数MBI（旅游住宿业品牌部分）说明</span></strong></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">迈点品牌指数MBI（旅游住宿品牌部分）主要从媒体指数、点评指数、投资指数等3个维度来分析品牌在互联网和移动互联网的传播力。这是迈点研究院自主开发的“迈点品牌指数监测系统”Meadin Brand Index Monitoring System（MBIMS）提供的一项免费数据分析服务。</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">计算公式：MBI=a*MI+b*CI+c*II</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">注：MBI，指某品牌的迈点品牌指数MBI数据；a、b、c，指系统中的加权系数；MI（Media Index），指媒体指数；CI（Comment Index），指点评指数；II（Investment Index），指投资指数。注意：企业或个人可参照品牌指数数据对品牌发展进行监测和预测，但迈点品牌指数MBI不能与其品牌发展完全等同。</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（1）媒体指数（MI）：一段时期内，主流媒体、大众媒体、行业媒体和自媒体报道中与品牌关键词相关的正面新闻数量，具体渠道包括人民日报、新华社、央视网、百度资讯、今日头条、腾讯、新浪、网易、搜狐、凤凰、迈点、中国旅游报、微信、微博、抖音、快手、小红书、视频号等。</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（2）点评指数（CI）：一段时期内，用户对于该品牌下门店在各大OTA网站的点评累计情况，具体渠道包括携程、去哪儿、途家民宿、美团、大众点评、同程、艺龙、飞猪、小猪、途牛、马蜂窝、木鸟民宿等。</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">（3）投资指数（II）：一段时期内，该品牌在大中华区市场的门店加盟与开发情况，具体要素包括累计开业情况、新增开业情况、累计签约情况、新增签约情况、城市覆盖密度、投资业主关注等。</span></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">2、统计时间：2026年11月1日至11月30日</span></strong></p><p style="margin-top: 7px; margin-bottom: 7px; vertical-align: baseline; line-height: 24px; text-align: justify;"><strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">3、监测范围：</span></strong><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">奢华酒店、国际高端酒店、国内高端酒店、国际中高端酒店、国内中高端酒店、中端酒店、国民经济型酒店、精品民宿等八大类目的2135个市场主流旅游住宿业品牌。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">基于百人团队的全时监测、超千种维度的数据抓取、5轮层层精校与自我审核，迈点品牌指数MBI最终得以化繁为简，将繁杂的数据表象精炼为客观指数并加以呈现。历经11年有余的数据积淀与深耕，迈点品牌指数MBI也日益成为洞察行业品牌发展变化的风向标。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">迈点研究院—文旅大数据中心</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">迈点研究院是文旅大数据中心，长期致力于文旅大数据分析平台建设，用“数据生产力”改变认知、提升企业效能，1.2亿次/日采集数据量，2000个AI语义分析算法维度，覆盖70+城市数据，为寻求进入与扩大文旅与租赁地产业务的企业与公共机构，提供基于数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">迈点研究院深入文旅与租赁地产产业相关品牌资产研究，迈点指数（文旅产业品牌价值查询平台）将无形的品牌资产通过有形的数据维度呈现，创新开发了品牌动态数据监测系统MBI（迈点品牌指数）、中国县域/市辖区旅游传播力指数、MCI（迈点酒店竞争力指数）、MPI（迈点酒店采购指数），并发布酒店品牌榜、5A/4A级景区品牌榜、文旅集团品牌榜、县域/市辖区旅游传播力榜，并以此为依据，为需要科学规划项目资源配置的客户，提供战略、运营、组织架构的咨询服务，提高项目空间资产价值，提升项目运营定价权与收益，实现财务稳健增长；同时，迈点研究院积极参与公共政策咨询和公共事业建设。是国内聚焦文旅与租赁地产领域战略、运营、组织以及兼并收购方面的专业咨询机构。</span></p><p style="vertical-align: baseline; line-height: 24px; text-align: justify;"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">联系我们</span></p><p style="vertical-align: baseline;line-height: 24px"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">邮箱：res@meadin.com</span></p><p style="vertical-align: baseline;line-height: 24px"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;">企业微信：</span></p><p style="vertical-align: baseline;line-height: 24px"><span style="font-size: 16px; line-height: 172%; letter-spacing: 1px; font-family: 微软雅黑;"><img src="https://img-md.veimg.cn/meadincms/img5/2026/12/0C37B9B238F943F0859933830B97091E.jpg" title="" alt="图片1.jpg"/></span></p><p style="vertical-align: baseline;line-height: 24px"><br/></p></div>
+            <!-- <div class="new-app fixed">
+              <div class="left">
+                <img src="//f3-md.veimg.cn/meadin/pc/img/Information_logo_app@2x.png" />
+                <span>随时GET商业空间产业最新资讯</span>
+              </div>
+              <div class="right">
+                <div class="btn-er">下载迈点APP</div>
+                <div class="app-box-er">
+                  <img src="//f3-md.veimg.cn/meadin/pc/img/footer/app.png" />
+                  <p>扫一扫下载APP</p>
+                </div>
+              </div>
+            </div> -->
+          </div>
+          <!-- 关键字 -->
+          <div class="lf-news">
+            <span class="list-icon"></span>
+            <a class="keyWords-seach" data-name="酒店" data-id="117" href="/topic/117/1">酒店</a>
+            <a class="keyWords-seach" data-name="发展报告" data-id="20205" href="/topic/20205/1">发展报告</a>
+          </div>
+          <!-- active -->
+          <div class="thumb">
+            <button class="thumb-icon" type="button" data-id="305281"></button>
+            <p data-id="305281">0</p>
+          </div>
+        </article>
+        <!-- app 推荐 -->
+        <div class="ad-info-details">
+          <div class="app-line"></div>
+          <div class="recommend-app">
+          </div>
+        </div>
+        <!-- 评论 -->
+        <div class="ping-lun " id="pingLun" data-id="305281">
+          <div class="istitle-left fixed">
+            <h2>评论（0）</h2>
+          </div>
+          <div class="comment-form">
+            <div class="minWindowShare bdsharebuttonbox fixed content-share">
+              <span class="share-text">分享到：</span>
+              <a class="only_tsina" href="https://www.meadin.com" target="_blank" title="分享到新浪微博" data-title="2026年11月中国酒店业发展报告" data-id="305281"></a>
+              <a class="bds_weixin" data-cmd="weixin" href="javascript:void(0)" title="分享到微信" data-title="2026年11月中国酒店业发展报告" data-id="305281"></a>
+            </div>
+            <div class="user-comment-box fixed">
+              <div class="user-icon"></div>
+              <textarea cols="30" maxlength="250" placeholder="发表我的精彩评论..." rows="7" style="resize:none" data-id="305281"></textarea>
+            </div>
+            <div class="comment-btn fixed">
+              <button type="button" data-id="305281">发表评论</button><span class="tips"></span>
+            </div>
+          </div>
+          <div class="info-content-box"></div>
+          <div class="page-box pagination-box-list" data-id="305281">
+              <input name="currentPage" type="hidden" />
+              <div class="page"></div>
+          </div>
+        </div>
+        <!-- 相关推荐 -->
+        
+          <div class="related-introduction-box">
+            <div class="istitle-left fixed">
+              <h2>相关推荐</h2>
+            </div>
+            <ul class="fixed">
+              <li>
+                <a target="_blank" href="https://www.meadin.com/jd/305089.html">
+                  <div class="img-box">
+                    <img onerror="onfind()" alt="一批城市地标酒店，消失了" src="//img-md.veimg.cn/meadincms/img5/2026/12/0728FD7838EE4BC99D24C46AAD458692.webp" />
+                  </div>
+                  <h3>一批城市地标酒店，消失了</h3>
+                  <time data-ymd="">2026-12-03 08:40:51</time>
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://www.meadin.com/jd/304793.html">
+                  <div class="img-box">
+                    <img onerror="onfind()" alt="冰雪大世界尚未开园，哈尔滨酒店先爆了" src="//img-md.veimg.cn/meadincms/img5/2026/11/074489982663498B81CAD0FD5D3BAA1F.jpg" />
+                  </div>
+                  <h3>冰雪大世界尚未开园，哈尔滨酒店先爆了</h3>
+                  <time data-ymd="">2026-11-30 09:05:49</time>
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://www.meadin.com/jd/305004.html">
+                  <div class="img-box">
+                    <img onerror="onfind()" alt="巨头集体抢滩之后，生活方式酒店怎么玩转下一个十年？" src="//img-md.veimg.cn/meadincms/img5/2026/11/444CF61EDA9B44BE93164B990EC83C64.png" />
+                  </div>
+                  <h3>巨头集体抢滩之后，生活方式酒店怎么玩转下一个十年？</h3>
+                  <time data-ymd="">2026-12-01 08:48:42</time>
+                </a>
+              </li>
+              <!-- <li><a href="">
+                <img src="//f3-md.veimg.cn/meadin/pc/img/relatedIntroduction.png" alt="">
+                <h3>自动驾驶出租车临近落地，谁是最大受益者？</h3>
+              </a></li> -->
+            </ul>
+          </div>
+        
+
+        <!-- 专题策划 -->
+        <script id="info-details" type="text/x-handlebars-template">
+          {{#each this}}
+            <a class="info-details-block" href="{{url}}" target="_blank">
+              <img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}" onerror="onfind()">
+            </a>
+          {{/each}}
+        </script>
+        
+      </div>
+    </div>
+  </div>
+  <!-- 置顶悬浮 -->
+  <div class="fixed-box">
+      <!-- <div class="app-m">
+        <div class="app-box">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/float_qrcode_app.png" alt="迈点app">
+          <div class="app-text">
+            <h2>迈点APP</h2>
+            <p>商业空间产经研究媒体</p>
+          </div>
+        </div>
+      </div> -->
+      <a class="mail-icon" href="http://hx7ban5bat64gqra.mikecrm.com/Z8ABjjj" target="_blank">
+        <img src="//f3-md.veimg.cn/meadin/pc/img/float_mail.png" />
+        <span>邮件订阅</span>
+      </a>
+      <a class="feedback-icon" href="http://hx7ban5bat64gqra.mikecrm.com/8m05StX" target="_blank">
+        <img src="//f3-md.veimg.cn/meadin/pc/img/float_complaints.png" />
+        <span>吐槽</span>
+      </a>
+      <div class="go-top">
+        <img src="//f3-md.veimg.cn/meadin/pc/img/float_backtotop.png" />
+        <span>返回顶部</span>
+      </div>
+  </div>
+  <!-- 底部广告 -->
+  <div class="footer-ad">
+    <!-- <a href="" target="_blank" style="background-image: url()"></a> -->
+  </div>
+  <footer class="footer-box footer-box-list">
+    <div class="row">
+        <div class="container ">
+            <div class="footer-top fixed">
+              <div class="footer-lf fixed">
+                  <h2>产品·服务</h2>
+                  <ul class="fixed cp-fw">
+                    <li>
+                      <a href="/researchreport/" target="_blank" title="迈点研究院">
+                        <div class="brand-logo yanjiu"></div>
+                        <span>文旅大数据中心</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="//i.meadin.com/" target="_blank" title="迈点指数">
+                        <div class="brand-logo zhishu"></div>
+                        <span>品牌价值查询系统</span>
+                      </a>
+                    </li>
+                    <!-- <li>
+                      <a href="//maiju.meadin.com/" title="迈居" target="_blank">
+                        <div class="brand-logo maiju"></div>
+                        <span>文旅资产管理平台</span>
+                      </a>
+                    </li> -->
+                    <!-- <li>
+                      <a href="//www.maidianju.com/" title="迈点聚" target="_blank">
+                        <div class="brand-logo maidianju"></div>
+                        <span>孵化|G2F 供应链孵化加速平台</span>
+                      </a>
+                    </li> -->
+                  </ul>
+                  <div>
+                    <h2 class="h2-left">合作伙伴</h2>
+                    <ul class="content-img fixed">
+                    </ul>
+                  </div>
+                  <div>
+                    <h2 class="h2-left">关于迈点</h2>
+                    <ul class="content-a">
+                      <li><a href="/about?num=0" target="_blank">迈点介绍</a></li>
+                      <li><a href="http://hx7ban5bat64gqra.mikecrm.com/7HEHqGO" target="_blank">我要投稿</a></li>
+                      <!-- <a><a target="_blank" href="/chengshihehuo">城市加盟</a></a> -->
+                      <li><a href="/hezuoxingshi" target="_blank">商务合作</a></li>
+                      <!-- <li><a target="_blank" href="/about?num=3">广告投放</a></li> -->
+                      <li><a href="/about?num=4" target="_blank">联系我们</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="footer-rf">
+                    <!-- 1851968610 -->
+                    <h2>关注我们 
+                      <a class="sina-gz">
+                        <img src="//f3-md.veimg.cn/meadin/pc/img/sina.png" />
+                        <div class="sina-share">
+                          <wb:follow-button height="20" type="red_2" uid="1851968610" width="136"></wb:follow-button>
+                        </div>
+                      </a>
+                    </h2>
+                    <ul class="content-erw fixed">
+                      <li>
+                        <img alt="迈点" src="//f3-md.veimg.cn/meadin/pc/img/footer/maidian.png" />
+                        <p>迈点</p>
+                      </li>
+                      <li>
+                        <img alt="迈点空间租赁" src="//f3-md.veimg.cn/meadin/pc/img/footer/zulin.jpg" />
+                        <p>迈点空间租赁</p>
+                      </li>
+                      <li>
+                        <img alt="迈点研究院" src="//f3-md.veimg.cn/meadin/pc/img/footer/yanjiu.png" />
+                        <p>迈点研究院</p>
+                      </li>
+                      <li>
+                        <img alt="迈点视频号" src="//f3-md.veimg.cn/meadin/pc/img/footer/wx-video.jpg" />
+                        <p>迈点视频号</p>
+                      </li>
+                      <li>
+                        <img alt="迈点今日头条" src="//f3-md.veimg.cn/meadin/pc/img/footer/jrtt.png" />
+                        <p>迈点今日头条</p>
+                      </li>
+                      <li>
+                        <img alt="迈点微博号" src="//f3-md.veimg.cn/meadin/pc/img/footer/sina.png" />
+                        <p>迈点微博号</p>
+                      </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ipc-box">
+      <div class="row">
+          <div class="container ">
+            <ul class="company-box">
+              <li><a href="http://www.dfwsgroup.com" target="_blank">东方网升（股票代码 835191）</a><span>旗下品牌：</span></li>
+              <li><a href="http://www.meadin.com" target="_blank">迈点</a></li>
+              <li><a href="http://www.veryeast.cn" target="_blank">最佳东方</a></li>
+              <li><a href="//jobbon.dfwsgroup.com/" target="_blank">乔邦</a></li>
+              <li><a href="http://www.9first.com" target="_blank">先之</a></li>
+              <!-- <li><a href="https://maiju.meadin.com/" target="_blank">迈居</a></li> -->
+              <!-- <li><a href="https://www.maidianju.com/" target="_blank">迈点聚</a></li> -->
+              <!-- <li><a href="//www.meadinyun.com" target="_blank">众数</a></li> -->
+            </ul>
+            <p><a href="https://beian.miit.gov.cn" target="_blank">浙ICP备19035682号-1</a> © 2009-2026 Meadin.com , All Rights Reserved</p>
+          </div>
+      </div>
+    </div>
+    <!-- 通用蒙层 -->
+    <div class="common-mask">
+      <div class="common-cb">
+        <div class="common-close">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/ico_close_popups@2x.png" />
+        </div>
+      </div>
+      <div class="mask-scroll">
+        <div class="container">
+          <div class="row modal_box">
+            <div class="common-mask-content">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="search-mask">
+    <div class="container">
+      <div class="row">
+        <div class="search-close">
+          <img src="//f3-md.veimg.cn/meadin/pc/img/ico_close_popups@2x.png" />
+        </div>
+        <img class="search-logo" src="//f3-md.veimg.cn/meadin/pc/img/logo@2x.png" />
+        <div class="sib">
+          <div class="search-input-btn">
+            <input class="select-name" data-type="1" type="hidden" />
+            <input autocomplete="off" class="search-input" id="searchInput1" placeholder="请输入关键词" type="text" />
+            <button class="search-btn" id="searchBtn1" type="button">
+              <img alt="" src="//f3-md.veimg.cn/meadin/pc/img/search_black.png" />
+            </button>
+          </div>
+          <div class="resSearch"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script id="purchaseBox" type="text/x-handlebars-template">
+    <div class="purchase_box">
+      <h2>酒店采购咨询</h2>
+      <form class="purchase_form">
+        <div class="form-input ">
+          <label><span>*</span>酒店名称</label>
+          <input class="purchase_input" name="hotelName" placeholder="请输入酒店名称" maxlength="40" />
+        </div>  
+        <div class="form-input">
+          <label><span>*</span>姓名</label>
+          <input class="purchase_input" name="name" placeholder="请输入姓名" maxlength="20" />
+        
+        </div>  
+        <div class="form-input">
+          <label><span>*</span>职位</label>
+          <input class="purchase_input" name="position" placeholder="请输入职位" maxlength="40" />
+        </div>  
+        <div class="form-input">
+          <label><span>*</span>手机号</label>
+          <input class="purchase_input" name="mobile" placeholder="请输入手机号" maxlength="11" />
+        </div>  
+        <div class="form-input">
+          <label>微信号</label>
+          <input class="purchase_input" name="weixinNo" placeholder="请输入微信号" maxlength="40" />
+        </div>  
+        <div class="form-input textarea_box">
+          <label><span>*</span>采购需求</label>
+          <textarea class="purchase_input" name="requirement" placeholder="请输入采购需求" maxlength="600" />
+          <p class="textarea_tj"><span class="num">0</span>/<span>600</span></p>
+        </div>  
+        <button type="button" class="purchase_btn">提交</button>
+      </form>
+    </div>
+  </script>
+
+  <script id="partner-li" type="text/x-handlebars-template">
+    {{#each this}}
+    <li>
+      <a href="{{url}}" target="_blank"><img src="//img-md.veimg.cn/meadincms/{{image}}" alt="{{name}}"></a>
+    </li>
+    {{/each}}
+  </script>
+  <script id="footer-ad" type="text/x-handlebars-template">
+      <a href="{{url}}" target="_blank" style="background-image: url(//img-md.veimg.cn/meadincms/{{image}})" data-id="{{id}}" title="{{text}}"></a>
+      <div class="close-footer-ad"></div>
+  </script>
+  <!-- 分页 -->
+  <script id="zlPage" type="text/x-handlebars-template">
+  {{#if totalResult "0"}}
+    <div class="no-zl">
+      <p>搜索不到相关结果</p>
+      <button type="text" class="look-all">查看全部</button>
+    </div>
+    {{else}}
+    <div class="zl-page-box">
+      <div class="zl-page-list fixed">
+        {{#if currentPage '1' }}
+          <span class="start ban" ></span>
+          {{else}}
+          <a class="start" data-page="{{startPage}}" data-name="{{name}}"></a>
+        {{/if}}
+        {{#if currentPage '1' }}
+          <span class="pre ban" ></span>
+          {{else}}
+          <a class="pre" data-page="{{prePage}}" data-name="{{name}}"></a>
+        {{/if}}
+        <div class="num fixed">
+          <span class="present">{{currentPage}}</span>
+          <span>/</span>
+          <span>{{totalPage}}</span>
+        </div>
+        {{#if currentPage totalPage }}
+          <span class="next ban" ></span>
+          {{else}}
+          <a class="next" data-page="{{nextPage}}" data-name="{{name}}"></a>
+        {{/if}}
+        {{#if currentPage totalPage }}
+          <span class="end ban" ></span>
+          {{else}}
+          <a class="end" data-page="{{endPage}}" data-name="{{name}}"></a>
+        {{/if}}
+      </div>
+    </div>
+  {{/if}}
+  </script>
+
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.min.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/handlebars/4.0.4/handlebars-v4.0.11.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/storage.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.lazyload.min.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.xdomainrequest.min.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery-scrollspy.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jQueryRotate.js"></script>
+  <!-- 滚动条插件 -->
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/iscroll.js?v=20190513"></script>
+
+  <!-- 第三方 -->
+
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/swiper/2.7.6/idangerous.swiper2.7.6.min.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/swiper/idangerous.swiper.scrollbar-2.4.1.min.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/dayjs.min.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/plugin/relativeTime.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/dayjs@1.10.5/locale/zh-cn.js?v=20190513"></script>
+  <script>
+      /**
+       * 初始化全局app命名空间
+       * @type Object
+       */
+      window.app = window.app || {};
+      // 百度自动推送代码
+      (function(){
+        var bp = document.createElement('script');
+        var curProtocol = window.location.protocol.split(':')[0];
+        if (curProtocol === 'https') {
+            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+        }
+        else {
+            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+        }
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(bp, s);
+      })();
+      dayjs.extend(window.dayjs_plugin_relativeTime)
+      dayjs.locale('zh-cn')
+  </script>
+   <!--[if lte IE 9]>
+    <script>
+      $(function() {
+        setTimeout(function() {
+          var imgH = "<img class='live-icon' src='//f3-md.veimg.cn/meadin/pc/img/live/live-icon.png' />";
+          var imgM = "<img class='live-icon' src='//f3-md.veimg.cn/meadin/pc/img/live/live-c.png' />";
+          $(".lds-facebook").html(imgH);
+          $(".live-index.out-lds.min-lds .lds-facebook").html(imgM);
+        }, 500);
+      });
+    </script>
+  <![endif]-->
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/req-a9dd6c4a99.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/app-0fd7f19d4a.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/common-bb598893e9.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/helpers-954689f4de.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/urls-c0a6a4147b.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/common/init-22ca31759a.js?v=20190513"></script>
+  <script src="https://f3-df.veimg.cn/tracker/1.2.0/tracker.min.js"></script>
+  <script>
+    window.DfwsTracker && window.DfwsTracker.config({pid:8}).install()
+  </script>
+  <script charset="utf-8" src="https://tjs.sjs.sinajs.cn/open/api/js/wb.js" type="text/javascript"></script>
+
+
+  <!-- 文章内容  评论功能-->
+  <script id="news-content" type="text/x-handlebars-template">
+    {{#ifArr this }}
+      {{#each this}}
+        <article class="news-content-box">
+          <h1 class="news-h1">{{title}}</h1>
+          <p class="author-time">
+            <span>{{source}}</span>{{strNull source "   ·   "}}<span>{{columnistName}}{{strNull columnistName "   ·   "}}</span><span>{{publishDate}}</span> 
+          </p>
+          <div class="minWindowShare bdsharebuttonbox fixed bdshare-button-style0-16">
+            <span class="share-text">分享到：</span>
+            <a href="{{sinaUrl id title}}" class="only_tsina" data-id="{{id}}" data-title="{{title}}" title="分享到新浪微博" target="_blank" ></a>
+            <a href="javascript:void(0)" class="bds_weixin" data-id="{{id}}" data-title="{{title}}" data-cmd="weixin" title="分享到微信"></a>
+          </div>
+          <p class="subhead">{{istrim metaDescription}}</p>
+          <div class="article js-article">
+            {{{text}}}
+          </div>
+          <div class="lf-news">
+            {{#ifArr keyWordsList }}
+              <span class="list-icon"></span>
+            {{/ifArr}}
+            {{#ifArr tags}}
+              <span class="list-icon"></span>
+            {{/ifArr}}
+            {{#ifto keyWordsList}}
+              {{#each keyWordsList}}
+                <a class="keyWords-seach" data-id="{{id}}" href="/tag/{{name}}/1">{{name}}</a>
+              {{/each}}
+            {{/ifto}}
+            {{#ifto tags}}
+              {{#each tags}}
+                <a class="keyWords-seach" data-id="{{id}}" href="/tag/{{name}}/1">{{name}}</a>
+              {{/each}}
+            {{/ifto}}
+          </div>
+          <!-- active -->
+          <div class="thumb">
+            <button type="button" class="thumb-icon" data-id="{{id}}"></button>
+            <p data-id="{{id}}">{{likeCount}}</p>
+          </div>
+        </article>
+        <!-- 评论 -->
+        <div class="ping-lun " data-id="{{id}}" id="pingLun">
+          <div class="comment-form">
+            <div class="minWindowShare bdsharebuttonbox fixed bdshare-button-style0-16 content-share">
+              <span class="share-text">分享到：</span>
+              <a href="{{sinaUrl id title}}" class="only_tsina" data-id="{{id}}" data-title="{{title}}" title="分享到新浪微博" target="_blank" ></a>
+              <a href="javascript:void(0)" class="bds_weixin" data-id="{{id}}" data-title="{{title}}" data-cmd="weixin" title="分享到微信"></a>
+            </div>
+            <div class="user-comment-box fixed">
+              <div class="user-icon"></div>
+              <textarea data-id="{{id}}" cols="30" rows="7"  style="resize:none" placeholder="发表我的精彩评论..." maxlength="250" ></textarea>
+            </div>
+            <div class="comment-btn fixed">
+              <span class="tips"></span>  <button data-id="{{id}}">发表评论</button>
+            </div>
+          </div>
+          <div class="istitle-left fixed">
+            <h2>评论</h2>
+          </div>
+          <div class="info-content-box"></div>
+          <div class="page-box" data-id="{{id}}">
+              <input name="currentPage" type="hidden"/>
+              <div class="page"></div>
+          </div>
+        </div>
+      {{/each}}
+    {{else}}
+      <article class="news-content-box">
+        <h1 class="news-h1">{{title}}</h1>
+        <p class="author-time">
+          <span>{{nodeName}}</span>   ·   <span>{{columnistName}}</span>   ·   <span>{{formatYearDay publishDate}}</span> 
+        </p>
+        <p class="subhead">{{metaDescription}}</p>
+        <div class="article js-article">
+          {{{text}}}
+        </div>
+        <!-- active -->
+        <div class="thumb">
+          <button type="button" class="thumb-icon" data-id="{{id}}"></button>
+          <p data-id="{{id}}">{{likeCount}}</p>
+        </div>
+      </article>
+      <!-- 评论 -->
+      <div class="ping-lun" >
+        <div class="comment-form">
+          <div class="user-comment-box fixed">
+            <div class="user-icon"></div>
+            <textarea data-id="{{id}}" cols="30" rows="7"  style="resize:none" placeholder="发表我的精彩评论..." maxlength="250" ></textarea>
+          </div>
+          <div class="comment-btn fixed">
+            <span class="tips"></span>  <button type="button" data-id="{{id}}">发表评论</button>
+          </div>
+        </div>
+        <div class="istitle-left fixed">
+          <h2>评论</h2>
+        </div>
+        <div class="info-content-box"></div>
+        <div class="page-box" data-id="{{id}}">
+            <input name="currentPage" type="hidden"/>
+            <div class="page"></div>
+        </div>
+        
+      </div>
+    {{/ifArr}}
+    <!-- <article class="news-content-box">
+      <h1 class="news-h1">{{title}}</h1>
+      <p class="author-time">
+        <span>{{nodeName}}</span>   ·   <span>{{columnistName}}</span>   ·   <span>{{formatYearDay publishDate}}</span> 
+      </p>
+      <p class="subhead">{{metaDescription}}</p>
+      <div class="article js-article">
+        {{{text}}}
+      </div> -->
+      <!-- active -->
+      <!-- <div class="thumb">
+        <button class="thumb-icon" data-id="{{id}}"></button>
+        <p>{{likeCount}}</p>
+      </div>
+    </article> -->
+    <!-- 评论 -->
+    <!-- <div class="ping-lun">
+      <div class="comment-form">
+        <div class="user-comment-box fixed">
+          <div class="user-icon"></div>
+          <textarea data-id="{{id}}" cols="30" rows="7"  style="resize:none" placeholder="发表我的精彩评论..." maxlength="250" ></textarea>
+        </div>
+        <div class="comment-btn fixed">
+          <span class="tips"></span>  <button data-id="{{id}}">发表评论</button>
+        </div>
+      </div>
+      <div class="istitle-left fixed">
+        <h2>评论</h2>
+      </div>
+      <div class="info-content-box"></div>
+    </div> -->
+  </script>
+  <script id="info-content" type="text/x-handlebars-template">
+    {{#ifArr this}}
+      {{#each this}}
+      <div class="comment-conent fixed">
+          <div class="user-icon"></div>
+          <div class="conent-box">
+            <div class="name-box">
+              <span class="user-name">热心网友</span>
+              <span class="time">{{timeAgo creationDate}}</span>
+              <span class="tunmk-num" data-id="{{id}}">{{likeCount}}</span>
+            </div>
+            <p>{{commentContent}}</p>
+          </div>
+        </div>
+      {{/each}}
+    {{else}}
+  <!--  <div class="no-data">暂无评论</div>-->
+    {{/ifArr}}
+  </script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.pagination.js"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.pagination.js"></script>
+  <script src="https://ssl.captcha.qq.com/TCaptcha.js"></script>
+  <!-- 获取ip -->
+  <script src="https://pv.sohu.com/cityjson?ie=utf-8"></script>
+  <script>
+    with (document) 0[(getElementsByTagName('head')[0] || body).appendChild(createElement('script')).src =
+      '//f3-md.veimg.cn/meadin/pc/lib/baiduShare/static/api/js/share.js?v=89860593.js?'];
+  </script>
+  <script src="//f3-md.veimg.cn/meadin/pc/lib/qrcode.min.js?v=20190513"></script>
+  <script src="//f3-md.veimg.cn/meadin/pc/js/research-162502ac6f.js?v=20190513"></script>
+
+
+</body></html>

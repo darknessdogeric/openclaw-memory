@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>研究报告-迈点研究院</title>
+    <meta name="keywords" content="酒店研究,公寓研究,办公研究,景区研究,数据报告,研究报告,行业研究">
+    <meta name="description" content="迈点研究院长期致力于大数据商业分析平台建设，用”数据生产力“改变认知、提升企业效能，为寻求进入与扩大商业空间领域业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。">
+    <script type="text/javascript" src="//f3-v.veimg.cn/f2e/gallery/jquery/1.9.1/jquery.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.xdomainrequest.min.js"></script>
+    <link rel="shortcut icon" type="images/x-icon" href="//f3-md.veimg.cn/research/images/favicon.ico">
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/animate-5a21f9d0fe.min.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/idangerous-9da646e05b.swiper2.7.6.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/layui-8f2c3168d1.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/common-8baae050b9.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/index-ddacae5c8e.css"/>
+</head>
+<body>
+<!--header-->
+<div class="header">
+    <div class="header_main">
+        <div class="logo left"><img src="//f3-md.veimg.cn/research/images/logo.png"/></div>
+        <div class="logo_word left">文旅大数据中心</div>
+        <div class="nav right">
+            <ul>
+                <li class="nav_list left"><a href="index.html">首页</a></li>
+                <li class="nav_list left"><a href="consultation.html">咨询服务</a></li>
+                <li class="nav_list left on"><a href="report.html">研究报告</a></li>
+                <li class="nav_list left"><a href="data.html">数据服务</a></li>
+                <li class="nav_list left"><a href="activity.html">峰会活动</a></li>
+                <li class="nav_list left"><a href="about.html">关于我们</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="yj_report">
+    <div class="yj_report_bg300"></div>
+    <div class="content_main">
+        <div class="report_main left">
+            <div class="yj_report_title"><span class="yjbg yj_on">研究报告</span><span class="hyyj">行业研究</span></div>
+            <ul>
+                <!--yj_report_img1 酒店 *** yj_report_img2 公寓 *** yj_report_img3 办公 *** yj_report_img4 商业 *** yj_report_img5 景区 *** yj_report_img6 旅游 *** yj_report_img7 其它-->
+                <!--<li>-->
+                    <!--<a href="" target="_blank">-->
+                        <!--<div class="yj_report_img left yj_report_img1">-->
+                            <!--<div class="img_title">2019年4月旅游大数据分析报告</div>-->
+                        <!--</div>-->
+                        <!--<div class="yj_report_word left">-->
+                            <!--<div class="report_word_title">2019年4月旅游大数据分析报告</div>-->
+                            <!--<div class="report_des">本月5A级景区品牌前十有3家为新晋景区，分别是颐和园、苏州吴中太湖旅游区和嘉兴南湖旅游区。</div>-->
+                            <!--<div class="report_tag"><span>景区</span><span>百强榜单</span><span>数据报告</span></div>-->
+                        <!--</div>-->
+                    <!--</a>-->
+                <!--</li>-->
+            </ul>
+            <div id="report_page" class="report_page"></div>
+            <div id="report_page1" class="report_page"></div>
+        </div>
+        <div class="report_zhuzuo right">
+            <div class="report_zhuzuo_title">研究著作</div>
+            <ul>
+                <!--report_zhuzuo_img1 白皮书 *** report_zhuzuo_img2 蓝皮书-->
+                <!--<li>-->
+                    <!--<div class="report_zhuzuo_word left">-->
+                        <!--<div class="report_zw_title">2018年度十大城市中高端酒店市场白皮书</div>-->
+                        <!--<div class="report_zw_btn">查看详情</div>-->
+                    <!--</div>-->
+                    <!--<div class="left report_zhuzuo_img report_zhuzuo_img1"></div>-->
+                <!--</li>-->
+
+            </ul>
+            <div class="report_zhuzuo_page" id="report_zhuzuo_page"></div>
+        </div>
+    </div>
+
+</div>
+
+<!--footer-->
+<div class="footer">
+    <div class="f_top">
+        <div class="content_main">
+            <div class="footer_left left">
+                <div class="f_title">关于我们</div>
+                <div class="ftitle_line"></div>
+                <p>迈点研究院成立于2009年，长期致力于文旅大数据分析平台建设，用“数据生产力”改变认知、提升企业效能，为寻求进入与扩大文旅与租赁地产业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险。</p>
+            </div>
+            <div class="footer_mid left">
+                <div class="f_title">联系我们</div>
+                <div class="ftitle_line"></div>
+                <!-- <p>电话：0571-87672164</p> -->
+                <p>邮箱：res@meadin.com</p>
+                <p>地址：杭州市文一西路522号西溪科创园9幢9楼</p>
+            </div>
+            <div class="footer_right left">
+                <div class="f_title">关注我们</div>
+                <div class="ftitle_line ftitle_line1"></div>
+                <img src="//f3-md.veimg.cn/research/images/erw.png"/>
+            </div>
+        </div>
+    </div>
+    <div class="f_bottom">
+        © 2009-2021 Meadin.com , All Rights Reserved | <a href="http://beian.miit.gov.cn" target="_blank">浙ICP备19035682号-1</a>
+    </div>
+</div>
+
+<!--右侧悬浮-->
+<div class="scrollTopBox">
+    <div class="item service">
+        <img src="//f3-md.veimg.cn/research/images/ico_advisory.png" />
+        <p>咨询</p>
+        <div class="service_hover">
+            <!-- <div class="service_phone">0571 - 87672164</div> -->
+            <div class="service_email">res@meadin.com</div>
+        </div>
+    </div>
+    <div class="item scrollTopBtn">
+        <img src="//f3-md.veimg.cn/research/images/ico_backtop.png" />
+    </div>
+</div>
+
+</body>
+</html>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/common-e6a706010c.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/report-e54f324cce.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/layui-9b56ae3993.js"></script>
+<script type="text/javascript" src="https://f3-md.veimg.cn/common/js/bdtj.js"></script>
+
+<script>
+
+</script>

@@ -1,0 +1,130 @@
+[
+ {
+  "label": "国家·政策文件库",
+  "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
+  "status": "失败/空",
+  "len": 126,
+  "year_marks": 0,
+  "ms": 4908
+ },
+ {
+  "label": "国家·国务院政策",
+  "url": "https://www.gov.cn/zhengce/zuixin/",
+  "status": "可达但未检出日期",
+  "len": 21013,
+  "year_marks": 0,
+  "ms": 4715
+ },
+ {
+  "label": "国家·发改委政策发布",
+  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+  "status": "失败/空",
+  "len": 58,
+  "year_marks": 0,
+  "ms": 4622
+ },
+ {
+  "label": "国家·发改委通知",
+  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+  "status": "可达",
+  "len": 38007,
+  "year_marks": 30,
+  "ms": 4666
+ },
+ {
+  "label": "国家·国资委政策",
+  "url": "http://www.sasac.gov.cn/n2588035/n2588325/index.html",
+  "status": "可达",
+  "len": 22027,
+  "year_marks": 5,
+  "ms": 4664
+ },
+ {
+  "label": "国家·文旅部政策",
+  "url": "https://www.mct.gov.cn/whzx/whyw/",
+  "status": "可达",
+  "len": 29137,
+  "year_marks": 26,
+  "ms": 5722
+ },
+ {
+  "label": "国家·商务部政策",
+  "url": "https://www.mofcom.gov.cn/zcfb/",
+  "status": "可达",
+  "len": 15832,
+  "year_marks": 19,
+  "ms": 4889
+ },
+ {
+  "label": "国家·住建部政策",
+  "url": "https://www.mohurd.gov.cn/gongkai/zhengce/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0,
+  "ms": 4655
+ },
+ {
+  "label": "国家·财政部政策",
+  "url": "http://www.mof.gov.cn/zhengwuxinxi/",
+  "status": "可达",
+  "len": 29683,
+  "year_marks": 29,
+  "ms": 4414
+ },
+ {
+  "label": "国家·统计局数据",
+  "url": "https://www.stats.gov.cn/sj/",
+  "status": "可达",
+  "len": 88711,
+  "year_marks": 57,
+  "ms": 4596
+ },
+ {
+  "label": "四川·发改委",
+  "url": "https://fgw.sc.gov.cn/sfgw/c106081/list.shtml",
+  "status": "可达",
+  "len": 29157,
+  "year_marks": 11,
+  "ms": 4193
+ },
+ {
+  "label": "四川·文旅厅",
+  "url": "https://wlt.sc.gov.cn/",
+  "status": "可达",
+  "len": 72921,
+  "year_marks": 52,
+  "ms": 4259
+ },
+ {
+  "label": "四川·国资委",
+  "url": "http://gzw.sc.gov.cn/",
+  "status": "可达",
+  "len": 171305,
+  "year_marks": 30,
+  "ms": 5145
+ },
+ {
+  "label": "成都·发改委",
+  "url": "https://cdfgw.chengdu.gov.cn/",
+  "status": "失败/空",
+  "len": 204,
+  "year_marks": 0,
+  "ms": 8088
+ },
+ {
+  "label": "成都·文广旅局",
+  "url": "https://cdwglj.chengdu.gov.cn/",
+  "status": "失败/空",
+  "len": 109,
+  "year_marks": 0,
+  "ms": 4734
+ },
+ {
+  "label": "成都·国资委",
+  "url": "https://cdgzw.chengdu.gov.cn/",
+  "status": "失败/空",
+  "len": 204,
+  "year_marks": 0,
+  "ms": 7779
+ }
+]

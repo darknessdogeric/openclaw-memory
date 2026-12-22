@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>数据服务-迈点研究院</title>
+    <meta name="keywords" content="迈点指数,MBI,MCI,大数据分析,数据分析,酒店数据">
+    <meta name="description" content="迈点研究院长期致力于大数据商业分析平台建设，用”数据生产力“改变认知、提升企业效能，为寻求进入与扩大商业空间领域业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。">
+    <script type="text/javascript" src="//f3-v.veimg.cn/f2e/gallery/jquery/1.9.1/jquery.min.js"></script>
+    <link rel="shortcut icon " type="images/x-icon" href="//f3-md.veimg.cn/research/images/favicon.ico">
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/animate-5a21f9d0fe.min.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/idangerous-9da646e05b.swiper2.7.6.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/common-8baae050b9.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/index-ddacae5c8e.css"/>
+</head>
+<body>
+<!--header-->
+<div class="header">
+    <div class="header_main">
+        <div class="logo left"><img src="//f3-md.veimg.cn/research/images/logo.png"/></div>
+        <div class="logo_word left">文旅大数据中心</div>
+        <div class="nav right">
+            <ul>
+                <li class="nav_list left"><a href="index.html">首页</a></li>
+                <li class="nav_list left"><a href="consultation.html">咨询服务</a></li>
+                <li class="nav_list left"><a href="report.html">研究报告</a></li>
+                <li class="nav_list left on"><a href="data.html">数据服务</a></li>
+                <li class="nav_list left"><a href="activity.html">峰会活动</a></li>
+                <li class="nav_list left"><a href="about.html">关于我们</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="data">
+    <!--数据产品-->
+    <div class="data_box">
+        <div class="title">
+            <p class="t_title">数据产品</p>
+            <p class="top_title">Data product</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="data_banner">
+            <div id="data_player">
+                <ul class="Limg">
+                    <li>
+                        <div class="data_banner_word left">
+                            <div class="data_words">
+                                <div class="data_banner_title">
+                                    <p class="data_banner_title1">迈点棱镜</p>
+                                    <p class="data_banner_title2">商业空间品牌媒体营销监测与分析系统</p>
+                                </div>
+                                <div class="data_banner_title3">累计覆盖中国500万个网站</div>
+                                <p>面向主流新闻网站、微信、微博、APP客户端、报刊、论坛、今日头条等7类平台</p>
+                                <p>快速发现目标媒体，提升渠道投放精准度</p>
+                            </div>
+                        </div>
+                        <div class="data_banner_img right">
+                            <img src="//f3-md.veimg.cn/research/images/data_product_img1.png"/>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="data_banner_word left">
+                            <div class="data_words">
+                                <div class="data_banner_title">
+                                    <p class="data_banner_title1">迈点棱镜</p>
+                                    <p class="data_banner_title2">商业空间品牌媒体营销监测与分析系统</p>
+                                </div>
+                                <div class="data_banner_title3">2000个AI语义分析算法维度</div>
+                                <p>通过消费者、投资人两大不同客群需求，提取多个文本内容特征，臻选优质信息</p>
+                                <p>突破内容营销障碍，造就篇篇“爆品文章”</p>
+                            </div>
+                        </div>
+                        <div class="data_banner_img right">
+                            <img src="//f3-md.veimg.cn/research/images/data_product_img2.png"/>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="data_banner_word left">
+                            <div class="data_words">
+                                <div class="data_banner_title">
+                                    <p class="data_banner_title1">迈点棱镜</p>
+                                    <p class="data_banner_title2">商业空间品牌媒体营销监测与分析系统</p>
+                                </div>
+                                <div class="data_banner_title3">24小时监控1-3个核心竞品</div>
+                                <p>及时掌握对手投放渠道及传播内容，针对差异快速作出亮点捕捉和营销策略</p>
+                                <p>直观比较，方能知己知彼、百战不殆</p>
+                            </div>
+                        </div>
+                        <div class="data_banner_img right">
+                            <img src="//f3-md.veimg.cn/research/images/data_product_img3.png"/>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="data_banner_word left">
+                            <div class="data_words">
+                                <div class="data_banner_title">
+                                    <p class="data_banner_title1">迈点棱镜</p>
+                                    <p class="data_banner_title2">商业空间品牌媒体营销监测与分析系统</p>
+                                </div>
+                                <div class="data_banner_title3">一键导出月报、周报、日报</div>
+                                <p>上下层信息全面穿透，内部沟通效率增强，决策与实施高度同步</p>
+                                <p>数据化图表分析，让经验更有“经验”</p>
+                            </div>
+                        </div>
+                        <div class="data_banner_img right">
+                            <img src="//f3-md.veimg.cn/research/images/data_product_img4.png"/>
+                        </div>
+                    </li>
+                </ul>
+                <div class="w1003">
+                    <div class="w1003_box">
+                        <cite class="Nubbt">
+                            <span class="on">渠道分析</span>
+                            <span>内容分析</span>
+                            <span>竞品动态</span>
+                            <span>一键报表</span>
+                        </cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--指数研究-->
+    <div class="exponent">
+        <div class="title title1">
+            <p class="t_title">指数研究</p>
+            <p class="top_title">Index research</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="exponent_box">
+            <div class="content_main">
+                <div class="exponent_box_left left">
+                    <div class="mbi_box">
+                        <div class="exponent_title">MBI-迈点品牌指数</div>
+                        <div class="exponent_word">
+                            <p>迈点品牌指数（Meadin Brand Index）简称MBI，由迈点研究院自主开发并独家发布的，用以反映一段时期内品牌在互联网和移动互联网影响力的指标数据。旨在为旅游住宿业、租赁地产业、金融投资等领域相关企业与人士分析品牌传播及营销管理，提供数据运营与决策参考的公益性指数工具。MBI将无形的品牌资产通过有形的数据维度呈现，“赋形品牌，具象价值”。</p>
+                            <div class="exponent_btn"><a href="https://i.meadin.com/brand_rankings" target="_blank">立即查询</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="exponent_box_right right">
+                    <div class="mci_box">
+                        <div class="exponent_title">MCI-迈点酒店竞争力指数</div>
+                        <div class="exponent_word">
+                            <p>迈点酒店竞争力指数MCI是由迈点研究院独家发布，用以反映一段时期内的酒店运营力和客群喜爱度，可为企业及行业相关人士进行运营决策、市场分析判断提供参考。</p>
+                            <p>基于迈点研究院自主开发的“迈点酒店竞争力指数监测系统”Meadin Hotel Competitiveness Index Monitoring System（MHCIMS），提供的是一项免费数据分析服务。迈点酒店竞争力指数MCI以独立运营的单体酒店为基础单位，监测范围包括酒店集团品牌旗下单个酒店，也包含独立品牌酒店。</p>
+                            <div class="exponent_btn"><a href="https://i.meadin.com/hotel_rankings/1/30/0/0/1/0/9" target="_blank">立即查询</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--我们的优势-->
+    <div class="data_advantage">
+        <div class="title">
+            <p class="t_title">我们的优势</p>
+            <p class="top_title">Our advantage</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="data_advantage_main">
+            <div class="content_main">
+                <ul>
+                    <li>
+                        <img src="//f3-md.veimg.cn/research/images/date_advantage_ico1.png"/>
+                        <div class="data_advantage_title">大数据算法模型</div>
+                        <div class="data_advantage_word">
+                            <p>迈点研究院长期致力于科学大数据算法模型建设，基于Interbrand模型的品牌价值评估方法，自主开发并发布了MBI品牌指数，将无形的品牌资产通过有形的数据维度呈现，为行业研究及企业服务提供分析基础。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="//f3-md.veimg.cn/research/images/date_advantage_ico2.png"/>
+                        <div class="data_advantage_title">全网大数据抓取技术</div>
+                        <div class="data_advantage_word">
+                            <p>迈点研究院通过吸纳国内外高端技术人才，自主研发大数据抓取技术，全网抓取行业大数据，为品牌研究提供技术支持。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="//f3-md.veimg.cn/research/images/date_advantage_ico3.png"/>
+                        <div class="data_advantage_title">垂直领域大数据库</div>
+                        <div class="data_advantage_word">
+                            <p>通过数十年的行业数据积累，建立垂直领域的专业大数据库，为行业研究提供全面的数据支撑。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--footer-->
+<div class="footer">
+    <div class="f_top">
+        <div class="content_main">
+            <div class="footer_left left">
+                <div class="f_title">关于我们</div>
+                <div class="ftitle_line"></div>
+                <p>迈点研究院成立于2009年，长期致力于文旅大数据分析平台建设，用“数据生产力”改变认知、提升企业效能，为寻求进入与扩大文旅与租赁地产业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险。</p>
+            </div>
+            <div class="footer_mid left">
+                <div class="f_title">联系我们</div>
+                <div class="ftitle_line"></div>
+                <!-- <p>电话：0571-87672164</p> -->
+                <p>邮箱：res@meadin.com</p>
+                <p>地址：杭州市文一西路522号西溪科创园9幢9楼</p>
+            </div>
+            <div class="footer_right left">
+                <div class="f_title">关注我们</div>
+                <div class="ftitle_line ftitle_line1"></div>
+                <img src="//f3-md.veimg.cn/research/images/erw.png"/>
+            </div>
+        </div>
+    </div>
+    <div class="f_bottom">
+        © 2009-2021 Meadin.com , All Rights Reserved | <a href="http://beian.miit.gov.cn" target="_blank">浙ICP备19035682号-1</a>
+    </div>
+</div>
+
+<!--右侧悬浮-->
+<div class="scrollTopBox">
+    <div class="item service">
+        <img src="//f3-md.veimg.cn/research/images/ico_advisory.png" />
+        <p>咨询</p>
+        <div class="service_hover">
+            <!-- <div class="service_phone">0571 - 87672164</div> -->
+            <div class="service_email">res@meadin.com</div>
+        </div>
+    </div>
+    <div class="item scrollTopBtn">
+        <img src="//f3-md.veimg.cn/research/images/ico_backtop.png" />
+    </div>
+</div>
+
+</body>
+</html>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/common-e6a706010c.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/jd-d0f77465da.js"></script>
+<script type="text/javascript" src="https://f3-md.veimg.cn/common/js/bdtj.js"></script>
+<script>
+    var player3 = new player('data_player',3);
+</script>

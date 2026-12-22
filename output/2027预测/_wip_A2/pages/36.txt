@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>迈点研究院_文旅大数据中心</title>
+    <meta name="keywords" content="迈点研究院,酒店研究,公寓研究,办公研究,景区研究,迈点指数,MBI,MCI">
+    <meta name="description" content="迈点研究院长期致力于大数据商业分析平台建设，用”数据生产力“改变认知、提升企业效能，为寻求进入与扩大商业空间领域业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。">
+    <script type="text/javascript" src="//f3-v.veimg.cn/f2e/gallery/jquery/1.9.1/jquery.min.js"></script>
+    <script src="//f3-md.veimg.cn/meadin/pc/lib/jquery.xdomainrequest.min.js"></script>
+    <link rel="shortcut icon " type="images/x-icon" href="//f3-md.veimg.cn/research/images/favicon.ico">
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/animate-5a21f9d0fe.min.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/idangerous-9da646e05b.swiper2.7.6.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/layui-8f2c3168d1.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/common-8baae050b9.css"/>
+    <link rel="stylesheet" href="//f3-md.veimg.cn/research/css/index-ddacae5c8e.css"/>
+</head>
+<body>
+<!--header-->
+<div class="header header1">
+    <div class="header_main">
+        <div class="logo left"><img src="//f3-md.veimg.cn/research/images/logo.png"/></div>
+        <div class="logo_word left">文旅大数据中心</div>
+        <div class="nav right">
+            <ul>
+                <li class="nav_list left on"><a href="index.html">首 页</a></li>
+                <li class="nav_list left"><a href="consultation.html">咨询服务</a></li>
+                <li class="nav_list left"><a href="report.html">研究报告</a></li>
+                <li class="nav_list left"><a href="data.html">数据服务</a></li>
+                <li class="nav_list left"><a href="activity.html">峰会活动</a></li>
+                <li class="nav_list left"><a href="about.html">关于我们</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="layout">
+    <!--首页轮播-->
+    <div class="banner">
+        <div id="player">
+            <ul class="Limg">
+                <li style=" background: url(//f3-md.veimg.cn/research/images/home_banner1.png) 50% 0% no-repeat;"></li>
+                <li style=" background: url(//f3-md.veimg.cn/research/images/home_banner2@2x.png) 50% 0% no-repeat;"></li>
+            </ul>
+            <div class="w1003">
+                <div class="w1003_box">
+                    <cite class="Nubbt">
+                        <span class="on"></span>
+                        <span></span>
+                    </cite>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--产品与服务-->
+    <div class="pro_serve">
+        <div class="title">
+            <p class="t_title">产品与服务</p>
+            <p class="top_title">Products and services</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="pro_box">
+            <div class="pro_item">
+                <div class="content_main">
+                    <div class="proitem_left left wow bounceInLeft animated start_animation">
+                        <div class="pro_word">
+                            <div class="proitem_line"></div>
+                            <div class="proitem_title">营销战略咨询服务</div>
+                            <p>提供商业项目规划、营销与品牌战略咨询、市场研调、整合传播等战略咨询服务。</p>
+                        </div>
+                    </div>
+                    <div class="proitem_right right wow bounceInRight animated start_animation">
+                        <img src="//f3-md.veimg.cn/research/images/home_img1.png"/>
+                    </div>
+                </div>
+            </div>
+            <div class="pro_item bgfef4f4">
+                <div class="content_main">
+                    <div class="proitem_left right wow bounceInRight animated start_animation">
+                        <div class="pro_word">
+                            <div class="proitem_line"></div>
+                            <div class="proitem_title">投资发展报告服务</div>
+                            <p>撰写发布各产业/品牌/区域的投资发展报告，揭示行业投资环境与投资趋势。</p>
+                        </div>
+                    </div>
+                    <div class="proitem_right right wow bounceInLeft animated start_animation">
+                        <img src="//f3-md.veimg.cn/research/images/home_img2.png"/>
+                    </div>
+                </div>
+            </div>
+            <div class="pro_item pro_item1">
+                <div class="content_main">
+                    <div class="proitem_left left wow bounceInLeft animated start_animation">
+                        <div class="pro_word pro_word1">
+                            <div class="proitem_line"></div>
+                            <div class="proitem_title">产业数据服务</div>
+                            <p>全网大数据采集技术，高效采集散落各处行业数据，日均采集1.2亿数据。数据助力决策，洞悉行业趋势。</p>
+                            <p>AI语义分析技术+不断优化的算法模型，驱动产品智能，让数据发挥更大的价值。</p>
+                        </div>
+                    </div>
+                    <div class="proitem_right right wow bounceInRight animated start_animation">
+                        <img src="//f3-md.veimg.cn/research/images/home_img3_1.png"/>
+                    </div>
+                </div>
+            </div>
+            <div class="pro_item bgfa">
+                <div class="content_main">
+                    <div class="proitem_left right wow bounceInRight animated start_animation">
+                        <div class="pro_word">
+                            <div class="proitem_line"></div>
+                            <div class="proitem_title">国家行业蓝皮书</div>
+                            <p>与品牌中国战略规划院合作，共同撰写“国家经济规划重点图书行业蓝皮书”。</p>
+                        </div>
+                    </div>
+                    <div class="proitem_right right wow bounceInLeft animated start_animation">
+                        <img src="//f3-md.veimg.cn/research/images/home_img4.png"/>
+                    </div>
+                </div>
+            </div>
+            <div class="pro_item">
+                <div class="content_main">
+                    <div class="proitem_left left wow bounceInLeft animated start_animation">
+                        <div class="pro_word">
+                            <div class="proitem_line"></div>
+                            <div class="proitem_title">行业学术会议服务</div>
+                            <p>基于产业研究基础及数十年资源积累，为企业提供行业论坛、学术研讨会、品牌峰会等线下论坛举办。</p>
+                        </div>
+                    </div>
+                    <div class="proitem_right right wow bounceInRight animated start_animation">
+                        <img src="//f3-md.veimg.cn/research/images/home_img5.png"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--核心优势-->
+    <div class="advantages">
+        <div class="title">
+            <p class="t_title">核心优势</p>
+            <p class="top_title">Core advantages</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="advantages_box">
+            <div class="advantages_item">
+                <img src="//f3-md.veimg.cn/research/images/home_advantages_bg1.png"/>
+                <div class="advantages_pos">
+                    <div class="advantages_img"><img src="//f3-md.veimg.cn/research/images/home_advantages_ico1.png"/></div>
+                    <div class="advantages_word">
+                        <p>科学数据模型</p>
+                        <p>判研品牌价值</p>
+                    </div>
+                    <div class="advantages_hover">
+                        <div class="advantages_des">
+                            <p>依托行业权威的MBI（迈点品牌指数）、MCI（区域舆情指数）品牌动态数据监测系统，科学分析品牌实力，判研品牌价值，辅助投资决策，识别投资风险。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="advantages_item">
+                <img src="//f3-md.veimg.cn/research/images/home_advantages_bg2.png"/>
+                <div class="advantages_pos">
+                    <div class="advantages_img"><img src="//f3-md.veimg.cn/research/images/home_advantages_ico2.png"/></div>
+                    <div class="advantages_word">
+                        <p>精准对接资源</p>
+                        <p>高效抢占先机</p>
+                    </div>
+                    <div class="advantages_hover">
+                        <div class="advantages_des">
+                            <p>基于迈点网数十年行业资源积累、精准的线上资源抓取能力与庞大的线下资源拓展团队，全面覆盖酒店民宿、公寓、共享办公、文旅景区、特色小镇等产业链业态，可以帮助品牌方、投资人和物业主筛选与对接最佳合作资源，高效抢占市场先机。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="advantages_item">
+                <img src="//f3-md.veimg.cn/research/images/home_advantages_bg3.png"/>
+                <div class="advantages_pos">
+                    <div class="advantages_img"><img src="//f3-md.veimg.cn/research/images/home_advantages_ico3.png"/></div>
+                    <div class="advantages_word">
+                        <p>专家智库支撑</p>
+                        <p>量身定制战略</p>
+                    </div>
+                    <div class="advantages_hover">
+                        <div class="advantages_des">
+                            <p>超过100位专家研究团队，累计发布上千份行业报告，承载数百个咨询研究项目，涵盖资产投资分析、不同细分行业白皮书、行业发展报告等行业方案，为用户提供科学专业的项目投资建议及规划解决方案。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="advantages_item">
+                <img src="//f3-md.veimg.cn/research/images/home_advantages_bg4.png"/>
+                <div class="advantages_pos">
+                    <div class="advantages_img"><img src="//f3-md.veimg.cn/research/images/home_advantages_ico4.png"/></div>
+                    <div class="advantages_word">
+                        <p>深耕行业生态</p>
+                        <p>助推项目落地</p>
+                    </div>
+                    <div class="advantages_hover">
+                        <div class="advantages_des">
+                            <p>迈点研究院深耕商业空间领域多年，基于迈点网在行业媒体中的权威影响力，与品牌中国战略规划院等政府部门、行业资深专家学者、上千家品牌创始人及意见领袖、200+权威媒体单位建立长期友好合作关系，共同驱动行业生态体系建设，助推项目高效落地。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--研究报告-->
+    <div class="report">
+        <div class="title">
+            <p class="t_title">研究报告</p>
+            <p class="top_title">Research report</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="report_box">
+            <!--<div class="report_item">-->
+                <!--<a href="" target="_blank">-->
+                    <!--<div class="report_img">-->
+                        <!--<div class="report_imgtit">2018年度天津中高端酒店市场大数据分析报告</div>-->
+                    <!--</div>-->
+                    <!--<div class="report_word">-->
+                        <!--<div class="rword_title">2018年度天津中高端酒店市场大数据分析报告</div>-->
+                        <!--<div class="report_line"></div>-->
+                        <!--<div class="report_time">2019-05-13</div>-->
+                    <!--</div>-->
+                <!--</a>-->
+            <!--</div>-->
+
+        </div>
+    </div>
+
+    <!--研究著作-->
+    <div class="zhuzuo">
+        <div class="title title1">
+            <p class="t_title">研究著作</p>
+            <p class="top_title">Research work</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="zhuzuo_banner">
+            <div class="zhuzuo-list-box">
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <!--<div class="swiper-slide">-->
+                            <!--<div class="zhuzuo_item zhuzuo_white">-->
+                                <!--<div class="zhuzuo_img_box"></div>-->
+                                <!--<div class="zhuzuo_item_title">-->
+                                    <!--<p>2018年度办公空间(联合办公)品牌白皮书</p>-->
+                                <!--</div>-->
+                            <!--</div>-->
+                        <!--</div>-->
+                        <!--<div class="swiper-slide">-->
+                            <!--<div class="zhuzuo_item zhuzuo_blue">-->
+                                <!--<div class="zhuzuo_img_box"></div>-->
+                                <!--<div class="zhuzuo_item_title">-->
+                                    <!--<p>中国住房租赁品牌发展报告（2018）</p>-->
+                                <!--</div>-->
+                            <!--</div>-->
+                        <!--</div>-->
+
+                    </div>
+                </div>
+                <div class="zhuzuo_prev">
+                    <!--<img src="//f3-md.veimg.cn/research/images/home_book_btn_left.png"/>-->
+                </div>
+                <div class="zhuzuo_next">
+                    <!--<img src="//f3-md.veimg.cn/research/images/home_book_btn_right.png" />-->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--战略合作伙伴-->
+    <div class="partner">
+        <div class="title">
+            <p class="t_title">战略合作伙伴</p>
+            <p class="top_title">Strategic partners</p>
+            <p class="title_line"></p>
+        </div>
+        <ul>
+            <li><a href="http://www.cbspi.org/" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner1.png"/></a></li>
+            <li><a href="http://www.people.com.cn/" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner2.png"/></a></li>
+            <li><a href="http://www.chinahotel.org.cn/forward/enterHome.do" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner3.png"/></a></li>
+            <li><a href="https://www.ssap.com.cn/" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner4.png"/></a></li>
+            <li><a href="http://www.nowtravelasia.com/" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner5.png"/></a></li>
+            <li><a href="http://www.talkingdata.com/" target="_blank"><img src="//f3-md.veimg.cn/research/images/home_partner6.png"/></a></li>
+        </ul>
+    </div>
+
+    <!--部分服务客户-->
+    <div class="customer">
+        <div class="title">
+            <p class="t_title">部分服务客户</p>
+            <p class="top_title">Partial service customer</p>
+            <p class="title_line"></p>
+        </div>
+        <div class="logo_banner">
+            <div id="logo_player">
+                <ul class="Limg">
+                    <li style=" background: url(//f3-md.veimg.cn/research/images/home_client1@2x.png) 50% 0% no-repeat;"></li>
+                    <li style=" background: url(//f3-md.veimg.cn/research/images/home_client2.png) 50% 0% no-repeat;"></li>
+                    <li style=" background: url(//f3-md.veimg.cn/research/images/home_client3.png) 50% 0% no-repeat;"></li>
+                </ul>
+                <div class="w1003">
+                    <div class="w1003_box">
+                        <cite class="Nubbt">
+                            <span class="on"></span>
+                            <span></span>
+                            <span></span>
+                        </cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 媒体/机构/企业引用 -->
+    <div class="media_partners">
+      <div class="title">
+        <p class="t_title">媒体/机构/企业引用</p>
+        <p class="top_title">Media/Institution/Corporate Citations</p>
+        <p class="title_line"></p>
+      </div>
+      <div class="content_main">
+        <ul class="meadin_new_box"></ul>
+        <div class="index_page">
+          <div class="media_partners_page" id="media_partners_page"></div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!--footer-->
+<div class="footer">
+    <div class="f_top">
+        <div class="content_main">
+            <div class="footer_left left">
+                <div class="f_title">关于我们</div>
+                <div class="ftitle_line"></div>
+                <p>迈点研究院成立于2009年，长期致力于文旅大数据分析平台建设，用“数据生产力”改变认知、提升企业效能，为寻求进入与扩大文旅与租赁地产业务的企业与公共机构，提供基于情报+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险+数据+服务的多元化大数据解决方案。化“数”为“据”，辅助客户制定重大决策，识别投资风险。</p>
+            </div>
+            <div class="footer_mid left">
+                <div class="f_title">联系我们</div>
+                <div class="ftitle_line"></div>
+                <!-- <p>电话：0571-87672164</p> -->
+                <p>邮箱：res@meadin.com</p>
+                <p>地址：杭州市文一西路522号西溪科创园9幢9楼</p>
+            </div>
+            <div class="footer_right left">
+                <div class="f_title">关注我们</div>
+                <div class="ftitle_line ftitle_line1"></div>
+                <img src="//f3-md.veimg.cn/research/images/erw.png"/>
+            </div>
+        </div>
+    </div>
+    <div class="f_bottom">
+        © 2009-2021 Meadin.com , All Rights Reserved | <a href="http://beian.miit.gov.cn" target="_blank">浙ICP备19035682号-1</a>
+    </div>
+</div>
+
+<!--右侧悬浮-->
+<div class="scrollTopBox">
+    <div class="item service">
+        <img src="//f3-md.veimg.cn/research/images/ico_advisory.png" />
+        <p>咨询</p>
+        <div class="service_hover">
+            <!-- <div class="service_phone">0571 - 87672164</div> -->
+            <div class="service_email">res@meadin.com</div>
+        </div>
+    </div>
+    <div class="item scrollTopBtn">
+        <img src="//f3-md.veimg.cn/research/images/ico_backtop.png" />
+    </div>
+</div>
+
+</body>
+</html>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/common-e6a706010c.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/jd-d0f77465da.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/wow-28bb3baf41.min.js"></script>
+<script type="application/javascript" src="//f3-md.veimg.cn/research/js/idangerous-756e0f300d.swiper2.7.6.min.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/layui-9b56ae3993.js"></script>
+<script type="text/javascript" src="//f3-md.veimg.cn/research/js/index-f0ac160ece.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://f3-md.veimg.cn/common/js/bdtj.js"></script>
+<script>
+    //首页轮播
+    var player1 = new player('player',4);
+    var player2 = new player('logo_player',3);
+</script>
+

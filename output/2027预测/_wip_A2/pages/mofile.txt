@@ -1,0 +1,536 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>文章中心 - 魔方智库</title>
+    <link rel="shortcut icon" href="//cdn.bootwiki.com/mofile/favicon.ico">
+    <meta name="keywords" content="文章中心文库系统,魔方智库">
+    <meta name="description" content="文章中心魔方智库系统是一套基于PHP+MYSQL开发的适用于多平台的文库系统管理平台，该文库系统由文档内容管理系统、文档转换预览系统组成，提供doc、ppt、excel、pdf、压缩包、图片、音视频 等资源的在线预览和下载，文件被转换为H5或图片格式，文字放大无失真，响应速度更快速对SEO更友好，收录更快、排名更强，内置多个运营模块帮助用户快速搭建起您专属的内容知识付费平台，帮助知识创作者快速转化">
+    <script type="text/javascript" src="//cdn.bootwiki.com/mofile/js/jquery.min.js?v=20251021154713"></script>
+    <link rel="stylesheet" type="text/css" href="//cdn.bootwiki.com/mofile/mobile/css/common.min.css?v=20251021154713">
+    <link rel="stylesheet" type="text/css" href="//cdn.bootwiki.com/mofile/mobile/css/style.css?v=20251021154713">
+    <link rel="stylesheet" type="text/css" href="//cdn.bootwiki.com/mofile/mobile/iconfont/iconfont.css?v=20251021154713">
+    <link rel="stylesheet" type="text/css" href="//cdn.bootwiki.com/mofile/css/filetype/iconfont.css?v=20251021154713">
+    <script type="text/javascript">
+        var BASE_URL = 'https://www.mofile.net/';
+        var STATIC_URL = '/mofile/';
+        var __VERSION__ = '20251021154713';
+        var site = {
+            menu: {
+                url: {
+                    index: '/',
+                    static: '/assets/',
+                    usercenter: '/member/index/main.html',
+                    message: '/member/index/inform.html',
+                }
+            }
+        };
+    </script>
+    <script type="text/javascript" src="//cdn.bootwiki.com/mofile/mobile/js/article.js?v=1.0.020251021154713"></script>
+    <script type="text/javascript">
+        var _hmt = _hmt || [];
+        (function() {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?22e624740823f571c5c8ef30f56b793b";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+</head>
+
+<body>
+<header class="commonTop">
+    <div class="topitem text-left">
+        <a href="javascript:;" title="返回上一页" class="back">
+            <i class="iconfont icon-jiantou-zuo"></i>
+        </a>
+    </div>
+    <div class="title topitem">文章</div>
+    <div class="topitem text-right">
+        <a href="javascript:;" title="搜索" class="search">
+            <i class="iconfont icon-sousuo"></i>
+        </a>
+        <a href="javascript:;" title="菜单" class="menu margin-left">
+            <i class="iconfont icon-caidan text-xl"></i>
+        </a>
+    </div>
+</header>
+<!-- 主要内容 -->
+<main class="newsList">
+    <div class="category-list bg-white scroll-view-scrollbar-hidden">
+        <div class="module-header-nav-new">
+            <div class="header-nav-new">
+                <div class="header-nav-new-list clearfix">
+                    <div class="header-nav-new-item header-nav-new-item-active">
+                        <a class="header-nav-new-item-txt" href="?">全部</a>
+                        <div class="active"></div>
+                    </div>
+                    <div class="header-nav-new-item ">
+                        <a class="header-nav-new-item-txt" href="?kind=0" title="社会热点">资讯</a>
+                        <div class="active"></div>
+                    </div>
+                    <div class="header-nav-new-item ">
+                        <a class="header-nav-new-item-txt" href="?kind=1" title="国际热点">智库</a>
+                        <div class="active"></div>
+                    </div>
+                    <div class="header-nav-new-item ">
+                        <a class="header-nav-new-item-txt" href="?kind=2" title="新闻头条">范文</a>
+                        <div class="active"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content margin-top-sm">
+        <div class="news-wrapper">
+                        <div class="item-wrapper">
+                <a href="/item/2d058a7bc2194a3fa884798a1ddcf1a9.html" title="迈点研究院：2026年11月中国县域和市辖区旅游传播报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年11月中国县域和市辖区旅游传播报告</div>
+                            <div class="other">
+                                <div class="temc">2026-12-17</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261217/20261217111805_64051.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261217/20261217111805_64051.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/14bb9a62663644da8363f019555e94b7.html" title="迈点研究院：2026年11月中国县域和市辖区旅游传播报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年11月中国县域和市辖区旅游传播报告</div>
+                            <div class="other">
+                                <div class="temc">2026-12-17</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261217/20261217111721_22821.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261217/20261217111721_22821.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/e9e7311ca7544ad681c0c417a46379f4.html" title="迈点研究院：2026年11月中国县域和市辖区旅游传播报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年11月中国县域和市辖区旅游传播报告</div>
+                            <div class="other">
+                                <div class="temc">2026-12-17</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261217/20261217111521_90977.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261217/20261217111521_90977.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/51f9ff8fd2ab4b438e32157cf147f25d.html" title="中央结算公司：2026年11月银行间债券市场境外机构业务月报">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">中央结算公司：2026年11月银行间债券市场境外机构业务月报</div>
+                            <div class="other">
+                                <div class="temc">2026-12-17</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261217/20261217104550_84155.png" data-src="https://cdn.bootwiki.com/upload/article/20261217/20261217104550_84155.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/eb2f57704b7d47e39079ef5808dea4d0.html" title="中国人民银行：2026年11月金融统计数据报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">中国人民银行：2026年11月金融统计数据报告</div>
+                            <div class="other">
+                                <div class="temc">2026-12-15</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/default.png" data-src="https://cdn.bootwiki.com/upload/default.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/c15cc8be98c84fd2abb07011bccd2f17.html" title="迈点研究院：2026年11月中国酒店业发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年11月中国酒店业发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-12-09</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261209/20261209185543_91920.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261209/20261209185543_91920.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/6d7599557db6415e9d64f27082f7c6c4.html" title="迈点研究院：2026年三季度酒店集团财务分析报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年三季度酒店集团财务分析报告</div>
+                            <div class="other">
+                                <div class="temc">2026-11-27</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261127/20261127105601_49744.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261127/20261127105601_49744.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/99ef14c0736c4a4f8583a1efc4d17b3a.html" title="中国人民银行：2026年三季度金融机构贷款投向统计报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">中国人民银行：2026年三季度金融机构贷款投向统计报告</div>
+                            <div class="other">
+                                <div class="temc">2026-11-05</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/default.png" data-src="https://cdn.bootwiki.com/upload/default.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/e150143687c54c058ebece54e3c7e9cb.html" title="迈点研究院：2026年9月中国酒店业发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年9月中国酒店业发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-10-13</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261013/20261013142234_75479.jpg" data-src="https://cdn.bootwiki.com/upload/article/20261013/20261013142234_75479.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/848486ababb1474180dd99d12266a789.html" title="迈点研究院：2026年9月中国文旅集团发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年9月中国文旅集团发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-10-13</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20261013/20261013135906_72138.png" data-src="https://cdn.bootwiki.com/upload/article/20261013/20261013135906_72138.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/179e74a331f643cd8d0495d3f94fb990.html" title="迈点研究院：2026年赏秋旅游洞察报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年赏秋旅游洞察报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-29</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260929/20260929143544_64065.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260929/20260929143544_64065.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/2c673c6f175c4e8eb4f1a643802e1f1c.html" title=" 最佳东方：2026年服务业人力资源白皮书——餐饮篇">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2"> 最佳东方：2026年服务业人力资源白皮书——餐饮篇</div>
+                            <div class="other">
+                                <div class="temc">2026-09-29</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260929/20260929143308_44551.png" data-src="https://cdn.bootwiki.com/upload/article/20260929/20260929143308_44551.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/21bf7ee26b2648b0a31b6043044823fc.html" title="迈点研究院：2026年十大热门县域酒店市场供需分析报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年十大热门县域酒店市场供需分析报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-29</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260929/20260929102555_59058.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260929/20260929102555_59058.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/62e3bbcfd72d4275841e1c0248cb9ec5.html" title="迈点研究院：2026年8月住房租赁产业发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年8月住房租赁产业发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-16</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260916/20260916165521_78830.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260916/20260916165521_78830.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/39befbae196c41529c2092140e14306e.html" title="迈点研究院：2026年8月景区运营发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年8月景区运营发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-16</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260916/20260916165411_74459.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260916/20260916165411_74459.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/2ca898420a8449d884387e1f0c27648a.html" title="中国人民银行：2026年8月金融统计数据报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">中国人民银行：2026年8月金融统计数据报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-16</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/default.png" data-src="https://cdn.bootwiki.com/upload/default.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/f50aaae2744e4210bec4b80f6076b458.html" title="QuestMobile：2026年文旅经济洞察报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">QuestMobile：2026年文旅经济洞察报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-16</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260916/20260916123654_11109.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260916/20260916123654_11109.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/a42ab8772b8a4b55b8ad53d212949a6b.html" title=" 迈点研究院：2026年8月中国县域和市辖区旅游传播报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2"> 迈点研究院：2026年8月中国县域和市辖区旅游传播报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-15</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260915/20260915124711_80808.png" data-src="https://cdn.bootwiki.com/upload/article/20260915/20260915124711_80808.png"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/479f67f0168c4e149120396eb851e5b0.html" title="迈点研究院：2026年8月中国酒店业发展报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">迈点研究院：2026年8月中国酒店业发展报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-11</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260911/20260911142815_59052.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260911/20260911142815_59052.jpg"></div>
+                    </div>
+                </a>
+            </div>
+                        <div class="item-wrapper">
+                <a href="/item/077ee482443047c383a77687c0185f23.html" title="QuestMobile：2026年全景生态流量半年报告">
+                    <div class="item-inner border-bottom">
+                        <div class="left">
+                            <div class="title text-cut2">QuestMobile：2026年全景生态流量半年报告</div>
+                            <div class="other">
+                                <div class="temc">2026-09-08</div>
+                                <div class="temc margin-left-xs">
+                                    <i class="icon-views"></i></div>
+                            </div>
+                        </div>
+                        <div class="right img">
+                            <img class="lazy-success" src="https://cdn.bootwiki.com/upload/article/20260908/20260908133913_37756.jpg" data-src="https://cdn.bootwiki.com/upload/article/20260908/20260908133913_37756.jpg"></div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="pagination"><li class="page-item disabled"><span class="page-link">上一页</span></li> <li class="active page-item disabled" ><span class="page-link">1</span></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=2">2</a></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=3">3</a></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=4">4</a></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=5">5</a></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=6">6</a></li><li class="page-item disabled"><span class="page-link">...</span></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=249">249</a></li><li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=250">250</a></li> <li class="page-item"><a class="page-link" href="/matrix/mofile/article?page=2">下一页</a></li></div>
+
+        </div>
+        <div class="news-wrapper margin-top-sm">
+            <div class="list-box-title">
+                <div class="l">热门文档</div></div>
+            <div class="list-hot">
+                <ul class="list">
+                                        <li>
+                        <span class="fir">1</span>
+                        <a href="/item/248cde9301584b9ba76e1ac1a88b45b5.html" title="腾讯研究院：2026年WorkBuddy完全攻略">腾讯研究院：2026年WorkBuddy完全攻略</a>
+                        <span class="text-desc">31次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">2</span>
+                        <a href="/item/428f5df73bc54b7199b865091fd1d09d.html" title="金元证券：无人物流车：政策与需求共振，规模商业化运营拐点在即">金元证券：无人物流车：政策与需求共振，规模商业化运营拐点在即</a>
+                        <span class="text-desc">29次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">3</span>
+                        <a href="/item/6dde998f6b8d4c4ea875d3b43cc0df66.html" title="快手&磁力引擎：2027年快手CNY用户数据报告">快手&磁力引擎：2027年快手CNY用户数据报告</a>
+                        <span class="text-desc">27次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">4</span>
+                        <a href="/item/ab1c7bd8c7254631bfa1341420f29743.html" title="国信证券：五粮液（000858）-收入利润短期承压，持续推进股份回购">国信证券：五粮液（000858）-收入利润短期承压，持续推进股份回购</a>
+                        <span class="text-desc">27次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">5</span>
+                        <a href="/item/fd4495d219c24a1a8d83b85deabf6d14.html" title="艾瑞咨询：2026年中国企业社会化用工趋势分析报告">艾瑞咨询：2026年中国企业社会化用工趋势分析报告</a>
+                        <span class="text-desc">26次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">6</span>
+                        <a href="/item/2439b62a3de34f3c985260dd68e185f9.html" title="西南证券：北交所双周报：稳市信号加强，回购增持同步升温-261201">西南证券：北交所双周报：稳市信号加强，回购增持同步升温-261201</a>
+                        <span class="text-desc">26次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">7</span>
+                        <a href="/item/d6d7ebff640c4839818cf5a9212f59b9.html" title="戴德梁行：2026年上半年亚太地区数据中心市场报告（英文版）">戴德梁行：2026年上半年亚太地区数据中心市场报告（英文版）</a>
+                        <span class="text-desc">26次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">8</span>
+                        <a href="/item/8d8975e5f9c44523bd0f7c86f04ce6b9.html" title="高通骁龙：2026年消费者洞察报告：个人AI在智能可穿戴设备中的兴起">高通骁龙：2026年消费者洞察报告：个人AI在智能可穿戴设备中的兴起</a>
+                        <span class="text-desc">25次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">9</span>
+                        <a href="/item/a7f86cec691f43e29166e71792a3b5b7.html" title="万联证券：计算机行业快评报告：DeepSeek开源昇腾生产级推理代码，国产算力获真实业务公开验证">万联证券：计算机行业快评报告：DeepSeek开源昇腾生产级推理代码，国产算力获真实业务公开验证</a>
+                        <span class="text-desc">24次阅读</span>
+                    </li>
+                                        <li>
+                        <span class="fir">10</span>
+                        <a href="/item/c7cf9446470f452c9917a2798cacebd7.html" title="艾瑞咨询：2026年中国法律科技行业发展白皮书">艾瑞咨询：2026年中国法律科技行业发展白皮书</a>
+                        <span class="text-desc">24次阅读</span>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- 底部 -->
+<div class="footer_kong"></div>
+<footer class="footer">
+    <div class="footer-item ">
+        <a href="/" title="首页">
+            <img class="footer-item-icon" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/home-off.png"/>
+            <img class="footer-item-iconac" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/home-on.png"/>
+            <div class="footer-item-text">首页</div>
+        </a>
+    </div>
+    <div class="footer-item active">
+        <a href="/cate" title="分类">
+            <img class="footer-item-icon" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/category-off.png"/>
+            <img class="footer-item-iconac" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/category-on.png"/>
+            <div class="footer-item-text">分类</div>
+        </a>
+    </div>
+    <!--div class="footer-item ">
+        <a href="/vip" title="会员">
+            <img class="footer-item-icon" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/vip-off.png"/>
+            <img class="footer-item-iconac" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/vip-on.png"/>
+            <div class="footer-item-text">会员</div>
+        </a>
+    </div-->
+    <div class="footer-item ">
+        <a href="/user/" title="我的">
+            <img class="footer-item-icon" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/user-off.png"/>
+            <img class="footer-item-iconac" src="//cdn.bootwiki.com/mofile/mobile/images/tabbar/user-on.png"/>
+            <div class="footer-item-text">我的</div>
+        </a>
+    </div>
+</footer>
+
+<script type="text/javascript">
+    var base = {
+    search: {
+        url: {
+            hot: '/article/index/get_search_hot.html',
+            log: '/article/index/get_search_log.html',
+            auto: '/article/index/get_auto_complete.html',
+            sub: '/article/search.html',
+            history: '/article/index/get_view_history.html',
+            browse: '/member/index/mybrowse.html',
+            clear_log: '/article/index/del_search_log.html'
+        }
+    },
+};</script>
+<link rel="stylesheet" type="text/css" href="//cdn.bootwiki.com/mofile/mobile/css/search.css?v=20251021154713">
+<script type="text/javascript" src="//cdn.bootwiki.com/mofile/mobile/js/search.js?v=20251021154713"></script>
+<script type="text/javascript" src="//cdn.bootwiki.com/mofile/js/common.js?v=20251021154713"></script>
+<script type="text/javascript" src="//cdn.bootwiki.com/mofile/mobile/js/common.js?v=20251021154713"></script>
+<script type="text/javascript">
+    $(function() {
+    jiuniao.load(STATIC_URL + 'mobile/js/article.js?v=' + __VERSION__,
+        function() {
+            index.init();
+        });
+    });
+</script>
+
+<div class="jiuniao-mobile-mask"></div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8f2f5482a007406397837d5168254d4e","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

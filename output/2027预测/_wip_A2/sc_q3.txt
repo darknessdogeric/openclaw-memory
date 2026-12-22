@@ -1,0 +1,1270 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  
+<meta name="SiteName" content="四川省统计局"/>
+<meta name="SiteDomain" content="tjj.sc.gov.cn"/>
+<meta name="SiteIDCode" content="5100000081"/>
+<meta name="ColumnName" content="新闻发布稿" />
+<meta name="ColumnDescription" content="新闻发布稿"/>
+<meta name="ColumnKeywords" content="新闻发布"/>
+<meta name="ColumnType" content="新闻发布会"/>
+<meta name="ArticleTitle" content="2025年前三季度四川经济形势新闻发布稿"/>
+<meta name="PubDate" content="2025-10-30 17:29:24"/>
+<meta name="Keywords" content="2025年前三季度四川经济形势新闻发布稿"/>
+<meta name="Description" content="2025年前三季度四川经济形势新闻发布稿"/>
+
+<meta name="others" content="页面生成时间 2025-10-30 17:29:24" />
+<meta name="template,templategroup,version" content="697058bb3467412d9aa999be22528088,default,1.2" />
+<title>2025年前三季度四川经济形势新闻发布稿_四川省统计局</title>
+<meta name="ContentSource" content="综合处">
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/2024/css/base.css" />
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/2024/css/common.css" />
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/2024/css/header.css" />
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/2024/css/footer.css" />
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/2024/css/content.css" />
+  <script type="text/javascript" src="/scstjj/xhtml/libs/jquery.min.js"></script>
+</head>
+
+<body class="body-bg res-fs-16">
+  <!--header Start-->
+  <!--header Start-->
+<div class="header">
+  <div class="header-toolbar">
+        <ul>
+          <li class="wx icon pullDown ewm">
+            <a href="javascript:void(0);"><img src="/scstjj/xhtml/2024/images/public/header_icon_wx.png" alt=""></a>
+            <dl class="drop">
+              <dt><img src="/scstjj/xhtml/2024/images/hd/xmtjz_pic_wxgzh.png" alt=""></dt>
+            </dl>
+          </li>
+          <li class="wb icon pullDown ewm">
+            <a href="javascript:void(0);"><img src="/scstjj/xhtml/2024/images/public/header_icon_wb.png" alt=""></a>
+            <dl class="drop">
+              <dt><img src="/scstjj/xhtml/2024/images/hd/xmtjz_pic_wb.png" alt=""></dt>
+            </dl>
+          </li>
+          <li class="wza icon">
+            <a href="javascript:;" onclick="aria.start()" clickhide="false"><img src="/scstjj/xhtml/2024/images/public/header_icon_wza.png" alt="无障碍" title="无障碍"></a>
+          </li>
+          <li class="slh icon">
+            <a href="javascript:;" onclick="aria.oldFixedStart()" clickhide="false"><img src="/scstjj/xhtml/2024/images/public/header_icon_slh.png" alt="适老版" title="适老版"></a>
+          </li>
+          <li class="jft icon">
+            <a title="點擊以繁體中文方式瀏覽" id="FJTLink" href="javascript:FJTBody()">
+              繁
+            </a>
+          </li>
+          <!--<li class="ghb">
+            <a href="javascript:void(0);">适老版</a>
+          </li>-->
+        </ul>
+      </div>
+    <div class="container">
+      
+      <div class="header-logo">
+        <img src="/scstjj/xhtml/2024/images/public/logo.png" alt="">
+      </div>
+      <div class="header-search">
+        <form id="header-search-form">
+          <input type="text" class="header-search-txt" id="header-search-keywords" name="keywords"
+            placeholder="请输入您搜索的内容" value="">
+          <button class="header-search-btn" id="header-search-btn" type="button">搜索</button>
+        </form>
+        <script>
+                $("#header-search-btn").click(function(){
+                	var word = $("#header-search-keywords").val();
+                  if(word.trim() == ""){
+                  	alert("请输入搜索内容！");
+                  }else{
+                    word = encodeURIComponent(word)
+                  	window.open("/guestweb4/s?siteCode=5100000081&searchWord=" + word)
+                  }
+                })
+              </script>
+      </div>
+    </div>
+  </div>
+  <div class="mainnav">
+    <div class="container">
+      <ul class="clearfix js-mainnav-slide" id="data-mainnav">
+        <li class="nav1 on"><a href="/"><span>首页</span></a></li>
+        <li><a href="/scstjj/c112108/ldxx.shtml"><span>机构</span></a></li>
+        <li><a href="/scstjj/c112116/sj.shtml"><span>数据</span></a></li>
+        <li><a href="/scstjj/zwgk/gk.shtml"><span>公开</span></a></li>
+        <li><a href="https://www.sczwfw.gov.cn/jiq/front/item/bmft_index?deptCode=8282989&areaCode=510000000000"><span>服务</span></a></li>
+        <li><a href="/scstjj/c105886/zmhd.shtml"><span>互动</span></a></li>
+        <li><a href="/scstjj/c112140/newztzl.shtml"><span>专题</span></a></li>
+      </ul>
+    </div>
+  </div>
+<script type="text/javascript" src="/scstjj/xhtml/js/transform.js"></script>
+<script defer async type="text/javascript" src="//gov.govwza.cn/dist/aria.js?appid=2a16339b4795b6051f67bac284ed81e8" charset="utf-8"  id="ariascripts"></script>
+  <!--header End-->
+  <!--header End-->
+
+  <!-- crumb -->
+  <div class="crumb js-curmb">
+    <div class="container">
+      <h2>
+        当前的位置：
+<a href='/scstjj/index.shtml'  target="_parent">首页</a>&nbsp;>&nbsp;<a href='/scstjj/c112116/sj.shtml'  target="_parent">数据</a>&nbsp;>&nbsp;<a href='/scstjj/c112119/xwfbh.shtml'  target="_parent">新闻发布会</a>&nbsp;>&nbsp;<a href='/scstjj/c112121/list.shtml'  target="_parent"><span>新闻发布稿</span></a>
+
+      </h2>
+    </div>
+  </div>
+  <!-- crumb End -->
+
+  <div class="container mb30">
+    <div class="innerpage-box clearfix">
+      <div class="detail">
+        <h1 class="article-title">2025年前三季度四川经济形势新闻发布稿</h1>
+        <div class="article-attr clearfix">
+          <div class="article-attr-l">
+            <span class="time">日期：<b>2025-10-21 10:00</b></span>
+            <span class="ly">来源：<b>综合处</b></span>
+          </div>
+          <div class="article-attr-c">
+            <span class="fontsize setfontsize">
+              【字体：<i class="l" title="大">大</i><i class="m" title="中">中</i><i class="s" title="小">小</i>】
+            </span>
+          </div>
+          <div class="article-attr-r">
+            <span class="shareIcon split">
+              分享：<div id="share-1" style="display: inline-block;" data-sites="wechat ,weibo, qq, qzone"></div>
+            </span>
+          </div>
+        </div>
+
+        <div class="article-content" id="zoomcon">
+          <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; font-size: 12pt; text-indent: 24pt;">&ensp;</span></p>
+<p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">四川省统计局</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><br>
+</span></p>
+<p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">（</font><font face="宋体">2025年10月21日）</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">今年以来，全省上下坚定贯彻</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">落实</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">党中央、国务院决策部署，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，深入实施</font><font face="宋体">“四化同步、城乡融合、五区共兴”发展战略，积极推动各项政策协同发力，扎实推进高质量发展，前三季度全省经济运行平稳、稳中提质。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">根据地区生产总值统一核算结果，</font><font face="宋体">2025年前三季度四川地区生产总值为49322.2亿元，按不变价格计算，同比增长5.5%。分产业看，第一产业增加值3978.7亿元，同比增长3.5%；第二产业增加值16966.4亿元，增长5.2%；第三产业增加值28377.1亿元，增长6.0%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">一、农业生产稳中向好</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">初步统计，前三季度，蔬菜及食用菌产量同比增长</font><font face="宋体">4.4%，水果产量增长6.1%，茶叶产量增长5.2%；生猪出栏4567.1万头，增长1.2%；水产品产量139.6万吨，增长5.2%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">二、工业生产平稳增长</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">前三季度，全省规模以上工业增加值同比增长</font><font face="宋体">7.1%，规模以上工业企业产品销售率为95.2%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">分经济类型看，国有控股企业增加值同比增长</font><font face="宋体">8.2%；股份制企业增长6.5%，外商及港澳台商投资企业增长16.7%；私营企业增长2.8%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">分行业看，</font><font face="宋体">41个大类行业中有35个行业增加值实现增长。其中，汽车制造业增加值同比增长18.3%，电气机械和器材制造业增长14.9%，计算机、通信和其他电子设备制造业增长13.1%，化学原料和化学制品制造业增长12.8%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">从主要工业产品产量看，天然气产量同比增长</font><font face="宋体">12.1%，发电量增长0.5%，锂离子电池增长59.4%，智能手表增长54.3%，工业机器人增长48.1%，汽车增长38.7%，液晶显示屏增长24.8%，集成电路增长12.9%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">高技术产业较快增长。规模以上高技术制造业增加值同比增长</font><font face="宋体">11.6%。其中，航空、航天器及设备制造业增长21.6%，电子及通信设备制造业增长20.2%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">1—8月，规模以上工业企业实现营业收入32114.1亿元，同比增长3.4%；实现利润总额2193.3亿元，增长5.8%。</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">三、服务业稳定增长</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">前三季度，服务业增加值同比增长</font><font face="宋体">6.0%。其中，租赁和商务服务业增加值增长12.9%，信息传输、软件和信息技术服务业增长9.9%，批发和零售业增长7.5%，交通运输、仓储和邮政业增长6.4%，金融业增长5.8%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">四、投资平稳运行</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">前三季度，固定资产投资（不含农户）同比增长</font><font face="宋体">0.4%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">分产业看，第一产业投资同比增长</font><font face="宋体">13.1%；第二产业投资增长6.9%，其中工业投资增长7.1%；第三产业投资下降3.0%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">从房地产开发看，房地产开发投资同比下降</font><font face="宋体">6.6%，商品房施工面积下降12.2%，新建商品房销售面积下降7.1%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">五、消费品市场持续回升</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">前三季度，全省实现社会消费品零售总额</font><font face="宋体">21170.5亿元，同比增长5.8%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">按经营单位所在地分，城镇消费品零售额</font><font face="宋体">17125.4亿元，同比增长5.8%；乡村消费品零售额4045.1亿元，增长6.0%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">按消费形态分，餐饮收入</font><font face="宋体">2900.5亿元，同比增长3.6%；商品零售18270.0亿元，增长6.2%。在商品零售中，限额以上企业（单位）通过互联网实现商品零售额1672.9亿元，增长26.3%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">从热点商品看，限额以上企业（单位）通讯器材类商品零售额同比增长</font><font face="宋体">54.3%，金银珠宝类增长24.5%，粮油、食品类增长12.4%，家用电器和音像器材类增长11.3%，化妆品类增长9.1%，文化办公用品类增长8.8%，汽车类增长8.0%。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">六、税电指数处于景气区间</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">前三季度，全省经济景气度税电指数为</font><font face="宋体">103.9，其中，生产指数为103.4，销售指数为104.5。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">总的来看，前三季度全省经济平稳运行，转型升级稳步推进，发展韧性持续增强，但外部环境仍然严峻复杂，经济回升向好基础仍需巩固。下一步，要坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">落实党中央、国务院决策部署</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><font face="宋体">，持续推动成渝地区双城经济圈建设走深走实，深入实施</font><font face="宋体">“四化同步、城乡融合、五区共兴”发展战略，因地制宜发展新质生产力，着力在提高质量、优化结构、增强动能、激发活力上下功夫，坚定不移推动高质量发展，奋力实现“十四五”圆满收官。</font></span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">2025年前三季度四川主要经济指标</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<div align="center" style="font-size: medium;">
+<table class="MsoNormalTable" border="0" cellspacing="0" style="font-family: Times New Roman; font-size: 10pt; border-collapse: collapse; border: none;">
+  <tbody>
+    <tr style="height: 26.25pt;">
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: 1pt solid rgb(0, 0, 0); border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">指</span></b><b><span class="15" style="font-family: 宋体; font-size: 12pt;">&ensp;&ensp;&ensp;&ensp;<font face="宋体">标</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: 1pt solid rgb(0, 0, 0); border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">9月</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: 1pt solid rgb(0, 0, 0); border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">同比增长</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">（</span></b><b><span class="15" style="font-family: 宋体; font-size: 12pt;">%)</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: 1pt solid rgb(0, 0, 0); border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">1-9月累计</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: none; border-top: 1pt solid rgb(0, 0, 0); border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">累计增长</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      <p class="MsoNormal" align="center" style="margin: 0pt 0pt 0.0001pt; text-align: center; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">（</span></b><b><span class="15" style="font-family: 宋体; font-size: 12pt;">%）</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 18.35pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">一、地区生产总值（亿元）</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">49322.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">5.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 15.65pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第一产业增加值</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3978.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 15.05pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第二产业增加值</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">16966.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">5.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 15.65pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第三产业增加值</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">28377.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">二、规模以上工业增加值</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">7.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">分经济类型：</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其中：国有控股企业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">10.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: 1pt solid rgb(0, 0, 0); border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">8.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其中：股份制企业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: 1pt solid rgb(0, 0, 0); border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; font-family: Calibri; font-size: 10.5pt; text-indent: 36pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">外商及港澳台商投资企业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">10.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: 1pt solid rgb(0, 0, 0); border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">16.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其中：私营企业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">1.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: 1pt solid rgb(0, 0, 0); border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">主要产品产量：</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">汽油（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">22.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">13.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: 1pt solid rgb(0, 0, 0); border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">193.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">14.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">天然气（亿立方米）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">60.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">12.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">536.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">12.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">发电量（亿千瓦时）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">571.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3936.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">0.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">生铁（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">154.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-10.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">1506.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-1.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">粗钢（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">214.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-11.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2081.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">钢材（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">335.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">5.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3015.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">农用氮磷钾化学肥料（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">28.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-6.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">248.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">啤酒（万千升）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">27.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-4.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">252.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">4.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">水泥（万吨）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">856.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-11.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">7872.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-4.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">汽车（万辆）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">10.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">63.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">80.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">38.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">微型计算机设备（万台）</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">313.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-34.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3041.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">-16.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">三、固定资产投资（不含农户）</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">0.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">其中：房地产开发投资</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">-6.6</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">按构成分：</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">建安工程</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">-3.4</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">设备工器具购置</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">11.9</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其他费用</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">18.3</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">按产业分：</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第一产业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">13.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第二产业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">6.9</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其中：工业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">7.1</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">第三产业</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">-3.0</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 14.25pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">其中：交通运输</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;<font face="宋体">-4.3</font></span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">四、社会消费品零售总额（亿元）</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2409.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">21170.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">5.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">按经营</span></b><b><span style="font-family: 宋体; font-size: 12pt;">单位所在</span></b><b><span style="font-family: 宋体; font-size: 12pt;">地分</span></b><b><span style="font-family: 宋体; font-size: 12pt;">：</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">城镇</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">1932.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">17125.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">5.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">乡村</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">476.3</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">4045.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">按消费形态分</span></b><b><span style="font-family: 宋体; font-size: 12pt;">：</span></b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">餐饮收入</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">330.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2.7</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2900.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">3.6</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">商品零售</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">2078.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">7.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">18270.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">6.2</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">五、经济景气度税电指数</span></b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">103.0</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">103.9</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">生产指数</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">99.8</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: none;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">103.4</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-width: initial; border-style: none; border-color: initial;">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+    </tr>
+    <tr style="height: 13.5pt;">
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="justify" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><span style="font-family: 宋体; font-size: 12pt;">销售指数</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">106.1</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><b><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: 1pt solid rgb(0, 0, 0); border-top: none; border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt; vertical-align: middle;"><b><span style="font-family: 宋体; font-size: 12pt;">104.5</span></b><b><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></b></p>
+      </td>
+      <td valign="center" nowrap="" style="padding: 0pt 5.4pt; border-left: none; border-right: none; border-top: none; border-bottom: 1pt solid rgb(0, 0, 0);">
+      <p class="MsoNormal" align="right" style="margin: 0pt 0pt 0.0001pt; text-align: right; font-family: Calibri; font-size: 10.5pt; text-indent: 0pt;"><span style="font-family: 宋体; font-size: 12pt;">&ensp;</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">注：</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">1.地区生产总值及分产业增加值增速按不变价格计算；规模以上工业增加值及其分类项目增速按可比价计算。</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">2.经济景气度税电指数由国家税务总局四川省税务局提供。</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">3.部分数据因四舍五入的原因，存在总计与分项合计不等的情况。</span><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="MsoNormal" style="margin: 0pt 0pt 0.0001pt; text-align: justify; font-family: Calibri; font-size: 10.5pt; text-indent: 24pt; line-height: 21px;"><span style="font-family: 宋体; line-height: 24px; font-size: 12pt;">&ensp;</span></p>
+        </div>
+        
+        
+       	<div class="rel-doc">
+            <p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+              相关信息：
+          </p>
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/b7b9fe2e8d234bbf8fabd658810e5332.shtml" target="_blank"  >解读：前三季度全省经济运行平稳、稳中提质</a>
+            	</p>
+             
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/a611462f05fc458ea71a38f2e0ebb16c.shtml" target="_blank"  >解读：2025年前三季度四川农业统计数据</a>
+            	</p>
+             
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/3ee78791e49641c89bdb21f1e52d4c5a.shtml" target="_blank"  >解读：2025年前三季度四川工业统计数据</a>
+            	</p>
+             
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/682048aa08db469aaf54bb16d50b3b62.shtml" target="_blank"  >解读：2025年前三季度四川服务业统计数据</a>
+            	</p>
+             
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/44e3aca3ac28481e8d13639d7166d0e4.shtml" target="_blank"  >解读：2025年前三季度四川固定资产投资统计数据</a>
+            	</p>
+             
+             	<p style="text-align: justify; line-height: 2; text-indent: 2em; font-family: 宋体; font-size: 12pt; margin-top: 2em; margin-bottom: 0.5em; -ms-text-justify: inter-ideograph;">
+                     <a href="/scstjj/c112118/2025/10/21/346e1c19942f43cabfc2ecde6095738d.shtml" target="_blank"  >解读：2025年前三季度四川消费品市场统计数据</a>
+            	</p>
+             
+
+        </div>
+        
+        
+
+      </div>
+      
+    </div>
+  </div>
+
+  <!--footer Start-->
+  <!--footer Start-->
+<div class="footer-links">
+  <div class="container">
+    <div class="hd">
+      <ul class="clearfix cols-4 cols-xs-2">
+        <li class="hs"><a href="javascript:void(0);"><span>全国统计网站</span></a></li>
+        <li class="hs"><a href="javascript:void(0);"><span>本省政府网站</span></a></li>
+        <li class="hs"><a href="javascript:void(0);"><span>市州统计网站</span></a></li>
+        <li><a target="_blank" href="http://www.scpf.org.cn"><span>四川普法网</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="sublinks">
+    <div class="container">
+      <div class="bd">
+        <ul class="clearfix cols-4 cols-sm-3 cols-xs-2">
+          <li>
+            <a target="_blank" href="http://tjj.beijing.gov.cn/">北京市统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://stats.tj.gov.cn/">天津市统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.hebei.gov.cn/">河北省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.shanxi.gov.cn/">山西省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tj.nmg.gov.cn/">内蒙古自治区统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.ln.gov.cn/">辽宁省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.jl.gov.cn/">吉林省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.hlj.gov.cn/">黑龙江省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.sh.gov.cn/">上海市统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tj.jiangsu.gov.cn/">江苏省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.zj.gov.cn/">浙江省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.ah.gov.cn">安徽省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.fujian.gov.cn/">福建省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.jiangxi.gov.cn">江西省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.shandong.gov.cn/">山东省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="https://tjj.henan.gov.cn/">河南省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.hubei.gov.cn/">湖北省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.hunan.gov.cn/">湖南省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://stats.gd.gov.cn/">广东省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.gxzf.gov.cn/">广西壮族自治区统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://stats.hainan.gov.cn/">海南省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.cq.gov.cn/">重庆市统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://stjj.guizhou.gov.cn/">贵州省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://stats.yn.gov.cn/">云南省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.xizang.gov.cn/">西藏自治区统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.shaanxi.gov.cn/">陕西省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.gansu.gov.cn/">甘肃省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.qinghai.gov.cn/">青海省统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tj.nx.gov.cn/">宁夏回族自治区统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.xinjiang.gov.cn/">新疆统计局</a>
+          </li>
+          <li>
+            <a target="_blank" href="http://tjj.xjbt.gov.cn/?LMCL=HcSri1">新疆生产建设兵团统计局</a>
+          </li>
+        </ul>
+        <ul class="clearfix cols-4 cols-sm-3 cols-xs-2">
+          <li><a target="_blank" href="http://www.sc.gov.cn/">四川省政府门户网站</a></li>
+
+          <li><a target="_blank" href="http://www.scpublic.cn/">四川发布</a></li>
+
+          <li><a target="_blank" href="http://fgw.sc.gov.cn/">四川省发展和改革委员会</a></li>
+
+          <li><a target="_blank" href="http://jxt.sc.gov.cn/">四川省经济和信息化厅</a></li>
+
+          <li><a target="_blank" href="http://edu.sc.gov.cn/">四川省教育厅</a></li>
+
+          <li><a target="_blank" href="http://kjt.sc.gov.cn/">四川省科学技术厅</a></li>
+
+          <li><a target="_blank" href="http://mzw.sc.gov.cn/">四川省民族宗教事务委员会</a></li>
+
+          <li><a target="_blank" href="http://mzt.sc.gov.cn/">四川省民政厅</a></li>
+
+          <li><a target="_blank" href="http://sft.sc.gov.cn/">四川省司法厅</a></li>
+
+          <li><a target="_blank" href="http://czt.sc.gov.cn">四川省财政厅</a></li>
+
+          <li><a target="_blank" href="http://rst.sc.gov.cn/">四川省人力资源和社会保障厅</a></li>
+
+          <li><a target="_blank" href="http://sthjt.sc.gov.cn/">四川省生态环境厅</a></li>
+
+          <li><a target="_blank" href="http://jst.sc.gov.cn">四川省住房和城乡建设厅</a></li>
+
+          <li><a target="_blank" href="http://jtt.sc.gov.cn">四川省交通运输厅</a></li>
+
+          <li><a target="_blank" href="http://slt.sc.gov.cn/">四川省水利厅</a></li>
+
+          <li><a target="_blank" href="http://nynct.sc.gov.cn/">四川省农业农村厅</a></li>
+
+          <li><a target="_blank" href="http://wsjkw.sc.gov.cn/">四川省卫生健康委员会</a></li>
+
+          <li><a target="_blank" href="http://tyj.sc.gov.cn/sctyj/index.shtml">四川省体育局</a></li>
+
+          <li><a target="_blank" href="http://lcj.sc.gov.cn/">四川省林业和草原局</a></li>
+
+
+        </ul>
+        <ul class="clearfix cols-4 cols-sm-3 cols-xs-2">
+
+          <li><a target="_blank" href="http://cdstats.chengdu.gov.cn/">成都市统计局</a></li>
+
+          <!--<li><a target="_blank" href="http://www.zg.gov.cn/web/stjj">自贡市统计局</a></li>-->
+
+          <li><a target="_blank" href="http://tjj.panzhihua.gov.cn/">攀枝花市统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.luzhou.gov.cn/">泸州市统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.my.gov.cn/">绵阳市统计局</a></li>
+
+          <li><a target="_blank" href="http://stats.cngy.gov.cn/">广元市统计局</a></li>
+
+          <li><a target="_blank" href="http://stjj.suining.gov.cn/">遂宁市统计局</a></li>
+
+          <!--<li><a target="_blank" href="http://stjj.leshan.gov.cn/">乐山市统计局</a></li>-->
+
+          <li><a target="_blank" href="http://www.nanchong.gov.cn/tjj/">南充市统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.yibin.gov.cn/">宜宾市统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.yaan.gov.cn/">雅安市统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.cnbz.gov.cn">巴中市统计局</a></li>
+
+          <!--<li><a target="_blank" href="http://tjj.abazhou.gov.cn/">阿坝州统计局</a></li>-->
+
+          <li><a target="_blank" href="http://tjj.gzz.gov.cn/">甘孜州统计局</a></li>
+
+          <li><a target="_blank" href="http://tjj.lsz.gov.cn/">凉山州统计局</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 col-lg-push-4 line">
+        <div class="footer-c">
+          <div class="footer-nav">
+            <a href="/scstjj/wzsm/2024/2/6/1c1cb188ad624e71983635a320429caf.shtml">网站声明</a>
+            <span class="split">|</span>
+            <a href="/scstjj/wzdt/newwzdt.shtml" target="_blank">网站地图</a>
+          </div>
+          <div class="footer-txt">
+            邮政编码：610041 主办：四川省统计局
+          </div>
+          <div class="footer-txt lxfs">
+            联系电话：028-87042768
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-push-4 line">
+        <div class="footer-copyright">
+          网站标识码：5100000081<br><a href="https://beian.miit.gov.cn">许可证编号：蜀ICP备10000661号-2</a><br><a
+            href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=51010402000507">川公网安备
+            51010402000507号</a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-lg-pull-8">
+        <div class="footer-wzbs">
+          <span id="_ideConac"><a href="https://bszs.conac.cn/sitename?method=show&id=0A50581CDD8A4A5BE053022819ACEFF3"
+              target="_blank"><img id="imgConac" vspace="0" hspace="0" border="0"
+                src="/scstjj/xhtml/2024/images/public/footer_red.png" data-bd-imgshare-binded="1"></a></span>
+          <span id="_span_wzafw">
+            <img src="/scstjj/xhtml/2024/images/public/footer_wzafw.png">
+          </span>
+          <span id="_span_jiucuo"></span>
+          
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+<script type="text/javascript" src="/scstjj/xhtml/2024/js/footer.js"></script>
+<!--footer End-->
+  <!--footer End-->
+
+  <link rel="stylesheet" type="text/css" href="/scstjj/xhtml/libs/share/share.css">
+  <script src="/scstjj/xhtml/libs/share/jquery.share.min.js"></script>
+  <script>
+    $('#share-1').share();
+    
+    if($(".rel-doc p").length <= 1){
+    	$(".rel-doc").hide();
+    }
+  </script>
+  <script type="text/javascript" src="/scstjj/xhtml/2024/js/common.js"></script>
+  <script type="text/javascript" src="/scstjj/xhtml/2024/js/content.js"></script>
+  
+  
+</body>
+
+</html>
