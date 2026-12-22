@@ -15,17 +15,67 @@ NL = chr(10)
 WS = 'D:/B166ER-openclaw/workspace'
 DRAFTS = WS + '/output/2027预测/region_drafts/written'
 
-FORBIDDEN = ['安逸', '本集团', '产业发展部', '市发展', '锦江饭店管理', '锦著', '总府', '锦苑',
-             '花园宾馆', '浣花溪', '悦榕庄', '索菲斯', '瑞熙', '瑞城', '安悦', '盛安', '临空', '唐家河',
-             '竹湖', '嘉州', '云栖', '战旗', '国堰', '美舍', '星光酒店', '安泰印山', '金牛宾馆', '铂韵',
-             '幺九', '美庐', '大邑', '古尔沟华美达', '大景', '南江锦江', '威远锦江', '开江锦华', '竹湖锦江',
-             '安岳锦江', '南溪锦江', '峨边锦江', '北湖宾馆', '嘉州宾馆', '国堰宾馆', '战旗酒店', '盛安酒店',
-             '美庐', '华美达', '锦著蓉城', '锦著太古里']
+FORBIDDEN = [
+
+             '安逸',
+             '本集团',
+             '产业发展部',
+             '市发展',
+             '锦江饭店管理',
+             '锦著',
+             '总府皇冠',
+             '总府酒店',
+             '锦苑',
+             '花园宾馆',
+             '浣花溪',
+             '悦榕庄',
+             '索菲斯',
+             '瑞熙',
+             '瑞城',
+             '安悦',
+             '盛安',
+             '临空锦江',
+             '临空酒店',
+             '唐家河锦江',
+             '唐家河酒店',
+             '竹湖锦江',
+             '竹湖酒店',
+             '嘉州宾馆',
+             '锦江嘉州宾馆',
+             '云栖酒店',
+             '云栖锦江',
+             '战旗酒店',
+             '天府战旗',
+             '国堰宾馆',
+             '国堰酒店',
+             '美舍',
+             '星光酒店',
+             '安泰印山',
+             '金牛宾馆',
+             '铂韵',
+             '幺九',
+             '美庐',
+             '大邑酒店',
+             '大邑锦江',
+             '古尔沟华美达',
+             '大景',
+             '南江锦江',
+             '威远锦江',
+             '开江锦华',
+             '安岳锦江',
+             '南溪锦江',
+             '峨边锦江',
+             '北湖宾馆',
+             '盛安酒店',
+             '华美达',
+             '锦著蓉城',
+             '锦著太古里',
+             ]
 
 NEW_CHAPTERS = [
  ('一、研究范围、方法与数据纪律', 'ch01_research_method.md'),
  ('七、中国酒店业2027三情景预测', 'ch07_scenarios.md'),
- ('九、成都市及所在微市场', 'ch09_chengdu.md'),
+ ('九、成都市及所在微市场', ['ch09_chengdu.md', 'ch09_5_micro.md']),
  ('十、覆盖区域市场分析', ''),
  ('十二、风险、数据缺口与最终结论', 'ch12_risk.md'),
 ]
@@ -112,6 +162,7 @@ def scrub(text):
 SECTION_REPLACE = {
  '## 13.6 ': 'ch13_6_regions.md',
  '## 15.3 ': 'ch15_3_stages.md',
+ '## 9.5 ': 'ch09_5_micro.md',
 }
 
 
@@ -174,7 +225,15 @@ def main():
                 ch10.append(open(DRAFTS + '/ch10_tail.md', encoding='utf-8').read())
                 body = NL.join(ch10)
             else:
-                body = open(DRAFTS + '/' + rep, encoding='utf-8').read()
+                if isinstance(rep, list):
+                    file_parts = []
+                    for fn in rep:
+                        b = open(DRAFTS + '/' + fn, encoding='utf-8').read()
+                        b = re.sub(r'^# (10\.\d+ )', r'## \1', b, flags=re.M)
+                        file_parts.append(b.rstrip(NL))
+                    body = NL.join(file_parts) + NL + NL
+                else:
+                    body = open(DRAFTS + '/' + rep, encoding='utf-8').read()
             used.append(ti[:40])
         parts.append(body)
     out = NL.join(parts)
@@ -208,6 +267,7 @@ def main():
     out, dropped, nneu = scrub(out)
     print('信源定义行中性化 ' + str(nneu) + ' 条（防引用断链）')
     out = out.replace('# 十、其他酒店所在城市与区域证据卡', '# 十、覆盖区域市场分析')
+    out = out.replace('## 9.4 成都微市场格局（行业视角）', '## 9.4 九个微市场的格局（行业视角）')
     # 章节内段落替换（研报级重写的两级章节）
     if SECTION_REPLACE:
         out = NL.join(replace_sections(out.split(NL), SECTION_REPLACE))

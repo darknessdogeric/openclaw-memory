@@ -11,7 +11,8 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 NL = chr(10)
 D = 'D:/产业发展部/数智化/区域抽样'
 REC = D + '/03_采集记录_v1.0.json'
-REPORT_MD = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.0.md'
+REPORT_MD = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.1.md'
+REPORT_MD_FALLBACK = 'D:/产业发展部/项目/2027酒店行业全景分析预测/2027年酒店行业全景分析预测_行业版_v2.0.md'
 
 
 def load(p, default=None):
@@ -90,6 +91,9 @@ def record(month, fpath):
 
 
 def parse_report_bands():
+    global REPORT_MD
+    if not os.path.exists(REPORT_MD):
+        REPORT_MD = REPORT_MD_FALLBACK
     if not os.path.exists(REPORT_MD):
         return {}
     t = open(REPORT_MD, encoding='utf-8').read()
@@ -134,6 +138,8 @@ def parse_report_bands():
                     out[cur]['base_raw'] = re.sub(r'\*+', '', s)[:80]
     for k, v in parse_type_table(lines).items():
         out.setdefault(k, {}).update(v)
+    for k, v in parse_micro_table(lines).items():
+        out.setdefault(k, {}).update(v)
     return out
 
 
@@ -168,9 +174,59 @@ def parse_type_table(lines):
     return out
 
 
+MICRO = {
+ '成都市/锦江区': '锦江区',
+ '成都市/青羊区': '青羊区',
+ '成都市/武侯区': '武侯区',
+ '成都市/金牛区': '金牛区',
+ '成都市/高新区': '高新区',
+ '成都市/双流区': '双流区',
+ '成都市/成华区': '成华区',
+ '成都市/郫都区唐昌镇': '郫都区唐昌镇',
+ '成都市/都江堰市': '都江堰市',
+}
+
+
+def parse_micro_table(lines):
+    """解析 9.5 微市场级区间表（8 列：微市场 | 供给 | 需求 | 压力判定 | 压力 | 基准 | 进取 | 置信度）"""
+    out = {}
+    in95 = False
+    for l in lines:
+        s = l.strip()
+        if s.startswith('## '):
+            in95 = s.startswith('## 9.5')
+            continue
+        if not in95 or not s.startswith('|'):
+            continue
+        cells = [c.strip() for c in s.strip('|').split('|')]
+        if len(cells) < 8:
+            continue
+        m = re.match(r'^\*\*(.+?)\*\*', cells[0])
+        if not m:
+            continue
+        name = m.group(1).strip()
+        for label, idx in [('stress', 4), ('base', 5), ('up', 6)]:
+            nums = re.findall(r'([+-]?\d+(?:\.\d+)?)%', cells[idx])
+            if len(nums) >= 2:
+                out.setdefault(name, {})[label + '_lo'] = float(nums[0])
+                out.setdefault(name, {})[label + '_hi'] = float(nums[1])
+                out[name][label + '_raw'] = re.sub(r'\*+', '', cells[idx])[:40]
+    return out
+
+
 def match_band(key, bands):
     if key in bands:
         return bands[key]
+    mk = MICRO.get(key)
+    if mk:
+        if mk in bands:
+            return bands[mk]
+        for bk, bv in bands.items():
+            if bk.startswith(mk):
+                return bv
+        for bk, bv in bands.items():
+            if bk.startswith('A '):
+                return bv
     if key.startswith('成都市/'):
         for bk, bv in bands.items():
             if bk.startswith('A '):
