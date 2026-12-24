@@ -59,10 +59,18 @@ Control UI 麦克风（Voice dictation）
 | 自启 | 计划任务 `B166ER-LocalASR`（开机自启 ＋ Hidden=true ＋ pythonw，**不弹窗**） |
 | 启动器 | `toolbox/run_local_asr.cmd`（改 `LOCAL_ASR_MODEL` 换模型） |
 | 日志 | `toolbox/_local_asr.log` |
-| 模型档位 | `small`（快，默认）／`medium`（更准更慢）／`tiny`（最快） |
+| 模型档位 | `small`（默认，已缓存 463MB）／`tiny`（最快，已缓存 75MB）／`medium`（更准，需 1.5GB 下载且慢 3-4 倍） |
 | 客户端超时 | `tools.media.audio.timeoutSeconds` ＝ 300（首调含模型加载，默认 60 不够） |
 | 换云端 ASR | 只改 `models.providers.senseaudio.baseUrl` ＋ apiKey，脚本不动 |
 
+## 长录音与并行
+
+- 音频超过 `LOCAL_ASR_CHUNK_SEC`（默认 180 秒）时自动切块并行转写，时间戳按块偏移还原，段序按 start 排序
+- 并行度 `LOCAL_ASR_WORKERS`（默认 4）＝ 线程数；模型 cpu_threads ＝ 核数 ÷ 并行度，避免超订
+- 短音频走 single 路径不切片 —— 不要为了并行给短音频切片（会切断上下文）
+- 服务端内部超时 `LOCAL_ASR_MAX_SEC`（默认 1800 秒）→ 超时返 504，线程不挂死
+- 术语表 `toolbox/local_asr_terms.txt` 每次转写拼进 initial_prompt（行业/职能/集团级词，不含具体物业名）
+- 实测速度：300 秒音频 → 60 秒出全文（**5.0 倍实时**，i9-13900H 20 核）；1 小时会议 ≈ 12 分钟
 ## 故障排查
 
 | 现象 | 原因 | 处置 |
