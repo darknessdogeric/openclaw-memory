@@ -30,6 +30,28 @@ WORKSPACE = Path(r"D:\B166ER-OpenClaw\workspace")
 STATE_FILE = Path(r"D:\B166ER-OpenClaw\workspace\toolbox\.auto_vault_state.json")
 WATCH_DIRS = ['reports', 'output']
 
+MARKERS_FILE = Path(__file__).parent / '_internal_markers.txt'
+
+def load_internal_markers():
+    try:
+        return [l.strip() for l in MARKERS_FILE.read_text(encoding='utf-8').splitlines() if l.strip()]
+    except Exception:
+        return []
+
+def is_internal_path(src):
+    markers = load_internal_markers()
+    if not markers:
+        return False
+    p = Path(src)
+    name = p.name
+    text = ''
+    try:
+        if p.exists() and p.stat().st_size < 400000:
+            text = p.read_text(encoding='utf-8', errors='replace')
+    except Exception:
+        text = ''
+    return any(m in name or m in text for m in markers)
+
 # 类型→vault目录映射
 TYPE_DIR = {
     'kb-hotel': '10-我为你生成的/知识库/酒店',
@@ -118,6 +140,10 @@ def find_related_notes(keywords, moc_matches, max_notes=10):
 def cmd_push(args):
     """推送文件到 vault"""
     src = Path(args.path)
+    if getattr(args, '_auto', False) and os.environ.get('AUTO_VAULT_SKIP_INTERNAL', '1') != '0':
+        if is_internal_path(src):
+            print('skip internal file (auto mode): ' + str(src))
+            return 0
     if not src.exists():
         print(f"❌ 文件不存在: {src}")
         return 1
@@ -248,6 +274,7 @@ def cmd_status(args):
 
 
 def cmd_watch(args):
+    args._auto = True
     """监听 reports/ 目录"""
     print(f'🔍 监听目录: {", ".join(WATCH_DIRS)}')
     print(f'   新 .md 文件将被自动推送到 vault')
