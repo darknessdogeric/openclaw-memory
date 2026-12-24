@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<title>今日收获</title><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1600px; overflow:hidden; box-shadow:0 0 40px rgba(0,0,0,.10); background:#f6f4ef;
+  font-family:"Microsoft YaHei","PingFang SC","Source Han Sans SC",sans-serif; color:#1e2229; }
+.wrap { padding:22px 34px 18px; display:flex; flex-direction:column; gap:11px; height:1600px; }
+.hdr { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:2px solid #e3ded3; padding-bottom:12px; }
+.kicker { font-size:18px; letter-spacing:5px; color:#c8621c; font-weight:700; }
+h1 { font-size:43px; line-height:1.1; font-weight:800; margin-top:6px; letter-spacing:1px; }
+.sub { font-size:19px; color:#5f6773; margin-top:8px; }
+.brand { text-align:right; font-size:17px; color:#5f6773; line-height:1.7; }
+.brand b { color:#9a7420; font-size:19px; letter-spacing:2px; }
+.hero { background:linear-gradient(135deg,#fffdf9,#f7f4ee); border:1px solid #e8e3d8; border-left:6px solid #c8621c;
+  border-radius:10px; padding:17px 22px; }
+.hero .lab { font-size:18px; color:#c8621c; font-weight:700; letter-spacing:2px; }
+.hero .big { font-size:28px; line-height:1.38; font-weight:800; margin-top:8px; }
+.hero .big em { font-style:normal; color:#9a7420; }
+.scen { display:flex; gap:10px; margin-top:11px; }
+.scen div { flex:1; background:#fbf9f4; border:1px solid #e8e3d8; border-radius:8px; padding:8px 11px; }
+.scen .n { font-size:24px; font-weight:800; }
+.scen .t { font-size:15px; color:#5f6773; margin-top:2px; }
+.scen .r { font-size:16px; color:#9a7420; }
+.scen .g .n { color:#c0392b; } .scen .b .n { color:#c8621c; } .scen .u .n { color:#2e7d5b; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.card { background:#ffffff; border:1px solid #e3ded3; border-radius:9px; padding:12px 14px; box-shadow:0 1px 3px rgba(60,50,30,.05); }
+.card .no { font-size:15px; color:#c8621c; font-weight:800; letter-spacing:1px; }
+.card .ttl { font-size:21px; font-weight:800; line-height:1.28; margin:3px 0 5px; }
+.card .ttl em { font-style:normal; color:#9a7420; }
+.card .ds { font-size:16px; line-height:1.45; color:#3d444f; }
+.card .mt { font-size:14px; color:#6b7280; margin-top:6px; padding-top:5px; border-top:1px dashed #ded8cb; }
+.card .mt b { color:#2e7d5b; }
+.card .mt i { font-style:normal; color:#9a7420; }
+.panel { background:#ffffff; border:1px solid #e3ded3; border-radius:9px; padding:11px 15px 9px; box-shadow:0 1px 3px rgba(60,50,30,.05); }
+.ph { font-size:19px; font-weight:800; margin-bottom:7px; }
+.ph span { font-size:15px; color:#6b7280; font-weight:400; margin-left:8px; }
+.bar { display:flex; align-items:center; gap:9px; margin-bottom:3px; font-size:16px; }
+.bar .lb { width:172px; color:#3d444f; }
+.bar .tk { flex:1; position:relative; height:16px; }
+.bar .tk .z { position:absolute; top:0; bottom:0; left:50%; width:1px; background:#c8c2b6; }
+.bar .tk .r { position:absolute; height:16px; border-radius:3px; }
+.bar .vv { width:118px; text-align:right; font-weight:700; font-size:16px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
+.mini { background:#fbfaf7; border:1px solid #e3ded3; border-radius:8px; padding:9px 12px; }
+.mini .a { font-size:17px; font-weight:800; }
+.mini .b { font-size:14px; color:#5f6773; margin-top:3px; line-height:1.4; }
+.mini .c { font-size:14px; margin-top:6px; }
+.ft { margin-top:auto; border-top:1px solid #e3ded3; padding-top:9px; font-size:13px; color:#6b7280; line-height:1.5; }
+.ft b { color:#3d444f; }
+.ft .warn { color:#c0392b; }
+.tag { display:inline-block; border:1px solid #d5cfc2; border-radius:4px; padding:1px 7px; margin-right:6px; color:#4a5260; font-size:13px; }
+.grp { font-size:16px; font-weight:800; color:#8a5a2b; margin:9px 0 4px; padding-left:2px; border-left:3px solid #c8621c; }
+.grp:first-of-type { margin-top:2px; }
+.tc { color:#8a5a2b; font-weight:700; }
+.nt { color:#8a8f98; font-size:13px; }
+.six { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.sx { background:#fbfaf7; border:1px solid #e3ded3; border-radius:7px; padding:9px 12px; }
+.sh { font-size:17px; font-weight:800; color:#3d444f; }
+.sd { font-size:14px; color:#5f6773; line-height:1.45; margin-top:3px; }
+.sd b { color:#c8621c; }
+.lead { background:#fbf3e8; border:1px solid #e6d3b4; border-left:5px solid #c8621c; border-radius:8px; padding:13px 16px; }
+.lead .lh { font-size:16px; color:#8a5a2b; font-weight:800; letter-spacing:1px; }
+.lead .lt { font-size:20px; line-height:1.42; color:#1e2229; font-weight:700; margin-top:4px; }
+.sec { font-size:17px; font-weight:800; color:#8a5a2b; letter-spacing:2px; margin-top:2px; border-bottom:1px solid #e3ded3; padding-bottom:5px; }
+.sub2 { font-size:15px; font-weight:700; color:#6b7280; margin:8px 0 4px 14px; padding-left:2px; border-left:2px solid #d8c9a8; }
+.sub2 span { font-size:13px; color:#9a9484; font-weight:400; margin-left:8px; }
+.bar.m { margin-left:14px; }
+.bar.m .lb { width:158px; font-size:15px; color:#5f6773; }
+.bar.m .vv { width:150px; font-size:15px; }
+.line { display:flex; align-items:flex-start; gap:10px; margin-bottom:7px; font-size:16px; line-height:1.42; }
+.line .n { width:30px; color:#c8621c; font-weight:800; flex:0 0 30px; }
+.line .x { flex:1; color:#1e2229; }
+.line .x b { color:#c8621c; }
+.line .y { width:196px; flex:0 0 196px; color:#8a8f98; font-size:14px; text-align:right; }
+.three .law { font-size:17px; line-height:1.5; color:#1e2229; margin-bottom:6px; }
+.three .law b { color:#9a7420; font-size:19px; margin-right:8px; }
+</style></head><body><div class="wrap">
+  <div class="hdr">
+    <div><div class="kicker">2024-12-24 · 一日复盘</div><h1>今天我被自己的坑<br>教育了十几次</h1>
+    <div class="sub">收获不在知识，在<b>验证方式</b> —— 今天每一堂课都来自「我以为测过了，其实没测」</div></div>
+    <div class="brand"><b>ERIC &amp; B166ER</b><br>方法论沉淀 · 可迁移规则</div>
+  </div>
+
+  <div class="hero">
+    <div class="lab">核心收获</div>
+    <div class="big">我今天犯的错，<em>没有一个是知识错误</em>，全是「验证方式」错误 —— 测了 mp3 就以为测了所有格式；看了文件名就以为内容相同；日志没写就当服务没跑。</div>
+    <div class="scen">
+      <div class="g"><div class="n">10</div><div class="t">被实测推翻的判断</div><div class="r">含 1 条我自己下的裁决</div></div>
+      <div class="b"><div class="n">6</div><div class="t">技术陷阱（已根治）</div><div class="r">定时任务 / 日志 / 帧格式 / schema</div></div>
+      <div class="u"><div class="n">4</div><div class="t">方法论升级</div><div class="r">否证 / md5 / 可见性 / 分离</div></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="ph">六个技术陷阱<span>每一条都写成了可执行的规则，不是感想</span></div>
+    <div class="line"><div class="n">01</div><div class="x">控制台程序没有父进程时会<b>自己新建控制台</b> —— 定时任务要静默，唯一根治是换无控制台版解释器</div><div class="y">隐藏窗口对 console 程序无效</div></div>
+    <div class="line"><div class="n">02</div><div class="x">计划任务里跑 .cmd，<b>cmd 自己要窗口</b> —— 改批处理内部的解释器不解决问题，要给任务本身设隐藏</div><div class="y">载体决定修法</div></div>
+    <div class="line"><div class="n">03</div><div class="x"><b>超时不等于失败</b> —— 长任务本来就慢，判定必须看日志，不能看等待窗口</div><div class="y">别用等待窗口当证据</div></div>
+    <div class="line"><div class="n">04</div><div class="x">stdout 重定向与日志文件<b>抢同一个写句柄</b>，日志一个字不写还被空异常吞掉</div><div class="y">失败必须可见</div></div>
+    <div class="line"><div class="n">05</div><div class="x">手工拼上传帧多一个换行 —— <b>宽容格式通过、严格格式报错</b>，同一个 bug 两种表现</div><div class="y">别用单个样本推论</div></div>
+    <div class="line"><div class="n">06</div><div class="x">配置 schema 有硬约束：私网开关在 provider 级、env 不接受任意键、条目级只认 baseUrl 覆盖</div><div class="y">读 schema，别猜</div></div>
+  </div>
+
+  <div class="panel">
+    <div class="ph">四条方法论升级<span>从「更小心地报」到「让错报不出来」</span></div>
+    <div class="line"><div class="n">07</div><div class="x">下结论前先<b>否证关键假设</b> —— 我自己下的一个裁决，被后台实测推翻</div><div class="y">前提先死，结论才活</div></div>
+    <div class="line"><div class="n">08</div><div class="x">名字像不等于内容有 —— 内容级去重必须<b>按指纹比对</b>，我差点漏迁一件</div><div class="y">别用名字推断内容</div></div>
+    <div class="line"><div class="n">09</div><div class="x">空异常捕获是陷阱 —— 它让故障看起来像「没发生」，把静默失败变成诊断失明</div><div class="y">让错报不出来</div></div>
+    <div class="line"><div class="n">10</div><div class="x">长文本与代码<b>彻底分离</b>（内容走文件 ＋ 极简脚本 ＋ 落盘先编译）—— 引号类事故归零</div><div class="y">一次改对，胜过反复</div></div>
+  </div>
+
+  <div class="panel three">
+    <div class="ph">明天起的三条铁律</div>
+    <div class="law"><b>一</b>本该成功的路径，失败必须可见 —— 静默是最贵的省事</div>
+    <div class="law"><b>二</b>结论强度不得高于前提强度；「无法判定」是合法答案，不是失职</div>
+    <div class="law"><b>三</b>每一次说「我测过了」，都要真的看一眼日志，而不是相信过程</div>
+  </div>
+
+  <div class="ft">
+    <div><b>本次落点</b>　规则已写入架构层（认识论新增「论证批判」组件 ＋ 判断书必带论证结构 ＋ 纪要决策按三档判定），教训已写入纠错档；全部代码与文档已提交入库。</div>
+    <div style="margin-top:5px"><b>可迁移性</b>　这十条与具体项目无关：换任何工具链、任何行业、任何团队，都同样适用。</div>
+    <div style="margin-top:6px"><span class="tag">否证优先</span><span class="tag">失败可见</span><span class="tag">指纹去重</span><span class="tag">内容与代码分离</span><span class="tag">结论强度≤前提强度</span></div>
+  </div>
+</div></body></html>
