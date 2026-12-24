@@ -20,11 +20,16 @@ MAGIC = [(bytes([0x1a, 0x45, 0xdf, 0xa3]), 2), (b"ID3", 2), (b"RIFF", 2), (b"Ogg
 TERMS = ""
 
 def log(msg):
+    line = time.strftime("%Y-%m-%d %H:%M:%S") + " " + str(msg)
     try:
         with open(LOG, "a", encoding="utf-8") as f:
-            f.write(time.strftime("%Y-%m-%d %H:%M:%S") + " " + str(msg) + chr(10))
-    except Exception:
-        pass
+            f.write(line + chr(10))
+    except Exception as e:
+        try:
+            sys.stderr.write("[local_asr] log write failed: " + repr(e) + chr(10))
+            sys.stderr.flush()
+        except Exception:
+            pass
 
 def load_terms():
     global TERMS
