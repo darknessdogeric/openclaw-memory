@@ -1332,3 +1332,15 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **纪要侧**：新增 `toolbox/voice_minutes.py`（语音 → 结构化纪要 → 正本落 `D:/产业发展部/酒店调研及会议纪要/` → 走 `biji_sync.py --file` 通道入库 ＋ 台账 ＋ 总索引）；给 `biji_sync.py` 加了 `--source` 参数（默认「得到大脑」不变，向后兼容），语音来源标「语音转写」。**纪要正文必须含 `## 录音总结` 与 `## 待办事项` 两节** —— 那是通道 `extract()` 的识别口径，缺了就解析成 0 条。
 
 **待办**：① Gateway 需重启以应用 `tools.media` 配置（麦克风按钮生效的前提）② 火山方舟此账号**有 TTS 无 ASR**（55 个模型零转写模型，`/api/v3/audio/*` 全 404），要云端 ASR 需另开通 ③ 本地 ASR 为 CPU 推理（Intel Iris Xe，无 N 卡），长录音 small 最快、medium 更准更慢。
+
+## ★ 语音转写链路 v2（2026-12-24 夜 · 长录音分块并行 ＋ 术语表）
+
+**分块并行**：音频 > `LOCAL_ASR_CHUNK_SEC`（默认 180 秒）自动切块并行转写（`LOCAL_ASR_WORKERS` 默认 4 线程；模型 `cpu_threads` ＝ 核数 ÷ 并行度避免超订），时间戳按块偏移还原、段序按 start 排序；**短音频仍走 single 不切片**（切片会切断上下文）。实测 i9-13900H / 20 核 / 31.7GB：**300 秒音频 → 60 秒出全文（5.0 倍实时）**，1 小时会议 ≈ 12 分钟。
+
+**术语表**：`toolbox/local_asr_terms.txt` 每次转写拼进 `initial_prompt`（行业/职能/集团级词，**不含具体物业名**以避开禁词口径）。
+
+**服务端其余加固**：启动即后台预热（消除首次 52 秒延迟）｜返回分段级 `avg_logprob`/`no_speech_prob`（支撑「低置信度待核」标注）｜服务端内部超时 `LOCAL_ASR_MAX_SEC`（默认 1800 秒，超时返 504 不挂死）｜按容器魔数去前导 CRLF。
+
+**档位结论**：`small` 为默认（已缓存 463MB，5 倍实时）；`tiny` 已缓存 75MB 可作极速兜底；**`medium` 不划算** —— 需 1.5GB 下载（本机 HF 限速 ＋ Windows 不支持 symlink，实测 1 小时仅下 2.5MB）且 CPU 上慢 3-4 倍。
+
+**技能固化**：`skills/voice-minutes/SKILL.md`（openclaw skills list 已识别为 ready）—— 触发/三步动作/口径纪律/运维表/长录音与并行/故障排查。
