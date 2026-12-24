@@ -1310,3 +1310,25 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **本次已修（2026-12-24 16:48—17:20）**：知识图谱增量同步 cron、Trae 同步 cron → pythonw.exe；`B166ER-Lottery-DrawReview` / `B166ER-Lottery-WeeklyRefresh` → `Hidden=True` ＋ .cmd 内 pythonw.exe。**备份**：`C:/Users/ericz/AppData/Local/Temp/lottery_task_backup/`（两个任务 XML ＋ 两个 .cmd 原件）。**git**：`07878fa3`。
 
 **踩坑**：验证周刷新时用 subprocess.run(timeout=600) 判为失败，**实为该任务本来就要跑 11 分钟**（日志时间戳为证：17:09:59「流水线完成：全部成功」）—— **超时≠失败，判定必须看日志而不是看等待窗口**。
+
+## ★ 2026-12-24 得到大脑通道：API 通道一直可用（更正 12-22 的错误结论）
+
+**错误结论的来源与更正**：2026-12-22 记的「得到大脑服务端通道仍断，需 Eric 重启客户端」**不成立**。断的是**桌面客户端的 Local Storage 会话**（客户端令牌 12-21 起未刷新），**OpenAPI 通道与客户端无关**。事实链：2026-12-13 已用 openapi.biji.com 同步过 5 条（见 memory/2026-12-13_得到大脑同步补记.md）→ 2026-12-24 同一路径跑通，全量 269 篇、一次入库 45 件。**教训：判断通道是否可用，必须区分「客户端会话」与「服务端 API」两套状态，不能用一个推另一个。**
+
+**鉴权（易踩）**：资源接口请求头 Authorization 传企业 API Key（**不带 Bearer 前缀**）＋ X-Client-ID，缺一即 401；列表接口 GET /resource/note/list?since_id=0 **随文返回正文**（每页 20 条，游标 next_cursor）；读取限额 1,000 次/日、10,000 次/月；**别用 OAuth client_credentials**（需 device/authorization code，返回参数错误 10000）。
+
+**现成技能**：skills/getnote（Get笔记，baseUrl https://openapi.biji.com，鉴权格式同上）——**命中即用，勿自建同类工具**；其 scripts 只有 oauth_poll.py 与 upload_image.py，取列表/正文需按 references/list.md 直接调 API。技能约定的环境变量 GETNOTE_API_KEY / GETNOTE_CLIENT_ID 当前是**占位值**（gk_live_2865…/cli_a1b2c3d4…），本次可用凭据存工作区外 C:/Users/ericz/.biji_api.json。
+
+**本次入库**：45 件（2 件新件 12-17 省文旅×资阳、12-19 马克思债务 ＋ 43 件 2026-07~11 集团业务纪要补录），三件套（正本 ＋ KB 吸收内化稿 ＋ 来源台账四要素）45/45 齐全；索引 v1.4（正本 ＋ KB 侧副本）。口径提示：批次内 8 件标题写「都江堰国宴宾馆」＝在办的「国堰宾馆」同一项目（录音转写差异），保留原标题不改写，引用须核对。
+
+## ★ 语音口述 → 会议纪要链路（2026-12-24 建成）
+
+**底座**：本机 faster-whisper 1.2.1（已装，torch-free）→ 自建 OpenAI 兼容转写端点 `toolbox/local_asr_server.py`（127.0.0.1:8078，POST `/v1/audio/transcriptions`，multipart 字段 model/language/prompt，响应含 text）→ OpenClaw 的 **senseaudio provider 用 baseUrl 覆盖**指过去 → Control UI 麦克风按钮即可口述。
+
+**★ 通用手法（可复用到任何 OpenAI 兼容能力）**：bundled provider 插件的 `tools.media.models[]` 条目支持 **baseUrl 覆盖**；schema 三条硬约束 —— ① 条目级 `request` **不接受** `allowPrivateNetwork`（该键在 provider 级）② 自定义 provider **必须同时声明 baseUrl 与 models[]** ③ `env` 段**不接受任意键**（API key 要放 provider 级或真实环境变量）。
+
+**实测**：中文会议语音（MiniMax TTS 合成）→ 转写逐字准确；**热启动 4.4 秒**（首调 52 秒含模型加载，small 模型已缓存 463MB）；`openclaw infer audio providers` 显示 senseaudio available/configured/selected 全 true。
+
+**纪要侧**：新增 `toolbox/voice_minutes.py`（语音 → 结构化纪要 → 正本落 `D:/产业发展部/酒店调研及会议纪要/` → 走 `biji_sync.py --file` 通道入库 ＋ 台账 ＋ 总索引）；给 `biji_sync.py` 加了 `--source` 参数（默认「得到大脑」不变，向后兼容），语音来源标「语音转写」。**纪要正文必须含 `## 录音总结` 与 `## 待办事项` 两节** —— 那是通道 `extract()` 的识别口径，缺了就解析成 0 条。
+
+**待办**：① Gateway 需重启以应用 `tools.media` 配置（麦克风按钮生效的前提）② 火山方舟此账号**有 TTS 无 ASR**（55 个模型零转写模型，`/api/v3/audio/*` 全 404），要云端 ASR 需另开通 ③ 本地 ASR 为 CPU 推理（Intel Iris Xe，无 N 卡），长录音 small 最快、medium 更准更慢。

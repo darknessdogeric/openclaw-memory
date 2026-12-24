@@ -1096,3 +1096,35 @@ python skills/docx-page-count/scripts/docx_pages.py --pages-only <docx>
 - 日记类文件**只允许追加**（Add-Content 或 open(mode="a")），禁止 write/Set-Content 覆盖；
 - 父会话在接收子代理"已写入"回报后，必须核对行数与字节数：**不增反降即被覆盖**，立即从 git 或备份恢复；
 - 已发生事故：2026-12-13 子代理覆盖 memory/2026-12-13.md（约 400 行变 4 行），git 恢复 220 行并另建 memory/2026-12-13_补记_平台项目.md。
+
+## ★ 共享文件写入纪律（2026-12-23 事故后立规 · 铁律）
+
+> **触发**：2026-12-23 我用 `write` 工具整file覆盖 `~/self-improving/corrections.md`（143 KB → 1.2 KB），丢失 7 条纠错记录，恢复耗时约 90 分钟。
+
+**一、共享文件只能追加，绝不整file覆盖。** 判定标准：这个文件是不是「团队的档案」？凡由多个会话共同累积的文件（`corrections.md`、`memory/YYYY-MM-DD.md`、`00_*` 索引类、台账）一律 **只追加**。追加用 `open(p,'a',encoding='utf-8',newline='')`。要写新版本就写新文件名（`.v2`），不写回原路径。
+
+**二、改任何共享文件前先做字节级备份**，`shutil.copy2`，文件名带时间戳与事由。备份纪律对**所有**共享文件成立，不只是 MEMORY.md。
+
+**三、`write` 工具不是追加工具。** 它做整file写入。往日志加一条 = 把整本日志删掉重写。凡追加场景一律不用 `write`，改用 Python 追加。
+
+**四、恢复时的第一反应是「这个目录在 git 里吗」**，而不是先翻磁盘备份。`C:\Users\ericz` 整个用户目录是 git 仓库（`git -C C:\Users\ericz`），`git cat-file -p HEAD:<path>` 可取回任意历史版本的干净字节。磁盘 `.bak` 可能是历史编码损坏的产物，不可用。
+
+**五、动手前问一句：这个东西是「我的输出」还是「团队的档案」？** 后者只能追加。
+
+## ★ 语音转写 → 会议纪要（2026-12-24 立规 · 长期生效）
+
+**触发**：本会话收到语音/音频消息，或 Eric 说「这是会议录音/纪要」。
+
+**能力底座**：本机 faster-whisper 离线转写（服务 `toolbox/local_asr_server.py`，127.0.0.1:8078，OpenAI 兼容 `/v1/audio/transcriptions`）；OpenClaw 侧由 **senseaudio provider 的 baseUrl 覆盖**接入（`tools.media.models` ＋ `models.providers.senseaudio`）。Control UI 的麦克风按钮即口述入口（`tools.media.audio.enabled`）。
+
+**动作（三步，缺一不可）**：
+
+1. **我整理转写全文**成结构化纪要正文，**必须含 `## 录音总结` 与 `## 待办事项` 两节**（这是既有纪要通道 `extract()` 的识别口径，缺了就解析成 0 条）；写入临时 md。
+2. 跑 `python toolbox/voice_minutes.py --title <会议名> --date YYYY-MM-DD --transcript-file <txt> --body-file <md>` → 先在 `D:/产业发展部/酒店调研及会议纪要/` 落原文正本（命名 `<标题>-YYYY年M月D日-来自【语音转写】.md`），再走 `biji_sync.py --file` 通道落知识库 `02_项目/安逸集团/会议纪要_YYYY-MM/` ＋ 回写 `00_来源台账.md` ＋ 总索引。
+3. **回复给结论摘要 ＋ 三处落点路径**（正本 / KB / 台账），不贴全文。
+
+**口径纪律**：转写文本**未经人工校对** → 纪要内必须标注「离线转写，未经人工校对」；**不得把转写内容当定版事实引用**；人名/金额/日期以纪要正文为准并标 as-of；听到就记，不确定项标「待核」。
+
+**服务运维**：`B166ER-LocalASR` 计划任务（开机自启 ＋ Hidden=true ＋ pythonw）启动；改模型/端口走 `toolbox/run_local_asr.cmd` 里的环境变量（`LOCAL_ASR_MODEL` 默认 small）。**不要用 python.exe 直接跑**（会弹控制台窗口，见「Windows 定时任务弹窗」一节）。
+
+**升级到云端 ASR**：开通火山方舟豆包 ASR 或注册 SenseAudio 后，**只改 `models.providers.senseaudio.baseUrl` ＋ apiKey**，脚本与纪要流程不用动。
