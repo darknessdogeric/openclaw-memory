@@ -1278,3 +1278,35 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **⑤ ★ 工作区卫生**：git 工作区有 **229 个与本任务无关的已跟踪改动**（USER.md、anyi-ops-kb、.openclaw 等，来自其他工作）—— **本次一律不提交**，只 `git add` 本任务的精确路径。**同时发现 `git add toolbox` 曾把 1054 个历史归档文件带入（已修正为精确 add）。**
 
 **交付**：行业版 **v2.3**（183,763 字符 / 29 章 / 141 二级 / 1,223 表格行；引用 257/257 零断链；禁用词 0（55 词，md bytes ＋ DOCX 逐段落）；U+FFFD 0；空表格行 0；**主体项目名/单一物业指代/个案投资条款 三类残留全部 0**；DOCX 246,765 B / 6,121 段 / 137 表）。**分析层已成型、数据层未成型 —— 见成型度体检。**
+
+## ★ Windows 定时任务弹窗：唯一根治是 pythonw.exe（2026-12-24 立规 · 长期生效）
+
+**触发**：Eric 2026-12-24 16:48 附截图报「反复冒出来一个标题以 C 开头 AppData/Local 的黑窗口」。
+
+**根因**：OpenClaw cron 作业「知识图谱增量同步」（`7,37 * * * *`，每小时 2 次）用 cmd.exe 包装调用 python.exe —— **cmd.exe 必新建控制台**，窗口标题正是那条以 AppData/Local/Programs/Python 开头的命令，与截图逐字吻合；该作业 `lastDurationMs=93594`（窗口停留 93 秒）。
+
+**三条机制性结论（比这一次修复更重要）**：
+
+1. **Windows 上 console 程序在无 console 父进程时会自建控制台** → 「隐藏窗口」对 python.exe 无效，**只有 pythonw.exe（GUI 版，不分配 console）才是根治**。
+2. **cmd.exe 包一层必然弹窗**（与 python 是哪个无关）→ cron 的 command payload **argv 必须直接是目标可执行文件**，不能是 cmd.exe /c … 或 powershell -Command …。
+3. **计划任务跑 .cmd / .bat 时，改批处理内部的解释器不解决弹窗**（cmd 自身要窗口）→ 必须给任务设 `Settings.Hidden = True`。
+
+**标准修法（三层，按需组合）**：
+
+| 载体 | 修法 |
+|---|---|
+| OpenClaw cron（command 型） | `--command-argv` 直接给 pythonw.exe ＋ 脚本，**去掉 cmd.exe / powershell 包装** |
+| Windows 计划任务（跑 exe） | 同上：Action 直接指 pythonw.exe |
+| Windows 计划任务（跑 .cmd） | 任务设 `Hidden=True` ＋ .cmd 内换 pythonw.exe（输出本已重定向） |
+| 独立后台服务 | `Start-Process -WindowStyle Hidden`（**仅隐藏，不根治**） |
+
+**诊断路径（下次照此走，不要重新猜）**：
+
+1. 看窗口标题里的路径 → 判断是哪个解释器/程序（AppData/Local/Programs/Python → python；Program Files/nodejs → node）
+2. `openclaw cron list --json` → 找 payload.kind 为 command 且 argv 里含 cmd.exe / powershell 的作业
+3. `schtasks /query /fo LIST /v` → 找 Task To Run 指向 .cmd / .bat 的任务
+4. 修完必须**行为级验证**：argv 复核 ＋ 无包装残留扫描 ＋ 手动跑一次确认日志落盘 ＋ 计划任务 Hidden 复核
+
+**本次已修（2026-12-24 16:48—17:20）**：知识图谱增量同步 cron、Trae 同步 cron → pythonw.exe；`B166ER-Lottery-DrawReview` / `B166ER-Lottery-WeeklyRefresh` → `Hidden=True` ＋ .cmd 内 pythonw.exe。**备份**：`C:/Users/ericz/AppData/Local/Temp/lottery_task_backup/`（两个任务 XML ＋ 两个 .cmd 原件）。**git**：`07878fa3`。
+
+**踩坑**：验证周刷新时用 subprocess.run(timeout=600) 判为失败，**实为该任务本来就要跑 11 分钟**（日志时间戳为证：17:09:59「流水线完成：全部成功」）—— **超时≠失败，判定必须看日志而不是看等待窗口**。
