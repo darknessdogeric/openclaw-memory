@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<title>2027 覆盖区域全景</title><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1920px; overflow:hidden; box-shadow:0 0 40px rgba(0,0,0,.10); background:#f6f4ef;
+  font-family:"Microsoft YaHei","PingFang SC","Source Han Sans SC",sans-serif; color:#1e2229; }
+.wrap { padding:22px 34px 18px; display:flex; flex-direction:column; gap:11px; height:1920px; }
+.hdr { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:2px solid #e3ded3; padding-bottom:12px; }
+.kicker { font-size:18px; letter-spacing:5px; color:#c8621c; font-weight:700; }
+h1 { font-size:43px; line-height:1.1; font-weight:800; margin-top:6px; letter-spacing:1px; }
+.sub { font-size:19px; color:#5f6773; margin-top:8px; }
+.brand { text-align:right; font-size:17px; color:#5f6773; line-height:1.7; }
+.brand b { color:#9a7420; font-size:19px; letter-spacing:2px; }
+.hero { background:linear-gradient(135deg,#fffdf9,#f7f4ee); border:1px solid #e8e3d8; border-left:6px solid #c8621c;
+  border-radius:10px; padding:17px 22px; }
+.hero .lab { font-size:18px; color:#c8621c; font-weight:700; letter-spacing:2px; }
+.hero .big { font-size:28px; line-height:1.38; font-weight:800; margin-top:8px; }
+.hero .big em { font-style:normal; color:#9a7420; }
+.scen { display:flex; gap:10px; margin-top:11px; }
+.scen div { flex:1; background:#fbf9f4; border:1px solid #e8e3d8; border-radius:8px; padding:8px 11px; }
+.scen .n { font-size:24px; font-weight:800; }
+.scen .t { font-size:15px; color:#5f6773; margin-top:2px; }
+.scen .r { font-size:16px; color:#9a7420; }
+.scen .g .n { color:#c0392b; } .scen .b .n { color:#c8621c; } .scen .u .n { color:#2e7d5b; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.card { background:#ffffff; border:1px solid #e3ded3; border-radius:9px; padding:12px 14px; box-shadow:0 1px 3px rgba(60,50,30,.05); }
+.card .no { font-size:15px; color:#c8621c; font-weight:800; letter-spacing:1px; }
+.card .ttl { font-size:21px; font-weight:800; line-height:1.28; margin:3px 0 5px; }
+.card .ttl em { font-style:normal; color:#9a7420; }
+.card .ds { font-size:16px; line-height:1.45; color:#3d444f; }
+.card .mt { font-size:14px; color:#6b7280; margin-top:6px; padding-top:5px; border-top:1px dashed #ded8cb; }
+.card .mt b { color:#2e7d5b; }
+.card .mt i { font-style:normal; color:#9a7420; }
+.panel { background:#ffffff; border:1px solid #e3ded3; border-radius:9px; padding:11px 15px 9px; box-shadow:0 1px 3px rgba(60,50,30,.05); }
+.ph { font-size:19px; font-weight:800; margin-bottom:7px; }
+.ph span { font-size:15px; color:#6b7280; font-weight:400; margin-left:8px; }
+.bar { display:flex; align-items:center; gap:9px; margin-bottom:3px; font-size:16px; }
+.bar .lb { width:172px; color:#3d444f; }
+.bar .tk { flex:1; position:relative; height:16px; }
+.bar .tk .z { position:absolute; top:0; bottom:0; left:50%; width:1px; background:#c8c2b6; }
+.bar .tk .r { position:absolute; height:16px; border-radius:3px; }
+.bar .vv { width:118px; text-align:right; font-weight:700; font-size:16px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
+.mini { background:#fbfaf7; border:1px solid #e3ded3; border-radius:8px; padding:9px 12px; }
+.mini .a { font-size:17px; font-weight:800; }
+.mini .b { font-size:14px; color:#5f6773; margin-top:3px; line-height:1.4; }
+.mini .c { font-size:14px; margin-top:6px; }
+.ft { margin-top:auto; border-top:1px solid #e3ded3; padding-top:9px; font-size:13px; color:#6b7280; line-height:1.5; }
+.ft b { color:#3d444f; }
+.ft .warn { color:#c0392b; }
+.tag { display:inline-block; border:1px solid #d5cfc2; border-radius:4px; padding:1px 7px; margin-right:6px; color:#4a5260; font-size:13px; }
+.grp { font-size:16px; font-weight:800; color:#8a5a2b; margin:9px 0 4px; padding-left:2px; border-left:3px solid #c8621c; }
+.grp:first-of-type { margin-top:2px; }
+.tc { color:#8a5a2b; font-weight:700; }
+.nt { color:#8a8f98; font-size:13px; }
+.six { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.sx { background:#fbfaf7; border:1px solid #e3ded3; border-radius:7px; padding:9px 12px; }
+.sh { font-size:17px; font-weight:800; color:#3d444f; }
+.sd { font-size:14px; color:#5f6773; line-height:1.45; margin-top:3px; }
+.sd b { color:#c8621c; }
+</style></head><body><div class="wrap">
+
+<div class="hdr">
+  <div><div class="kicker">2027 行业预测 · 区域全景篇</div><h1>覆盖 15 个城市／区域<br>六类市场，六种逻辑</h1>
+  <div class="sub">研究单元＝城市/区域（不含任何单一物业）｜ 20 个区域单元 ｜ 判断与数据篇见配套图</div></div>
+  <div class="brand"><b>ERIC &amp; B166ER</b><br>研报版 v2.3｜2026-12-22</div>
+</div>
+
+<div style="background:#fbf3e8;border:1px solid #e6d3b4;border-left:5px solid #c8621c;border-radius:8px;padding:13px 16px;margin-bottom:2px"><div style="font-size:16px;color:#8a5a2b;font-weight:800;letter-spacing:1px">结论导语</div><div style="font-size:20px;line-height:1.42;color:#1e2229;font-weight:700;margin-top:4px">同一个四川，20 个区域单元分属<b style="color:#c8621c">六种逻辑</b> —— 全国均值对单店的解释力已接近于零（2026Q4 同季区域景气极差 <b style="color:#c0392b">44pct</b>）。</div></div><div class="panel">
+  <div class="ph">各区域 2027 基准区间<span>按知识库台账锁定 ｜ 15 个城市/区域 · 20 个区县级单元</span></div>
+  <div style="font-size:15px;color:#6b7280;margin-bottom:8px">▬ 横向条＝该区域的 <b style="color:#3d444f">RevPAR 基准区间跨度</b>（非柱状图；<b>左端＝压力端，右端＝进取端</b>）｜◆＝市场类型 ｜ 区间跨 0 者为绿，全负为红，负正并存为橙</div>
+
+  <div class="grp">A 核心门户城市</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 成都市</div><div class="tk"><div class="z"></div><div class="r" style="left:27.8%;width:27.8%;background:#c0392b"></div></div><div class="vv">−4% ~ +1%</div></div>
+
+  <div class="grp">B 区域节点城市</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 乐山市市中区</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 南充市顺庆区</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:16.7%;background:#c8621c"></div></div><div class="vv">−1% ~ +2%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 宜宾市南溪区</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 宜宾市叙州区</div><div class="tk"><div class="z"></div><div class="r" style="left:55.6%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">+1% ~ +4%<span class="nt">低基数</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 内江市威远县</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:16.7%;background:#c8621c"></div></div><div class="vv">−1% ~ +2%</div></div>
+
+  <div class="grp">C 县域与文旅小城</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 巴中市南江县</div><div class="tk"><div class="z"></div><div class="r" style="left:38.9%;width:16.7%;background:#c8621c"></div></div><div class="vv">−2% ~ +1%<span class="nt">旺季 +3~+6%</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 雅安市名山区</div><div class="tk"><div class="z"></div><div class="r" style="left:38.9%;width:22.2%;background:#c8621c"></div></div><div class="vv">−2% ~ +2%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 雅安市雨城区</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 广安市武胜县</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%<span class="nt">前提：营业状态核实</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 资阳市安岳县</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%</div></div>
+
+  <div class="grp">D 资源型与度假</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 阿坝州理县</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:16.7%;background:#c8621c"></div></div><div class="vv">−1% ~ +2%<span class="nt">温泉·淡季刚性</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 广元市青川县</div><div class="tk"><div class="z"></div><div class="r" style="left:33.3%;width:16.7%;background:#c0392b"></div></div><div class="vv">−3% ~ 0%<span class="nt">旺季 +2~+5%</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 乐山市峨边县</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%</div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 凉山州西昌市</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%<span class="nt">季节口径须拆</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 攀枝花市仁和区</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:16.7%;background:#c8621c"></div></div><div class="vv">−1% ~ +2%<span class="nt">长住 +2~+5%</span></div></div>
+
+  <div class="grp">E 交通枢纽与新片区</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 资阳市雁江区/东部新区</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:22.2%;background:#c8621c"></div></div><div class="vv">−1% ~ +3%<span class="nt">新区 0~+3%</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 达州市开江县</div><div class="tk"><div class="z"></div><div class="r" style="left:33.3%;width:22.2%;background:#c8621c"></div></div><div class="vv">−3% ~ +1%<span class="nt">通前 +2~+5%</span></div></div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 达州市大竹县</div><div class="tk"><div class="z"></div><div class="r" style="left:44.4%;width:16.7%;background:#c8621c"></div></div><div class="vv">−1% ~ +2%<span class="nt">暑期持平~+3%</span></div></div>
+
+  <div class="grp">F 省外门户</div>
+  <div class="bar"><div class="lb"><span class="tc">◆</span> 深圳市福田区</div><div class="tk"><div class="z"></div><div class="r" style="left:50%;width:16.7%;background:#2e7d5b"></div></div><div class="vv">0% ~ +3%<span class="nt">省外唯一</span></div></div>
+
+  <div style="font-size:15px;color:#4a5260;margin-top:8px">★ 成都九微市场已单独细分（高新区 −5%~0% 最低，成华区 −2%~+3% 最高，区间跨度 8pct）—— 详见报告 9.5</div>
+</div>
+
+<div class="panel">
+  <div class="ph">六类市场，六种逻辑<span>同一类内可通用；跨类不可互换</span></div>
+  <div class="six">
+    <div class="sx"><div class="sh">A 核心门户</div><div class="sd">供给管线全国第一（127 项／22,785 间）<br><b>存量升级优先于新增</b>｜验证：事件月 RevPAR 脉冲</div></div>
+    <div class="sx"><div class="sh">B 区域节点</div><div class="sd">交通与产业弹性最大，政务商务是底<br><b>做深政务与产业协议</b>｜验证：会议培训场次</div></div>
+    <div class="sx"><div class="sh">C 县域文旅</div><div class="sd">客流不缺，缺的是过夜化<br><b>过夜化产品，效率优先</b>｜验证：过夜/当日比</div></div>
+    <div class="sx"><div class="sh">D 资源度假</div><div class="sd">旺季近饱和，淡季固定成本裸奔<br><b>下行风险大于上行收益</b>｜验证：淡季在营房量</div></div>
+    <div class="sx"><div class="sh">E 枢纽新片区</div><div class="sd">供给在爬坡，时点决定弹性<br><b>不透支涨价</b>｜验证：正式班次表</div></div>
+    <div class="sx"><div class="sh">F 省外门户</div><div class="sd">存量改造可行性主导，合规是前置<br><b>先合规与工程尽调</b>｜验证：消防与用途变更</div></div>
+  </div>
+</div>
+
+<div class="ft">
+  <div><b>口径纪律</b>　档次按中国星级评定 GB/T 14308-2023 ＋ STR 分类法双轨；STR 8 档压进中国 4 档，两套体系不可互换；OTA 价格带数据不得与星级口径相加或相除；「中端」一词必须带口径；跨口径相除得出的同比是错的。</div>
+  <div style="margin-top:6px"><b>诚实边界</b>　<span class="warn">20 个区域单元全部缺连续 12 个月可复核的全市场 OCC/ADR/RevPAR → 本图全部为「方向与机制判断」，不是点位预测；分析层已成型，数据层未成型。</span>各区间均带置信度（55%—68%）与可证伪条件，详见报告第十章与 9.5。</div>
+  <div style="margin-top:7px"><span class="tag">引用 257/257 零断链</span><span class="tag">禁用词 0（md＋DOCX 双向）</span><span class="tag">主体项目名/单一物业/个案条款 全 0</span><span class="tag">成都九微市场 9/9 挂载可回测</span></div>
+  <div style="margin-top:7px">来源：中国饭店协会《中国酒店连锁发展与投资报告》｜STR Global 术语汇编｜上市公司定期报告｜GB/T 14308-2023 修订要点｜省市文旅与统计部门公开数据｜LE 管线数据｜公开交易与政策文件。检索截止 2026-12-22，引用前须回原文核验。</div>
+</div>
+
+</div></body></html>
