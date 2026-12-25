@@ -1062,3 +1062,19 @@ Eric 当场纠正：他在安逸酒店集团任部长很久了，怎么可能长
 **修正 5 · 服务端工程化**：① 启动即后台预热模型（消除首次 52 秒延迟）② 返回分段级 `avg_logprob`/`no_speech_prob`（支撑「低置信度待核」标注，而不是只给一个笼统文本）③ 服务端内部超时保护（`LOCAL_ASR_MAX_SEC`，超时返 504 而非挂死）④ 解析后按魔数去前导 CRLF。
 
 **通用价值**：这四条的共性是 **「用真实输入走真实路径」**。我用自己造的、帧格式有瑕疵的测试件去验证一个真实功能，测试件本身成了假阴性来源 —— 而且因为 mp3 恰好宽容，**同一个 bug 在两种格式上表现相反**，差点让我得出「webm 不支持」的错误结论。
+
+### 2026-12-25 — Windows 无窗口化的两个标志位陷阱（图谱弹窗根因）
+
+**现象**：Eric 反复看到 `C:\Users\ericz\.local\bin\graphify.exe` 与 `C:\WINDOWS\system32\cmd.exe` 两个窗口被拉起。
+
+**根因一（标志位互斥）**：`kb_graph_sync.py` 的 Popen flags 写成 `DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP | CREATE_NO_WINDOW`。**Windows 文档明确：`CREATE_NO_WINDOW` 与 `DETACHED_PROCESS` 同用时前者被忽略**；而 `DETACHED_PROCESS` 本身意味着 console 子程序**自建控制台** → 每次图谱同步都弹一个 graphify.exe 窗口。**正确写法：`CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP`（去掉 DETACHED_PROCESS）。**
+
+**根因二（父子链）**：父进程无控制台（pythonw）→ 它 spawn 的任何 console 程序都会自己新建控制台。**所以「把顶层换成 pythonw」只解决了第一层，子进程层必须逐个加 `creationflags=CREATE_NO_WINDOW`。**
+
+**根因三（Hidden≠无窗口）**：Windows 计划任务的 `Hidden=true` 只隐藏任务本身，**不隐藏它启动的 cmd.exe 控制台窗口** → 批处理包装依然会弹窗。**修法：计划任务 Action 直接执行目标可执行文件（pythonw.exe + 脚本路径），不经 .cmd。**
+
+**排查纪律（本次最大的收获）**：**不要从代码推断弹窗来源，要从活进程的父链反查**（`Get-CimInstance Win32_Process` 取 ParentProcessId → 命令行）。据此判定：Chrome 扩展的 native messaging host（II.RPA／PowerAutomate／Trae browser-bridge）与 npx 启动的 MCP（jianying-mcp／chrome-devtools-mcp）**实测 MainWindowTitle 均为空 → 不可见，不是弹窗来源**；而 npx 那条链路确实产出了 cmd.exe 进程，容易被误判。
+
+**验证方式**：用 cron 的真实命令跑一次（`pythonw kb_graph_sync.py --sync-bg`），比对新出现的可见窗口，并**同时确认 graphify 进程确实在跑** —— 否则「没弹窗」可能只是「没跑」。
+
+**附带产出**：`toolbox/_lint_py.py` —— 落盘后先查 for/while/def/class 缺冒号与括号不平衡，避免语法返工（本日同类事故 5 次以上）。
