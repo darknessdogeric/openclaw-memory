@@ -68,6 +68,16 @@ NanoBrowser/
 .ai_completion/
 WorkBuddy/
 
+# --- 凭据与会话令牌（绝不入库）---
+*.oauth_creds.json
+oauth_creds.json
+*_accounts.json
+session-*.jsonl
+*.session.json
+credentials.json
+tokens.json
+*.env.local
+
 # --- 临时目录 ---
 .scratch/
 .tmp_cninfo/
