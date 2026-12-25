@@ -1356,3 +1356,21 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **落地三条**：① 判断书必带论证结构（AGENTS 规则：结论/前提/关键假设/强度/可证伪/反面情形/DS 三态）② 纪要里的决策按 DS 三档判定 ③ 跨线引用保留前提与假设，不只抄结论。
 
 **示范**：拿 2027 行业版报告的结论「中端是承压市场，不是主流市场」做拆解 → 档位「未定版（DS 无法判定，缺分档客数结构）」、强度「可能」、关键假设 A1「中端客数占比最大」（若 <30% 则分量显著下降）、A2「分档趋势可外推至 2027」、可证伪条件与反面情形各一。**方法论的价值在于把「我认为」变成「这一步若不成立，结论就倒」。**
+
+## ★ Windows 无窗口化：两个标志位陷阱 ＋ 父链反查纪律（2026-12-25）
+
+**现象**：反复弹出 `C:\Users\ericz\.local\bin\graphify.exe` 与 `C:\WINDOWS\system32\cmd.exe` 窗口。
+
+**根因一（标志位互斥）**：`CREATE_NO_WINDOW` 与 `DETACHED_PROCESS` **同用时前者被 Windows 忽略**；而 `DETACHED_PROCESS` 本身让 console 子程序**自建控制台**。**正确写法：`CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP`（去掉 DETACHED_PROCESS）。**
+
+**根因二（父子链）**：父进程无控制台（pythonw）→ 它 spawn 的任何 console 程序都会自己新建控制台。**把顶层换成 pythonw 只解决第一层，子进程必须逐个加 `creationflags=CREATE_NO_WINDOW`。**
+
+**根因三（Hidden ≠ 无窗口）**：计划任务 `Hidden=true` **只隐藏任务本身，不隐藏它启动的 cmd.exe 控制台窗口** → 批处理包装依然会弹窗。**修法：Action 直接执行目标可执行文件（pythonw.exe + 脚本路径），不经 .cmd。**
+
+**★ 排查纪律**：**不要从代码推断弹窗来源，要从活进程的父链反查**（`Get-CimInstance Win32_Process` 取 ParentProcessId → 命令行）。据此判定 Chrome 扩展的 native messaging host（II.RPA／PowerAutomate／Trae browser-bridge）与 npx 启动的 MCP（jianying-mcp／chrome-devtools-mcp）**实测 MainWindowTitle 均为空 → 不可见，不是来源**。
+
+**验证方式**：用 cron 的真实命令跑一次，比对新出现的可见窗口，**并同时确认目标进程确实在跑**（否则「没弹窗」可能只是「没跑」）。
+
+**已落地**：`kb_graph_sync.py`（flags 改 `NOWIN|NOGROUP` ＋ 两处 run 补 flags ＋ 注入统一 no-window 守卫）、4 个图谱脚本的守卫、`B166ER-LocalASR` 计划任务改为直跑 pythonw、新增 `toolbox/_lint_py.py`（落盘后先查缺冒号/括号不平衡）。**验证：`--sync-bg` 跑 40 秒 → NO_NEW_VISIBLE_WINDOW，且 graphify 进程确实在跑。**
+
+**★ 同步说明**：`self-improving/corrections.md` 位于用户目录仓库（`C:\Users\ericz`），**该仓库与 workspace 仓库共用同一远端但历史分叉 → push 被拒（非快进）**。本节内容已同步到 workspace 的 MEMORY.md（可推远端）以保底；corrections.md 的远端同步需先处理历史分叉（**需 Eric 确认后再动那个仓库的历史**）。
