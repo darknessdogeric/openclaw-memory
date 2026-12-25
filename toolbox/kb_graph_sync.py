@@ -40,6 +40,24 @@ import shutil
 import hashlib
 import subprocess
 
+# --- B166ER no-window guard ---
+import subprocess as _sp_guard
+_NOWIN_G = getattr(_sp_guard, "CREATE_NO_WINDOW", 0)
+if not getattr(_sp_guard, "_b166er_nowin", False):
+    _run0 = _sp_guard.run
+    _pop0 = _sp_guard.Popen
+    def _run1(*a, **kw):
+        kw.setdefault("creationflags", _NOWIN_G)
+        return _run0(*a, **kw)
+    def _pop1(*a, **kw):
+        kw.setdefault("creationflags", _NOWIN_G)
+        return _pop0(*a, **kw)
+    _sp_guard.run = _run1
+    _sp_guard.Popen = _pop1
+    _sp_guard._b166er_nowin = True
+NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+NOGROUP = getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception:
@@ -273,7 +291,7 @@ def rebuild(dirs):
             except Exception:
                 pass
             r = subprocess.run([EXE, d, "--model", MODEL, "--no-viz"],
-                               capture_output=True, timeout=5400, env=env)
+                               capture_output=True, timeout=5400, env=env, creationflags=NOWIN)
             txt = (r.stdout + r.stderr).decode("utf-8", "replace")
             with open(log, "w", encoding="utf-8") as f:
                 f.write(txt)
@@ -344,7 +362,7 @@ def finalize():
     fin = os.path.join(WORK, "finalize_kb_graph.py")
     cmd = [sys.executable, fin, "--missing-only"]
     print("→ 增量收口 ...", flush=True)
-    r = subprocess.run(cmd, capture_output=True, timeout=5400, cwd=ROOT)
+    r = subprocess.run(cmd, capture_output=True, timeout=5400, cwd=ROOT, creationflags=NOWIN)
     out = (r.stdout + r.stderr).decode("utf-8", "replace")
     for l in out.strip().split(chr(10)):
         print("   " + l[:170])
@@ -496,8 +514,7 @@ def main():
         os.makedirs(LOGS, exist_ok=True)
         logf = os.path.join(LOGS, "cron_bg_sync.log")
         cmd = [sys.executable, os.path.abspath(__file__), "--sync"]
-        flags = (getattr(subprocess, "DETACHED_PROCESS", 0)
-                 | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+        flags = (NOWIN | NOGROUP)
                  | getattr(subprocess, "CREATE_NO_WINDOW", 0))
         with open(logf, "a", encoding="utf-8") as fh:
             fh.write("\n=== bg spawn %s ===\n" % time.strftime("%Y-%m-%d %H:%M:%S"))
