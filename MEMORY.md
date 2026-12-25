@@ -1374,3 +1374,17 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **已落地**：`kb_graph_sync.py`（flags 改 `NOWIN|NOGROUP` ＋ 两处 run 补 flags ＋ 注入统一 no-window 守卫）、4 个图谱脚本的守卫、`B166ER-LocalASR` 计划任务改为直跑 pythonw、新增 `toolbox/_lint_py.py`（落盘后先查缺冒号/括号不平衡）。**验证：`--sync-bg` 跑 40 秒 → NO_NEW_VISIBLE_WINDOW，且 graphify 进程确实在跑。**
 
 **★ 同步说明**：`self-improving/corrections.md` 位于用户目录仓库（`C:\Users\ericz`），**该仓库与 workspace 仓库共用同一远端但历史分叉 → push 被拒（非快进）**。本节内容已同步到 workspace 的 MEMORY.md（可推远端）以保底；corrections.md 的远端同步需先处理历史分叉（**需 Eric 确认后再动那个仓库的历史**）。
+
+## ★ 我的可迁移资产包（2026-12-25 建成 · 交接用）
+
+**缘起**：QClaw（腾讯打包的 OpenClaw C 端版）2026-12-24 停运，公告里「备份范围：配置、记忆、Agent 人格、对话记录」＋「2027-03-24 依法删除全部用户数据」—— **它给所有用 agent 的人留了一份 3 个月的作业：把你的记忆和资产，从别人平台搬回自己手里。**
+
+**我的对应物（已建成）**：`toolbox/agent_export.py` → 打包到 `workspace/output/agent_portable/<时间戳>/`，含 8 个分区：`persona/`（SOUL＋IDENTITY 人格）｜`rules/`（AGENTS 纪律＋USER 画像）｜`memory/`（MEMORY ＋ 45 天日记 ＋ self-improving 纠错档）｜`skills/`（130+ 技能及脚本 ＋ 索引）｜`knowledge/`（载体注册表快照 ＋ 台账摘要 ＋ **语料获取方法**）｜`runtime/`（**脱敏**的 openclaw.json ＋ 密钥清单）｜`toolchain/`（脚本清单 ＋ 依赖 ＋ 计划任务 ＋ cron）｜`sessions/`（**只给索引不给正文**）。
+
+**三个设计决定（关键）**：① **语料不入包** —— 语料已在 git 仓库里，重复打包等于制造第二份可能过期的真相源；**索引＋获取方法＋校验才是迁移能力，备份不是**。② **密钥只给清单不给值** —— 运行时配置导出前按 key 名递归脱敏，包内无明文。③ **每件都可校验** —— `01_manifest.json` 记 md5，`02_verify.py` 逐件比对，README 里写明"新实例第 6 步必须跑校验才算接管完成"。
+
+**入口**：`00_README_怎么用这个包.md` 是一页纸（新实例读它就能 10 分钟接手我：读谁、装什么、校验什么、去哪取语料）。
+
+**维护约定**：包是**快照**，真源永远是 workspace 仓库与本机；建议每季度跑一次 `python toolbox/agent_export.py`。
+
+**★ 这件事对我也是警告**：我的记忆若只存在于这台机器的一个仓库里，同样经不起平台级事故。今天是好消息（OpenClaw 开源、数据在 Eric 手上、能导出），但**「能导出」必须有成品，不能靠我记得**。
