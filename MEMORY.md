@@ -1388,3 +1388,14 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **维护约定**：包是**快照**，真源永远是 workspace 仓库与本机；建议每季度跑一次 `python toolbox/agent_export.py`。
 
 **★ 这件事对我也是警告**：我的记忆若只存在于这台机器的一个仓库里，同样经不起平台级事故。今天是好消息（OpenClaw 开源、数据在 Eric 手上、能导出），但**「能导出」必须有成品，不能靠我记得**。
+
+
+## ★ M 系列 · 认知元架构（2026-12-26 纳入）
+
+**指令**：Eric 2026-12-26 —— 「接下来都需要纳入这些：Modular Spiral Cognition (MSC)，M Cognitive Meta-architecture，Mind OS，MECE，M-Logic (Measurement Logic)」。（此前已纳入的是 **GMAT CR/DS 论证批判**，2026-12-25，`memory/gmat-logic-framework.md`。）
+
+**我定的挂载**：**M 认知元架构 → 元层**（层—接口—门；新方法论入栈要先填四格）｜**Mind OS → Layer 0**（schema⊕theory⊕data 三维正交 · 按需加载 · 注意力→判断→调节）｜**MSC → Layer 0 自监控 ＋ Layer 3 价值镜片**（RIO 三问 · 五色镜）｜**MECE → Layer 1 拆解检**｜**M-Logic → Layer 1 度量卡**。
+
+**出处与可信度**：MSC＝Tyler Price（Zenodo doi:10.5281/zenodo.15226447 等，CC-BY，**已定版**）｜Mind OS＝同名多源（**无法判定**）｜MECE＝Minto 1985（**已定版**）｜M 认知元架构 ＋ M-Logic＝**未查到** → 按字面操作化（**未定版**，不得对外当权威引用）。
+
+**落地件**：`memory/m-series-framework.md`｜`skills/m-series/SKILL.md`｜SOUL.md 新节｜AGENTS.md 增补条（判断书另过两检）。
