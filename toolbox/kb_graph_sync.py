@@ -515,7 +515,6 @@ def main():
         logf = os.path.join(LOGS, "cron_bg_sync.log")
         cmd = [sys.executable, os.path.abspath(__file__), "--sync"]
         flags = (NOWIN | NOGROUP)
-                 | getattr(subprocess, "CREATE_NO_WINDOW", 0))
         with open(logf, "a", encoding="utf-8") as fh:
             fh.write("\n=== bg spawn %s ===\n" % time.strftime("%Y-%m-%d %H:%M:%S"))
             fh.flush()
