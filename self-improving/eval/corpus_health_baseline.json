@@ -1,0 +1,18 @@
+{
+ "measured_at": "2026-12-09",
+ "dup_ratio": 0.1553,
+ "dup_groups": 156,
+ "dup_files": 496,
+ "version_families": 122,
+ "provenance_ratio": 0.5769,
+ "structured_ratio": 0.7836,
+ "eval_contaminated": 4,
+ "thresholds": {
+  "doc": 0.7,
+  "log": 0.88,
+  "K": 32
+ },
+ "note": "C80 棘轮基线：近似重复率不得高于此值 + 2 个百分点；C81 评测重合必须归零",
+ "eval_registry_exempt": "清单/登记类评测基线（路径清单、注册表）由语料派生，内容出现在语料索引中属设计使然，不判污染",
+ "min_shingle_guard": 40
+}

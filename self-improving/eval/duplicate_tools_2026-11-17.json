@@ -1,0 +1,44 @@
+{
+ "generated": "2026-11-17",
+ "note": "已知同功能工具族：历史迭代遗留。md_to_docx 有 5 个变体（md_to_docx.py / _clean / _v1.0 / _v2 / _v3）—— 我在 11-12 又造了第 9 个 md2docx.py，等于第九次重造。已改为用 skill_router 先查。",
+ "families": [
+  [
+   "dump_pdf.py",
+   "dump_pdf_hy.py",
+   "dump_pdf_lb.py",
+   "dump_pdf_xz.py"
+  ],
+  [
+   "fetch_report_text.py",
+   "fetch_stealth_text.py"
+  ],
+  [
+   "geo_search_matrix.py",
+   "geo_search_v2.py"
+  ],
+  [
+   "md_to_docx.py",
+   "md_to_docx_clean.py",
+   "md_to_docx_v1.0.py",
+   "md_to_docx_v2.py",
+   "md_to_docx_v3.py"
+  ],
+  [
+   "render_h1_xhs.py",
+   "render_hotel_benchmark.py"
+  ],
+  [
+   "xhs_85_render.py",
+   "xhs_render_generic.py",
+   "xhs_render_only.py"
+  ],
+  [
+   "xhs_ahl_render.py",
+   "xhs_ahl_render_v2.py"
+  ],
+  [
+   "xhs_pioneer_cream_render.py",
+   "xhs_pioneer_render.py"
+  ]
+ ]
+}

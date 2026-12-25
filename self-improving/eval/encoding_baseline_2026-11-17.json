@@ -1,0 +1,561 @@
+{
+ "generated": "2026-11-17（修复后）",
+ "purpose": "已知编码损伤基线。根因：Windows PowerShell 5.1 的 Add-Content/Out-File 默认 ANSI(GBK) 追加写入，使 UTF-8 原文被当 GBK 解码后再编码，不可映射字符已变为 ?，字符不可逆丢失。处置：结构化切分修复（toolbox/fix_mixed_encoding.py）救回混合编码；二次破坏不可逆，已在文件头标注留痕。",
+ "root_scanned": [
+  "~/self-improving",
+  "anyi-ops-kb",
+  "memory"
+ ],
+ "count": 88,
+ "ufffd_total": 27230,
+ "undecodable": 0,
+ "annotated_count": 88,
+ "healed_fully": 4,
+ "healed_list": [
+  "memory/2026-04-03.md",
+  "memory/2026-09-19.md",
+  "memory/2026-10-03.md",
+  "memory/daily-iterations.md"
+ ],
+ "decoded_but_residual": [
+  "anyi-ops-kb/02_项目/地方国资酒店集团集体发牌/2026-09-17_地方国资酒店集团为何集体发牌_原文.md",
+  "memory/2026-07-12-temp.md",
+  "memory/2026-07-24.md",
+  "memory/2026-07-31.md",
+  "memory/2026-08-16.md",
+  "memory/2026-08-25.md",
+  "memory/2026-08-29.md",
+  "memory/2026-10-15.md",
+  "memory/glossary.md"
+ ],
+ "items": [
+  {
+   "path": "C:/Users/ericz/self-improving/archive/legacy_copies_2026-11-17/WS/self-improving/rules.md",
+   "ufffd": 1920,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "C:/Users/ericz/self-improving/rules.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/00_MOC.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/00_全域商业市场认知/01_酒店行业/多套语言并存下的产品定位决策框架_v1.3_交叉验证与实证路径_2026-10-31.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/00_全域商业市场认知/01_酒店行业/酒店行业复苏时点判断_v2.0_2026-11-04.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/00_全域商业市场认知/01_酒店行业/酒店项目全生命周期_产业链全景拓扑图_v1.0_2026-11-07.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/00_来源台账.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/01_集团文件/2026-10-23_小红书种草系与本地生活业务线拆解_唯一性重判_扣点四套体系_v2.0.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/2026-11-01_国堰宾馆文创改造_全面画像_v1.0.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/主题战略_水文化_深度论证_v1.0_2026-08-08.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/完整调研报告_v2.0_2026-08-08.md",
+   "ufffd": 14,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v1.3_深度补全_英文均价竞对SWOT.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v1.4_STR对标法专业竞对分析.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v1.5_同级对标_严格筛选.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.0_完整深度调研整合.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.1_青城宋品深度+OTA风险.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.2_古城假日vs古城智选深度区分.md",
+   "ufffd": 6,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.3_IHG官网+金桥+蓝海+亚朵+7天完整数据.md",
+   "ufffd": 8,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.4_OTA商家系统+小红书抖音营销缺口.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.5_入境游+酒店扶持+玉瑞+Booking限制.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.6_熊猫驿站+米路+Booking尝试.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.7_四川ADR基准+都江堰旅游+古城智选再确认.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.8_大景区样本_都江堰+青城山_32家酒店完整盘点.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/深度抓取_2026-08-08/v3.9_最终补全_青城云岭鹿归国堰+抖音话题.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/国堰宾馆文创改造/都江堰国堰宾馆_主题文化四星级全服务酒店_市场分析与可达度评估报告_v2.0_2026-11-11.md",
+   "ufffd": 10,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/地方国资酒店集团集体发牌/2026-09-17_地方国资酒店集团为何集体发牌_原文.md",
+   "ufffd": 448,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_可行性研究报告_v6.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_可行性研究报告_v7.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_合作方与专业分包清单_v1.0_2026-11-03.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_定稿报告_v10.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_定稿报告_v11.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_定稿报告_v11.1_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_定稿报告_v12.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_定稿报告_v9.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/总府皇冠假日/总府皇冠改造_新方案_五路径比较与SWOT_v8.0_2026-11-15.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/酒店智能网关项目/酒店智能网关项目立项报告_公文稿_v10.0_2026-11-10.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/酒店智能网关项目/酒店智能网关项目立项报告_公文稿_v9.0_2026-11-10.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/锦绣天府号/v3.2完整档案_含合同原件_2026-08-08.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/02_项目/闲置资产盘活_可合作酒店/完整档案_6资产_v1.1_2026-08-08.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/03_组织人事/产业发展部4人组画像.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/04_情报/关键时间线.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/06_调研/_归档_/在营项目调研维度规范_v1.0_2026-08-09.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/06_调研/国堰宾馆现场调研清单_v1.0_2026-08-10.md",
+   "ufffd": 14,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/06_调研/在营项目调研维度规范_v1.0_已被v2.0取代.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/06_调研/在营项目调研维度规范_v2.0_2026-08-09.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/2026-11-02_天阅酒店委托管理接入方案_锦江饭店管理公司_v1.0.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/2026-11-15_安逸主赛道与存量改造范式_深度再研究_v2.0.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/_归档_/安逸集团_对下属酒店KPI维度_v1.0_2026-08-09.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/十五五规划修订稿_产业发展部意见建议_v1.0_2026-08-24.md",
+   "ufffd": 562,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/十五五规划修订稿_产业发展部综合意见_v3.0_已被v4.0取代_2026-08-24.md",
+   "ufffd": 720,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/十五五规划修订稿_产业发展部综合意见_v4.0_2026-08-24.md",
+   "ufffd": 784,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/安逸集团_对下属酒店KPI维度_v1.0_已被v1.1取代.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/07_战略与改革/安逸集团_对下属酒店KPI维度_v1.1_2026-08-09.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/08_入职后情报_2026-08-03至08-08/README_v3.0_入职第一周全景.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/_归档_00_全域商业市场认知_结构方案_2026-08-08.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "anyi-ops-kb/数据索引_2026-08-08_v1.0.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-04-05.md",
+   "ufffd": 9196,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-12-temp.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-13.md",
+   "ufffd": 683,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-14.md",
+   "ufffd": 29,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-15.md",
+   "ufffd": 30,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-24.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-30.md",
+   "ufffd": 8,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-07-31.md",
+   "ufffd": 50,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-14.md",
+   "ufffd": 94,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-15.md",
+   "ufffd": 115,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-16.md",
+   "ufffd": 190,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-20.md",
+   "ufffd": 10,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-25.md",
+   "ufffd": 19,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-08-29.md",
+   "ufffd": 5,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-10-15.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/2026-11-10.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/B166ER-skill-upgrade-checklist.md",
+   "ufffd": 2219,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/F盘资料-认知进化报告.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/anyi-newmedia-session-init.md",
+   "ufffd": 3,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/archive_hotel/hotel-industry-knowledge-base-v7.md",
+   "ufffd": 4090,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-07-21.md",
+   "ufffd": 24,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-01.md",
+   "ufffd": 32,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-02.md",
+   "ufffd": 163,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-10.md",
+   "ufffd": 32,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-21.md",
+   "ufffd": 6,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-23.md",
+   "ufffd": 4,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-24.md",
+   "ufffd": 987,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/light/2026-08-31.md",
+   "ufffd": 25,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/dreaming/rem/2026-08-24.md",
+   "ufffd": 491,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/fmhy-integration/weekly-scans/2026-07-12.md",
+   "ufffd": 1,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/glossary.md",
+   "ufffd": 2,
+   "decodable": true,
+   "annotated": true
+  },
+  {
+   "path": "memory/hotel/hotel-industry-knowledge-base-v7.md",
+   "ufffd": 4090,
+   "decodable": true,
+   "annotated": true
+  }
+ ]
+}

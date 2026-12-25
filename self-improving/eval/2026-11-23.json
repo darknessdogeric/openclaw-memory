@@ -1,0 +1,273 @@
+{
+ "date": "2026-11-23",
+ "time": "09:00 GMT+8",
+ "trigger": "automation: B166ER-自进化扫描（每周一 09:00 Asia/Shanghai）",
+ "task_type": "自进化扫描",
+ "wake_source": "cron/automation",
+ "scanner": "evolution_scan_v1",
+ "status": "green",
+ "exit_code": 0,
+ "summary": "自进化扫描：38/38 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+ "signals": {
+  "what_worked": [
+   "12 条断言全部可执行并给出 PASS/FAIL（38 通过）",
+   "selfcheck 以退出码 0/1 表达状态，可被外部直接判读",
+   "本轮扫描耗时 9.3 秒"
+  ],
+  "what_didnt_work": [],
+  "surprise_discovery": []
+ },
+ "classification": {
+  "工具链": "selfcheck 12 条断言执行成功",
+  "分析推理": "机器断言判定，非模型判断（避免 LLM 漂移）",
+  "执行效率": "9.3 秒",
+  "输出呈现": "38 条断言结果",
+  "沟通": "green → 静默（不打扰 Eric）；red → 由缺席/失败探测器推送"
+ },
+ "actions_taken": [],
+ "rules_added": [],
+ "rules_enhanced": [],
+ "reliability": {
+  "assertions_total": 38,
+  "assertions_passed": 38,
+  "deterministic": true,
+  "model_used": false
+ },
+ "tags": [
+  "selfcheck",
+  "evolution_scan",
+  "green"
+ ],
+ "next_actions": [],
+ "checks": [
+  {
+   "id": "C01",
+   "ok": true,
+   "title": "知识库文本文件不得新增编码损坏",
+   "msg": "无新增损坏（已知基线 88 个受损文件，其中 0 个已修复）"
+  },
+  {
+   "id": "C02",
+   "ok": true,
+   "title": "HOT memory.md 不超过 100 行",
+   "msg": "51 行 (上限100)"
+  },
+  {
+   "id": "C03",
+   "ok": true,
+   "title": "HOT 层不得含已过期事实",
+   "msg": "无过期事实"
+  },
+  {
+   "id": "C04",
+   "ok": true,
+   "title": "index.md 与 rules.md 标题级 R 编号一致",
+   "msg": "('声明 71 / 实际 71', '差 0')"
+  },
+  {
+   "id": "C05",
+   "ok": true,
+   "title": "domains/ 与 projects/ 不得为空",
+   "msg": "两层均有内容"
+  },
+  {
+   "id": "C06",
+   "ok": true,
+   "title": "磁盘上只能存在一个 self-improving 目录",
+   "msg": "正本唯一（磁盘上仅 1 个 self-improving 目录）"
+  },
+  {
+   "id": "C07",
+   "ok": true,
+   "title": "同功能工具不得重复造",
+   "msg": "已知重复族 6 个（在册），新增 0 个"
+  },
+  {
+   "id": "C08",
+   "ok": true,
+   "title": "技能必须可被检索到（progressive disclosure）",
+   "msg": "路由可用"
+  },
+  {
+   "id": "C09",
+   "ok": true,
+   "title": "corrections.md 不应无限膨胀",
+   "msg": "('日志 67016 字符 / HOT 2427 字符 = 27.6 倍 (阈值30)', '记录层远大于行为层')"
+  },
+  {
+   "id": "C10",
+   "ok": true,
+   "title": "近期日记必须被读回（memory 不能是 write-only）",
+   "msg": "近期日记均有实质内容"
+  },
+  {
+   "id": "C11",
+   "ok": true,
+   "title": "近期纠错必须沉淀到 domains/（否则只留在日志里）",
+   "msg": "四个域级主题均已覆盖"
+  },
+  {
+   "id": "C12",
+   "ok": true,
+   "title": "PREFLIGHT 必须存在且 <=40 行（动手前的强制清单）",
+   "msg": "40 行 (上限40)"
+  },
+  {
+   "id": "C13",
+   "ok": true,
+   "title": "技能注册表须存在且每个技能有 description",
+   "msg": "注册表 156 个技能，全部可路由（有 description）"
+  },
+  {
+   "id": "C14",
+   "ok": true,
+   "title": "注册表须与磁盘技能一致（不漂移）",
+   "msg": "注册表 156 / 磁盘 156，完全一致"
+  },
+  {
+   "id": "C15",
+   "ok": true,
+   "title": "GitHub 装的技能须有台账（来源/版本/许可证/回滚）",
+   "msg": "台账 3 条安装，来源/许可/commit/回滚齐全"
+  },
+  {
+   "id": "C16",
+   "ok": true,
+   "title": "通用 md→docx 只允许 1 个正本",
+   "msg": "正本在 skills/docx-md-bridge ｜ toolbox 仅余 1 个有明确分工的变体(md2docx.py)"
+  },
+  {
+   "id": "C17",
+   "ok": true,
+   "title": "固定工作流表须存在且非空",
+   "msg": "固定工作流 28 条，每条均绑定技能"
+  },
+  {
+   "id": "C18",
+   "ok": true,
+   "title": "已归档的旧克隆不得回到 toolbox 根目录",
+   "msg": "归档 6 件，全部未回流"
+  },
+  {
+   "id": "C19",
+   "ok": true,
+   "title": "范式须可路由（有触发词）且工作流须绑定范式",
+   "msg": "范式 151 条全部可路由 ｜ 28 条工作流全部绑定范式"
+  },
+  {
+   "id": "C20",
+   "ok": true,
+   "title": "工具索引须存在且每个工具都有分类",
+   "msg": "工具 423 个 ｜ {'oneoff_family': 189, 'orphan': 176, 'capability': 58} ｜ 已归属技能 22"
+  },
+  {
+   "id": "C21",
+   "ok": true,
+   "title": "工具必须能被 --task 检索到",
+   "msg": "路由可检索工具层"
+  },
+  {
+   "id": "C22",
+   "ok": true,
+   "title": "已归档的一次性工具不得回流到 toolbox 根目录",
+   "msg": "归档 281 件未回流 ｜ toolbox 根目录 hb* 剩 3 件（有引用/目标仍在）"
+  },
+  {
+   "id": "C23",
+   "ok": true,
+   "title": "被取代版本必须归档留痕，不得留在项目根目录",
+   "msg": "归档治理项目 1 个 ｜ 根目录无被取代件残留 ｜ 归档清单齐备"
+  },
+  {
+   "id": "C24",
+   "ok": true,
+   "title": "建立交付分层的项目文件夹必须有文件索引",
+   "msg": "有交付分层项目 2 个 ｜ 索引齐备"
+  },
+  {
+   "id": "C25",
+   "ok": true,
+   "title": "测算引擎默认行为不得静默漂移（基准逐项锁定）",
+   "msg": "4 组基准逐项一致（IRR/静态/动态回收/NPV）｜引擎默认行为未漂移"
+  },
+  {
+   "id": "C26",
+   "ok": true,
+   "title": "直觉预判台账每条记录必须有 falsifier 与数字 confidence 台账 7 条全部含 falsifier＋数字 confidence＋合法 registration",
+   "msg": "[PASS] C27  纹样底库须存在、可检索、且技能已入注册表               纹样底库 503 条 ｜ 技能已入册 ｜ 检索器可执行"
+  },
+  {
+   "id": "C28",
+   "ok": true,
+   "title": "履历真源一致性：虚构任职实体清零 + 真源文件存在",
+   "msg": "MEMORY/USER 虚构任职实体清零｜真源存在且六节点齐全｜memory 残留均带错误标记"
+  },
+  {
+   "id": "C29",
+   "ok": true,
+   "title": "首日档案必须降级标注并由真源替代引用",
+   "msg": "首日档案已降级为背景参考｜真源含源优先级与维景/远途口径｜USER.md 已指向真源"
+  },
+  {
+   "id": "C30",
+   "ok": true,
+   "title": "履历口径一致性：真源履历表与 USER.md 同为维景/远途口径，OCR 错字与虚构实体清零 真源与 USER.md 履历表同为维景/远途口径｜OCR 错字与虚构实体清零（仅存标注式说明）",
+   "msg": "[PASS] C31  一次性 PDF 抽取脚本不得回流 toolbox 根目录       toolbox 根目录无 dump_pdf* ｜ 正本 pdf_extract.py 已落技能层 ｜ 归档 5 件带可回滚清单"
+  },
+  {
+   "id": "C32",
+   "ok": true,
+   "title": "KB 检索须指向主副本，不得扫最旧副本",
+   "msg": "主副本 README 已立 ｜ 主副本文件数 > 1500 ｜ 会话档案引用指向主副本"
+  },
+  {
+   "id": "C33",
+   "ok": true,
+   "title": "检索须 Desktop + KB 双跑，不得只查 KB",
+   "msg": "原件层索引已立 ｜ 桌面+KB 双跑纪律已写入 ｜ 会话档案引用桌面原件路径"
+  },
+  {
+   "id": "C34",
+   "ok": true,
+   "title": "交付件须过结构校验：条款在位、编号连续、无残留",
+   "msg": "交付件结构校验通过 ｜ 要素在位 ｜ 提交材料 1-16 编号连续 ｜ 无残留无空单元格"
+  },
+  {
+   "id": "C35",
+   "ok": true,
+   "title": "md 表格块须唯一分隔行，docx 不得有垃圾分隔行",
+   "msg": "md 表格块结构正常 | docx 无可见分隔行"
+  },
+  {
+   "id": "C36",
+   "ok": true,
+   "title": "入境游数据卡须齐备且生成器在库",
+   "msg": "两版齐备（2160×3840 / 2160×2880）｜生成器与模板在库"
+  },
+  {
+   "id": "C37",
+   "ok": true,
+   "title": "B 标品牌串须统一为 ERIC & B166ER",
+   "msg": "B 标统一 ERIC & B166ER ｜ 两向旧形态 0 残留"
+  },
+  {
+   "id": "C38",
+   "ok": true,
+   "title": "B 标旧形态须在 outputs/ 与 obsidian-vault/ 一并归零 B 标统一 ERIC & B166ER ｜ 6 根扫描（旧形态 0 残留，不跨行判定）",
+   "msg": "[PASS] C39  关键交付件必须真实存在且内容完整                   交付件齐全（总索引 + 测算表 9 表 + 分阶段方案 v2.1）"
+  },
+  {
+   "id": "C40",
+   "ok": true,
+   "title": "正式交付件只讲内容本身，不得叙述改了什么",
+   "msg": "正式件无更正叙述（新增 0 件严查）"
+  },
+  {
+   "id": "C41",
+   "ok": true,
+   "title": "正式件中的运营/管理主体名称须有源文件出处",
+   "msg": "正式件主体名称均有源文件出处（正式件 2 份，扫描 79 份，黑名单 1 词 0 命中）"
+  }
+ ],
+ "last_run": "09:00:02 GMT+8"
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-18",
+ "time": "10:19 GMT+8",
+ "trigger": "automation: B166ER-自进化扫描（每周一 09:00 Asia/Shanghai）",
+ "task_type": "自进化扫描",
+ "wake_source": "cron/automation",
+ "scanner": "evolution_scan_v1",
+ "status": "red",
+ "exit_code": 4294967295,
+ "summary": "自进化扫描：0/1 条断言通过（red）。存在失败断言：? ",
+ "signals": {
+  "what_worked": [
+   "12 条断言全部可执行并给出 PASS/FAIL（0 通过）",
+   "selfcheck 以退出码 0/1 表达状态，可被外部直接判读",
+   "本轮扫描耗时 584.6 秒"
+  ],
+  "what_didnt_work": [
+   "失败断言：?(selfcheck 输出无法解析)"
+  ],
+  "surprise_discovery": []
+ },
+ "classification": {
+  "工具链": "selfcheck 12 条断言执行成功",
+  "分析推理": "机器断言判定，非模型判断（避免 LLM 漂移）",
+  "执行效率": "584.6 秒",
+  "输出呈现": "1 条断言结果",
+  "沟通": "green → 静默（不打扰 Eric）；red → 由缺席/失败探测器推送"
+ },
+ "actions_taken": [],
+ "rules_added": [],
+ "rules_enhanced": [],
+ "reliability": {
+  "assertions_total": 1,
+  "assertions_passed": 0,
+  "deterministic": true,
+  "model_used": false
+ },
+ "tags": [
+  "selfcheck",
+  "evolution_scan",
+  "red"
+ ],
+ "next_actions": [
+  "逐条修 FAIL 断言对应的真实问题；修完重跑 selfcheck 直到全绿"
+ ],
+ "checks": [
+  {
+   "id": "?",
+   "ok": false,
+   "title": "selfcheck 输出无法解析",
+   "msg": ""
+  }
+ ],
+ "last_run": "10:19:53 GMT+8"
+}

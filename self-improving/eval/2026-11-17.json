@@ -1,0 +1,162 @@
+{
+ "date": "2026-11-17",
+ "time": "21:47 GMT+8",
+ "trigger": "automation: B166ER-自进化扫描（每周一 09:00 Asia/Shanghai）",
+ "task_type": "自进化扫描",
+ "wake_source": "cron/automation",
+ "scanner": "evolution_scan_v1",
+ "status": "green",
+ "exit_code": 0,
+ "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+ "signals": {
+  "what_worked": [
+   "12 条断言全部可执行并给出 PASS/FAIL（12 通过）",
+   "selfcheck 以退出码 0/1 表达状态，可被外部直接判读",
+   "本轮扫描耗时 1.0 秒"
+  ],
+  "what_didnt_work": [],
+  "surprise_discovery": []
+ },
+ "classification": {
+  "工具链": "selfcheck 12 条断言执行成功",
+  "分析推理": "机器断言判定，非模型判断（避免 LLM 漂移）",
+  "执行效率": "1.0 秒",
+  "输出呈现": "12 条断言结果",
+  "沟通": "green → 静默（不打扰 Eric）；red → 由缺席/失败探测器推送"
+ },
+ "actions_taken": [],
+ "rules_added": [],
+ "rules_enhanced": [],
+ "reliability": {
+  "assertions_total": 12,
+  "assertions_passed": 12,
+  "deterministic": true,
+  "model_used": false
+ },
+ "tags": [
+  "selfcheck",
+  "evolution_scan",
+  "green"
+ ],
+ "next_actions": [],
+ "checks": [
+  {
+   "id": "C01",
+   "ok": true,
+   "title": "知识库文本文件不得新增编码损坏",
+   "msg": "无新增损坏（已知基线 88 个受损文件，其中 0 个已修复）"
+  },
+  {
+   "id": "C02",
+   "ok": true,
+   "title": "HOT memory.md 不超过 100 行",
+   "msg": "51 行 (上限100)"
+  },
+  {
+   "id": "C03",
+   "ok": true,
+   "title": "HOT 层不得含已过期事实",
+   "msg": "无过期事实"
+  },
+  {
+   "id": "C04",
+   "ok": true,
+   "title": "index.md 与 rules.md 标题级 R 编号一致",
+   "msg": "('声明 71 / 实际 71', '差 0')"
+  },
+  {
+   "id": "C05",
+   "ok": true,
+   "title": "domains/ 与 projects/ 不得为空",
+   "msg": "两层均有内容"
+  },
+  {
+   "id": "C06",
+   "ok": true,
+   "title": "磁盘上只能存在一个 self-improving 目录",
+   "msg": "正本唯一（磁盘上仅 1 个 self-improving 目录）"
+  },
+  {
+   "id": "C07",
+   "ok": true,
+   "title": "同功能工具不得重复造",
+   "msg": "已知重复族 8 个（在册），新增 0 个"
+  },
+  {
+   "id": "C08",
+   "ok": true,
+   "title": "技能必须可被检索到（progressive disclosure）",
+   "msg": "路由可用"
+  },
+  {
+   "id": "C09",
+   "ok": true,
+   "title": "corrections.md 不应无限膨胀",
+   "msg": "('日志 50527 字符 / HOT 2427 字符 = 20.8 倍 (阈值30)', '记录层远大于行为层')"
+  },
+  {
+   "id": "C10",
+   "ok": true,
+   "title": "近期日记必须被读回（memory 不能是 write-only）",
+   "msg": "近期日记均有实质内容"
+  },
+  {
+   "id": "C11",
+   "ok": true,
+   "title": "近期纠错必须沉淀到 domains/（否则只留在日志里）",
+   "msg": "四个域级主题均已覆盖"
+  },
+  {
+   "id": "C12",
+   "ok": true,
+   "title": "PREFLIGHT 必须存在且 <=40 行（动手前的强制清单）",
+   "msg": "40 行 (上限40)"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-11-17",
+   "time": "21:25 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  },
+  {
+   "date": "2026-11-17",
+   "time": "21:25 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  },
+  {
+   "date": "2026-11-17",
+   "time": "21:26 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  },
+  {
+   "date": "2026-11-17",
+   "time": "21:41 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  },
+  {
+   "date": "2026-11-17",
+   "time": "21:43 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  },
+  {
+   "date": "2026-11-17",
+   "time": "21:45 GMT+8",
+   "status": "green",
+   "summary": "自进化扫描：12/12 条断言通过（green）。全部通过，无新增损坏、无索引脱节、无分层空转。",
+   "exit_code": 0
+  }
+ ],
+ "first_run_today": "21:25 GMT+8",
+ "last_run": "21:47:11 GMT+8"
+}

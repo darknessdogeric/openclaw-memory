@@ -1,0 +1,40 @@
+
+---
+
+## R61_每日全球情报简报（2026-06-16 21:27 Eric 指令）
+
+**每天 08:30 CST 触发**：B166ER 全球情报简报（与 21:00 自迭代形成"全球-本地"双线）
+
+- 触发方式：cron 自动（已配 main+systemEvent）
+- 任务文档：workspace/memory/world-intelligence/cron-task.txt
+- 框架文档：workspace/memory/world-intelligence/framework.md
+- 每日输出：workspace/memory/world-intelligence/YYYY-MM-DD.md
+
+**10 段式结构**（必含全部）：
+1. 地缘政治
+2. 金融市场
+3. 政策与监管
+4. AI 与科技
+5. 酒店与文旅
+6. 资本与 REITs
+7. 跨境与外交
+8. 数据与经济
+9. 推理 + 推演（核心差异化）
+10. 行动建议（Eric 4 项目 + Eric 个人）
+
+**核心方法论（必用）**：
+- 三步推理法：关联识别 → 因果链构建 → 概率加权
+- 5 个必问问题：今日最重要 / 同一根因 / 表面 vs 底层 / 被忽视的信号 / Eric 4 项目影响
+- 推演三场景：7/30/180 天 × 乐观/中性/悲观
+- 5 个核心定义：A2A / MCP / REITs / 两新两重 / 内卷式竞争
+
+**关键原则**：
+- 关联串（不只列新闻，必须解释事件关联）
+- 推演（必须给"接下来会怎样"的方向）
+- 量化（数字 / 比例 / 时间）
+- 行动（每天 ≥3 条对 Eric 4 项目的具体建议）
+- 长度：2,500-4,000 字
+- 风格：麦肯锡 + 埃森哲融合（结论先行 + MECE + 量化 + 行动）
+- 输出：MD 文件 + webchat 推送
+
+**Dashboard 联动**：仅在 Eric 4 项目有显著变化时，更新 memory/eric-4-projects-dashboard.md
