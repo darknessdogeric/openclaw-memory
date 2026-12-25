@@ -1,0 +1,1 @@
+﻿{"id":"2026-06-01-encoding-lesson","timestamp":"2026-06-01T16:00:00+08:00","signal":"PowerShell Set-Content导致中文编码损坏","category":"tooling","tag":"encoding","detail":"用exec配合PowerShell Set-Content写含中文的md文件会导致UTF-8编码损坏（变成ASCII转义）。使用write工具可以避免。","action":"编辑中文文件必须用write/edit工具，不用exec+Set-Content","score":0.95,"source":"本日多次self-correction"}

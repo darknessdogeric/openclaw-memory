@@ -1,0 +1,17 @@
+{
+ "files": [
+  "toolbox/_fetch_biji.py",
+  "toolbox/_render_v3_pw.py",
+  "toolbox/_render_v3_pw_v2.py",
+  "toolbox/_render_xhs_6.py",
+  "toolbox/make_fde_map.py",
+  "toolbox/make_topology.py",
+  "toolbox/render_hotel_benchmark.py",
+  "toolbox/screenshot_mindmap.py",
+  "toolbox/screenshot_mindmap_pw.py",
+  "toolbox/selfcheck.py",
+  "toolbox/xhs_pioneer_cream_render.py",
+  "toolbox/xhs_pioneer_render.py",
+  "toolbox/xhs_render_generic.py"
+ ]
+}
