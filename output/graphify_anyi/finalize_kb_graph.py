@@ -27,6 +27,22 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import canonicalize as CAN
 import analyze_v21 as AN
 
+# --- B166ER no-window guard: console children must not allocate a window ---
+import subprocess as _sp_guard
+_NOWIN_G = getattr(_sp_guard, "CREATE_NO_WINDOW", 0)
+if not getattr(_sp_guard, "_b166er_nowin", False):
+    _run0 = _sp_guard.run
+    _pop0 = _sp_guard.Popen
+    def _run1(*a, **kw):
+        kw.setdefault("creationflags", _NOWIN_G)
+        return _run0(*a, **kw)
+    def _pop1(*a, **kw):
+        kw.setdefault("creationflags", _NOWIN_G)
+        return _pop0(*a, **kw)
+    _sp_guard.run = _run1
+    _sp_guard.Popen = _pop1
+    _sp_guard._b166er_nowin = True
+
 EXE = r"C:\Users\ericz\.local\bin\graphify.exe"
 WORK = r"D:\B166ER-openclaw\workspace\output\graphify_anyi"
 MD = os.path.join(WORK, "merged5")
