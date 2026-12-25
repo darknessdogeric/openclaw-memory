@@ -42,6 +42,10 @@ toolbox/kb_tools/scan_report.json
 # 判定依据：目录名或文件类型本身即为由代码再生的中间物，不是 Eric 的内容资产
 .backups/
 .bak/
+# 事故快照：形如 xxx.bak-20260929 / xxx.bak-2026-12-23-beforeXxx（.bak 后还带后缀，*.bak 匹配不到）
+self-improving/*.bak-*
+# 但 archive/ 下的历史归档必须保留（那是正式归档，不是临时快照）
+!self-improving/archive/**
 .scratch/
 .edge-screenshot/
 __pycache__/
