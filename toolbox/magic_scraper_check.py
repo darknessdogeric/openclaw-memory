@@ -23,6 +23,7 @@ PY = os.path.join(VENV, "Scripts", "python.exe")
 PATCHED_FILES = [
     os.path.join(VENV, "Lib", "site-packages", "magic_scraper", "keychain_results.py"),
     os.path.join(BASE, "src", "magic_scraper", "keychain_results.py"),
+    os.path.join(BASE, "src", "build", "lib", "magic_scraper", "keychain_results.py"),
 ]
 
 fails = []
