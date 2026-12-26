@@ -1399,3 +1399,16 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 **出处与可信度**：MSC＝Tyler Price（Zenodo doi:10.5281/zenodo.15226447 等，CC-BY，**已定版**）｜Mind OS＝同名多源（**无法判定**）｜MECE＝Minto 1985（**已定版**）｜M 认知元架构 ＋ M-Logic＝**未查到** → 按字面操作化（**未定版**，不得对外当权威引用）。
 
 **落地件**：`memory/m-series-framework.md`｜`skills/m-series/SKILL.md`｜SOUL.md 新节｜AGENTS.md 增补条（判断书另过两检）。
+
+## ★ 工具：magic-scraper v3（2026-12-26 装 · 补数据采集层）
+
+**来源**：`github.com/Abomination81/magic-scraper`｜MIT｜v3.0.0a69（Alpha，2026-12-24）｜505★63 fork（一天内）
+
+**装哪**：`D:\B166ER-openclaw\tools\magic-scraper\venv`（隔离 venv，Python 3.14.3）｜CLI `venv\Scripts\magic-scraper.exe`｜手册 `RUNBOOK.md`｜技能 `skills/magic-scraper/SKILL.md`｜体检 `toolbox/magic_scraper_check.py`
+
+**补哪**：不是替代检索层（web_fetch / kb_search / chrome-user MCP 仍在），而是补**结构化采集层** —— CSS 选择器分页、**`--required` 字段级校验**、`--expected-total` 总数核对、断点续跑、覆盖率统计、API 发现（OpenAPI/GraphQL/SOCRATA/Tableau）、可选浏览器渲染与 OCR、本地 stdio MCP。对口我的缺口：2027 报告缺口层 25%、46 样本采集、首期成交口径采集。
+
+**★ 上游 Windows bug（本机必现，已本地修复）**：`keychain_results._version()` 把 `os.fstat(fd)` 与 `os.stat(path)` 的 `st_ctime_ns` 直接比对，而 Windows 上两者创建时间差几毫秒 → 每次 scrape 报 `Result file changed during read`（rc=3，产物不导出，但文件其实是对的）。修复＝Windows 上比较元组去掉 `st_ctime_ns`；脚本 `apply_windows_fix.py`（幂等，**重装后必须重跑**）。
+
+**红线**：状态目录含 cookie/凭证且不加密 → 不得放集团登录态；只抓公开允许目标；不碰 STR/CoStar/OTA 付费内容与反爬（依赖栈含 TLS/JA3 伪装、CF 挑战绕过，默认不用）。
+
