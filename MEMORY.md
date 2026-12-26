@@ -284,8 +284,8 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 | 自检断言 | **102** 条（toolbox/selfcheck.py 内 @check 计数） |
 | 技能 | **129** 个含 SKILL.md（技能目录共 136 个，不含 .archive） |
 | 规则 | 标题级 **87** 条（self-improving/rules.md） |
-| **远端分支（github darknessdogeric/openclaw-memory）** | **`master` = `6e7b4bd8`**（workspace 线：MEMORY.md／skills／toolbox／数据采集与方法论／M 系列）｜**`master-user` = `7fc0fe4`**（用户仓库线：**self-improving 真身 193 件** ＋ .gitignore 修复 ＋ 3 个 skills 修改）—— 两条线各推各的，**互不覆盖** |
-| **self-improving 正本位置** | **磁盘唯一正本 = `C:\Users\ericz\self-improving`（250 件）**；远端副本在 **`master-user` 分支**（193 件，corrections.md blob `94029b36` 与本地逐字节一致）。**workspace 内不得再有副本**（C06 正本唯一） |
+| **远端分支（github darknessdogeric/openclaw-memory）** | **`master`**＝workspace 线（MEMORY.md／skills／toolbox／数据采集与置信度体系／M 系列方法论／**不含 self-improving**）｜**`master-user`**＝用户仓库线（**self-improving 真身 193 件** ＋ .gitignore 修复 ＋ 3 个 skills 修改）—— 两条线各推各的，**互不覆盖**。⚠️ **本行不记 commit hash**：指针写进 MEMORY.md 的那次提交会让自己指向父提交，hash 永远差一格 → **以分支语义为准，hash 用 `git ls-remote` 现查** |
+| **self-improving 正本位置** | **磁盘唯一正本 = `C:\Users\ericz\self-improving`（250 件）**；远端在 **`master-user` 分支**（193 件，corrections.md 与本地逐字节一致，blob `94029b36`）。**workspace 内不得再有副本**（C06 正本唯一）。**本地正身有未推送更新时，以 `git -C C:/Users/ericz status` 为准** |
 | 知识库（19 个载体 / 共 **9668** 件） | 见下方 KB 注册表 |
 | KB · 安逸集团知识库主库 | **2912** 件（正本，`anyi-ops-kb`） |
 | KB · 酒店知识体系根（四层架构：行业通用 / 集团 / 单店 / 业务产品线） | **57** 件（正本，`Hotel-Industry-KB`） |
