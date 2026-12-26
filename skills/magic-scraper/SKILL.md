@@ -51,6 +51,14 @@ $e = "D:\B166ER-openclaw\tools\magic-scraper\venv\Scripts\magic-scraper.exe"
 | 2 | 抓取成功但部分完成（`stop=page_limit` 或有 warnings） |
 | 3 | 硬错误 |
 
+## 实战补充（2026-12-26 · 文旅部公报采集验证）
+
+1. **`scrape` 没有 `--allow-private`**（只有 `discover` / `apis` 有）→ 不能对 `127.0.0.1` 本地镜像抓取（会报 `status: failed`）。需要用本地已渲染 HTML 时，走「浏览器渲染存文件 → 本地脚本抽取」。
+2. **JS 渲染的政府站**：`discover` 对它有效（文旅部实测 306 节点／521 边／645KB，产物含 `site-graph.json`／`api-catalog.json`／`site-map.html`）；但 `apis` 对该站无效（`api_operations=0`，列表是静态页）。
+3. **数字被 HTML 拆行**：政府公文常见「2023年末」/「8253」/「家星级饭店」分三段 → 抽取前先做**去标签＋空白归一化**再匹配，否则正则全漏。
+4. **URL 基准目录要核实**：同一条列表里的相对链接基准可能带多层目录（`/zfxxgkml/503/506/` → 拼成 `/zfxxgkml/tjxx/...`），拼错即 404；可用 `discover` 产物反查真实路径。
+5. **发布年 ≠ 数据年**：公报按「数据年」命名但发布滞后（2020 年数据由 2021-07 发布）；数据年份必须从正文取（如「2023年末，全国共有…家」）。
+
 ## 已知限制（血泪）
 
 1. **Windows 必须打补丁**，否则每次 scrape 都 rc=3：`Cannot run scraper: Result file changed during read`。
