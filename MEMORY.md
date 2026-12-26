@@ -1423,3 +1423,7 @@ G1 一个载体一个角色，引用前先看注册表 role ｜ G2 状态必须�
 
 **采集工具链**：magic-scraper `discover` 对 JS 渲染政府站有效（306 节点/521 边）；`apis` 对该站无效；**`scrape` 无 `--allow-private`**（仅 discover/apis 有），故流程为「浏览器渲染存 HTML → 本地脚本归一化抽取」。
 
+
+## ★ 更正：magic-scraper 浏览器层可用（2026-12-26 实测）
+
+venv 内 playwright **1.58** + 复用本机已有 Chromium（ms-playwright chromium-1217/1228，145.0.7632.6）即可 `--render always`，**无需额外下载浏览器**；上游 pyproject 钉 1.61 但 1.58 实测跑通。JS 渲染的政府站必须 `--render always`（`--render off` 只得页脚）。

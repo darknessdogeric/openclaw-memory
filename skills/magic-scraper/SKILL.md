@@ -59,6 +59,10 @@ $e = "D:\B166ER-openclaw\tools\magic-scraper\venv\Scripts\magic-scraper.exe"
 4. **URL 基准目录要核实**：同一条列表里的相对链接基准可能带多层目录（`/zfxxgkml/503/506/` → 拼成 `/zfxxgkml/tjxx/...`），拼错即 404；可用 `discover` 产物反查真实路径。
 5. **发布年 ≠ 数据年**：公报按「数据年」命名但发布滞后（2020 年数据由 2021-07 发布）；数据年份必须从正文取（如「2023年末，全国共有…家」）。
 
+## 浏览器层可用（2026-12-26 实测）
+
+venv 内 playwright **1.58** + 复用本机已有 Chromium（145.0.7632.6）即可跑 `--render always`，**无需额外下载浏览器**（上游钉 1.61，实测 1.58 也能跑通其浏览器路径）。对 JS 渲染的政府站用 `--render always`；纯 HTTP 只能拿到页脚。
+
 ## 已知限制（血泪）
 
 1. **Windows 必须打补丁**，否则每次 scrape 都 rc=3：`Cannot run scraper: Result file changed during read`。
