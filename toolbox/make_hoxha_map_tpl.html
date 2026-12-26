@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>霍查 · 阿尔巴尼亚全景</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#D9DCE0}
+body{width:1080px;height:@@PH@@px;overflow:hidden;position:relative;
+ font-family:"Microsoft YaHei","DengXian","PingFang SC",sans-serif;
+ background:radial-gradient(1100px 850px at 50% 28%,rgba(120,32,24,.09),transparent 62%);}
+.canvas{position:absolute;left:0;top:0;width:1080px;height:@@CH@@px;overflow:hidden;
+ display:flex;flex-direction:column;font-size:14.2px;
+ background:linear-gradient(180deg,#FFFFFF 0%,#FAF7F4 42%,#F2EDEA 100%);
+ box-shadow:0 0 0 1px #C9C0BA;padding:1.4em 2.1em 4.2em;}
+
+.canvas.v9x16{font-size:16.2px}
+.canvas.v9x16 .sec{margin-top:1.05em}
+.canvas.v9x16 .tip{padding:.56em .72em}
+.canvas.v9x16 .grid2 .tip{padding:.52em .62em}
+.canvas.v9x16 .n3{padding:.62em .55em}
+.canvas.v9x16 .e3{padding:.56em .62em}
+.canvas.v9x16 .h1{font-size:2.5em}
+
+.kicker{display:flex;align-items:center;gap:.5em;font-size:.76em;letter-spacing:.13em;color:#8A2E20;font-weight:700}
+.kicker .dot{width:.4em;height:.4em;background:#8A2E20;transform:rotate(45deg)}
+.h1{margin-top:.32em;font-size:2.42em;line-height:1.12;color:#1E1815;font-weight:700;letter-spacing:.4px}
+.h1 .hl{color:#8A2E20}
+.lede{margin-top:.3em;font-size:1.02em;line-height:1.42;color:#4A4038;max-width:30em}
+.lede b{color:#8A2E20}
+.rule{height:3px;margin-top:.55em;background:linear-gradient(90deg,#8A2E20 0%,rgba(138,46,32,.16) 46%,rgba(138,46,32,0) 100%)}
+
+.sec{margin-top:.78em;flex:0 0 auto}
+.shead{display:flex;align-items:baseline;gap:.45em;margin-bottom:.46em}
+.shead .no{font-size:.72em;letter-spacing:.16em;color:#8A2E20;font-weight:700}
+.shead .t{font-size:1.28em;font-weight:700;color:#1E1815}
+.shead .s{font-size:.8em;color:#8C827A;margin-left:.22em}
+
+/* 01 数字条 */
+.num3{display:flex;gap:.5em;flex:0 0 auto}
+.num3 .n3{flex:1;background:#FFF;border:1px solid #DDD4CE;border-top:4px solid #8A2E20;border-radius:.5em;padding:.55em .5em;text-align:center}
+.num3 .n3.o{border-top-color:#4A5A6B}
+.num3 .n3.g{border-top-color:#5C6B4A}
+.num3 .n3 .v{font-size:1.85em;font-weight:700;color:#8A2E20;line-height:1.02}
+.num3 .n3.o .v{color:#4A5A6B}
+.num3 .n3.g .v{color:#5C6B4A}
+.num3 .n3 .v small{font-size:.42em;color:#8C827A;font-weight:400;margin-left:.14em}
+.num3 .n3 .k{font-size:.76em;color:#4A4038;margin-top:.24em;line-height:1.3}
+
+/* 02 时间轴 */
+.tl{display:flex;gap:.32em;flex:0 0 auto}
+.tl .st{flex:1;border-radius:.42em;padding:.48em .38em;color:#F6F2EF;min-height:5.2em}
+.tl .st .d{font-size:.98em;font-weight:700}
+.tl .st .x{font-size:.73em;line-height:1.3;margin-top:.16em;opacity:.95}
+.tl .st.a{background:#6E7A86}.tl .st.b{background:#8A5A2E}
+.tl .st.c{background:#8A2E20}.tl .st.d{background:#4A5A3A}
+.tl .st.e{background:#3E4A56}
+
+/* 03 条形对照 */
+.bars{display:flex;flex-direction:column;gap:.34em;flex:0 0 auto}
+.brow{display:flex;align-items:center;gap:.55em}
+.brow .lb{flex:0 0 7.4em;font-size:.86em;color:#1E1815;font-weight:700;white-space:nowrap}
+.brow .track{flex:1;min-width:0;height:1.75em;background:#EDE7E3;border-radius:.3em;overflow:hidden}
+.brow .fill{height:100%;background:linear-gradient(90deg,#B45A46,#8A2E20);border-radius:.3em;display:flex;align-items:center;justify-content:flex-end;padding-right:.5em}
+.brow .fill span{font-size:.9em;font-weight:700;color:#FFF6F2}
+.brow .fill.t2{background:linear-gradient(90deg,#5C6B7A,#3E4A56)}
+.brow .fill.t3{background:linear-gradient(90deg,#7A8A5C,#5C6B4A)}
+
+/* 04 双栏 */
+.duo{display:flex;gap:.5em;flex:0 0 auto}
+.duo .col{flex:1;border-radius:.5em;padding:.55em .65em;border:1px solid #DDD4CE;background:#FFF}
+.duo .col.bad{border-top:5px solid #8A2E20;background:#FCF8F7}
+.duo .col.good{border-top:5px solid #4A5A3A;background:#F8FAF6}
+.duo .ct{font-size:.9em;font-weight:700;color:#1E1815;margin-bottom:.3em}
+.duo .ct span{font-size:.7em;color:#8C827A;font-weight:400;margin-left:.28em}
+.duo .li{font-size:.82em;line-height:1.42;color:#4A4038;margin-bottom:.22em;padding-left:.9em;position:relative}
+.duo .li:last-child{margin-bottom:0}
+.duo .li:before{content:"";position:absolute;left:0;top:.5em;width:.42em;height:.42em;border-radius:50%;background:#8A2E20}
+.duo .col.good .li:before{background:#4A5A3A}
+.duo .li b{color:#1E1815}
+.duo .li .hl{color:#8A2E20;font-weight:700}
+
+/* 05 阶梯 */
+
+/* 06 事件卡 */
+.ev{display:flex;gap:.5em;flex:0 0 auto}
+.ev .e3{flex:1;background:#FFF;border:1px solid #DDD4CE;border-radius:.48em;padding:.5em .58em}
+.ev .e3 .yr{font-size:.72em;font-weight:700;color:#8A2E20;letter-spacing:.05em}
+.ev .e3 .tt{font-size:.86em;font-weight:700;color:#1E1815;margin-top:.16em;line-height:1.28}
+.ev .e3 .dd{font-size:.75em;color:#4A4038;margin-top:.2em;line-height:1.38}
+.ev .e3 .dd b{color:#8A2E20}
+
+/* 07 条目 */
+.tips{display:flex;flex-direction:column;gap:.3em}
+.tip{display:flex;gap:.5em;align-items:flex-start;background:#FFF;border:1px solid #DDD4CE;
+ border-radius:.42em;padding:.5em .68em;font-size:.85em;line-height:1.38;color:#4A4038}
+.tip .n{flex:0 0 auto;width:1.45em;height:1.45em;border-radius:50%;background:#8A2E20;color:#FFF;
+ font-size:.74em;font-weight:700;display:flex;align-items:center;justify-content:center}
+.tip b{color:#1E1815}
+.tip .hl{color:#8A2E20;font-weight:700}
+.tip.t2 .n{background:#4A5A6B}
+.tip.t3 .n{background:#5C6B4A}
+
+.lad{display:flex;flex-direction:column;gap:.28em;flex:0 0 auto}
+.rung{display:flex;align-items:center;gap:.6em;background:#FFF;border:1px solid #DDD4CE;border-radius:.42em;padding:.4em .6em}
+.rung .nm{flex:0 0 6.6em;font-size:.86em;font-weight:700;color:#1E1815}
+.rung .track{flex:1;min-width:0;height:1em;background:#EDE7E3;border-radius:.26em;overflow:hidden}
+.rung .fill{height:100%;background:linear-gradient(90deg,#B45A46,#8A2E20);border-radius:.26em}
+.rung .fill.t2{background:linear-gradient(90deg,#5C6B7A,#3E4A56)}
+.rung .fill.t3{background:linear-gradient(90deg,#7A8A5C,#5C6B4A)}
+.rung .vv{flex:0 0 5.4em;text-align:right;font-size:.84em;font-weight:700;color:#1E1815;white-space:nowrap}
+
+/* 双栏网格 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.32em;align-items:start;grid-auto-rows:min-content}
+.grid2 .tip{font-size:.8em;line-height:1.35;padding:.44em .56em;min-height:0}
+
+/* 结论 */
+.concl{margin-top:.9em;flex:0 0 auto;background:#FFF;border:1px solid #DDD4CE;border-top:5px solid #8A2E20;border-radius:.5em;padding:.62em .8em}
+.ct1{font-size:1.18em;line-height:1.38;color:#1E1815;font-weight:700}
+.ct1 b{color:#8A2E20}
+.asof{font-size:.7em;line-height:1.45;color:#8C827A;margin-top:.4em;padding-top:.34em;border-top:1px dashed #DDD4CE}
+.asof b{color:#8A2E20}
+.asof u{text-decoration:none;font-weight:700;color:#4A5A6B}
+.foot{position:absolute;left:2.1em;right:2.1em;bottom:1.1em;display:flex;gap:1.1em;align-items:flex-end}
+.src{flex:1;font-size:.65em;line-height:1.36;color:#A39A92}
+.sign{font-family:"Segoe UI",Arial,sans-serif;font-size:.8em;letter-spacing:.14em;color:#8A2E20;font-weight:700;white-space:nowrap}
+.sign .amp{color:#B4685A;padding:0 .3em}
+</style></head>
+<body><div class="canvas">
+
+  <div class="kicker"><span class="dot"></span><span>全景解读 · 恩维尔·霍查与阿尔巴尼亚 · 数据截至 2026-12</span></div>
+  <div class="h1">一个把国家<span class="hl">彻底关进碉堡</span>的人</div>
+  <div class="lede">恩维尔·霍查，1946—1985 年掌权 <b>40 年</b>。他让阿尔巴尼亚成为<b>欧洲唯一的无神论国家</b>，也让它同时得罪了苏联、中国和西方。</div>
+  <div class="rule"></div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">01</span><span class="t">数字画像</span></div>
+    <div class="num3">
+      <div class="n3"><div class="v">40<small>年</small></div><div class="k">掌权（1946—1985）</div></div>
+      <div class="n3 o"><div class="v">17.3<small>万座</small></div><div class="k">碉堡（1960—80 年代）</div></div>
+      <div class="n3 g"><div class="v">6000+<small>人</small></div><div class="k">中国派驻专家</div></div>
+    </div>
+    <div class="num3" style="margin-top:.5em">
+      <div class="n3 o"><div class="v">140<small>多个</small></div><div class="k">中国援建项目</div></div>
+      <div class="n3"><div class="v">100<small>亿元+</small></div><div class="k">对阿援助总额（中方口径）</div></div>
+      <div class="n3 g"><div class="v">22<small>天</small></div><div class="k">停援到公开翻脸</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">02</span><span class="t">四十年时间轴</span><span class="s">从建国到封国</span></div>
+    <div class="tl">
+      <div class="st a"><div class="d">1944—46</div><div class="x">游击队解放地拉那<br>建人民共和国</div></div>
+      <div class="st b"><div class="d">1955—61</div><div class="x">苏阿决裂<br>苏联撤走全部专家</div></div>
+      <div class="st c"><div class="d">1961—68</div><div class="x">全面倒向中国<br>1968 退出华约</div></div>
+      <div class="st d"><div class="d">1967</div><div class="x">宣布无神论国<br>关闭所有宗教场所</div></div>
+      <div class="st e"><div class="d">1978—91</div><div class="x">中阿决裂<br>政权更迭</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">03</span><span class="t">内政：三条铁律</span></div>
+    <div class="duo">
+      <div class="col bad">
+        <div class="ct">对外：与世隔绝</div>
+        <div class="li"><b>1967</b> 宣布全境无神论，<span class="hl">关闭所有教堂与清真寺</span></div>
+        <div class="li"><b>1968</b> 因支持苏军入侵捷克斯洛伐克，与捷断交</div>
+        <div class="li"><b>1978</b> 中方停援后 <span class="hl">22 天</span>发公开信翻脸</div>
+      </div>
+      <div class="col good">
+        <div class="ct">对内：极端控制</div>
+        <div class="li"><b>1966</b> 清肃巴卢库集团，国防部长被撤换</div>
+        <div class="li"><b>1972</b> 巴卢库自杀（官方称"神经错乱"）</div>
+        <div class="li"><b>1981</b> 总理谢胡"自杀"，部委<span class="hl">精简 400 人</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">04</span><span class="t">碉堡账本</span><span class="s">网文说 70 万，统计是 17.3 万</span></div>
+    <div class="bars">
+      <div class="brow"><span class="lb">实际碉堡</span><div class="track"><div class="fill" style="width:34.6%"><span>173,000</span></div></div></div>
+      <div class="brow"><span class="lb">网文流传</span><div class="track"><div class="fill t3" style="width:100%"><span>700,000</span></div></div></div>
+    </div>
+    <div class="num3" style="margin-top:.55em">
+      <div class="n3"><div class="v">5.7<small>个/km²</small></div><div class="k">国土平均密度</div></div>
+      <div class="n3 o"><div class="v">23.7<small>座/天</small></div><div class="k">平均修建速度</div></div>
+      <div class="n3 g"><div class="v">2.8<small>万km²</small></div><div class="k">国土面积</div></div>
+    </div>
+    <div class="tip t2" style="margin-top:.55em"><span class="n">!</span><span>这些碉堡<b>没挡住任何一场战争</b>，却在政权更迭后成为压地、耗资的沉重负担——1970 年代以后为了"自力更生"，国家只能靠<b>强制征调</b>维持庞大基建。</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">05</span><span class="t">中阿关系的四级台阶</span><span class="s">从铁杆盟友到冻结</span></div>
+    <!--V9ONLY-->
+    <div class="lad">
+      <div class="rung"><span class="nm">1949 建交</span><div class="track"><div class="fill" style="width:25%"></div></div><span class="vv">春天</span></div>
+      <div class="rung"><span class="nm">1960s 蜜月</span><div class="track"><div class="fill" style="width:75%"></div></div><span class="vv">夏天</span></div>
+      <div class="rung"><span class="nm">1970s 恶化</span><div class="track"><div class="fill t2" style="width:45%"></div></div><span class="vv">秋天</span></div>
+      <div class="rung"><span class="nm">1978 断援</span><div class="track"><div class="fill t3" style="width:12%"></div></div><span class="vv">冬天</span></div>
+    </div>
+    <!--/V9ONLY-->
+    <div class="ev">
+      <div class="e3"><div class="yr">1949—1965</div><div class="tt">苏阿决裂 → 靠拢中国</div><div class="dd">苏断交撤专家后中方接棒：<b>6000 多名专家、140 多个项目</b>；阿尔巴尼亚还参与发起恢复中国在联合国合法席位（1971 年联大 2758 号决议）。</div></div>
+      <div class="e3"><div class="yr">1971—1977</div><div class="tt">路线之争</div><div class="dd">1972 年尼克松访华，霍查强烈不满；1977 年 7 月阿方机关报不点名批评“三个世界”理论。</dd></div></div>
+      <div class="e3"><div class="yr">1978—1990</div><div class="tt">22 天翻脸</div><div class="dd">1978 年 7 月 7 日中方照会停援撤专家，<b>7 月 29 日</b>阿方发公开信指责“大国沙文主义”，9 月废除轮船公司协定断绝往来。</dd></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">06</span><span class="t">奇葩事件簿</span><span class="s">一个人把国家改成什么样</span></div>
+    <div class="grid2">
+      <div class="tip"><span class="n">1</span><span><b>欧洲第一个无神论国家</b> —— 1967 年关闭全部宗教场所</span></div>
+      <div class="tip t2"><span class="n">2</span><span><b>坟墓级财政</b> —— 每天建 23.7 座碉堡，<span class="hl">没挡住任何一场战争</span></span></div>
+      <div class="tip t3"><span class="n">3</span><span><b>告密者经济</b> —— 亲属同事互相揭发换政治出路</span></div>
+      <div class="tip t2"><span class="n">4</span><span><b>战友接连"自杀"</b> —— 巴卢库(1975)、谢胡(1981)，官方称"神经错乱"</span></div>
+      <div class="tip t3"><span class="n">5</span><span><b>国家改名</b> —— 1949 年改称"人民社会主义共和国"</span></div>
+      <div class="tip t2"><span class="n">6</span><span><b>切断退路</b> —— 1968 年退出华约、驱逐苏舰，同时拒绝中美苏缓和</span></div>
+      <div class="tip t3"><span class="n">7</span><span><b>家族化权力</b> —— 妻涅奇米叶任政治局委员，有"阿尔巴尼亚的江青"之称</span></div>
+      <div class="tip t2"><span class="n">8</span><span><b>把援助当理所当然</b> —— 化肥露天堆放、钢管拿去铺路，费用反复争执</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">07</span><span class="t">今天：封国的遗产</span></div>
+    <div class="num3">
+      <div class="n3 o"><div class="v">1991</div><div class="k">共产党政权终结</div></div>
+      <div class="n3"><div class="v">2014</div><div class="k">正式加入欧盟</div></div>
+      <div class="n3 g"><div class="v">2023</div><div class="k">中阿互免签证</div></div>
+    </div>
+    <div class="tip t3" style="margin-top:.55em"><span class="n">→</span><span>2025 年中阿贸易额同比<b>增长约两成</b>，中国居阿尔巴尼亚<b>第二大贸易伙伴</b>。</span></div>
+  </div>
+
+  <div class="concl">
+    <div class="ct1">霍查的真正遗产不是那 17.3 万座碉堡，而是<b>"把国家当成个人意志的延伸"</b>——以及用极端自主换来的<b>极端孤立</b>：盟友全无，最后连自己人也保不住。</div>
+    <div class="asof"><b>定版状态</b>　<u>已定版／公开记载</u>：生卒与掌权年限·1967 无神论国·1968 退出华约·1971 建交与联大 2758 号决议·1978-07-07 停援照会与 07-29 公开信·1991 政权终结·2014 入盟·2023 互免签证（以上为公开报道与官方纪念节点）　｜　<u>机构／档案口径</u>：碉堡 173,000 座、5.7 个/km²、日均 23.7 座（实测统计口径，**非**"70 万座"网文说法）·中国派驻专家 6000 余名、援建 140 余项目、对阿援助逾 100 亿元人民币（1978 年中国政府照会及驻阿大使署名文章口径）·1978 年 5 月拒收近 1 亿元项目发票（驻阿大使耿飚回忆）　｜　<u>存在分歧</u>：援助总额双方口径不同（中方 100 亿元+ 涵盖项目/军事物资/无偿/贷款；阿方仅承认贷款协议部分，**两数不可直接相减**）　｜　<u>未定版</u>：巴卢库、谢胡死因（官方"自杀/神经错乱" vs 外界"党内清洗"）　｜　<u>未核</u>：碉堡的精确废弃数量与拆除成本、各类禁令的完整清单</div>
+  </div>
+
+  <div class="foot">
+    <span class="src">@@SRC@@</span>
+    <span class="sign">ERIC<span class="amp">&amp;</span>B166ER</span>
+  </div>
+
+</div></body></html>

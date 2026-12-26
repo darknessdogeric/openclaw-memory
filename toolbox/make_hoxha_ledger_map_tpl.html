@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>霍查的四次横跳 · 盟友信用账本</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#D6D2CC}
+body{width:1080px;height:@@PH@@px;overflow:hidden;position:relative;
+ font-family:"Microsoft YaHei","DengXian","PingFang SC",sans-serif;
+ background:radial-gradient(1100px 850px at 50% 28%,rgba(30,30,38,.1),transparent 62%);}
+.canvas{position:absolute;left:0;top:0;width:1080px;height:@@CH@@px;overflow:hidden;
+ display:flex;flex-direction:column;font-size:14.2px;
+ background:linear-gradient(180deg,#FFFFFF 0%,#F8F7F4 44%,#EFEDE9 100%);
+ box-shadow:0 0 0 1px #C4BEB6;padding:1.4em 2.1em 4.2em;}
+
+.canvas.v9x16{font-size:15.6px}
+.canvas.v9x16 .sec{margin-top:1.05em}
+.canvas.v9x16 .leg .bd{padding:.68em .66em .74em}
+.canvas.v9x16 .leg .li{font-size:.82em;margin-bottom:.36em}
+.canvas.v9x16 .lrow>div{font-size:.82em;padding:.58em .6em}
+.canvas.v9x16 .num3 .n3{padding:.68em .55em}
+.canvas.v9x16 .tip{padding:.6em .74em}
+.canvas.v9x16 .h1{font-size:2.5em}
+
+.kicker{display:flex;align-items:center;gap:.5em;font-size:.76em;letter-spacing:.13em;color:#2B2B36;font-weight:700}
+.kicker .dot{width:.4em;height:.4em;background:#2B2B36;transform:rotate(45deg)}
+.h1{margin-top:.32em;font-size:2.34em;line-height:1.12;color:#191A20;font-weight:700;letter-spacing:.4px}
+.h1 .hl{color:#B03A2E}
+.lede{margin-top:.3em;font-size:1.02em;line-height:1.42;color:#484850;max-width:31em}
+.lede b{color:#B03A2E}
+.rule{height:3px;margin-top:.55em;background:linear-gradient(90deg,#2B2B36 0%,rgba(43,43,54,.16) 46%,rgba(43,43,54,0) 100%)}
+
+.sec{margin-top:.78em;flex:0 0 auto}
+.shead{display:flex;align-items:baseline;gap:.45em;margin-bottom:.46em}
+.shead .no{font-size:.72em;letter-spacing:.16em;color:#B03A2E;font-weight:700}
+.shead .t{font-size:1.26em;font-weight:700;color:#191A20}
+.shead .s{font-size:.8em;color:#86838C;margin-left:.22em}
+
+/* 四段横跳 */
+.legs{display:flex;gap:.36em;flex:0 0 auto}
+.leg{flex:1;border-radius:.48em;overflow:hidden;border:1px solid #D6D2CC;background:#FFF;display:flex;flex-direction:column}
+.leg .hd{padding:.5em .55em .42em;color:#FFF}
+.leg .hd .who{font-size:.95em;font-weight:700;letter-spacing:.02em}
+.leg .hd .yr{font-size:.7em;opacity:.92;margin-top:.14em;letter-spacing:.04em}
+.leg.l1 .hd{background:#5B6B7A}
+.leg.l2 .hd{background:#7A5B3E}
+.leg.l3 .hd{background:#9A3B30}
+.leg.l4 .hd{background:#3E4A3C}
+.leg .bd{padding:.5em .55em .55em;flex:1}
+.leg .tag{font-size:.68em;font-weight:700;letter-spacing:.05em;color:#B03A2E;margin-bottom:.28em}
+.leg.l4 .tag{color:#3E4A3C}
+.leg .li{font-size:.78em;line-height:1.4;color:#4A4A52;margin-bottom:.26em;padding-left:.85em;position:relative}
+.leg .li:last-child{margin-bottom:0}
+.leg .li:before{content:"";position:absolute;left:0;top:.46em;width:.38em;height:.38em;border-radius:50%;background:#B03A2E}
+.leg.l4 .li:before{background:#3E4A3C}
+.leg .li b{color:#191A20}
+.leg .li .hl{color:#B03A2E;font-weight:700}
+.leg .li .fin{color:#86838C;font-style:italic}
+.leg .arrow{align-self:center;flex:0 0 auto;color:#B03A2E;font-size:1.05em;font-weight:700}
+
+/* 数字条 */
+.num3{display:flex;gap:.5em;flex:0 0 auto}
+.num3 .n3{flex:1;background:#FFF;border:1px solid #D6D2CC;border-top:4px solid #B03A2E;border-radius:.48em;padding:.55em .5em;text-align:center}
+.num3 .n3.o{border-top-color:#5B6B7A}
+.num3 .n3.g{border-top-color:#3E4A3C}
+.num3 .n3 .v{font-size:1.82em;font-weight:700;color:#B03A2E;line-height:1.02}
+.num3 .n3.o .v{color:#5B6B7A}
+.num3 .n3.g .v{color:#3E4A3C}
+.num3 .n3 .v small{font-size:.42em;color:#86838C;font-weight:400;margin-left:.14em}
+.num3 .n3 .k{font-size:.75em;color:#4A4A52;margin-top:.22em;line-height:1.3}
+
+/* 账本表 */
+.ledger{border:1px solid #D6D2CC;border-radius:.48em;overflow:hidden;background:#FFF;flex:0 0 auto}
+.lrow{display:grid;grid-template-columns:13% 15% 20% 25% 27%;border-top:1px solid #E8E4DE}
+.lrow:first-child{border-top:none}
+.lrow.hd{background:#F0EDE8}
+.lrow.hd span{font-size:.75em;font-weight:700;color:#2B2B36;padding:.42em .5em}
+.lrow>div{font-size:.78em;line-height:1.36;color:#4A4A52;padding:.42em .5em;border-top:1px solid #EFEBE5}
+.lrow>div:first-child{border-top:none}
+.lrow .k{color:#191A20;font-weight:700}
+.lrow .drop{color:#5B6B7A}
+.lrow .he{color:#B03A2E}
+.lrow b{color:#191A20}
+
+/* 条目 */
+.tips{display:flex;flex-direction:column;gap:.3em;flex:0 0 auto}
+.tip{display:flex;gap:.5em;align-items:flex-start;background:#FFF;border:1px solid #D6D2CC;
+ border-radius:.42em;padding:.5em .68em;font-size:.84em;line-height:1.38;color:#4A4A52}
+.tip .n{flex:0 0 auto;width:1.45em;height:1.45em;border-radius:50%;background:#B03A2E;color:#FFF;
+ font-size:.74em;font-weight:700;display:flex;align-items:center;justify-content:center}
+.tip b{color:#191A20}
+.tip .hl{color:#B03A2E;font-weight:700}
+.tip.t2 .n{background:#5B6B7A}
+.tip.t3 .n{background:#3E4A3C}
+
+/* 结论 */
+.concl{margin-top:.85em;background:#FFF;border:1px solid #D6D2CC;border-top:5px solid #B03A2E;border-radius:.5em;padding:.62em .8em;flex:0 0 auto}
+.ct1{font-size:1.16em;line-height:1.38;color:#191A20;font-weight:700}
+.ct1 b{color:#B03A2E}
+.asof{font-size:.69em;line-height:1.44;color:#86838C;margin-top:.38em;padding-top:.32em;border-top:1px dashed #D6D2CC}
+.asof b{color:#2B2B36}
+.asof u{text-decoration:none;font-weight:700;color:#B03A2E}
+.foot{position:absolute;left:2.1em;right:2.1em;bottom:1.1em;display:flex;gap:1.1em;align-items:flex-end}
+.src{flex:1;font-size:.64em;line-height:1.36;color:#A09DA6}
+.sign{font-family:"Segoe UI",Arial,sans-serif;font-size:.8em;letter-spacing:.14em;color:#2B2B36;font-weight:700;white-space:nowrap}
+.sign .amp{color:#6E6E7E;padding:0 .3em}
+</style></head>
+<body><div class="canvas">
+
+  <div class="kicker"><span class="dot"></span><span>盟友信用账本 · 恩维尔·霍查的四次横跳 · 数据截至 2026-12</span></div>
+  <div class="h1">他换了四个盟友，<span class="hl">欠了四笔账</span></div>
+  <div class="lede">铁托 → 斯大林 → 赫鲁晓夫 → 中国。<b>每一次都是上一家先"抛下"他，每一次他都立刻翻脸</b>，并把"被抛弃"改写成"对方背叛"。</div>
+  <div class="rule"></div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">01</span><span class="t">四次横跳</span><span class="s">谁先走的，他怎么说</span></div>
+    <div class="legs">
+      <div class="leg l1">
+        <div class="hd"><div class="who">南斯拉夫 · 铁托</div><div class="yr">1945—1948</div></div>
+        <div class="bd">
+          <div class="tag">被谁抛下</div>
+          <div class="li">1947 南共清洗阿党"反南派"，<b>霍查本人被点名</b></div>
+          <div class="li">1948 斯大林做工作，要阿"独立自主"、<b>甩开南斯拉夫</b></div>
+          <div class="li">阿方转向苏联，<span class="fin">南共随即谴责霍查搞"独立"</span></div>
+        </div>
+      </div>
+      <div class="leg l2">
+        <div class="hd"><div class="who">苏联 · 斯大林</div><div class="yr">1948—1953</div></div>
+        <div class="bd">
+          <div class="tag">被谁抛下</div>
+          <div class="li">1953 斯大林逝世，<b>继任者要"去斯大林化"</b></div>
+          <div class="li">苏联要与南斯拉夫和解 → <span class="hl">等于要霍查认铁托</span></div>
+          <div class="li">1956 阿劳动党公开批评苏共路线为<b>"修正主义"</b></div>
+        </div>
+      </div>
+      <div class="leg l3">
+        <div class="hd"><div class="who">苏联 · 赫鲁晓夫</div><div class="yr">1959—1961</div></div>
+        <div class="bd">
+          <div class="tag">被谁抛下</div>
+          <div class="li">1960 华约会要求<b>发罗拉港划归苏总司</b>，巴卢库抗议却无人支持</div>
+          <div class="li">苏方最后通牒：站苏方，<b>或交出港口</b>，才恢复援助</div>
+          <div class="li">1961 苏撤走全部专家与舰队，<b>断交</b></div>
+        </div>
+      </div>
+      <div class="leg l4">
+        <div class="hd"><div class="who">中国</div><div class="yr">1960s—1978</div></div>
+        <div class="bd">
+          <div class="tag">被谁抛下</div>
+          <div class="li">1971 中美转机、1972 尼克松访华，<b>阿方强烈不满</b></div>
+          <div class="li">1977 铁托访华，被视为<b>中国"向南靠拢"</b></div>
+          <div class="li">1978 中国停援撤专家 → <b>22 天后</b>阿方公开信骂"大国沙文主义"</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">02</span><span class="t">账目</span><span class="s">谁真的先走，谁先翻脸</span></div>
+    <div class="ledger">
+      <div class="lrow hd"><span>盟友</span><span>谁先断</span><span>导火索</span><span>他的动作</span><span>他公开怎么说</span></div>
+      <div class="lrow">
+        <div class="k">铁托</div>
+        <div class="drop">南共先动手<br>（1947 清党）</div>
+        <div>斯大林要阿方独立</div>
+        <div>转投苏联，反南派遭清洗</div>
+        <div><b>被指"搞独立"</b>、被南共谴责</div>
+      </div>
+      <div class="lrow">
+        <div class="k">斯大林</div>
+        <div class="drop">苏联换路线<br>（1953 赫鲁晓夫）</div>
+        <div>去斯大林化＋与南和解</div>
+        <div>公开批苏共"修正主义"</div>
+        <div><b>斯大林路线被"修正"</b>，阿不接受</div>
+      </div>
+      <div class="lrow">
+        <div class="k">赫鲁晓夫</div>
+        <div class="drop">苏方先撤专家<br>断交（1961）</div>
+        <div>发罗拉港主权</div>
+        <div>倒向中国，成为阵营内"反苏"样板</div>
+        <div><b>苏方"背信弃义"</b>、操纵分裂</div>
+      </div>
+      <!--V9ONLY-->
+      <div class="lrow">
+        <div class="k">中国</div>
+        <div class="drop">中方先停援<br>（1978-07-07）</div>
+        <div>中美缓和＋路线调整</div>
+        <div>22 天后发公开信，断绝往来</div>
+        <div><b>"背信弃义""大国沙文主义"</b></div>
+      </div>
+      <!--/V9ONLY-->
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">03</span><span class="t">投入与回收</span><span class="s">中方口径</span></div>
+    <div class="num3">
+      <div class="n3"><div class="v">6000<small>余名</small></div><div class="k">中国派驻专家</div></div>
+      <div class="n3"><div class="v">140<small>余个</small></div><div class="k">援建项目</div></div>
+      <div class="n3 o"><div class="v">100<small>亿元+</small></div><div class="k">援助总额</div></div>
+    </div>
+    <div class="num3" style="margin-top:.5em">
+      <div class="n3 o"><div class="v">91<small>/142</small></div><div class="k">已建成投产项目</div></div>
+      <div class="n3"><div class="v">22<small>天</small></div><div class="k">停援到公开翻脸</div></div>
+      <div class="n3 g"><div class="v">0</div><div class="k">阿方归还的贷款</div></div>
+    </div>
+    <div class="tip t2" style="margin-top:.55em"><span class="n">!</span><span>中国援建的<b>法乌戴耶水电站</b>曾被阿方称为"毛泽东水电站"，一度承担<b>全国一半以上电力供应</b>；而断援后，中国多年提供的贷款<b>再未偿还</b>（驻阿大使范承祚口述："阿当然不会还，就只能记在账上了"）。</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">04</span><span class="t">四次翻脸，四种话术</span><span class="s">同一个模板</span></div>
+    <div class="tips">
+      <div class="tip"><span class="n">1</span><span><b>把路线分歧说成路线背叛</b> —— 1956 年苏共只是换路线，他定性为"修正主义"；1971 年中美关系缓和，他定性为"放弃意识形态立场"</span></div>
+      <div class="tip t2"><span class="n">2</span><span><b>把"拒绝单方面控制"包装成独立自主</b> —— 发罗拉港、以及后来对中国的"自力更生"，本质是<b>拒绝任何一方要求自己交出主权</b></span></div>
+      <div class="tip t3"><span class="n">3</span><span><b>时间差武器</b> —— 中国停援后 <b>22 天</b>就发公开信，把"我方先做的决定"扭转成"你方先背信"的叙事</span></div>
+      <div class="tip t2"><span class="n">4</span><span><b>永远有新朋友</b> —— 每次翻脸时，下一个靠山已经就位：苏联走了靠中国，中国走了<b>谁也没靠</b>（1968 退出华约，连苏联也断了）</span></div>
+      <div class="tip t3"><span class="n">5</span><span><b>账本从不作废</b> —— 中方停援后阿方不再"抗议"了，但欠款<b>不还、只记账</b>；2016 年前后阿方还公开出售一批当年中国供应、已退役的老式战机</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="shead"><span class="no">05</span><span class="t">结构性的死局</span><span class="s">为什么横跳必然以失败告终</span></div>
+    <div class="tips">
+      <div class="tip t2"><span class="n">→</span><span><b>他每次都在最后一刻烧掉退路</b> —— 1948 烧南、1956 烧斯、1961 烧苏、1978 烧中，<b>但每一次烧的都是上一段关系</b>，从没为下一段留后手</span></div>
+      <div class="tip t2"><span class="n">→</span><span><b>他要的不是盟友，是"唯一正确的路线"</b> —— 所以任何盟友只要路线有变，就自动变成敌人 —— <b>这与"被背叛"是两种不同的诉求</b></span></div>
+      <div class="tip t3"><span class="n">→</span><span><b>代价由小国承担，账单留在大国的账上</b> —— 17.3 万座碉堡、6000 名专家、100 亿元援助、91 座已投产工厂，<b>最后都是阿尔巴尼亚自己的社会成本</b></span></div>
+    </div>
+    <div class="tip t3" style="margin-top:.5em"><span class="n">✓</span><span><b>1985 年霍查去世后，阿尔巴尼亚的对外政策逐步松动</b>，中阿关系才慢慢恢复：1996 年阿总统访华签联合公报 → 2023 年互免签证与旅游合作 → 2025 年奥委会体育合作；贸易额同比<b>增长约两成</b>，中国居<b>第二大贸易伙伴</b>。</span></div>
+  </div>
+
+  <div class="concl">
+    <div class="ct1">霍查的四次横跳不是<b>"背信弃义"</b>，而是<b>一个把国家当成信仰的人，发现盟友总会先变，于是他抢先宣布自己从未被辜负</b>。他的信用不是被赖掉的，<b>是他从未建立过</b>。</div>
+    <div class="asof"><b>定版状态</b>　<u>已定版／公开记载</u>：1947 南共清洗阿党反南派（含霍查）·1948 斯大林做工作使阿脱离南 ·1953 斯大林逝世与赫鲁晓夫去斯大林化 ·1956 阿劳动党公开批评苏共路线为"修正主义" ·1959 赫鲁晓夫访阿与发罗拉港换 12 艘潜艇 ·1960-03 华约会索要发罗拉港、巴卢库抗议 ·1961 苏撤专家断交 ·1968 退出华约 ·1971-11-23 中阿建交与联大 2758 号决议 ·1972 尼克松访华与阿方不满 ·1976 年阿七大起公开攻击中国政策 ·1977 铁托访华 ·1978-07-07 中方照会停援、07-29 阿方公开信 ·1978-09 废除轮船公司协定 ·1996 总统访华 ·2023 互免签证 ·2025 贸易与奥委会合作（以上为公开报道与官方文件节点）　｜　<u>机构／档案口径</u>：中国派驻专家 6000 余名、援建 142 个成套项目、已建成投产 91 个、援助逾 100 亿元人民币（1978 年中国政府照会口径）；发罗拉港 12 艘 613 型潜艇与浮动船坞入驻（苏阿决裂条目）·"阿当然不会还，就只能记在账上了"（驻阿大使范承祚口述）·法乌戴耶水电站称"毛泽东水电站"、一度承担全国一半以上电力（公开资料）　｜　<u>存在分歧</u>：援助总额中方 100 亿元+ 涵盖项目/军事物资/无偿/贷款，阿方仅承认贷款协议部分，**两数不可直接相减**　｜　<u>未定版（我的判断）</u>："史诗级赖账"是**我的定性**，非史家定语；四次横跳的**动机**（路线洁癖 vs 权力算术）无档案定论　｜　<u>未核</u>：1976-09 霍查本人对毛泽东逝世的私下反应（仅见二手转述，未见一手档案）；发罗拉潜艇叛逃的具体人数与后续去向</div>
+  </div>
+
+  <div class="foot">
+    <span class="src">@@SRC@@</span>
+    <span class="sign">ERIC<span class="amp">&amp;</span>B166ER</span>
+  </div>
+
+</div></body></html>
