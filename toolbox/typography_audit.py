@@ -121,8 +121,8 @@ for i in body:
         issues.append(("行高偏紧", i))
     if lum(i["color"]) > MAX_GRAY and i["len"] > 8:
         issues.append(("文字过浅", i))
-    # 孤儿行只对块级多行元素判
-    if i in BLOCK and i["lines"] > 1 and i["len"] < 16:
+    # 孤儿行：只对块级、且该块确有多行时判（行内元素不判，避免误报）
+    if i.get("disp", "").startswith("block") and i["lines"] > 1 and i["len"] < 16 and i["len"] >= 8:
         issues.append(("短行/孤儿行", i))
 
 if not issues:
