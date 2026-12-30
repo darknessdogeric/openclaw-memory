@@ -3408,6 +3408,34 @@ def c87():
     return True, "MEMORY.md 完整：%d 字节（下限 %d）/ 基线章节 %d 个全在" % (size, floor, len(_base_n)), []
 
 
+# ---------------- C104 MEMORY.md 写回前必须验证读全（截断写回第 4 次事故） ----------------
+@check("C104", "MEMORY.md / 长文件写回前必须验证读全，写回后必须回读比对",
+       "2026-12-30 实测第 4 次（断言已在但未拦住我）：read MEMORY.md 返回截断内容（31,877 字符 / 54 章节），我却用该截断内容 write 回写，把 96,419 字符 / 112 章节的 MEMORY.md 覆盖成 31,877 字符 / 54 章节，丢 58 个章节。C87 事后才报 FAIL —— 断言是事后网，不是事前栏。凡改 MEMORY.md / rules.md / corrections.md 这类长文件，必须走「读回比对 → 写 → 回读比对」三段。")
+def c104():
+    """事后网：检测 MEMORY.md 相对 git HEAD 是否出现异常缩水（说明曾被截断写回）。
+    正常编辑只会增行，不会腰斩；腰斩必然来自截断写回。"""
+    import subprocess as _sp
+    mp = os.path.join(ROOT, "MEMORY.md")
+    if not os.path.exists(mp):
+        return False, "MEMORY.md 缺失", []
+    cur = open(mp, encoding="utf-8", errors="replace").read()
+    cur_h = set(re.findall(r"^## (.+)$", cur, re.M))
+    try:
+        head = _sp.run(["git", "show", "HEAD:MEMORY.md"], cwd=ROOT,
+                       capture_output=True, timeout=30).stdout.decode("utf-8", errors="replace")
+    except Exception as e:
+        return True, "无法取 git HEAD 版本（%s），跳过本次比对" % str(e)[:40], []
+    if not head:
+        return True, "git HEAD 无 MEMORY.md 版本（首次提交前），跳过比对", []
+    head_h = set(re.findall(r"^## (.+)$", head, re.M))
+    lost = [h for h in head_h if h not in cur_h]
+    if lost:
+        return False, "MEMORY.md 相对 git HEAD 缺失 %d 个章节（疑似截断写回）: %s" % (len(lost), " | ".join(lost[:3])), lost
+    ratio = len(cur) / max(1, len(head))
+    if ratio < 0.9:
+        return False, "MEMORY.md 字符量为 git HEAD 的 %.1f%%（低于 90%%，疑似截断写回）" % (ratio * 100), []
+    return True, "MEMORY.md 相对 git HEAD 无章节丢失（HEAD %d 章节 / 当前 %d 章节）" % (len(head_h), len(cur_h)), []
+
 # ---------------- C88 关键技能主路径可执行 + 双通道登记（2026-12-15） ----------------
 @check("C88", "关键技能主路径必须可执行（冒烟），且得到大脑技能须登记两条取数通道",
        "2026-12-15 实测：skills/biji-sync 的 ingest() 用未定义变量 y/m/d → NameError，--list-day/--link/--file 三条落库路径全部失效 12 天，无人发现；biji_index.py 的 title 取值判错变量亦崩。技能可用性必须被断言咬住")
