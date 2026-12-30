@@ -1464,7 +1464,7 @@ venv 内 playwright **1.58** + 复用本机已有 Chromium（ms-playwright chrom
 **置信度六维 18 分制**：S1 来源可溯源（0 无URL/1 二手/2 一手官网URL/3 一手URL+原文存档在盘）｜S2 定版状态（0 未标/1 未核/2 已回原文核对/3 官方定版或人工复核转录）｜S3 口径明确度｜S4 时效（as-of 距今）｜S5 抽取风险（0 机器未复核→3 原文直引）｜S6 覆盖完整度。**A 可直接引用（>=15 且无 0 分项）／B 需带注引用（10-14 或含 1 个 0 分项）／C 仅作背景（<10 或含 >=2 个 0 分项）**。
 **引用纪律**：引用即带标（来源URL/数据年/口径/置信档）；推算值必标「推算」；四套口径（星级登记/限额以上法人财务/增加值与社零/名录供给）**不得合并**；缺项不填补；「未查到」须附检索路径与失败原因。
 **体检结论（2026-12-26）**：A 档 4 件（全国星级序列 17 分／四川星级名录 18／四川住宿餐饮口径 17／分地区限上住宿业 17）、B 档 1 件（政策清单 11）、C 档 0。报告：`D:\产业发展部\项目\2027酒店行业全景分析预测\采集\00_数据置信度体检报告_v1.0.md`。
-**工具矩阵**：`python toolbox/net_route.py <目标类型>`（static_html/js_rendered/api_json/image_table/list_pagination/bulk_wide/need_login/paid_licensed/local_kb）输出首选→退路链路与口径纪律；`--selfcheck` 输出本机可用性。技能 `skills/net-acquisition/SKILL.md` 与 `skills/data-confidence/SKILL.md`。
+**工具矩阵**：`python toolbox/net_route.py <目标类型>`（static_html/js_rendered/api_json/image_table/list_pagination/bulk_wide/need_login/paid_licensed/local_kb）输出首选→退路链路与口径纪律；`--selfcheck` 输出本机可用性。★2026-12-31 核：这两个**技能目录并不存在**——实际产出为 `toolbox/net_route.py`（联网取数路由器）与《00_数据置信度体检报告_v1.0.md》；**技能化尚未完成，记为待补**。
 
 ## ★ 数据源：上市酒店集团经营指标 2025（付费数据的合法替代）
 
