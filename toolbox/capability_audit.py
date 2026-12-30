@@ -71,8 +71,9 @@ for d in dirs:
         for k in ("source_repo", "source_path", "license", "installed_at"):
             if not j.get(k):
                 add("来源标注缺字段", "%s 缺 %s" % (d, k))
-        if not os.path.exists(os.path.join(SKILLS, d, "LICENSE.txt")):
-            add("许可文件缺失", "%s 无 LICENSE.txt（Apache-2.0 需随附）" % d)
+        lic_paths = [os.path.join(SKILLS, d, n) for n in ("LICENSE.txt", "LICENSE", "LICENSE.md")]
+        if not any(os.path.exists(p) for p in lic_paths):
+            add("许可文件缺失", "%s 无 LICENSE（Apache-2.0/MIT 需随附）" % d)
 report["external_skills"] = len(ext)
 report["external_sources"] = sorted({j.get("source_repo", "?") for j in ext})
 

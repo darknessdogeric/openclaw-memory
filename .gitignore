@@ -151,3 +151,20 @@ output/graphify_anyi/*.json
 .0_*.md
 output/graphify_anyi/ahl/
 output/graphify_anyi/_v62_chapters.md
+
+# ── 2026-12-25 追加：数字中台取数凭据（令牌/会话/抓包原件）永不入库 ──
+# 判定依据：凭据类文件即使当前已失效也不该进版本库；活令牌只存仓库外临时目录
+toolbox/_wip/anyee/session_token.txt
+toolbox/_wip/anyee/session_info.json
+toolbox/_wip/anyee/jwts_out.txt
+toolbox/_wip/anyee/*.network-request
+toolbox/_wip/anyee/*.network-response
+
+# PaperBanana trial clone (venv + local config with key; re-downloadable)
+tools/PaperBanana/
+
+# 2026-12-31 加固：一律不入库（曾误 add 带入数千 Chrome profile 文件）
+toolbox/_wip/
+toolbox/_archive/
+**/chrome_profile/
+**/Profile */
