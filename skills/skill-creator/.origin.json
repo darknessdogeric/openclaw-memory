@@ -1,0 +1,8 @@
+{
+ "source_repo": "https://github.com/anthropics/skills",
+ "source_path": "skills/skill-creator",
+ "license": "Apache-2.0",
+ "installed_at": "2026-12-30",
+ "adapted": true,
+ "note": "上游原文未改，仅在 SKILL.md 末尾追加 B166ER 适配说明"
+}
