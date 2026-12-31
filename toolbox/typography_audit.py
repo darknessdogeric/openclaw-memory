@@ -58,7 +58,8 @@ JS = r"""
       lh: Math.round((lh / parseFloat(cs.fontSize)) * 100) / 100,
       color: cs.color,
       lines: lines,
-      h: Math.round(r.height), w: Math.round(r.width)
+      h: Math.round(r.height), w: Math.round(r.width),
+      maxline: Math.max.apply(null, (r.innerText || '').split(String.fromCharCode(10)).map(s => s.length))
     });
   }
   return out;
@@ -121,8 +122,8 @@ for i in body:
         issues.append(("行高偏紧", i))
     if lum(i["color"]) > MAX_GRAY and i["len"] > 8:
         issues.append(("文字过浅", i))
-    # 孤儿行：只对块级、且该块确有多行时判（行内元素不判，避免误报）
-    if i.get("disp", "").startswith("block") and i["lines"] > 1 and i["len"] < 16 and i["len"] >= 8:
+    # 孤儿行：只对「被折行的段落」判 —— 若块内最长行本身就短，那是元信息块（署名/日期/标签），短是惯例，不判
+    if i.get("disp", "").startswith("block") and i["lines"] > 1 and i["len"] < 16 and i["len"] >= 8 and i.get("maxline", 0) >= 16:
         issues.append(("短行/孤儿行", i))
 
 if not issues:

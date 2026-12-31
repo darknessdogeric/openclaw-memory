@@ -83,8 +83,8 @@ html = """<!DOCTYPE html>
   .big { left:58px; bottom:206px; font-size:106px; font-weight:800; letter-spacing:9px; line-height:1; }
   .big span { color:#c8621c; }
   .sub { left:62px; bottom:150px; font-size:22px; font-weight:600; color:#4b5057; letter-spacing:1px; }
-  .quote { left:62px; bottom:86px; font-size:19px; font-weight:600; color:#8a8f96; letter-spacing:.5px; }
-  .sign { right:58px; bottom:88px; font-size:15px; font-weight:800; color:#a9a49a; letter-spacing:1px; text-align:right; line-height:1.6; }
+  .quote { left:62px; bottom:86px; font-size:19px; font-weight:600; color:#6b7078; letter-spacing:.5px; line-height:1.34; }
+  .sign { right:58px; bottom:88px; font-size:15px; font-weight:800; color:#7b818a; letter-spacing:1px; text-align:right; line-height:1.6; }
   .mark { left:62px; top:104px; font-size:17px; font-weight:800; color:#c8621c; letter-spacing:8px; }
 </style>
 </head>
