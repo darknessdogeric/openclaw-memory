@@ -55,6 +55,28 @@ for it in items:
     if it["x0"] < margin - 6 or it["x1"] > 1080 - margin + 6 or it["y0"] < 0 or it["y1"] > 1920:
         bad_bounds.append(it)
 
+# ---- 面板越界：文字必须留在**自己那个面板**里（2027-01-01 加：只查画布查不出这个）
+PANEL_RE = re.compile(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"[^>]*fill="#fbf9f4"')
+panels = []
+for m in PANEL_RE.finditer(t):
+    px_, py_, pw_, ph_ = (float(m.group(i)) for i in (1, 2, 3, 4))
+    panels.append((px_, py_, px_ + pw_, py_ + ph_))
+
+bad_panel = []
+for it in items:
+    cy = (it["y0"] + it["y1"]) / 2.0
+    cx = (it["x0"] + it["x1"]) / 2.0
+    owner = None
+    for (a, b, c, d) in panels:
+        if a <= cx <= c and b <= cy <= d:
+            owner = (a, b, c, d)
+            break
+    if owner is None:
+        continue
+    a, b, c, d = owner
+    if it["x0"] < a + 2 or it["x1"] > c - 2 or it["y0"] < b + 1 or it["y1"] > d - 1:
+        bad_panel.append((it, owner))
+
 bad_overlap = []
 for i in range(len(items)):
     for j in range(i + 1, len(items)):
@@ -68,10 +90,14 @@ print("TEXT_BLOCKS", len(items))
 print("OUT_OF_CANVAS", len(bad_bounds))
 for it in bad_bounds[:10]:
     print("   ", it["t"][:28], round(it["x0"]), round(it["x1"]), round(it["y0"]), round(it["y1"]))
+print("OUT_OF_PANEL", len(bad_panel))
+for it, own in bad_panel[:12]:
+    print("    TEXT=%r  panel=[%.0f..%.0f x %.0f..%.0f]  text=[%.0f..%.0f x %.0f..%.0f]"
+          % (it["t"][:26], own[0], own[2], own[1], own[3], it["x0"], it["x1"], it["y0"], it["y1"]))
 print("OVERLAPPING_PAIRS", len(bad_overlap))
 for a, b, ox, oy in bad_overlap[:14]:
     print("    A=%r  B=%r  overlap %sx%s" % (a["t"][:24], b["t"][:24], ox, oy))
 
-if bad_bounds or bad_overlap:
+if bad_bounds or bad_overlap or bad_panel:
     sys.exit(2)
 print("TEXT-LAYOUT PASS")
