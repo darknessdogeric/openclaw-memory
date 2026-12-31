@@ -147,6 +147,46 @@ def dom_check(path):
     return 2 if bad else 0
 
 
+# ---- 元素越界：SVG 元素（不只文字）跑出画布 = 属性写错（2027-01-31 补）
+#   真实事故：circle 属性写成 cx="%.1f" y="%.1f"（漏了 c），三个橙点被甩到 y=-4，
+#   画面顶部出现 4x4px 黑斑，poster_check 报「疑似出血」——文字检查查不出来。
+def element_bounds_check(path):
+    import re as _re
+    src = io.open(path, encoding="utf-8").read()
+    bad = []
+    for m in _re.finditer(r'<(circle|rect|ellipse|line)([^>]*)>', src):
+        tag, attrs = m.group(1), m.group(2)
+        def g(name):
+            mm = _re.search(name + r'="(-?[\d.]+)"', attrs)
+            return float(mm.group(1)) if mm else None
+        if tag == "circle":
+            cx, cy, r = g("cx"), g("cy"), g("r")
+            if cx is None or cy is None:
+                continue
+            if cy - (r or 0) < -0.5 or cy + (r or 0) > 1920.5 or cx - (r or 0) < -0.5 or cx + (r or 0) > 1080.5:
+                bad.append((tag, attrs[:80]))
+        elif tag == "rect":
+            x, y, w, h = g("x"), g("y"), g("width"), g("height")
+            if None in (x, y, w, h):
+                continue
+            if y < -0.5 or y + h > 1920.5 or x < -0.5 or x + w > 1080.5:
+                # 全幅背景矩形（铺满画布）不算越界
+                if not (x <= 0.5 and y <= 0.5 and w >= 1079 and h >= 1919):
+                    bad.append((tag, attrs[:80]))
+        elif tag == "ellipse":
+            cx, cy = g("cx"), g("cy")
+            if cx is None or cy is None:
+                continue
+            if cy < -0.5 or cy > 1920.5 or cx < -0.5 or cx > 1080.5:
+                bad.append((tag, attrs[:80]))
+    print("OUT_OF_CANVAS_ELEMENTS", len(bad))
+    for tag, attrs in bad[:10]:
+        print("    %s %s" % (tag, attrs))
+    return 2 if bad else 0
+
+if "--elements" in sys.argv:
+    sys.exit(element_bounds_check(path))
+
 if "--dom" in sys.argv:
     sys.exit(dom_check(path))
 
