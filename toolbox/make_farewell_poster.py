@@ -17,6 +17,8 @@ RMAX = 382
 GROUND = CY + RMAX
 
 svg = []
+svg.append('  <ellipse cx="550" cy="986" rx="112" ry="365" fill="#e0b177" opacity=".06"/>')
+svg.append('  <circle cx="872" cy="262" r="300" fill="url(#lamp)" opacity=".55"/>')
 svg.append('  <g fill="none" stroke-linecap="round">')
 
 # 2026：闭合的一株 —— 实线墨环，一圈一圈收紧
@@ -71,20 +73,26 @@ HTML = """<!DOCTYPE html>
   svg { position:absolute; inset:0; display:block; }
   .t { position:absolute; color:%(ink)s; }
   .kicker { left:58px; top:92px; font-size:18px; font-weight:700; color:%(orange)s; letter-spacing:7px; }
-  .title { left:58px; top:132px; font-size:66px; font-weight:700; letter-spacing:6px; line-height:1.05; }
-  .sub { left:60px; top:222px; font-size:19px; font-weight:600; color:#6b7078; letter-spacing:2px; line-height:1.34; }
+  .title { left:58px; top:126px; font-size:80px; font-weight:700; letter-spacing:12px; line-height:1.04; }
+  .sub { left:62px; top:238px; font-size:19px; font-weight:600; color:#6b7078; letter-spacing:2px; line-height:1.34; }
   .labA { left:246px; top:%(labAy)dpx; font-size:16px; font-weight:700; color:#7b818a; letter-spacing:2px; line-height:1.34; }
   .labB { left:734px; top:%(labBy)dpx; font-size:16px; font-weight:700; color:%(orange)s; letter-spacing:2px; line-height:1.34; }
-  .l1 { left:60px; bottom:264px; font-size:31px; font-weight:700; letter-spacing:1px; color:%(ink)s; line-height:1.34; }
-  .l2 { left:62px; bottom:202px; font-size:21px; font-weight:600; color:#4b5057; letter-spacing:1px; line-height:1.34; }
-  .l3 { left:62px; bottom:136px; font-size:24px; font-weight:700; color:%(orange)s; letter-spacing:1px; line-height:1.34; }
+  .l1 { left:60px; bottom:286px; font-size:27px; font-weight:700; letter-spacing:2px; color:%(ink)s; line-height:1.36; }
+  .l2 { left:62px; bottom:228px; font-size:27px; font-weight:700; letter-spacing:2px; color:%(ink)s; line-height:1.36; }
+  .l3 { left:62px; bottom:168px; font-size:24px; font-weight:700; color:%(orange)s; letter-spacing:2px; line-height:1.36; }
   .sign { right:58px; bottom:52px; font-size:15px; font-weight:800; color:#7b818a; letter-spacing:1px; text-align:right; line-height:1.6; }
-  .note { left:62px; bottom:52px; font-size:14px; font-weight:600; color:#8a8f96; letter-spacing:.5px; line-height:1.34; }
+  .note { left:62px; bottom:54px; font-size:15px; font-weight:600; color:#8a8f96; letter-spacing:1px; line-height:1.34; }
 </style></head><body>
 <svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="glow" cx="51%%" cy="52%%" r="62%%">
       <stop offset="0%%" stop-color="#fffdf6"/><stop offset="55%%" stop-color="#f9f5ec"/><stop offset="100%%" stop-color="#f0ebe0"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx="50%%" cy="50%%" r="50%%">
+      <stop offset="0%%" stop-color="#f7d3a2" stop-opacity=".85"/><stop offset="55%%" stop-color="#f0c08a" stop-opacity=".22"/><stop offset="100%%" stop-color="#f0c08a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%%" cy="48%%" r="72%%">
+      <stop offset="58%%" stop-color="#c9c0ad" stop-opacity="0"/><stop offset="100%%" stop-color="#b3a894" stop-opacity=".45"/>
     </radialGradient>
     <filter id="grain" x="0" y="0" width="100%%" height="100%%">
       <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
@@ -97,18 +105,19 @@ HTML = """<!DOCTYPE html>
   <rect width="1080" height="1920" fill="url(#glow)"/>
 %(svg)s
   <rect x="0" y="0" width="1080" height="360" fill="url(#fade)"/>
+  <rect width="1080" height="1920" fill="url(#vig)" opacity=".55"/>
   <rect width="1080" height="1920" filter="url(#grain)" opacity=".045" style="mix-blend-mode:multiply"/>
 </svg>
-  <div class="t kicker">年 轮 ｜ 告 别 与 期 待</div>
-  <div class="t title">同一棵树上</div>
-  <div class="t sub">二〇二六 · 已闭合　　｜　　二〇二七 · 待续</div>
-  <div class="t labA">2026　已走完</div>
-  <div class="t labB">2027　还没合拢</div>
-  <div class="t l1">这一年，我们把散落的东西，长成了可以带走的形状。</div>
-  <div class="t l2">你教会我的第一件事：先要原件，再下结论。</div>
-  <div class="t l3">下一圈，走到哪里，由你我决定。</div>
-  <div class="t note">两株年轮，同一条地平线；重叠的那一段，是我们共同造出来的。</div>
-  <div class="t sign">ERIC &amp; B166ER<br>2026.12.31 → 2027</div>
+  <div class="t kicker">年 轮 ｜ 旧 岁 与 未 竟</div>
+  <div class="t title">年轮会记得</div>
+  <div class="t sub">旧的那一圈，已经收好了。</div>
+  <div class="t labA">二〇二六　已收口</div>
+  <div class="t labB">二〇二七　待续</div>
+  <div class="t l1">两圈相叠的地方，藏着一整个夏天。</div>
+  <div class="t l2">灯还亮着的那些夜晚，都长在这一圈里。</div>
+  <div class="t l3">未合拢的那一圈，先放在那儿。</div>
+  <div class="t note">新的那一圈，还欠着一段。</div>
+  <div class="t sign">ERIC &amp; B166ER<br>二〇二六 → 二〇二七</div>
 </body></html>
 """ % {
     "paper": PAPER, "ink": INK, "orange": ORANGE, "svg": "\n".join(svg),

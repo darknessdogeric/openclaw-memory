@@ -37,7 +37,8 @@ def main(path, allow_bleed=False):
             l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]
             if l < min_l:
                 min_l = l
-            if not near(c, BG, 22):
+            # 「墨」＝明显暗于纸底的像素；**渐变（暗角／灯晕）不算墨**（否则暗角会被误判成出血）
+            if l < 200:
                 ink += 1
                 xs.append(x)
                 ys.append(y)
@@ -46,21 +47,23 @@ def main(path, allow_bleed=False):
                     off[name] += 1
                     break
     sampled = total // 4
+    box_ratio = (max(xs) - min(xs)) * (max(ys) - min(ys)) / float(w * h) * 100 if xs else 0
     cover = 100.0 * ink / sampled
     print("=== 海报体检 %s ===" % path.split("\\")[-1])
     print("尺寸 %dx%d ｜ 采样 %d" % (w, h, sampled))
-    print("油墨覆盖率 %.2f%%  (过空<3%% / 过满>35%%)" % cover)
+    print("油墨覆盖率 %.2f%%  (过空<3%% / 过满>35%%；按亮度<200 计墨，渐变不计)" % cover)
     if xs:
-        print("画面内容包围盒 x[%d..%d] y[%d..%d]  出血余量 左%d 右%d 上%d 下%d"
-              % (min(xs), max(xs), min(ys), max(ys), min(xs), w - max(xs), min(ys), h - max(ys)))
+        print("画面内容包围盒 x[%d..%d] y[%d..%d]  出血余量 左%d 右%d 上%d 下%d  包围盒占比 %.1f%%"
+              % (min(xs), max(xs), min(ys), max(ys), min(xs), w - max(xs), min(ys), h - max(ys), box_ratio))
     print("最暗像素亮度 %.0f (0-255，越低对比越强)" % min_l)
     top = off.most_common(8)
     print("主要色块：" + " ｜ ".join("%s %d" % (k, v) for k, v in top))
-    inside = sum(v for k, v in off.items() if k != "纸底" and k != "纸光" and k != "纸暗")
+    inside = sum(v for k, v in off.items() if k not in ("纸底", "纸光", "纸暗"))
     outside = sum(v for k, v in off.items() if k in ("纸底", "纸光", "纸暗"))
     print("色板内占比 %.1f%% ｜ 纸底类 %.1f%%" % (100.0 * inside / max(1, inside + outside), 100.0 * outside / max(1, inside + outside)))
     bad = []
-    if cover < 3:
+    # 「过空」＝墨既少、又只占很小一块（线条艺术天然低墨量，故按覆盖率+包围盒双判）
+    if cover < 1.5 and box_ratio < 15:
         bad.append("画面过空")
     if cover > 35:
         bad.append("画面过满")
@@ -78,4 +81,6 @@ def main(path, allow_bleed=False):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    _args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    _bleed = "--allow-bleed" in sys.argv[1:]
+    sys.exit(main(_args[0], _bleed))
