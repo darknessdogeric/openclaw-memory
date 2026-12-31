@@ -2760,7 +2760,9 @@ def c75():
     mp = os.path.join(ROOT, "MEMORY.md")
     if not os.path.exists(mp):
         return False, "MEMORY.md 缺失", []
-    txt = open(mp, encoding="utf-8", errors="replace").read()
+    # ★ 2026-12-31 修：同 C87，BOM 会吃掉首行标题（当前状态指针在文件顶部，
+    #   带 BOM 时正则 "## ★ 当前状态指针（as-of ...）" 匹配不到 → 误报「缺区块」）。
+    txt = open(mp, encoding="utf-8-sig", errors="replace").read()
     m = re.search(r"## ★ 当前状态指针（as-of (\d{4}-\d{2}-\d{2})）", txt)
     if not m:
         return False, "MEMORY.md 顶部缺「当前状态指针」区块", []
@@ -3383,7 +3385,10 @@ def c87():
     mp = os.path.join(ROOT, "MEMORY.md")
     if not os.path.exists(mp):
         return False, "MEMORY.md 缺失", []
-    cur = open(mp, encoding="utf-8", errors="replace").read()
+    # ★ 2026-12-31 修：MEMORY.md 被写入时若带 UTF-8 BOM，首行标题会带 \ufeff，
+    #   正则 ^## 匹配不到 → C87 误报「缺失章节」（实际章节在，只是隐身）。
+    #   症状：cur 章节数 = 基线章节数 - 1，且缺的那个恰好是文件第一个 ## 标题。
+    cur = open(mp, encoding="utf-8-sig", errors="replace").read()
     size = os.path.getsize(mp)
     heads = set(re.findall(r"^## (.+)$", cur, re.M))
     # ★ 2026-12-15 修：章节标题里含「（as-of YYYY-MM-DD）」的会被日常刷新改掉，
@@ -3409,6 +3414,19 @@ def c87():
 
 
 # ---------------- C104 MEMORY.md 写回前必须验证读全（截断写回第 4 次事故） ----------------
+@check("C105", "MEMORY.md 不得含 UTF-8 BOM（BOM 会让首行标题对 ^## 隐身）",
+       "2026-12-31 实测：我改 MEMORY.md 指针时用带 BOM 的编码写回，首行「## ★ 会话路由表」前多了 3 字节 BOM → C87 误报「缺失章节」、C75 误报「缺现状指针区块」，两人为故障；去掉 BOM 后 C87/C75 立即转绿。写回长文件一律用 utf-8 无 BOM。")
+def c105():
+    mp = os.path.join(ROOT, "MEMORY.md")
+    if not os.path.exists(mp):
+        return False, "MEMORY.md 缺失", []
+    with open(mp, "rb") as f:
+        head = f.read(3)
+    if head == b"\xef\xbb\xbf":
+        return False, "MEMORY.md 头部含 UTF-8 BOM（3 字节）——首行标题对 ^## 正则隐身，触发 C87/C75 误报", []
+    return True, "MEMORY.md 无 BOM（首 3 字节 %s）" % head.hex(), []
+
+
 @check("C104", "MEMORY.md / 长文件写回前必须验证读全，写回后必须回读比对",
        "2026-12-30 实测第 4 次（断言已在但未拦住我）：read MEMORY.md 返回截断内容（31,877 字符 / 54 章节），我却用该截断内容 write 回写，把 96,419 字符 / 112 章节的 MEMORY.md 覆盖成 31,877 字符 / 54 章节，丢 58 个章节。C87 事后才报 FAIL —— 断言是事后网，不是事前栏。凡改 MEMORY.md / rules.md / corrections.md 这类长文件，必须走「读回比对 → 写 → 回读比对」三段。")
 def c104():
