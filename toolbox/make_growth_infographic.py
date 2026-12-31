@@ -54,6 +54,12 @@ READINESS = [("分析层", 100), ("机制层", 100), ("推导层", 95),
 GAPS = [("数据层", 70), ("覆盖层", 55), ("缺口层", 25)]
 TURNS = [("二月", 25, "起步"), ("十月", 84, "提速"), ("十二月", 247, "峰值")]
 
+# 每月新增／删除行（git numstat 实测；单位：万行）
+ADDS_W = [0.0, 19.4, 73.0, 41.5, 3.5, 118.5, 27.2, 0.0, 0.0, 4.1, 190.4, 120.8]
+DELS_W = [0.0, 0.0, 15.1, 11.9, 1.3, 0.0, 20.2, 1.6, 0.0, 2.2, 1.9, 71.6]
+ADD_TOTAL_W, DEL_TOTAL_W = 598.3, 126.0
+PEAKS = [(5, "六月", 118), (10, "十一月", 190), (11, "十二月", 121)]
+
 TYPE_STYLE = {
     "feat": (ORANGE, 0.95), "fix": (INK, 0.82), "docs": (INK, 0.52),
     "chore": (INK, 0.30), "other": (GREY, 0.26),
@@ -177,28 +183,34 @@ svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="700" fill="%s"
 svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="600" fill="%s">每条提交都带类型</text>'
            % (px3 + 26, py3 + 132, GREY))
 
-# ================================================================ P4 累计投入
+# ================================================================ P4 每月改动行数
 px4, py4, pw4, ph4 = M, 862, 470, 260
-svg += panel(px4, py4, pw4, ph4, "累计投入", "次")
+svg += panel(px4, py4, pw4, ph4, "每月改动行数", "万行 · 新增")
+svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="600" fill="%s">全年新增 %s 万 · 删除 %s 万</text>'
+           % (px4 + 24, py4 + 68, GREY, "598.3", "126.0"))
 base4 = py4 + ph4 - 44
-top4 = py4 + 76
+top4 = py4 + 92
 apx4, apw4 = px4 + 26, pw4 - 52
 pts4 = []
-for i, v in enumerate(CUM):
+for i, v in enumerate(ADDS_W):
     x = apx4 + apw4 * i / 11.0
-    y = base4 - (base4 - top4) * v / CUM[-1]
+    y = base4 - (base4 - top4) * v / max(ADDS_W)
     pts4.append((x, y))
 _d4 = "M %.1f %.1f " % pts4[0] + " ".join("L %.1f %.1f" % q for q in pts4)
-_area4 = _d4 + " L %.1f %.1f Z" % (pts4[-1][0], base4)
-svg.append('  <path d="%s" fill="%s" opacity=".14"/>' % (_area4, INK))
-svg.append('  <path d="%s" fill="none" stroke="%s" stroke-width="2.2" opacity=".85"/>' % (_d4, INK))
+svg.append('  <path d="%s L %.1f %.1f Z" fill="%s" opacity=".15"/>'
+           % (_d4, pts4[-1][0], base4, INK))
+svg.append('  <path d="%s" fill="none" stroke="%s" stroke-width="2.2" opacity=".88"/>' % (_d4, INK))
 for i in (0, 3, 6, 9, 11):
     x, y = pts4[i]
-    svg.append('  <circle cx="%.1f" cy="%.1f" r="3.6" fill="%s" opacity=".%0.f"/>' % (x, y, ORANGE if i == 11 else INK, 95 if i == 11 else 70))
+    svg.append('  <circle cx="%.1f" cy="%.1f" r="3.4" fill="%s" opacity=".%0.f"/>' % (x, y, ORANGE if i == 11 else INK, 95 if i == 11 else 60))
     svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="600" fill="%s" text-anchor="middle">%d</text>'
                % (x, base4 + 26, GREY, i + 1))
-svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="700" fill="%s" text-anchor="end">%d</text>'
-           % (apx4 + apw4, pts4[-1][1] - 12, INK, CUM[-1]))
+for i, mon, val in PEAKS:
+    x, y = pts4[i]
+    svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="700" fill="%s" text-anchor="middle">%d</text>'
+               % (x, y - 12, ORANGE, val))
+svg.append('  <text x="%.1f" y="%.1f" font-size="19" font-weight="700" fill="%s" text-anchor="middle">三月 %d</text>'
+           % (pts4[2][0], pts4[2][1] - 12, INK, 73))
 
 # ================================================================ P5 资产沉淀
 px5, py5, pw5, ph5 = M + 470 + 14, 862, W - 2 * M - 470 - 14, 260
@@ -312,7 +324,7 @@ TEMPLATE = """<!DOCTYPE html>
   <div class="t kicker">二 〇 二 六 年 终 盘 点</div>
   <div class="t title">再见 2026，你好 2027</div>
   <div class="t sub">这一年，我长成了什么样</div>
-  <div class="t note">口径：git 实测 ＋ 现场复算 ＋ 知识库注册表；as-of 2026-12-31</div>
+  <div class="t note">口径：git 实测（含生成件）＋ 现场复算 ＋ 注册表｜as-of 2026-12-31</div>
   <div class="t sign">ERIC &amp; B166ER<br>二〇二六 → 二〇二七</div>
 </body></html>
 """

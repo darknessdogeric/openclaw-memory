@@ -101,3 +101,52 @@ for a, b, ox, oy in bad_overlap[:14]:
 if bad_bounds or bad_overlap or bad_panel:
     sys.exit(2)
 print("TEXT-LAYOUT PASS")
+
+# ---- DOM 实测模式（--dom）：浏览器真实包围盒，覆盖 HTML div ＋ SVG text
+def dom_check(path):
+    """元素级真值：所有含直接文本的叶子元素取真实 boundingClientRect 两两求交。
+    上面的估算法只覆盖 SVG <text>，会漏掉 HTML 定位的 div；本模式不会。"""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as e:
+        print("DOM_CHECK SKIPPED (no playwright):", e)
+        return 0
+    import pathlib
+    JS = """() => {
+      const out = [];
+      document.querySelectorAll('body *').forEach(e => {
+        const direct = Array.from(e.childNodes)
+          .some(n => n.nodeType === 3 && n.textContent.trim().length > 0);
+        if (!direct) return;
+        const r = e.getBoundingClientRect();
+        if (r.width < 1 || r.height < 1) return;
+        out.push({t: e.textContent.trim().slice(0, 30),
+                  x0: r.left, y0: r.top, x1: r.right, y1: r.bottom});
+      });
+      return out;
+    }"""
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        pg = br.new_page(viewport={"width": 1080, "height": 1920})
+        pg.goto(pathlib.Path(path).resolve().as_uri())
+        pg.wait_for_timeout(500)
+        boxes = pg.evaluate(JS)
+        br.close()
+    bad = []
+    for i in range(len(boxes)):
+        for j in range(i + 1, len(boxes)):
+            a, b = boxes[i], boxes[j]
+            ox = min(a["x1"], b["x1"]) - max(a["x0"], b["x0"])
+            oy = min(a["y1"], b["y1"]) - max(a["y0"], b["y0"])
+            if ox > 1.0 and oy > 1.0:
+                bad.append((a, b, round(ox, 1), round(oy, 1)))
+    print("DOM_TEXT_ELEMENTS", len(boxes))
+    print("DOM_OVERLAPPING_PAIRS", len(bad))
+    for a, b, ox, oy in bad[:14]:
+        print("    A=%r B=%r overlap %sx%s" % (a["t"][:26], b["t"][:26], ox, oy))
+    return 2 if bad else 0
+
+
+if "--dom" in sys.argv:
+    sys.exit(dom_check(path))
+
