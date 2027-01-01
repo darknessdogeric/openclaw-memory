@@ -121,6 +121,7 @@ def dom_check(path):
         const r = e.getBoundingClientRect();
         if (r.width < 1 || r.height < 1) return;
         out.push({t: e.textContent.trim().slice(0, 30),
+                  cls: (typeof e.className === 'string' ? e.className : ''),
                   x0: r.left, y0: r.top, x1: r.right, y1: r.bottom});
       });
       return out;
@@ -138,6 +139,9 @@ def dom_check(path):
             a, b = boxes[i], boxes[j]
             ox = min(a["x1"], b["x1"]) - max(a["x0"], b["x0"])
             oy = min(a["y1"], b["y1"]) - max(a["y0"], b["y0"])
+            # 故意错位的投影（同名文本 ＋ 其中一个是 .shadow）不算重叠
+            if a["t"] == b["t"] and ("shadow" in a.get("cls", "") or "shadow" in b.get("cls", "")):
+                continue
             if ox > 1.0 and oy > 1.0:
                 bad.append((a, b, round(ox, 1), round(oy, 1)))
     print("DOM_TEXT_ELEMENTS", len(boxes))
