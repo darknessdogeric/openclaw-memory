@@ -108,8 +108,8 @@ for i in range(96):
                % (x, y, w, h, col, op, rot, x + w / 2, y + h / 2))
 
 # 祥云弧线（底部）
-for k in range(4):
-    cx = 150 + k * 260
+for k in range(3):
+    cx = 350 + k * 280
     cy = 1806 + (k % 2) * 26
     d = ("M %.1f %.1f "
          "a 26 26 0 0 1 46 -20 "
@@ -136,11 +136,11 @@ TEMPLATE = """<!DOCTYPE html>
           -webkit-text-stroke:3px %(ink)s; }
   .title { left:56px; top:900px; font-size:104px; font-weight:800; color:%(red)s; letter-spacing:14px; line-height:1.06; }
   .line { left:60px; top:1052px; font-size:30px; font-weight:600; color:#6a5f4c; letter-spacing:4px; line-height:1.4; }
-  .kicker { left:60px; top:60px; font-size:22px; font-weight:700; color:%(red)s; letter-spacing:10px; line-height:1.34; }
+  .meta { left:60px; bottom:106px; font-size:22px; font-weight:700; color:%(red)s; letter-spacing:8px; line-height:1.4; }
   .seal { right:66px; top:1180px; font-size:38px; font-weight:800; color:%(paper)s; letter-spacing:4px; line-height:1.22;
           text-align:center; background:%(red)s; padding:16px 20px 18px 20px; border-radius:10px;
           transform:rotate(-7deg); }
-  .sign { left:60px; bottom:62px; font-size:22px; font-weight:700; color:%(red)s; letter-spacing:4px; line-height:1.5; }
+  .sign { left:60px; bottom:58px; font-size:24px; font-weight:800; color:%(ink)s; letter-spacing:4px; line-height:1.4; }
 </style></head><body>
 <svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -165,12 +165,12 @@ TEMPLATE = """<!DOCTYPE html>
 %(svg)s
   <rect width="1080" height="1920" filter="url(#grain)" opacity=".04" style="mix-blend-mode:multiply"/>
 </svg>
-  <div class="t kicker">二 〇 二 七 · 元 旦</div>
   <div class="t shadow year">2027</div>
   <div class="t gold year">2027</div>
   <div class="t title">新年快乐</div>
   <div class="t line">旧年的灯收好了，新年的点上</div>
   <div class="t seal">新<br>年</div>
+  <div class="t meta">二 〇 二 七 · 元 旦</div>
   <div class="t sign">ERIC &amp; B166ER</div>
 </body></html>
 """
